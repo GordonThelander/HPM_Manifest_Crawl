@@ -1,9 +1,16 @@
 # HPM package changes - weekly digest
 
-Latest observation: `2026-11-28T08:08:24Z`.
+Latest observation: `2026-11-29T07:45:11Z`.
 
-**63 package change(s):** added 5, broken 2, declared definitions changed 7, removed 1, restored 2, source location changed 11, updated 56
+**56 package change(s):** added 4, broken 2, declared definitions changed 7, removed 1, restored 2, source location changed 10, updated 50
 
+- [Zooz ZSE50 Siren & Chime: updated.](https://raw.githubusercontent.com/heatvent/hubitat-drivers/main/packageManifest/zooz-zse50-siren-chime.json)
+- [UniFi Presence Drivers: updated.](https://raw.githubusercontent.com/MHedish/Hubitat/main/Drivers/UniFi-Presence-Sensor/packageManifest.json)
+- [Sonos Advanced Controller: updated, changed source location.](https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json)
+- [Relay Garage Door (Zooz ZEN16 + Tilt/Contact Sensor): updated.](https://raw.githubusercontent.com/heatvent/hubitat-drivers/main/packageManifest/relay-garage-door.json)
+- [Netatmo Weather Station: updated.](https://raw.githubusercontent.com/brossow/hubitat-drivers/main/netatmo-weather-station/packageManifest.json)
+- [LG ThinQ Connect Integration: updated.](https://raw.githubusercontent.com/jonozzz/hubitat-thinqconnect/refs/heads/main/packageManifest.json)
+- [Everything Presence Pro (ESPHome): added.](https://raw.githubusercontent.com/mluckolson/public/main/hubitat/EverythingPresencePro/packageManifest.json)
 - [iStore Heat Pump: updated, changed source location, changed declared definitions, was restored.](https://github.com/jc21/hubitat-istore-heat-pump/releases/latest/download/packageManifest.json)
 - [Tuya Garage Door Opener (Wi-Fi) Local: updated.](https://raw.githubusercontent.com/rngarcia/hubitat/main/drivers/tuya-garage-door-local/packageManifest.json)
 - [Sonos Advanced Controller: updated, changed source location.](https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json)
@@ -53,19 +60,5 @@ Latest observation: `2026-11-28T08:08:24Z`.
 - [Aqara Drivers: updated.](https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/aqara/packageManifest.json)
 - [Android TV Remote: updated.](https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/androidtv/packageManifest.json)
 - [HAI Engine: added.](https://raw.githubusercontent.com/GordonThelander/HAI-Engine/main/packageManifest.json)
-- [Zen Thermostat Advanced: added.](https://raw.githubusercontent.com/dJOS1475/Zen-Thermostat-Advanced-Driver/refs/heads/main/packageManifest.json)
-- [Xfinity / Visonic / UEI Contact Sensor: updated.](https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/XfinityContactSensor/packageManifest.json)
-- [ThirdReality Zigbee Drivers: updated.](https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/thirdreality/packageManifest.json)
-- [Smart Oil Gauge: updated, changed source location.](https://raw.githubusercontent.com/dlaporte/Hubitat/main/SmartOilGauge/packageManifest.json)
-- [Reolink Floodlight Camera: updated.](https://raw.githubusercontent.com/dlaporte/Hubitat/main/ReolinkFloodlight/packageManifest.json)
-- [Radon Fan Sensor: updated, changed source location.](https://raw.githubusercontent.com/dlaporte/Hubitat/main/RadonFanSensor/packageManifest.json)
-- [MCP Rule Server: updated.](https://raw.githubusercontent.com/kingpanther13/Hubitat-local-MCP-server/main/packageManifest.json)
-- [LIFX Light Manager: updated.](https://raw.githubusercontent.com/GordonThelander/hubitat-LIFX-Light-Manager/main/packageManifest.json)
-- [LG TV (Glasshouse): updated.](https://raw.githubusercontent.com/dlaporte/Hubitat/main/LGglasshouse/packageManifest.json)
-- [GE/Jasco Enbrighten Switch & Dimmer (Multi): updated.](https://raw.githubusercontent.com/heatvent/hubitat-drivers/main/packageManifest.json)
-- [Device Health Monitor: updated.](https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Device%20Health%20Monitor/packageManifest.json)
-- [Daikin HVAC Split Manager: added.](https://raw.githubusercontent.com/KurtSanders/Hubitat-Daiken-Split-Manager/refs/heads/main/packageManifest.json)
-- [Amcrest ASH26: updated.](https://raw.githubusercontent.com/dlaporte/Hubitat/main/ASH26/packageManifest.json)
-- [AcuRite Weather Station: updated.](https://raw.githubusercontent.com/dlaporte/Hubitat/main/AcuRite/packageManifest.json)
 
 [Browse the complete changelog](https://github.com/GordonThelander/HPM_Manifest_Crawl/tree/main/site/package-feed)

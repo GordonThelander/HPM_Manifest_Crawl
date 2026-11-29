@@ -2,7 +2,7 @@
   "counts": {
     "COMMUNITY_APP": 80,
     "COMMUNITY_DRIVER": 536,
-    "HPM_PACKAGE": 988,
+    "HPM_PACKAGE": 989,
     "OFFICIAL_DEVICE": 1089
   },
   "dataset": "package-explorer",
@@ -11,7 +11,7 @@
     "claimBoundaries": "Official, community, HPM, source and network evidence remain separately labelled.",
     "remoteContentRenderedAsText": true
   },
-  "recordCount": 2693,
+  "recordCount": 2694,
   "records": [
     {
       "category": "Button Controller Apps",
@@ -36495,6 +36495,105 @@
       "version": "4.0.0"
     },
     {
+      "author": "mluckolson",
+      "category": "Integrations",
+      "classification": "HPM_PACKAGE_AVAILABLE",
+      "dateReleased": "2026-11-28",
+      "definitions": [
+        {
+          "id": "definition:f691ff72cb2a1eb8366a",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": "ESPHome Everything Presence Pro",
+          "namespace": "mluckolson",
+          "sourceUrl": "https://raw.githubusercontent.com/mluckolson/public/main/hubitat/EverythingPresencePro/ESPHome-EverythingPresencePro.groovy"
+        }
+      ],
+      "description": "Connects an Everything Presence Pro directly to Hubitat, without Home Assistant: motion/occupancy, PIR, mmWave, zones, target counts, temperature, humidity, light level and relay. Requires a device without ESPHome API encryption.",
+      "evidence": [
+        {
+          "classification": "HPM_PACKAGE_AVAILABLE",
+          "label": "HPM metadata"
+        },
+        {
+          "classification": "SOURCE_IDENTITY_MATCH",
+          "label": "Source identity"
+        }
+      ],
+      "hasDocumentation": true,
+      "health": {
+        "checks": [
+          {
+            "name": "communityLink",
+            "status": "MISSING"
+          },
+          {
+            "name": "definitionIdentity",
+            "status": "MATCH"
+          },
+          {
+            "name": "documentationLink",
+            "status": "PRESENT"
+          },
+          {
+            "name": "httpsTransport",
+            "status": "PASS"
+          },
+          {
+            "name": "manifestFetch",
+            "status": "PASS"
+          },
+          {
+            "name": "sourceFetch",
+            "status": "PASS"
+          }
+        ],
+        "classification": "PASS"
+      },
+      "id": "hpm:2ad6d13c-deb4-46fe-bb18-736acfd0fdd7",
+      "kinds": [
+        "DRIVER"
+      ],
+      "links": {
+        "community": null,
+        "documentation": "https://github.com/mluckolson/public/blob/main/hubitat/EverythingPresencePro/README.md",
+        "manifest": "https://raw.githubusercontent.com/mluckolson/public/main/hubitat/EverythingPresencePro/packageManifest.json",
+        "repository": "https://github.com/mluckolson/public"
+      },
+      "name": "Everything Presence Pro (ESPHome)",
+      "network": {
+        "classification": "LAN",
+        "declared": {
+          "cloudTag": false,
+          "lanTag": true
+        },
+        "externalHosts": [],
+        "reviewed": [
+          {
+            "dependencies": [
+              {
+                "class": "LOCAL_DEVICE",
+                "name": "ESPHome Node",
+                "runtimeCriticality": "RUNTIME",
+                "transport": "LAN_NATIVE_API"
+              }
+            ],
+            "documentation": [],
+            "id": "esphome",
+            "name": "ESPHome Integration",
+            "status": "VERIFIED_COMMUNITY"
+          }
+        ]
+      },
+      "recordType": "HPM_PACKAGE",
+      "tags": [
+        "LAN",
+        "Motion Control",
+        "Presence & Location"
+      ],
+      "version": "1.1"
+    },
+    {
       "author": "Tobey Ljungberg",
       "category": "Convenience",
       "classification": "HPM_PACKAGE_AVAILABLE",
@@ -61648,7 +61747,7 @@
       "author": "Ionut Turturica",
       "category": "Integrations",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-11-26",
+      "dateReleased": "2026-11-28",
       "definitions": [
         {
           "id": "definition:04745ecd912ddfdaf5d8",
@@ -61802,7 +61901,7 @@
         "Appliances",
         "Cloud"
       ],
-      "version": "1.2.6"
+      "version": "1.2.7"
     },
     {
       "author": "Dominick Meglio",
@@ -71898,7 +71997,7 @@
       "author": "Brent Rossow",
       "category": "Integrations",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-11-04",
+      "dateReleased": "2026-11-28",
       "definitions": [
         {
           "id": "definition:ac2ae9d2c54b03ffbde4",
@@ -72021,7 +72120,7 @@
         "Temperature & Humidity",
         "Weather"
       ],
-      "version": "0.6.1"
+      "version": "0.6.2"
     },
     {
       "author": "RamSet",
@@ -80068,7 +80167,7 @@
         "Relays",
         "ZWave"
       ],
-      "version": "1.2.1"
+      "version": "1.3.0"
     },
     {
       "author": "Joel Wetzel",
@@ -92616,127 +92715,127 @@
       "author": "Daniel Winks",
       "category": "Integrations",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-11-27",
+      "dateReleased": "2026-11-29",
       "definitions": [
         {
-          "id": "definition:85b5ae8479c8cf658f1c",
+          "id": "definition:f37d88b39fd979c86c85",
           "identityEvidence": "SOURCE_IDENTITY",
           "kind": "APP",
           "name": "Sonos Advanced Controller",
           "namespace": "dwinks",
-          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.2/SonosAdvancedApp.groovy"
+          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.4/SonosAdvancedApp.groovy"
         },
         {
-          "id": "definition:430e2c2e08fbfd8e02f7",
+          "id": "definition:41566bab703bcce6a4b9",
           "identityEvidence": "SOURCE_IDENTITY",
           "kind": "APP",
           "name": "Sonos Advanced Controller - Discovery & Management",
           "namespace": "dwinks",
-          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.2/SonosAdvancedDiscoveryApp.groovy"
+          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.4/SonosAdvancedDiscoveryApp.groovy"
         },
         {
-          "id": "definition:87ad8ca63cf69f6cf3cc",
+          "id": "definition:0c1a5140e950e5575a71",
           "identityEvidence": "SOURCE_IDENTITY",
           "kind": "APP",
           "name": "Sonos Advanced Controller - Favorites",
           "namespace": "dwinks",
-          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.2/SonosAdvancedFavoritesApp.groovy"
+          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.4/SonosAdvancedFavoritesApp.groovy"
         },
         {
-          "id": "definition:aaed9ccef68ba32eeaa4",
+          "id": "definition:58d4fa8110c7c4e59337",
           "identityEvidence": "SOURCE_IDENTITY",
           "kind": "APP",
           "name": "Sonos Advanced Controller - Playlists",
           "namespace": "dwinks",
-          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.2/SonosAdvancedPlaylistsApp.groovy"
+          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.4/SonosAdvancedPlaylistsApp.groovy"
         },
         {
-          "id": "definition:16eb2756150eb5c5df8b",
+          "id": "definition:2e16c781eab49cb53e28",
           "identityEvidence": "SOURCE_IDENTITY",
           "kind": "DRIVER",
           "name": "Sonos Advanced Alarm Manager",
           "namespace": "dwinks",
-          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.2/SonosAdvAlarmManager.groovy"
+          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.4/SonosAdvAlarmManager.groovy"
         },
         {
-          "id": "definition:9c4f7fce08f0f4532291",
+          "id": "definition:4607f34781d2c02e0e79",
           "identityEvidence": "SOURCE_IDENTITY",
           "kind": "DRIVER",
           "name": "Sonos Advanced Alarm Switch",
           "namespace": "dwinks",
-          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.2/SonosAdvAlarmSwitch.groovy"
+          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.4/SonosAdvAlarmSwitch.groovy"
         },
         {
-          "id": "definition:c873aa34349e666a3d7e",
+          "id": "definition:3e8bc13d6c3d107b2af7",
           "identityEvidence": "SOURCE_IDENTITY",
           "kind": "DRIVER",
           "name": "Sonos Advanced Battery Status",
           "namespace": "dwinks",
-          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.2/SonosAdvBatteryStats.groovy"
+          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.4/SonosAdvBatteryStats.groovy"
         },
         {
-          "id": "definition:0582e8aa8c5f778f2005",
+          "id": "definition:009c7b529b6519bb6836",
           "identityEvidence": "SOURCE_IDENTITY",
           "kind": "DRIVER",
           "name": "Sonos Advanced Favorites",
           "namespace": "dwinks",
-          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.2/SonosAdvFavorites.groovy"
+          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.4/SonosAdvFavorites.groovy"
         },
         {
-          "id": "definition:053705ff4d04f85b0ee6",
+          "id": "definition:3afc270d84a016b2d9b2",
           "identityEvidence": "SOURCE_IDENTITY",
           "kind": "DRIVER",
           "name": "Sonos Advanced Group",
           "namespace": "dwinks",
-          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.2/SonosAdvGroup.groovy"
+          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.4/SonosAdvGroup.groovy"
         },
         {
-          "id": "definition:c4411e0404bd7237a4f5",
+          "id": "definition:01bd2456c5aa8ae0eb50",
           "identityEvidence": "SOURCE_IDENTITY",
           "kind": "DRIVER",
           "name": "Sonos Advanced Player",
           "namespace": "dwinks",
-          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.2/SonosAdvPlayer.groovy"
+          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.4/SonosAdvPlayer.groovy"
         },
         {
-          "id": "definition:53a6529048e9cb975798",
+          "id": "definition:8f784b4e88acc90c962b",
           "identityEvidence": "SOURCE_IDENTITY",
           "kind": "DRIVER",
           "name": "Sonos Advanced Playlist",
           "namespace": "dwinks",
-          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.2/SonosAdvPlaylist.groovy"
+          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.4/SonosAdvPlaylist.groovy"
         },
         {
-          "id": "definition:b0329ffc0bcef3df72ae",
+          "id": "definition:223a1edbd2e8ee08a38c",
           "identityEvidence": "SOURCE_IDENTITY",
           "kind": "DRIVER",
           "name": "Sonos Advanced Queue",
           "namespace": "dwinks",
-          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.2/SonosAdvQueue.groovy"
+          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.4/SonosAdvQueue.groovy"
         },
         {
-          "id": "definition:e07d2be49b4657efe0c5",
+          "id": "definition:b9ce71f2c07d09cba0eb",
           "identityEvidence": "SOURCE_IDENTITY",
           "kind": "DRIVER",
           "name": "Sonos Advanced Secondaries",
           "namespace": "dwinks",
-          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.2/SonosAdvSecondaries.groovy"
+          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.4/SonosAdvSecondaries.groovy"
         },
         {
-          "id": "definition:9d815dae554f592f4154",
+          "id": "definition:2fbeb3359095cf11ca09",
           "identityEvidence": "SOURCE_IDENTITY",
           "kind": "DRIVER",
           "name": "Sonos Advanced Sleep Timer",
           "namespace": "dwinks",
-          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.2/SonosAdvSleepTimer.groovy"
+          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.4/SonosAdvSleepTimer.groovy"
         },
         {
-          "id": "definition:249639dc85047771ed5f",
+          "id": "definition:57e41dede0857a0cef2e",
           "identityEvidence": "SOURCE_IDENTITY",
           "kind": "DRIVER",
           "name": "Sonos Advanced Snapshot",
           "namespace": "dwinks",
-          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.2/SonosAdvSnapshot.groovy"
+          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.4/SonosAdvSnapshot.groovy"
         }
       ],
       "description": "Advanced app and driver for Sonos speakers. Allows non-interrupting TTS, grouping control, and more.",
@@ -92832,7 +92931,7 @@
         "Multimedia",
         "Speakers"
       ],
-      "version": "0.19.2"
+      "version": "0.19.4"
     },
     {
       "author": "Schwark Satyavolu",
@@ -102153,7 +102252,7 @@
       "author": "Marc Hedish",
       "category": "Utility",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-04-11",
+      "dateReleased": "2026-11-28",
       "definitions": [
         {
           "id": "definition:91919211c1902468ea6c",
@@ -102240,7 +102339,7 @@
         "Presence & Location",
         "Tools & Utilities"
       ],
-      "version": "1.9.2.0"
+      "version": "1.9.3.0"
     },
     {
       "author": "David Snell",
@@ -114490,7 +114589,7 @@
         "Safety & Security",
         "Tools & Utilities"
       ],
-      "version": "2.2.1"
+      "version": "2.3.0"
     },
     {
       "author": "Neil Jackson",
@@ -139704,5 +139803,5 @@
     }
   ],
   "schemaVersion": "1.0",
-  "snapshotGenerated": "2026-11-28T08:08:24Z"
+  "snapshotGenerated": "2026-11-29T07:45:11Z"
 }
