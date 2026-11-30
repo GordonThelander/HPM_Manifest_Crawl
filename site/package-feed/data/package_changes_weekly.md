@@ -1,9 +1,15 @@
 # HPM package changes - weekly digest
 
-Latest observation: `2026-11-29T07:45:11Z`.
+Latest observation: `2026-11-30T08:45:52Z`.
 
-**56 package change(s):** added 4, broken 2, declared definitions changed 7, removed 1, restored 2, source location changed 10, updated 50
+**50 package change(s):** added 3, broken 2, declared definitions changed 6, removed 1, restored 2, source location changed 10, updated 46
 
+- [Sonos Advanced Controller: updated, changed source location.](https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json)
+- [Roborock Robot Vacuum: updated.](https://raw.githubusercontent.com/bloodtick/Hubitat/main/hubitat-packages/manifests/manifestRoborockRobotVacuum.json)
+- [Roborock Integration: updated.](https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Roborock%20Integration/packageManifest.json)
+- [Matter RVC with Service Area: added.](https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/MatterRVC/packageManifest.json)
+- [Battery Monitor 2.0: updated.](https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Battery%20Monitor%202.0/packageManifest.json)
+- [Aqara Radiator Thermostat E1: added.](https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/drivers/aqara/radiator-thermostat-e1/packageManifest.json)
 - [Zooz ZSE50 Siren & Chime: updated.](https://raw.githubusercontent.com/heatvent/hubitat-drivers/main/packageManifest/zooz-zse50-siren-chime.json)
 - [UniFi Presence Drivers: updated.](https://raw.githubusercontent.com/MHedish/Hubitat/main/Drivers/UniFi-Presence-Sensor/packageManifest.json)
 - [Sonos Advanced Controller: updated, changed source location.](https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json)
@@ -48,17 +54,5 @@ Latest observation: `2026-11-29T07:45:11Z`.
 - [BWA Spa Manager - Local TCP Direct Connection Device Driver: updated.](https://raw.githubusercontent.com/KurtSanders/HBBWASpaManager/refs/heads/master/Local-Control/packageManifest.json)
 - [Amcrest ASH26: updated.](https://raw.githubusercontent.com/dlaporte/Hubitat/main/ASH26/packageManifest.json)
 - [Ambient Weather Station: updated, changed source location, changed declared definitions.](https://raw.githubusercontent.com/KurtSanders/STAmbientWeather/master/hubitat/packageManifest.json)
-- [Zooz ZSE50 Siren & Chime: updated.](https://raw.githubusercontent.com/heatvent/hubitat-drivers/main/packageManifest/zooz-zse50-siren-chime.json)
-- [Xfinity / Visonic / UEI Contact Sensor: updated.](https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/XfinityContactSensor/packageManifest.json)
-- [Sinopé Drivers: updated.](https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/sinope/packageManifest.json)
-- [SignalBricks Integration: updated.](https://raw.githubusercontent.com/spinrag/hubitat/main/signalbricksIntegration/packageManifest.json)
-- [Relay Garage Door (Zooz ZEN16 + Tilt/Contact Sensor): added.](https://raw.githubusercontent.com/heatvent/hubitat-drivers/main/packageManifest/relay-garage-door.json)
-- [Log Monitor: updated.](https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/LogMonitor/packageManifest.json)
-- [IKEA Window Blinds: updated.](https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/IKEA-Blinds/packageManifest.json)
-- [Ecovacs GOAT A3000 Mower (Home Assistant WebSocket): added.](https://raw.githubusercontent.com/kurtsanders/Hubitat-Ecovacs-GOAT-Mower/main/packageManifest.json)
-- [Dreo Integration: changed source location, changed declared definitions.](https://raw.githubusercontent.com/classic-dave/hubitat-dreo/main/packageManifest.json)
-- [Aqara Drivers: updated.](https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/aqara/packageManifest.json)
-- [Android TV Remote: updated.](https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/androidtv/packageManifest.json)
-- [HAI Engine: added.](https://raw.githubusercontent.com/GordonThelander/HAI-Engine/main/packageManifest.json)
 
 [Browse the complete changelog](https://github.com/GordonThelander/HPM_Manifest_Crawl/tree/main/site/package-feed)

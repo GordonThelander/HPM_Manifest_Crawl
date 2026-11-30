@@ -2,7 +2,7 @@
   "counts": {
     "COMMUNITY_APP": 80,
     "COMMUNITY_DRIVER": 536,
-    "HPM_PACKAGE": 989,
+    "HPM_PACKAGE": 991,
     "OFFICIAL_DEVICE": 1089
   },
   "dataset": "package-explorer",
@@ -11,7 +11,7 @@
     "claimBoundaries": "Official, community, HPM, source and network evidence remain separately labelled.",
     "remoteContentRenderedAsText": true
   },
-  "recordCount": 2694,
+  "recordCount": 2696,
   "records": [
     {
       "category": "Button Controller Apps",
@@ -24047,6 +24047,86 @@
     },
     {
       "author": "velkovb",
+      "category": "Climate Control",
+      "classification": "HPM_PACKAGE_AVAILABLE",
+      "dateReleased": "2026-11-30",
+      "definitions": [
+        {
+          "id": "definition:e9c7787d6e317bf4124f",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": "Aqara Radiator Thermostat E1",
+          "namespace": "velkovb",
+          "sourceUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/drivers/aqara/radiator-thermostat-e1/aqara-e1.groovy"
+        }
+      ],
+      "description": "SRTS-A01 E1 preview following Zigbee2MQTT mappings: heat/off, targets, presets, settings and heartbeat reports; no fabricated valve state.",
+      "evidence": [
+        {
+          "classification": "HPM_PACKAGE_AVAILABLE",
+          "label": "HPM metadata"
+        },
+        {
+          "classification": "SOURCE_IDENTITY_MATCH",
+          "label": "Source identity"
+        }
+      ],
+      "hasDocumentation": true,
+      "health": {
+        "checks": [
+          {
+            "name": "communityLink",
+            "status": "MISSING"
+          },
+          {
+            "name": "definitionIdentity",
+            "status": "MATCH"
+          },
+          {
+            "name": "documentationLink",
+            "status": "PRESENT"
+          },
+          {
+            "name": "httpsTransport",
+            "status": "PASS"
+          },
+          {
+            "name": "manifestFetch",
+            "status": "PASS"
+          },
+          {
+            "name": "sourceFetch",
+            "status": "PASS"
+          }
+        ],
+        "classification": "PASS"
+      },
+      "id": "manifest:36be57ef94bb2b633324",
+      "kinds": [
+        "DRIVER"
+      ],
+      "links": {
+        "community": null,
+        "documentation": "https://github.com/velkovb/hubitat-drivers/tree/main/drivers/aqara/radiator-thermostat-e1",
+        "manifest": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/drivers/aqara/radiator-thermostat-e1/packageManifest.json",
+        "repository": "https://github.com/velkovb/hubitat-drivers"
+      },
+      "name": "Aqara Radiator Thermostat E1",
+      "network": {
+        "classification": "LAN",
+        "declared": {
+          "cloudTag": false,
+          "lanTag": false
+        },
+        "externalHosts": [],
+        "reviewed": []
+      },
+      "recordType": "HPM_PACKAGE",
+      "tags": [],
+      "version": "0.2.0"
+    },
+    {
+      "author": "velkovb",
       "category": "Security",
       "classification": "HPM_PACKAGE_AVAILABLE",
       "dateReleased": "2026-11-16",
@@ -26108,7 +26188,7 @@
       "author": "jdthomas24",
       "category": "Utility",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-11-08",
+      "dateReleased": "2026-11-29",
       "definitions": [
         {
           "id": "definition:0c5c74f15cb88aaa656e",
@@ -26188,7 +26268,7 @@
         "Energy Monitoring",
         "Monitoring"
       ],
-      "version": "2.7.6"
+      "version": "2.8.0"
     },
     {
       "author": "Larry Kahn",
@@ -65836,6 +65916,104 @@
       "version": "1.0.00"
     },
     {
+      "author": "hubitrep",
+      "category": "Integrations",
+      "classification": "HPM_PACKAGE_AVAILABLE",
+      "dateReleased": "2026-11-29",
+      "definitions": [
+        {
+          "id": "definition:81a52a79a222933137df",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": "Matter RVC with Service Area",
+          "namespace": "hubitrep",
+          "sourceUrl": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/MatterRVC/MatterRVC.groovy"
+        }
+      ],
+      "description": "Driver for Matter robot vacuums that adds room cleaning through the Matter Service Area cluster, plus start, pause, resume, return to dock and clean mode selection.",
+      "evidence": [
+        {
+          "classification": "HPM_PACKAGE_AVAILABLE",
+          "label": "HPM metadata"
+        },
+        {
+          "classification": "SOURCE_IDENTITY_MATCH",
+          "label": "Source identity"
+        }
+      ],
+      "hasDocumentation": true,
+      "health": {
+        "checks": [
+          {
+            "name": "communityLink",
+            "status": "MISSING"
+          },
+          {
+            "name": "definitionIdentity",
+            "status": "MATCH"
+          },
+          {
+            "name": "documentationLink",
+            "status": "PRESENT"
+          },
+          {
+            "name": "httpsTransport",
+            "status": "PASS"
+          },
+          {
+            "name": "manifestFetch",
+            "status": "PASS"
+          },
+          {
+            "name": "sourceFetch",
+            "status": "PASS"
+          }
+        ],
+        "classification": "PASS"
+      },
+      "id": "hpm:9e65df36-5605-4249-b3ae-d4cf300c91c8",
+      "kinds": [
+        "DRIVER"
+      ],
+      "links": {
+        "community": null,
+        "documentation": "https://github.com/hubitrep/hubitat/tree/main/MatterRVC",
+        "manifest": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/MatterRVC/packageManifest.json",
+        "repository": "https://github.com/hubitrep/hubitat"
+      },
+      "name": "Matter RVC with Service Area",
+      "network": {
+        "classification": "LAN",
+        "declared": {
+          "cloudTag": false,
+          "lanTag": false
+        },
+        "externalHosts": [],
+        "reviewed": [
+          {
+            "dependencies": [
+              {
+                "class": "LOCAL_BRIDGE",
+                "name": "Matter Fabric / Bridge",
+                "runtimeCriticality": "RUNTIME",
+                "transport": "MATTER_IP"
+              }
+            ],
+            "documentation": [],
+            "id": "matter-bridge",
+            "name": "Matter Bridge / Controller",
+            "status": "COMMUNITY_SEED"
+          }
+        ]
+      },
+      "recordType": "HPM_PACKAGE",
+      "tags": [
+        "Cleaning Devices",
+        "Matter"
+      ],
+      "version": "0.1.0"
+    },
+    {
       "author": "kingpanther13",
       "category": "Integrations",
       "classification": "HPM_PACKAGE_AVAILABLE",
@@ -82944,7 +83122,7 @@
       "author": "jdthomas24",
       "category": "Integrations",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-11-18",
+      "dateReleased": "2026-11-29",
       "definitions": [
         {
           "id": "definition:4d11cbd8fa19379a2193",
@@ -83040,7 +83218,7 @@
         "Appliances",
         "Cleaning"
       ],
-      "version": "1.0.5"
+      "version": "1.0.7"
     },
     {
       "author": "Bloodtick Jones",
@@ -83128,7 +83306,7 @@
         "Automations & Groups",
         "Cloud"
       ],
-      "version": "1.1.13"
+      "version": "1.1.14"
     },
     {
       "author": "Armand Welsh",
@@ -92718,124 +92896,124 @@
       "dateReleased": "2026-11-29",
       "definitions": [
         {
-          "id": "definition:f37d88b39fd979c86c85",
+          "id": "definition:b978287e5f857f6153d8",
           "identityEvidence": "SOURCE_IDENTITY",
           "kind": "APP",
           "name": "Sonos Advanced Controller",
           "namespace": "dwinks",
-          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.4/SonosAdvancedApp.groovy"
+          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.5/SonosAdvancedApp.groovy"
         },
         {
-          "id": "definition:41566bab703bcce6a4b9",
+          "id": "definition:2575468a6c31761bfda1",
           "identityEvidence": "SOURCE_IDENTITY",
           "kind": "APP",
           "name": "Sonos Advanced Controller - Discovery & Management",
           "namespace": "dwinks",
-          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.4/SonosAdvancedDiscoveryApp.groovy"
+          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.5/SonosAdvancedDiscoveryApp.groovy"
         },
         {
-          "id": "definition:0c1a5140e950e5575a71",
+          "id": "definition:85c53306cfd9f5d29a82",
           "identityEvidence": "SOURCE_IDENTITY",
           "kind": "APP",
           "name": "Sonos Advanced Controller - Favorites",
           "namespace": "dwinks",
-          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.4/SonosAdvancedFavoritesApp.groovy"
+          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.5/SonosAdvancedFavoritesApp.groovy"
         },
         {
-          "id": "definition:58d4fa8110c7c4e59337",
+          "id": "definition:c5608af61f2f661335f1",
           "identityEvidence": "SOURCE_IDENTITY",
           "kind": "APP",
           "name": "Sonos Advanced Controller - Playlists",
           "namespace": "dwinks",
-          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.4/SonosAdvancedPlaylistsApp.groovy"
+          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.5/SonosAdvancedPlaylistsApp.groovy"
         },
         {
-          "id": "definition:2e16c781eab49cb53e28",
+          "id": "definition:1f1c2d10d6dbe9c321d6",
           "identityEvidence": "SOURCE_IDENTITY",
           "kind": "DRIVER",
           "name": "Sonos Advanced Alarm Manager",
           "namespace": "dwinks",
-          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.4/SonosAdvAlarmManager.groovy"
+          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.5/SonosAdvAlarmManager.groovy"
         },
         {
-          "id": "definition:4607f34781d2c02e0e79",
+          "id": "definition:873364f017163365220c",
           "identityEvidence": "SOURCE_IDENTITY",
           "kind": "DRIVER",
           "name": "Sonos Advanced Alarm Switch",
           "namespace": "dwinks",
-          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.4/SonosAdvAlarmSwitch.groovy"
+          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.5/SonosAdvAlarmSwitch.groovy"
         },
         {
-          "id": "definition:3e8bc13d6c3d107b2af7",
+          "id": "definition:4f1b74799f12ca8e7339",
           "identityEvidence": "SOURCE_IDENTITY",
           "kind": "DRIVER",
           "name": "Sonos Advanced Battery Status",
           "namespace": "dwinks",
-          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.4/SonosAdvBatteryStats.groovy"
+          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.5/SonosAdvBatteryStats.groovy"
         },
         {
-          "id": "definition:009c7b529b6519bb6836",
+          "id": "definition:b43c073d0f774c933ff2",
           "identityEvidence": "SOURCE_IDENTITY",
           "kind": "DRIVER",
           "name": "Sonos Advanced Favorites",
           "namespace": "dwinks",
-          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.4/SonosAdvFavorites.groovy"
+          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.5/SonosAdvFavorites.groovy"
         },
         {
-          "id": "definition:3afc270d84a016b2d9b2",
+          "id": "definition:9e0ee50bc75385b8d799",
           "identityEvidence": "SOURCE_IDENTITY",
           "kind": "DRIVER",
           "name": "Sonos Advanced Group",
           "namespace": "dwinks",
-          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.4/SonosAdvGroup.groovy"
+          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.5/SonosAdvGroup.groovy"
         },
         {
-          "id": "definition:01bd2456c5aa8ae0eb50",
+          "id": "definition:806848e2c0bfaee8466a",
           "identityEvidence": "SOURCE_IDENTITY",
           "kind": "DRIVER",
           "name": "Sonos Advanced Player",
           "namespace": "dwinks",
-          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.4/SonosAdvPlayer.groovy"
+          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.5/SonosAdvPlayer.groovy"
         },
         {
-          "id": "definition:8f784b4e88acc90c962b",
+          "id": "definition:507840f03db84a5c137d",
           "identityEvidence": "SOURCE_IDENTITY",
           "kind": "DRIVER",
           "name": "Sonos Advanced Playlist",
           "namespace": "dwinks",
-          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.4/SonosAdvPlaylist.groovy"
+          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.5/SonosAdvPlaylist.groovy"
         },
         {
-          "id": "definition:223a1edbd2e8ee08a38c",
+          "id": "definition:362e8b6b9f40443bf479",
           "identityEvidence": "SOURCE_IDENTITY",
           "kind": "DRIVER",
           "name": "Sonos Advanced Queue",
           "namespace": "dwinks",
-          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.4/SonosAdvQueue.groovy"
+          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.5/SonosAdvQueue.groovy"
         },
         {
-          "id": "definition:b9ce71f2c07d09cba0eb",
+          "id": "definition:b2300245b40ffa2003ca",
           "identityEvidence": "SOURCE_IDENTITY",
           "kind": "DRIVER",
           "name": "Sonos Advanced Secondaries",
           "namespace": "dwinks",
-          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.4/SonosAdvSecondaries.groovy"
+          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.5/SonosAdvSecondaries.groovy"
         },
         {
-          "id": "definition:2fbeb3359095cf11ca09",
+          "id": "definition:82c13fb01e2595b790d7",
           "identityEvidence": "SOURCE_IDENTITY",
           "kind": "DRIVER",
           "name": "Sonos Advanced Sleep Timer",
           "namespace": "dwinks",
-          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.4/SonosAdvSleepTimer.groovy"
+          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.5/SonosAdvSleepTimer.groovy"
         },
         {
-          "id": "definition:57e41dede0857a0cef2e",
+          "id": "definition:89a9d5e1c3ee39b60180",
           "identityEvidence": "SOURCE_IDENTITY",
           "kind": "DRIVER",
           "name": "Sonos Advanced Snapshot",
           "namespace": "dwinks",
-          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.4/SonosAdvSnapshot.groovy"
+          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.5/SonosAdvSnapshot.groovy"
         }
       ],
       "description": "Advanced app and driver for Sonos speakers. Allows non-interrupting TTS, grouping control, and more.",
@@ -92931,7 +93109,7 @@
         "Multimedia",
         "Speakers"
       ],
-      "version": "0.19.4"
+      "version": "0.19.5"
     },
     {
       "author": "Schwark Satyavolu",
@@ -139803,5 +139981,5 @@
     }
   ],
   "schemaVersion": "1.0",
-  "snapshotGenerated": "2026-11-29T07:45:11Z"
+  "snapshotGenerated": "2026-11-30T08:45:52Z"
 }

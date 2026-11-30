@@ -7469,1722 +7469,6 @@ window.CONTRIBUTOR_ACTIVITY = {
         {
           "category": "Control",
           "changeTypes": [
-            "BROKEN",
-            "DECLARED_DEFINITIONS_CHANGED",
-            "SOURCE_LOCATION_CHANGED",
-            "UPDATED"
-          ],
-          "declarationRole": "PREVIOUS_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:64a3f57d8100731d0ab1826a",
-          "observedAt": "2026-09-03T02:00:22Z",
-          "observedCommit": null,
-          "packageId": "manifest:3e874b873da2ba4628cc",
-          "packageName": "Centralite Pearl Zigbee Thermostat",
-          "summary": "Centralite Pearl Zigbee Thermostat: updated, changed source location, changed declared definitions, became unavailable."
-        },
-        {
-          "category": "Control",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:0300cc8e5b921108842d9ac1",
-          "observedAt": "2026-09-04T01:55:09Z",
-          "observedCommit": null,
-          "packageId": "manifest:9c0af0518852b6565165",
-          "packageName": "Date & Time Parser",
-          "summary": "Date & Time Parser: updated."
-        },
-        {
-          "category": "Control",
-          "changeTypes": [
-            "ADDED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:adb9362b56a7cc87dba65462",
-          "observedAt": "2026-09-07T11:28:24Z",
-          "observedCommit": null,
-          "packageId": "manifest:d6513611d38422ced953",
-          "packageName": "Third Reality Custom Drivers",
-          "summary": "Third Reality Custom Drivers: added."
-        },
-        {
-          "category": "Control",
-          "changeTypes": [
-            "DECLARED_DEFINITIONS_CHANGED",
-            "SOURCE_LOCATION_CHANGED",
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:06ff4b7541e5f871ff42fb36",
-          "observedAt": "2026-09-11T01:59:52Z",
-          "observedCommit": null,
-          "packageId": "manifest:d6513611d38422ced953",
-          "packageName": "Third Reality Custom Drivers",
-          "summary": "Third Reality Custom Drivers: updated, changed source location, changed declared definitions."
-        },
-        {
-          "category": "Control",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:42d7942805d436d6ff33470f",
-          "observedAt": "2026-09-12T02:04:38Z",
-          "observedCommit": null,
-          "packageId": "manifest:9c0af0518852b6565165",
-          "packageName": "Date & Time Parser",
-          "summary": "Date & Time Parser: updated."
-        },
-        {
-          "category": "Control",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:510649a2f7422ccfa091e310",
-          "observedAt": "2026-09-12T02:04:38Z",
-          "observedCommit": null,
-          "packageId": "manifest:369cb29ec5aec5f3001d",
-          "packageName": "OpenWeatherMap Multi-API Weather Driver",
-          "summary": "OpenWeatherMap Multi-API Weather Driver: updated."
-        },
-        {
-          "category": "Control",
-          "changeTypes": [
-            "ADDED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:c5b724493fac8a2034276e7f",
-          "observedAt": "2026-09-12T02:04:38Z",
-          "observedCommit": null,
-          "packageId": "manifest:13334e9f92b41eda17a5",
-          "packageName": "Centralite Pearl Zigbee Thermostat",
-          "summary": "Centralite Pearl Zigbee Thermostat: added."
-        },
-        {
-          "category": "Control",
-          "changeTypes": [
-            "REMOVED"
-          ],
-          "declarationRole": "PREVIOUS_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:a86a72275b5fcba72fc92ddb",
-          "observedAt": "2026-09-13T01:59:30Z",
-          "observedCommit": null,
-          "packageId": "manifest:13334e9f92b41eda17a5",
-          "packageName": "Centralite Pearl Zigbee Thermostat",
-          "summary": "Centralite Pearl Zigbee Thermostat: removed."
-        },
-        {
-          "category": "Control",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:aca353c72c515cc2b017f14d",
-          "observedAt": "2026-09-13T01:59:30Z",
-          "observedCommit": null,
-          "packageId": "manifest:d6513611d38422ced953",
-          "packageName": "Third Reality Custom Drivers",
-          "summary": "Third Reality Custom Drivers: updated."
-        },
-        {
-          "category": "Control",
-          "changeTypes": [
-            "ADDED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:fb42466903b5eac7de7faa1d",
-          "observedAt": "2026-09-13T01:59:30Z",
-          "observedCommit": null,
-          "packageId": "manifest:3e874b873da2ba4628cc",
-          "packageName": "Centralite Pearl Zigbee Thermostat",
-          "summary": "Centralite Pearl Zigbee Thermostat: added."
-        },
-        {
-          "category": "Control",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:09af64922bc8d8bbba89ebcd",
-          "observedAt": "2026-09-15T02:22:29Z",
-          "observedCommit": null,
-          "packageId": "manifest:d6513611d38422ced953",
-          "packageName": "Third Reality Custom Drivers",
-          "summary": "Third Reality Custom Drivers: updated."
-        },
-        {
-          "category": "Control",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:aa07e3fd79aca2888463f52c",
-          "observedAt": "2026-09-15T02:22:29Z",
-          "observedCommit": null,
-          "packageId": "manifest:3e874b873da2ba4628cc",
-          "packageName": "Centralite Pearl Zigbee Thermostat",
-          "summary": "Centralite Pearl Zigbee Thermostat: updated."
-        },
-        {
-          "category": "Control",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:306bbed161de6f17513442f7",
-          "observedAt": "2026-09-20T02:16:28Z",
-          "observedCommit": null,
-          "packageId": "manifest:d6513611d38422ced953",
-          "packageName": "Third Reality Custom Drivers",
-          "summary": "Third Reality Custom Drivers: updated."
-        },
-        {
-          "category": "Control",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:c65c577093a9346fbf87fa8f",
-          "observedAt": "2026-09-21T02:16:17Z",
-          "observedCommit": null,
-          "packageId": "manifest:369cb29ec5aec5f3001d",
-          "packageName": "OpenWeatherMap Multi-API Weather Driver",
-          "summary": "OpenWeatherMap Multi-API Weather Driver: updated."
-        },
-        {
-          "category": "Control",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:b44be4c0d457192d1a13ff13",
-          "observedAt": "2026-09-25T05:08:44Z",
-          "observedCommit": null,
-          "packageId": "manifest:d6513611d38422ced953",
-          "packageName": "Third Reality Custom Drivers",
-          "summary": "Third Reality Custom Drivers: updated."
-        },
-        {
-          "category": "Control",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:e655181ac79cb4e897e2de5d",
-          "observedAt": "2026-09-26T05:11:36Z",
-          "observedCommit": null,
-          "packageId": "manifest:3e874b873da2ba4628cc",
-          "packageName": "Centralite Pearl Zigbee Thermostat",
-          "summary": "Centralite Pearl Zigbee Thermostat: updated."
-        },
-        {
-          "category": "Control",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:2b549bb5d3cee05f1ed7b015",
-          "observedAt": "2026-09-30T05:45:45Z",
-          "observedCommit": null,
-          "packageId": "manifest:d6513611d38422ced953",
-          "packageName": "Third Reality Custom Drivers",
-          "summary": "Third Reality Custom Drivers: updated."
-        },
-        {
-          "category": "Control",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:53e4e58095d17a51490331d4",
-          "observedAt": "2026-09-30T05:45:45Z",
-          "observedCommit": null,
-          "packageId": "manifest:ed35889c3dcd8b8813d9",
-          "packageName": "Zigbee eWeLink-CMARS-Seedan Outlet",
-          "summary": "Zigbee eWeLink-CMARS-Seedan Outlet: updated."
-        },
-        {
-          "category": "Control",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:b389568d2f94654fe8076122",
-          "observedAt": "2026-10-02T05:55:04Z",
-          "observedCommit": null,
-          "packageId": "manifest:d6513611d38422ced953",
-          "packageName": "Third Reality Custom Drivers",
-          "summary": "Third Reality Custom Drivers: updated."
-        },
-        {
-          "category": "Control",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:c5840d9165de6885b185a0f3",
-          "observedAt": "2026-10-09T06:23:25Z",
-          "observedCommit": null,
-          "packageId": "manifest:3e874b873da2ba4628cc",
-          "packageName": "Centralite Pearl Zigbee Thermostat",
-          "summary": "Centralite Pearl Zigbee Thermostat: updated."
-        },
-        {
-          "category": "Control",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:8d782d1bf949ae1a0d21accf",
-          "observedAt": "2026-10-12T06:13:28Z",
-          "observedCommit": null,
-          "packageId": "manifest:3e874b873da2ba4628cc",
-          "packageName": "Centralite Pearl Zigbee Thermostat",
-          "summary": "Centralite Pearl Zigbee Thermostat: updated."
-        },
-        {
-          "category": "Control",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:8383148eb237ea5bdc6e1c56",
-          "observedAt": "2026-10-15T04:55:28Z",
-          "observedCommit": null,
-          "packageId": "manifest:3e874b873da2ba4628cc",
-          "packageName": "Centralite Pearl Zigbee Thermostat",
-          "summary": "Centralite Pearl Zigbee Thermostat: updated."
-        },
-        {
-          "category": "Control",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:c7cc06f13405c4b4f5f8f4df",
-          "observedAt": "2026-10-15T04:55:28Z",
-          "observedCommit": null,
-          "packageId": "manifest:d6513611d38422ced953",
-          "packageName": "Third Reality Custom Drivers",
-          "summary": "Third Reality Custom Drivers: updated."
-        },
-        {
-          "category": "Control",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:ed4002de14c55114924ac0b5",
-          "observedAt": "2026-10-16T04:45:37Z",
-          "observedCommit": null,
-          "packageId": "manifest:d6513611d38422ced953",
-          "packageName": "Third Reality Custom Drivers",
-          "summary": "Third Reality Custom Drivers: updated."
-        },
-        {
-          "category": "Control",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:5ca19bd40e469cd528d50b2b",
-          "observedAt": "2026-10-19T04:57:03Z",
-          "observedCommit": null,
-          "packageId": "manifest:d6513611d38422ced953",
-          "packageName": "Third Reality Custom Drivers",
-          "summary": "Third Reality Custom Drivers: updated."
-        },
-        {
-          "category": "Convenience",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:3348ff8c375dcd7d052e5b9e",
-          "observedAt": "2026-10-21T05:02:56Z",
-          "observedCommit": null,
-          "packageId": "manifest:e10d3c6a081517fa751e",
-          "packageName": "Astro-Meteor Seasons",
-          "summary": "Astro-Meteor Seasons: updated."
-        },
-        {
-          "category": "Control",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:bb970197c57576de641a39c1",
-          "observedAt": "2026-10-29T06:04:01Z",
-          "observedCommit": null,
-          "packageId": "manifest:369cb29ec5aec5f3001d",
-          "packageName": "OpenWeatherMap Multi-API Weather Driver",
-          "summary": "OpenWeatherMap Multi-API Weather Driver: updated."
-        },
-        {
-          "category": "Control",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:9a85469015c608077710cd08",
-          "observedAt": "2026-11-16T06:51:34Z",
-          "observedCommit": null,
-          "packageId": "manifest:369cb29ec5aec5f3001d",
-          "packageName": "OpenWeatherMap Multi-API Weather Driver",
-          "summary": "OpenWeatherMap Multi-API Weather Driver: updated."
-        }
-      ],
-      "appCount": 2,
-      "categories": [
-        {
-          "name": "Control",
-          "packageCount": 6
-        },
-        {
-          "name": "Convenience",
-          "packageCount": 5
-        }
-      ],
-      "currentPackageCount": 11,
-      "currentRank": 16,
-      "driverCount": 16,
-      "id": "contributor:580a29544b06f5abedef",
-      "name": "James Shimota",
-      "observedActivityCount": 28,
-      "packages": [
-        {
-          "appCount": 0,
-          "category": "Convenience",
-          "communityUrl": null,
-          "documentationUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/astro_meteor_seasons/README.md",
-          "driverCount": 1,
-          "id": "manifest:e10d3c6a081517fa751e",
-          "manifestUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/astro_meteor_seasons/packageManifest.json",
-          "name": "Astro-Meteor Seasons",
-          "publisherDate": "2026-10-20",
-          "repositoryUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/repository.json",
-          "version": "0.4.1"
-        },
-        {
-          "appCount": 0,
-          "category": "Control",
-          "communityUrl": "https://community.hubitat.com/t/release-centralite-pearl-aka-model-3157100-zigbee-thermostat/164420",
-          "documentationUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/centralite_pearl_thermostat/README.md",
-          "driverCount": 1,
-          "id": "manifest:3e874b873da2ba4628cc",
-          "manifestUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/centralite_pearl_thermostat/packageManifest.json",
-          "name": "Centralite Pearl Zigbee Thermostat",
-          "publisherDate": "2026-10-14",
-          "repositoryUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/repository.json",
-          "version": "0.8.9"
-        },
-        {
-          "appCount": 0,
-          "category": "Control",
-          "communityUrl": "https://community.hubitat.com/t/alpha-release-date-time-parser-driver/87756/9",
-          "documentationUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/datetime_parser/README.md",
-          "driverCount": 1,
-          "id": "manifest:9c0af0518852b6565165",
-          "manifestUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/datetime_parser/packageManifest.json",
-          "name": "Date & Time Parser",
-          "publisherDate": "2026-09-11",
-          "repositoryUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/repository.json",
-          "version": "0.4.5"
-        },
-        {
-          "appCount": 2,
-          "category": "Convenience",
-          "communityUrl": "https://community.hubitat.com/t/release-inverse-link-two-switches/125687",
-          "documentationUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Apps/inverse_link/README.md",
-          "driverCount": 0,
-          "id": "manifest:2d0ae38b16be57dc0674",
-          "manifestUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Apps/inverse_link/packageManifest.json",
-          "name": "Inverse Link Two Switches",
-          "publisherDate": "2023-10-08",
-          "repositoryUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/repository.json",
-          "version": "0.1.0.5"
-        },
-        {
-          "appCount": 0,
-          "category": "Convenience",
-          "communityUrl": "https://community.hubitat.com/t/meteorological-seasons-driver/80450",
-          "documentationUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/meteorological_seasons/README.md",
-          "driverCount": 1,
-          "id": "manifest:f1dbd298ab3204c18ca8",
-          "manifestUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/meteorological_seasons/packageManifest.json",
-          "name": "Meteorological Seasons",
-          "publisherDate": "2021-10-04",
-          "repositoryUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/repository.json",
-          "version": "0.2.17"
-        },
-        {
-          "appCount": 0,
-          "category": "Control",
-          "communityUrl": "https://community.hubitat.com/t/release-openweathermap-multi-api-weather-driver/165312",
-          "documentationUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/owm_multi-API_weather/README.md",
-          "driverCount": 1,
-          "id": "manifest:369cb29ec5aec5f3001d",
-          "manifestUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/owm_multi-API_weather/packageManifest.json",
-          "name": "OpenWeatherMap Multi-API Weather Driver",
-          "publisherDate": "2026-11-15",
-          "repositoryUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/repository.json",
-          "version": "2.9.5"
-        },
-        {
-          "appCount": 0,
-          "category": "Control",
-          "communityUrl": "https://community.hubitat.com/",
-          "documentationUrl": "https://github.com/jshimota01/hubitat",
-          "driverCount": 7,
-          "id": "manifest:d6513611d38422ced953",
-          "manifestUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/third_reality_custom_drivers_packaging/packageManifest.json",
-          "name": "Third Reality Custom Drivers",
-          "publisherDate": "2026-10-18",
-          "repositoryUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/repository.json",
-          "version": "1.0.18"
-        },
-        {
-          "appCount": 0,
-          "category": "Control",
-          "communityUrl": null,
-          "documentationUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/twilight_parser/README.md",
-          "driverCount": 1,
-          "id": "manifest:d722aef5ebc7cb3c559a",
-          "manifestUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/twilight_parser/packageManifest.json",
-          "name": "Twilight Parser",
-          "publisherDate": "2024-11-10",
-          "repositoryUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/repository.json",
-          "version": "0.3.9"
-        },
-        {
-          "appCount": 0,
-          "category": "Convenience",
-          "communityUrl": "https://community.hubitat.com/t/release-virtual-inverse-able-switch/81028",
-          "documentationUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/virtual_inverse-able_switch/README.md",
-          "driverCount": 1,
-          "id": "manifest:46ea46475747881a58e5",
-          "manifestUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/virtual_inverse-able_switch/packageManifest.json",
-          "name": "Virtual Inverse-able Switch w-autoOff and Toggle",
-          "publisherDate": "2021-12-24",
-          "repositoryUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/repository.json",
-          "version": "0.2.6"
-        },
-        {
-          "appCount": 0,
-          "category": "Convenience",
-          "communityUrl": null,
-          "documentationUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/virtual_presence_openclose_switch/README.md",
-          "driverCount": 1,
-          "id": "manifest:c3801958aecfce51a594",
-          "manifestUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/virtual_presence_openclose_switch/packageManifest.json",
-          "name": "Virtual Presence Contact and Switch",
-          "publisherDate": "2023-08-02",
-          "repositoryUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/repository.json",
-          "version": "0.1.1.8"
-        },
-        {
-          "appCount": 0,
-          "category": "Control",
-          "communityUrl": "https://community.hubitat.com/t/release-zigbee-ewelink-cmars-seedan-outlet-driver/81319",
-          "documentationUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/ewelink_outlet/README.md",
-          "driverCount": 1,
-          "id": "manifest:ed35889c3dcd8b8813d9",
-          "manifestUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/ewelink_outlet/packageManifest.json",
-          "name": "Zigbee eWeLink-CMARS-Seedan Outlet",
-          "publisherDate": "2021-10-15",
-          "repositoryUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/repository.json",
-          "version": "0.1.2.4"
-        }
-      ]
-    },
-    {
-      "activity": [
-        {
-          "category": "Control",
-          "changeTypes": [
-            "BROKEN",
-            "DECLARED_DEFINITIONS_CHANGED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:b8c74fb81151d3fd7f987a70",
-          "observedAt": "2026-09-08T01:59:37Z",
-          "observedCommit": null,
-          "packageId": "hpm:96fdbcd8-5ebe-47a8-881a-748574f0917e",
-          "packageName": "Zooz Scene Controllers Advanced Drivers",
-          "summary": "Zooz Scene Controllers Advanced Drivers: changed declared definitions, became unavailable."
-        },
-        {
-          "category": "Control",
-          "changeTypes": [
-            "DECLARED_DEFINITIONS_CHANGED",
-            "RESTORED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:564f0e6a233cbcae3de0cd36",
-          "observedAt": "2026-09-09T02:04:35Z",
-          "observedCommit": null,
-          "packageId": "hpm:96fdbcd8-5ebe-47a8-881a-748574f0917e",
-          "packageName": "Zooz Scene Controllers Advanced Drivers",
-          "summary": "Zooz Scene Controllers Advanced Drivers: changed declared definitions, was restored."
-        }
-      ],
-      "appCount": 1,
-      "categories": [
-        {
-          "name": "Control",
-          "packageCount": 9
-        },
-        {
-          "name": "Utility",
-          "packageCount": 2
-        }
-      ],
-      "currentPackageCount": 11,
-      "currentRank": 17,
-      "driverCount": 28,
-      "id": "contributor:f660df350c7b06eed270",
-      "name": "Jeff Page (@jtp10181)",
-      "observedActivityCount": 2,
-      "packages": [
-        {
-          "appCount": 1,
-          "category": "Utility",
-          "communityUrl": "https://community.hubitat.com/t/smartstart-manager/137492",
-          "documentationUrl": "https://github.com/jtp10181/Hubitat/tree/main/Apps/smartstart-manager",
-          "driverCount": 0,
-          "id": "hpm:2efa6db6-c1a7-413b-bdc0-09bce9feb071",
-          "manifestUrl": "https://raw.githubusercontent.com/jtp10181/Hubitat/main/packageManifest/smartstart-manager.json",
-          "name": "SmartStart Manager App",
-          "publisherDate": "2024-06-10",
-          "repositoryUrl": "https://raw.githubusercontent.com/jtp10181/Hubitat/main/repository.json",
-          "version": "0.5.0"
-        },
-        {
-          "appCount": 0,
-          "category": "Control",
-          "communityUrl": "https://community.hubitat.com/t/universal-z-wave-drivers/140325",
-          "documentationUrl": "https://github.com/jtp10181/Hubitat/tree/main/Drivers/universal",
-          "driverCount": 3,
-          "id": "hpm:772da74e-af07-4205-beff-8bdaa3ec3e82",
-          "manifestUrl": "https://raw.githubusercontent.com/jtp10181/Hubitat/main/packageManifest/universal-zwave-drivers.json",
-          "name": "Universal Z-Wave Drivers",
-          "publisherDate": "2024-07-16",
-          "repositoryUrl": "https://raw.githubusercontent.com/jtp10181/Hubitat/main/repository.json",
-          "version": null
-        },
-        {
-          "appCount": 0,
-          "category": "Control",
-          "communityUrl": "https://community.hubitat.com/t/zooz-zen54/114592",
-          "documentationUrl": "https://github.com/jtp10181/Hubitat/tree/main/Drivers/zooz",
-          "driverCount": 3,
-          "id": "hpm:a25f3f5e-2121-465d-a349-4ee7702b5068",
-          "manifestUrl": "https://raw.githubusercontent.com/jtp10181/Hubitat/main/packageManifest/zooz-zen-modules.json",
-          "name": "Zooz Modules Advanced Drivers",
-          "publisherDate": "2024-09-14",
-          "repositoryUrl": "https://raw.githubusercontent.com/jtp10181/Hubitat/main/repository.json",
-          "version": null
-        },
-        {
-          "appCount": 0,
-          "category": "Control",
-          "communityUrl": "https://community.hubitat.com/t/zooz-smart-plugs/98333",
-          "documentationUrl": "https://github.com/jtp10181/Hubitat/tree/main/Drivers/zooz",
-          "driverCount": 2,
-          "id": "hpm:b6979742-7006-48f2-a1a4-5976510ff524",
-          "manifestUrl": "https://raw.githubusercontent.com/jtp10181/Hubitat/main/packageManifest/zooz-zen-plugs.json",
-          "name": "Zooz Plugs Advanced Drivers",
-          "publisherDate": "2024-06-15",
-          "repositoryUrl": "https://raw.githubusercontent.com/jtp10181/Hubitat/main/repository.json",
-          "version": "1.2.6"
-        },
-        {
-          "appCount": 0,
-          "category": "Control",
-          "communityUrl": "https://community.hubitat.com/t/zooz-relays-advanced/98194",
-          "documentationUrl": "https://github.com/jtp10181/Hubitat/tree/main/Drivers/zooz",
-          "driverCount": 4,
-          "id": "hpm:2cc22e33-72ed-47bb-b4d5-6efc2c570ca3",
-          "manifestUrl": "https://raw.githubusercontent.com/jtp10181/Hubitat/main/packageManifest/zooz-zen-relays.json",
-          "name": "Zooz Relays Advanced Drivers",
-          "publisherDate": "2025-02-14",
-          "repositoryUrl": "https://raw.githubusercontent.com/jtp10181/Hubitat/main/repository.json",
-          "version": null
-        },
-        {
-          "appCount": 0,
-          "category": "Control",
-          "communityUrl": "https://community.hubitat.com/t/zooz-zen37-wall-remote/129335",
-          "documentationUrl": "https://github.com/jtp10181/Hubitat/tree/main/Drivers/zooz",
-          "driverCount": 1,
-          "id": "hpm:96fdbcd8-5ebe-47a8-881a-748574f0917e",
-          "manifestUrl": "https://raw.githubusercontent.com/jtp10181/Hubitat/main/packageManifest/zooz-zen-scene.json",
-          "name": "Zooz Scene Controllers Advanced Drivers",
-          "publisherDate": "2024-06-15",
-          "repositoryUrl": "https://raw.githubusercontent.com/jtp10181/Hubitat/main/repository.json",
-          "version": null
-        },
-        {
-          "appCount": 0,
-          "category": "Utility",
-          "communityUrl": "https://community.hubitat.com/t/zooz-sensors/81074",
-          "documentationUrl": "https://github.com/jtp10181/Hubitat/tree/main/Drivers/zooz",
-          "driverCount": 8,
-          "id": "hpm:77f47cd6-9acd-47fa-9b3a-26c8a986123f",
-          "manifestUrl": "https://raw.githubusercontent.com/jtp10181/Hubitat/main/packageManifest/zooz-zen-sensors.json",
-          "name": "Zooz Sensors Advanced Drivers",
-          "publisherDate": "2024-06-28",
-          "repositoryUrl": "https://raw.githubusercontent.com/jtp10181/Hubitat/main/repository.json",
-          "version": "1.2.2"
-        },
-        {
-          "appCount": 0,
-          "category": "Control",
-          "communityUrl": "https://community.hubitat.com/t/zooz-zen-switches-dimmers-advanced/58649",
-          "documentationUrl": "https://github.com/jtp10181/Hubitat/tree/main/Drivers/zooz",
-          "driverCount": 4,
-          "id": "hpm:1b4a1f7e-7bff-44aa-8a65-5d0cb5ca6959",
-          "manifestUrl": "https://raw.githubusercontent.com/jtp10181/Hubitat/main/packageManifest/zooz-zen-switch-dimmer.json",
-          "name": "Zooz Switches Advanced Drivers",
-          "publisherDate": "2023-12-10",
-          "repositoryUrl": "https://raw.githubusercontent.com/jtp10181/Hubitat/main/repository.json",
-          "version": "2.0.2"
-        },
-        {
-          "appCount": 0,
-          "category": "Control",
-          "communityUrl": "https://community.hubitat.com/t/zooz-zac36/79426",
-          "documentationUrl": "https://github.com/jtp10181/Hubitat/tree/main/Drivers/zooz",
-          "driverCount": 1,
-          "id": "hpm:6598eaa9-f9d0-45c1-8b42-2479253be679",
-          "manifestUrl": "https://raw.githubusercontent.com/jtp10181/Hubitat/main/packageManifest/zooz-zac36.json",
-          "name": "Zooz ZAC36 Titan Valve Actuator",
-          "publisherDate": "2025-02-15",
-          "repositoryUrl": "https://raw.githubusercontent.com/jtp10181/Hubitat/main/repository.json",
-          "version": "1.0.6"
-        },
-        {
-          "appCount": 0,
-          "category": "Control",
-          "communityUrl": "https://community.hubitat.com/t/zooz-zac38/122755",
-          "documentationUrl": "https://github.com/jtp10181/Hubitat/tree/main/Drivers/zooz",
-          "driverCount": 1,
-          "id": "hpm:c6e5a406-4e1f-4d10-8612-75eedf4e1f05",
-          "manifestUrl": "https://raw.githubusercontent.com/jtp10181/Hubitat/main/packageManifest/zooz-zac38.json",
-          "name": "Zooz ZAC38 Range Extender",
-          "publisherDate": "2025-02-15",
-          "repositoryUrl": "https://raw.githubusercontent.com/jtp10181/Hubitat/main/repository.json",
-          "version": "1.0.6"
-        },
-        {
-          "appCount": 0,
-          "category": "Control",
-          "communityUrl": "https://community.hubitat.com/t/zooz-zen31-rgbw-dimmer-advanced/115212",
-          "documentationUrl": "https://github.com/jtp10181/Hubitat/tree/main/Drivers/zooz",
-          "driverCount": 1,
-          "id": "hpm:aaeb26b7-3156-452c-9424-d733c3df79ee",
-          "manifestUrl": "https://raw.githubusercontent.com/jtp10181/Hubitat/main/packageManifest/zooz-zen-rgbw.json",
-          "name": "Zooz ZEN31 RGBW Advanced Driver",
-          "publisherDate": "2023-03-25",
-          "repositoryUrl": "https://raw.githubusercontent.com/jtp10181/Hubitat/main/repository.json",
-          "version": "0.3.0"
-        }
-      ]
-    },
-    {
-      "activity": [],
-      "appCount": 13,
-      "categories": [
-        {
-          "name": "Control",
-          "packageCount": 8
-        },
-        {
-          "name": "Security",
-          "packageCount": 3
-        }
-      ],
-      "currentPackageCount": 11,
-      "currentRank": 18,
-      "driverCount": 7,
-      "id": "contributor:bb8dd3e723046510f0bc",
-      "name": "Joel Wetzel",
-      "observedActivityCount": 0,
-      "packages": [
-        {
-          "appCount": 2,
-          "category": "Control",
-          "communityUrl": null,
-          "documentationUrl": "https://github.com/joelwetzel/Hubitat-Auto-Shades",
-          "driverCount": 0,
-          "id": "manifest:e088f6eb90d53b458798",
-          "manifestUrl": "https://raw.githubusercontent.com/joelwetzel/Hubitat-Auto-Shades/master/packageManifest.json",
-          "name": "Auto Shades",
-          "publisherDate": "2024-2-15",
-          "repositoryUrl": "https://raw.githubusercontent.com/joelwetzel/HubitatPackages/master/repository.json",
-          "version": "1.1"
-        },
-        {
-          "appCount": 4,
-          "category": "Security",
-          "communityUrl": "https://community.hubitat.com/t/release-combined-presence",
-          "documentationUrl": "https://github.com/joelwetzel/Hubitat-Combined-Presence",
-          "driverCount": 0,
-          "id": "manifest:9ee83d4219dc409631fb",
-          "manifestUrl": "https://raw.githubusercontent.com/joelwetzel/Hubitat-Combined-Presence/master/packageManifest.json",
-          "name": "Combined Presence",
-          "publisherDate": "2026-01-19",
-          "repositoryUrl": "https://raw.githubusercontent.com/joelwetzel/HubitatPackages/master/repository.json",
-          "version": "2.2.2"
-        },
-        {
-          "appCount": 0,
-          "category": "Control",
-          "communityUrl": "https://community.hubitat.com/t/release-cooper-eaton-aspire-rfwc5-keypad-driver-for-hubitat",
-          "documentationUrl": "https://github.com/joelwetzel/Hubitat-Cooper-Aspire-Scene-Controller",
-          "driverCount": 3,
-          "id": "manifest:ca561de958c6571a48f9",
-          "manifestUrl": "https://raw.githubusercontent.com/joelwetzel/Hubitat-Cooper-Aspire-Scene-Controller/master/packageManifest.json",
-          "name": "Cooper Aspire RFWC5 Scene Controller Driver",
-          "publisherDate": "2020-07-16",
-          "repositoryUrl": "https://raw.githubusercontent.com/joelwetzel/HubitatPackages/master/repository.json",
-          "version": "1.02"
-        },
-        {
-          "appCount": 1,
-          "category": "Control",
-          "communityUrl": "https://community.hubitat.com/t/release-dimmer-minimums",
-          "documentationUrl": "https://github.com/joelwetzel/Hubitat-Dimmer-Minimums",
-          "driverCount": 0,
-          "id": "manifest:de59c69873525a766a8d",
-          "manifestUrl": "https://raw.githubusercontent.com/joelwetzel/Hubitat-Dimmer-Minimums/master/packageManifest.json",
-          "name": "Dimmer Minimums",
-          "publisherDate": "2024-01-18",
-          "repositoryUrl": "https://raw.githubusercontent.com/joelwetzel/HubitatPackages/master/repository.json",
-          "version": "1.4"
-        },
-        {
-          "appCount": 1,
-          "category": "Control",
-          "communityUrl": null,
-          "documentationUrl": "https://github.com/joelwetzel/DoubleTapToTheMax",
-          "driverCount": 0,
-          "id": "manifest:ef5cbde037060d910b10",
-          "manifestUrl": "https://raw.githubusercontent.com/joelwetzel/DoubleTapToTheMax/main/packageManifest.json",
-          "name": "Double Tap to the Max",
-          "publisherDate": "2024-1-18",
-          "repositoryUrl": "https://raw.githubusercontent.com/joelwetzel/HubitatPackages/master/repository.json",
-          "version": "1.3"
-        },
-        {
-          "appCount": 0,
-          "category": "Control",
-          "communityUrl": "https://community.hubitat.com/t/updated-http-presence-sensor",
-          "documentationUrl": "https://github.com/joelwetzel/Hubitat-HTTP-Presence-Sensor",
-          "driverCount": 1,
-          "id": "manifest:f7391117187dfe68cbfe",
-          "manifestUrl": "https://raw.githubusercontent.com/joelwetzel/Hubitat-HTTP-Presence-Sensor/master/packageManifest.json",
-          "name": "HTTP Presence Sensor",
-          "publisherDate": "2020-07-16",
-          "repositoryUrl": "https://raw.githubusercontent.com/joelwetzel/HubitatPackages/master/repository.json",
-          "version": "1.01"
-        },
-        {
-          "appCount": 0,
-          "category": "Control",
-          "communityUrl": "https://community.hubitat.com/t/release-ikea-tradfri-puck-driver",
-          "documentationUrl": "https://github.com/joelwetzel/Hubitat-IKEA-Tradfri",
-          "driverCount": 1,
-          "id": "manifest:958317301bf31dddd9c3",
-          "manifestUrl": "https://raw.githubusercontent.com/joelwetzel/Hubitat-IKEA-Tradfri/master/packageManifest.json",
-          "name": "IKEA Trådfri Puck Driver",
-          "publisherDate": "2021-03-10",
-          "repositoryUrl": "https://raw.githubusercontent.com/joelwetzel/HubitatPackages/master/repository.json",
-          "version": "1.1"
-        },
-        {
-          "appCount": 0,
-          "category": "Control",
-          "communityUrl": "https://community.hubitat.com/t/updated-iphone-wifi-presence-sensor",
-          "documentationUrl": "https://github.com/joelwetzel/Hubitat-iPhone-Presence-Sensor",
-          "driverCount": 1,
-          "id": "manifest:039e512fcf6379e05bcd",
-          "manifestUrl": "https://raw.githubusercontent.com/joelwetzel/Hubitat-iPhone-Presence-Sensor/master/packageManifest.json",
-          "name": "iPhone WiFi Presence Sensor",
-          "publisherDate": "2020-08-27",
-          "repositoryUrl": "https://raw.githubusercontent.com/joelwetzel/HubitatPackages/master/repository.json",
-          "version": "1.03"
-        },
-        {
-          "appCount": 1,
-          "category": "Security",
-          "communityUrl": "https://community.hubitat.com/t/release-lockdown",
-          "documentationUrl": "https://github.com/joelwetzel/Hubitat-Lockdown",
-          "driverCount": 0,
-          "id": "manifest:bfbba37464ba084b47ce",
-          "manifestUrl": "https://raw.githubusercontent.com/joelwetzel/Hubitat-Lockdown/master/packageManifest.json",
-          "name": "Lockdown",
-          "publisherDate": "2024-02-14",
-          "repositoryUrl": "https://raw.githubusercontent.com/joelwetzel/HubitatPackages/master/repository.json",
-          "version": "1.1"
-        },
-        {
-          "appCount": 2,
-          "category": "Security",
-          "communityUrl": "https://community.hubitat.com/t/release-reliable-locks",
-          "documentationUrl": "https://github.com/joelwetzel/Hubitat-Reliable-Locks",
-          "driverCount": 1,
-          "id": "manifest:0cc36becf34b70685c4e",
-          "manifestUrl": "https://raw.githubusercontent.com/joelwetzel/Hubitat-Reliable-Locks/master/packageManifest.json",
-          "name": "Reliable Locks",
-          "publisherDate": "2021-2-17",
-          "repositoryUrl": "https://raw.githubusercontent.com/joelwetzel/HubitatPackages/master/repository.json",
-          "version": "1.4"
-        },
-        {
-          "appCount": 2,
-          "category": "Control",
-          "communityUrl": "https://community.hubitat.com/t/release-switch-bindings",
-          "documentationUrl": "https://github.com/joelwetzel/Hubitat-Switch-Bindings",
-          "driverCount": 0,
-          "id": "manifest:cef806703984713dd287",
-          "manifestUrl": "https://raw.githubusercontent.com/joelwetzel/Hubitat-Switch-Bindings/master/packageManifest.json",
-          "name": "Switch Bindings",
-          "publisherDate": "2026-01-18",
-          "repositoryUrl": "https://raw.githubusercontent.com/joelwetzel/HubitatPackages/master/repository.json",
-          "version": "2.0.6"
-        }
-      ]
-    },
-    {
-      "activity": [
-        {
-          "category": "Integrations",
-          "changeTypes": [
-            "DECLARED_DEFINITIONS_CHANGED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:2f5f98f6b8cdbdd16271c98b",
-          "observedAt": "2026-09-16T03:36:32Z",
-          "observedCommit": null,
-          "packageId": "hpm:ea1bd527-214b-4a03-ac9e-8ef3c6e6fb34",
-          "packageName": "Dywarmic Towel Warmer Integration",
-          "summary": "Dywarmic Towel Warmer Integration: changed declared definitions."
-        },
-        {
-          "category": "Integrations",
-          "changeTypes": [
-            "DECLARED_DEFINITIONS_CHANGED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:62a4fce6215ee887d5ba1ff2",
-          "observedAt": "2026-09-16T03:36:32Z",
-          "observedCommit": null,
-          "packageId": "hpm:1c28d98d-56ab-4c54-8346-76cf62844b6e",
-          "packageName": "BWA Spa Manager - Cloud Control",
-          "summary": "BWA Spa Manager - Cloud Control: changed declared definitions."
-        },
-        {
-          "category": "Integrations",
-          "changeTypes": [
-            "DECLARED_DEFINITIONS_CHANGED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:9451b20eeb59294f93eb03f6",
-          "observedAt": "2026-09-16T03:36:32Z",
-          "observedCommit": null,
-          "packageId": "hpm:e2e6903b-cfa3-463c-901f-ed9364212df2",
-          "packageName": "Ambient Weather Station",
-          "summary": "Ambient Weather Station: changed declared definitions."
-        },
-        {
-          "category": "Integrations",
-          "changeTypes": [
-            "DECLARED_DEFINITIONS_CHANGED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:97a9962cdc33c5861be77f5e",
-          "observedAt": "2026-09-16T03:36:32Z",
-          "observedCommit": null,
-          "packageId": "hpm:ebb61aa6-f4d7-47f7-98df-b66bd1a319fc",
-          "packageName": "BWA Spa Manager - Local TCP Direct Connection Device Driver",
-          "summary": "BWA Spa Manager - Local TCP Direct Connection Device Driver: changed declared definitions."
-        },
-        {
-          "category": "Integrations",
-          "changeTypes": [
-            "DECLARED_DEFINITIONS_CHANGED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:abfe5cfe0f863134d138e57e",
-          "observedAt": "2026-09-16T03:36:32Z",
-          "observedCommit": null,
-          "packageId": "hpm:36ae3325-5561-426e-a706-384c151f8a7d",
-          "packageName": "Weight Guru Bathroom Scale Integration",
-          "summary": "Weight Guru Bathroom Scale Integration: changed declared definitions."
-        },
-        {
-          "category": "Integrations",
-          "changeTypes": [
-            "DECLARED_DEFINITIONS_CHANGED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:b5bb75b587231cbdc8162bae",
-          "observedAt": "2026-09-16T03:36:32Z",
-          "observedCommit": null,
-          "packageId": "hpm:3a1f5145-0c95-476b-bf68-bfd7b26a7066",
-          "packageName": "EZsalt Tank Monitoring & Integration",
-          "summary": "EZsalt Tank Monitoring & Integration: changed declared definitions."
-        },
-        {
-          "category": "Integrations",
-          "changeTypes": [
-            "DECLARED_DEFINITIONS_CHANGED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:c7f58673d500055ed4e613bb",
-          "observedAt": "2026-09-16T03:36:32Z",
-          "observedCommit": null,
-          "packageId": "hpm:49511ba9-436d-4db4-b5ef-fa70a04b7217",
-          "packageName": "Battery Level Watcher",
-          "summary": "Battery Level Watcher: changed declared definitions."
-        },
-        {
-          "category": "Integrations",
-          "changeTypes": [
-            "ADDED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:2f4b26dde058b7f1fdb97a04",
-          "observedAt": "2026-11-22T07:08:54Z",
-          "observedCommit": null,
-          "packageId": "hpm:6296a84e-8169-4314-89ae-a98b077841a5",
-          "packageName": "Daikin HVAC Split Manager",
-          "summary": "Daikin HVAC Split Manager: added."
-        },
-        {
-          "category": "Integrations",
-          "changeTypes": [
-            "ADDED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:ea82ebcd15f8854bac90c9e9",
-          "observedAt": "2026-11-23T07:55:28Z",
-          "observedCommit": null,
-          "packageId": "manifest:2d2cb474b2d79e379d00",
-          "packageName": "Ecovacs GOAT A3000 Mower (Home Assistant WebSocket)",
-          "summary": "Ecovacs GOAT A3000 Mower (Home Assistant WebSocket): added."
-        },
-        {
-          "category": "Integrations",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:175aa1da85837b76eab99653",
-          "observedAt": "2026-11-24T10:09:50Z",
-          "observedCommit": null,
-          "packageId": "hpm:ebb61aa6-f4d7-47f7-98df-b66bd1a319fc",
-          "packageName": "BWA Spa Manager - Local TCP Direct Connection Device Driver",
-          "summary": "BWA Spa Manager - Local TCP Direct Connection Device Driver: updated."
-        },
-        {
-          "category": "Integrations",
-          "changeTypes": [
-            "DECLARED_DEFINITIONS_CHANGED",
-            "SOURCE_LOCATION_CHANGED",
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:27ff54335cbfc0a561889dba",
-          "observedAt": "2026-11-24T10:09:50Z",
-          "observedCommit": null,
-          "packageId": "hpm:e2e6903b-cfa3-463c-901f-ed9364212df2",
-          "packageName": "Ambient Weather Station",
-          "summary": "Ambient Weather Station: updated, changed source location, changed declared definitions."
-        },
-        {
-          "category": "Integrations",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:79e4f34358a6e45f9c6721eb",
-          "observedAt": "2026-11-25T08:54:56Z",
-          "observedCommit": null,
-          "packageId": "hpm:ea1bd527-214b-4a03-ac9e-8ef3c6e6fb34",
-          "packageName": "Dywarmic Towel Warmer Integration",
-          "summary": "Dywarmic Towel Warmer Integration: updated."
-        },
-        {
-          "category": "Integrations",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:d448334451f8fc3a28b5d283",
-          "observedAt": "2026-11-26T08:39:41Z",
-          "observedCommit": null,
-          "packageId": "hpm:ebb61aa6-f4d7-47f7-98df-b66bd1a319fc",
-          "packageName": "BWA Spa Manager - Local TCP Direct Connection Device Driver",
-          "summary": "BWA Spa Manager - Local TCP Direct Connection Device Driver: updated."
-        },
-        {
-          "category": "Integrations",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:6dbd3b2d83747411b51fa9e5",
-          "observedAt": "2026-11-27T08:50:37Z",
-          "observedCommit": null,
-          "packageId": "hpm:ebb61aa6-f4d7-47f7-98df-b66bd1a319fc",
-          "packageName": "BWA Spa Manager - Local TCP Direct Connection Device Driver",
-          "summary": "BWA Spa Manager - Local TCP Direct Connection Device Driver: updated."
-        }
-      ],
-      "appCount": 9,
-      "categories": [
-        {
-          "name": "Convenience",
-          "packageCount": 1
-        },
-        {
-          "name": "Integrations",
-          "packageCount": 10
-        }
-      ],
-      "currentPackageCount": 11,
-      "currentRank": 19,
-      "driverCount": 15,
-      "id": "contributor:076e5477ab8ec37a09b7",
-      "name": "Kurt Sanders",
-      "observedActivityCount": 14,
-      "packages": [
-        {
-          "appCount": 2,
-          "category": "Integrations",
-          "communityUrl": null,
-          "documentationUrl": "https://github.com/KurtSanders/STAmbientWeather/blob/master/README.md",
-          "driverCount": 3,
-          "id": "hpm:e2e6903b-cfa3-463c-901f-ed9364212df2",
-          "manifestUrl": "https://raw.githubusercontent.com/KurtSanders/STAmbientWeather/master/hubitat/packageManifest.json",
-          "name": "Ambient Weather Station",
-          "publisherDate": "2026-11-23",
-          "repositoryUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/master/repository.json",
-          "version": "7.0.0"
-        },
-        {
-          "appCount": 1,
-          "category": "Integrations",
-          "communityUrl": "https://community.hubitat.com/",
-          "documentationUrl": "https://github.com/KurtSanders/HubitatPackages/tree/master/resources/apps/Battery%20Level%20Watchert#readme",
-          "driverCount": 0,
-          "id": "hpm:49511ba9-436d-4db4-b5ef-fa70a04b7217",
-          "manifestUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/refs/heads/master/resources/apps/Battery%20Level%20Watcher/packageManifest.json",
-          "name": "Battery Level Watcher",
-          "publisherDate": "2026-06-10",
-          "repositoryUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/master/repository.json",
-          "version": null
-        },
-        {
-          "appCount": 1,
-          "category": "Integrations",
-          "communityUrl": "https://community.hubitat.com/t/release-hb-bwa-spamanager/128842",
-          "documentationUrl": "https://github.com/KurtSanders/HBBWASpaManager/blob/master/README.md",
-          "driverCount": 4,
-          "id": "hpm:1c28d98d-56ab-4c54-8346-76cf62844b6e",
-          "manifestUrl": "https://raw.githubusercontent.com/KurtSanders/HBBWASpaManager/refs/heads/master/Cloud-Control/packageManifest.json",
-          "name": "BWA Spa Manager - Cloud Control",
-          "publisherDate": "2025-03-07",
-          "repositoryUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/master/repository.json",
-          "version": "2.0.1"
-        },
-        {
-          "appCount": 1,
-          "category": "Integrations",
-          "communityUrl": "https://community.hubitat.com/t/release-new-bwa-spa-manager-cloud-control-direct-local-tcp/151421",
-          "documentationUrl": "https://github.com/KurtSanders/HBBWASpaManager/blob/master/README.md",
-          "driverCount": 2,
-          "id": "hpm:ebb61aa6-f4d7-47f7-98df-b66bd1a319fc",
-          "manifestUrl": "https://raw.githubusercontent.com/KurtSanders/HBBWASpaManager/refs/heads/master/Local-Control/packageManifest.json",
-          "name": "BWA Spa Manager - Local TCP Direct Connection Device Driver",
-          "publisherDate": "2026-11-26",
-          "repositoryUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/master/repository.json",
-          "version": "2.3.1"
-        },
-        {
-          "appCount": 1,
-          "category": "Integrations",
-          "communityUrl": null,
-          "documentationUrl": "https://github.com/kurtsanders/Hubitat-Daiken-Split-Manager#readme",
-          "driverCount": 1,
-          "id": "hpm:6296a84e-8169-4314-89ae-a98b077841a5",
-          "manifestUrl": "https://raw.githubusercontent.com/KurtSanders/Hubitat-Daiken-Split-Manager/refs/heads/main/packageManifest.json",
-          "name": "Daikin HVAC Split Manager",
-          "publisherDate": "2026-11-20",
-          "repositoryUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/master/repository.json",
-          "version": "1.0.0"
-        },
-        {
-          "appCount": 1,
-          "category": "Integrations",
-          "communityUrl": null,
-          "documentationUrl": "https://github.com/KurtSanders/Hubitat-Dywarmic-Integration/tree/main?tab=readme-ov-file#hubitat-dywarmic-integration",
-          "driverCount": 1,
-          "id": "hpm:ea1bd527-214b-4a03-ac9e-8ef3c6e6fb34",
-          "manifestUrl": "https://raw.githubusercontent.com/KurtSanders/Hubitat-Dywarmic-Integration/refs/heads/main/packageManifest.json",
-          "name": "Dywarmic Towel Warmer Integration",
-          "publisherDate": "2026-11-24",
-          "repositoryUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/master/repository.json",
-          "version": "1.0.0"
-        },
-        {
-          "appCount": 0,
-          "category": "Integrations",
-          "communityUrl": "https://community.hubitat.com/",
-          "documentationUrl": "https://github.com/kurtsanders/Hubitat-Ecovacs-GOAT-Mower/blob/main/README.md",
-          "driverCount": 1,
-          "id": "manifest:2d2cb474b2d79e379d00",
-          "manifestUrl": "https://raw.githubusercontent.com/kurtsanders/Hubitat-Ecovacs-GOAT-Mower/main/packageManifest.json",
-          "name": "Ecovacs GOAT A3000 Mower (Home Assistant WebSocket)",
-          "publisherDate": "2026-11-22",
-          "repositoryUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/master/repository.json",
-          "version": "1.1.1"
-        },
-        {
-          "appCount": 0,
-          "category": "Integrations",
-          "communityUrl": "https://community.hubitat.com/",
-          "documentationUrl": "https://github.com/KurtSanders/HubitatPackages/tree/master/resources/apps/EZSalt#readme",
-          "driverCount": 1,
-          "id": "hpm:3a1f5145-0c95-476b-bf68-bfd7b26a7066",
-          "manifestUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/refs/heads/master/resources/apps/EZSalt/packageManifest.json",
-          "name": "EZsalt Tank Monitoring & Integration",
-          "publisherDate": "2025-05-29",
-          "repositoryUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/master/repository.json",
-          "version": null
-        },
-        {
-          "appCount": 1,
-          "category": "Convenience",
-          "communityUrl": "https://community.hubitat.com/t/pre-release-new-hubitat-fun-api-response-app-idioms-jokes-trivia-poems-quotes-riddles/153331",
-          "documentationUrl": "https://github.com/KurtSanders/Hubitat-Fun-Api-Responses/tree/main?tab=readme-ov-file#hubitat-fun-api-responses-app",
-          "driverCount": 1,
-          "id": "hpm:fc591262-b4f6-43ad-9f22-6f3ac349227d",
-          "manifestUrl": "https://raw.githubusercontent.com/KurtSanders/Hubitat-Fun-Api-Responses/refs/heads/main/packageManifest.json",
-          "name": "Fun Api Responses",
-          "publisherDate": "2026-1-13",
-          "repositoryUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/master/repository.json",
-          "version": "0.1.6"
-        },
-        {
-          "appCount": 1,
-          "category": "Integrations",
-          "communityUrl": null,
-          "documentationUrl": "https://github.com/KurtSanders/Hubitat-Xbar#hubitat--xbar-for-use-with-hubitat-elevation--apple",
-          "driverCount": 0,
-          "id": "hpm:c2e721d7-a207-452c-b7f6-e77634e3d59b",
-          "manifestUrl": "https://raw.githubusercontent.com/KurtSanders/Hubitat-Xbar/main/packageManifest.json",
-          "name": "Hubitat on Apple Menubar",
-          "publisherDate": "2023-06-25",
-          "repositoryUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/master/repository.json",
-          "version": "1.0.4"
-        },
-        {
-          "appCount": 0,
-          "category": "Integrations",
-          "communityUrl": "https://community.hubitat.com/",
-          "documentationUrl": "https://github.com/KurtSanders/HubitatPackages/tree/master/resources/apps/Weight-Guru",
-          "driverCount": 1,
-          "id": "hpm:36ae3325-5561-426e-a706-384c151f8a7d",
-          "manifestUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/refs/heads/master/resources/apps/Weight-Guru/packageManifest.json",
-          "name": "Weight Guru Bathroom Scale Integration",
-          "publisherDate": "2025-05-29",
-          "repositoryUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/master/repository.json",
-          "version": null
-        }
-      ]
-    },
-    {
-      "activity": [
-        {
-          "category": "Integrations",
-          "changeTypes": [
-            "ADDED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:3890b269c07b973362b0eb30",
-          "observedAt": "2026-10-23T05:06:22Z",
-          "observedCommit": null,
-          "packageId": "hpm:1b86d6e2-cba2-4cac-8da2-c1494c01ff1f",
-          "packageName": "FoxESS Cloud OpenAPI",
-          "summary": "FoxESS Cloud OpenAPI: added."
-        },
-        {
-          "category": "Integrations",
-          "changeTypes": [
-            "ADDED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:548a46f95f6237e01c90d036",
-          "observedAt": "2026-10-23T05:06:22Z",
-          "observedCommit": null,
-          "packageId": "hpm:d8467538-fb7e-4ad6-9b70-a48d4f245c81",
-          "packageName": "Goldshell BYTE Miner",
-          "summary": "Goldshell BYTE Miner: added."
-        },
-        {
-          "category": "Integrations",
-          "changeTypes": [
-            "ADDED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:67f5d9a340538795ccd85c65",
-          "observedAt": "2026-10-23T05:06:22Z",
-          "observedCommit": null,
-          "packageId": "hpm:7babc831-66c6-4c43-ba0d-9db97bd6161b",
-          "packageName": "Heiman HS2WD-E Siren",
-          "summary": "Heiman HS2WD-E Siren: added."
-        },
-        {
-          "category": "Integrations",
-          "changeTypes": [
-            "ADDED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:68040621558dd3cf0309ab2c",
-          "observedAt": "2026-10-23T05:06:22Z",
-          "observedCommit": null,
-          "packageId": "hpm:039d91e3-f3a4-4416-b389-726cbae56f23",
-          "packageName": "Hikvision Audible Alarm Trigger (ISAPI)",
-          "summary": "Hikvision Audible Alarm Trigger (ISAPI): added."
-        },
-        {
-          "category": "Integrations",
-          "changeTypes": [
-            "ADDED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:851a82de068d5d558fb438f0",
-          "observedAt": "2026-10-23T05:06:22Z",
-          "observedCommit": null,
-          "packageId": "hpm:e99e3731-a873-4595-9240-b4bb5d9cb3f3",
-          "packageName": "Tuya Tank Level Monitor (Wi-Fi) Local",
-          "summary": "Tuya Tank Level Monitor (Wi-Fi) Local: added."
-        },
-        {
-          "category": "Integrations",
-          "changeTypes": [
-            "ADDED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:94c26ff2c4e5b0c886620a33",
-          "observedAt": "2026-10-23T05:06:22Z",
-          "observedCommit": null,
-          "packageId": "hpm:4d8ff125-ffd3-43fa-8e1a-fb97794f8a7e",
-          "packageName": "FusionSolar OpenAPI",
-          "summary": "FusionSolar OpenAPI: added."
-        },
-        {
-          "category": "Integrations",
-          "changeTypes": [
-            "ADDED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:af48cdf276616336d85740bf",
-          "observedAt": "2026-10-23T05:06:22Z",
-          "observedCommit": null,
-          "packageId": "hpm:27443e18-8ca5-4045-b182-92ee64037a55",
-          "packageName": "Zemismart SDM02T Energy Meter",
-          "summary": "Zemismart SDM02T Energy Meter: added."
-        },
-        {
-          "category": "Integrations",
-          "changeTypes": [
-            "ADDED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:d564e96c959c823e6668f095",
-          "observedAt": "2026-10-23T05:06:22Z",
-          "observedCommit": null,
-          "packageId": "hpm:05ef8c40-8789-4bad-b678-4124e553bf22",
-          "packageName": "Roomba (Rest980)",
-          "summary": "Roomba (Rest980): added."
-        },
-        {
-          "category": "Integrations",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:34fbffc64fb7415b80753bdb",
-          "observedAt": "2026-10-24T04:49:57Z",
-          "observedCommit": null,
-          "packageId": "hpm:1b86d6e2-cba2-4cac-8da2-c1494c01ff1f",
-          "packageName": "FoxESS Cloud OpenAPI",
-          "summary": "FoxESS Cloud OpenAPI: updated."
-        },
-        {
-          "category": "Integrations",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:3a16965518d46867c7894206",
-          "observedAt": "2026-10-24T04:49:57Z",
-          "observedCommit": null,
-          "packageId": "hpm:d8467538-fb7e-4ad6-9b70-a48d4f245c81",
-          "packageName": "Goldshell BYTE Miner",
-          "summary": "Goldshell BYTE Miner: updated."
-        },
-        {
-          "category": "Integrations",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:cd881a9c5a8c47e1d8ad6d8e",
-          "observedAt": "2026-10-24T04:49:57Z",
-          "observedCommit": null,
-          "packageId": "hpm:4d8ff125-ffd3-43fa-8e1a-fb97794f8a7e",
-          "packageName": "FusionSolar OpenAPI",
-          "summary": "FusionSolar OpenAPI: updated."
-        },
-        {
-          "category": "Integrations",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:a0278fe6d14d70bc4ee130ea",
-          "observedAt": "2026-10-26T05:02:21Z",
-          "observedCommit": null,
-          "packageId": "hpm:e99e3731-a873-4595-9240-b4bb5d9cb3f3",
-          "packageName": "Tuya Tank Level Monitor (Wi-Fi) Local",
-          "summary": "Tuya Tank Level Monitor (Wi-Fi) Local: updated."
-        },
-        {
-          "category": "Integrations",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:080e9b09e06baacfaf778be1",
-          "observedAt": "2026-10-29T06:04:01Z",
-          "observedCommit": null,
-          "packageId": "hpm:7babc831-66c6-4c43-ba0d-9db97bd6161b",
-          "packageName": "Heiman HS2WD-E Siren",
-          "summary": "Heiman HS2WD-E Siren: updated."
-        },
-        {
-          "category": "Integrations",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:c71cf66942f04c55043fe0f0",
-          "observedAt": "2026-10-31T05:59:57Z",
-          "observedCommit": null,
-          "packageId": "hpm:7babc831-66c6-4c43-ba0d-9db97bd6161b",
-          "packageName": "Heiman HS2WD-E Siren",
-          "summary": "Heiman HS2WD-E Siren: updated."
-        },
-        {
-          "category": "Integrations",
-          "changeTypes": [
-            "ADDED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:8aed657a88dea4d130e9cffd",
-          "observedAt": "2026-11-03T07:01:39Z",
-          "observedCommit": null,
-          "packageId": "hpm:a32694c9-cb9e-44f9-85e5-73a60fbada46",
-          "packageName": "Aeotec Dual Nano Switch with Power Meter",
-          "summary": "Aeotec Dual Nano Switch with Power Meter: added."
-        },
-        {
-          "category": "Integrations",
-          "changeTypes": [
-            "ADDED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:d4294d327cdaf12b392d1146",
-          "observedAt": "2026-11-03T07:01:39Z",
-          "observedCommit": null,
-          "packageId": "hpm:d2e8e3e1-8090-49da-9e03-b2c6550c970c",
-          "packageName": "Aeon Micro Dimmer with Power Meter",
-          "summary": "Aeon Micro Dimmer with Power Meter: added."
-        },
-        {
-          "category": "Integrations",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:a378d1944fe672e2f43ea755",
-          "observedAt": "2026-11-07T06:16:30Z",
-          "observedCommit": null,
-          "packageId": "hpm:05ef8c40-8789-4bad-b678-4124e553bf22",
-          "packageName": "Roomba (Rest980)",
-          "summary": "Roomba (Rest980): updated."
-        },
-        {
-          "category": "Integrations",
-          "changeTypes": [
-            "ADDED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:2e16bb9afada9aafdef4f079",
-          "observedAt": "2026-11-21T07:27:48Z",
-          "observedCommit": null,
-          "packageId": "hpm:fb602a23-7b96-4d84-90b0-118a1213b03a",
-          "packageName": "Tuya Garage Door Opener (Wi-Fi) Local",
-          "summary": "Tuya Garage Door Opener (Wi-Fi) Local: added."
-        },
-        {
-          "category": "Integrations",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:10cd82ff5acdc96bf1b609d9",
-          "observedAt": "2026-11-28T08:08:24Z",
-          "observedCommit": null,
-          "packageId": "hpm:fb602a23-7b96-4d84-90b0-118a1213b03a",
-          "packageName": "Tuya Garage Door Opener (Wi-Fi) Local",
-          "summary": "Tuya Garage Door Opener (Wi-Fi) Local: updated."
-        }
-      ],
-      "appCount": 0,
-      "categories": [
-        {
-          "name": "Integrations",
-          "packageCount": 11
-        }
-      ],
-      "currentPackageCount": 11,
-      "currentRank": 20,
-      "driverCount": 13,
-      "id": "contributor:94fb509243bfb3186ae7",
-      "name": "Ricardo Nogueira Garcia",
-      "observedActivityCount": 19,
-      "packages": [
-        {
-          "appCount": 0,
-          "category": "Integrations",
-          "communityUrl": null,
-          "documentationUrl": "https://github.com/rngarcia/hubitat/tree/main/drivers/aeon-micro-dimmer-power-meter#readme",
-          "driverCount": 1,
-          "id": "hpm:d2e8e3e1-8090-49da-9e03-b2c6550c970c",
-          "manifestUrl": "https://raw.githubusercontent.com/rngarcia/hubitat/main/drivers/aeon-micro-dimmer-power-meter/packageManifest.json",
-          "name": "Aeon Micro Dimmer with Power Meter",
-          "publisherDate": "2026-11-02",
-          "repositoryUrl": "https://raw.githubusercontent.com/rngarcia/hubitat/main/repository.json",
-          "version": "1.0.1"
-        },
-        {
-          "appCount": 0,
-          "category": "Integrations",
-          "communityUrl": null,
-          "documentationUrl": "https://github.com/rngarcia/hubitat/tree/main/drivers/aeotec-dual-nano-switch-power-meter#readme",
-          "driverCount": 2,
-          "id": "hpm:a32694c9-cb9e-44f9-85e5-73a60fbada46",
-          "manifestUrl": "https://raw.githubusercontent.com/rngarcia/hubitat/main/drivers/aeotec-dual-nano-switch-power-meter/packageManifest.json",
-          "name": "Aeotec Dual Nano Switch with Power Meter",
-          "publisherDate": "2026-11-02",
-          "repositoryUrl": "https://raw.githubusercontent.com/rngarcia/hubitat/main/repository.json",
-          "version": "1.0.0"
-        },
-        {
-          "appCount": 0,
-          "category": "Integrations",
-          "communityUrl": "https://community.hubitat.com/t/release-foxess-cloud-openapi-foxess-and-weg-inverters/166997",
-          "documentationUrl": "https://github.com/rngarcia/hubitat/tree/main/drivers/foxess-cloud#readme",
-          "driverCount": 1,
-          "id": "hpm:1b86d6e2-cba2-4cac-8da2-c1494c01ff1f",
-          "manifestUrl": "https://raw.githubusercontent.com/rngarcia/hubitat/main/drivers/foxess-cloud/packageManifest.json",
-          "name": "FoxESS Cloud OpenAPI",
-          "publisherDate": "2026-10-21",
-          "repositoryUrl": "https://raw.githubusercontent.com/rngarcia/hubitat/main/repository.json",
-          "version": "0.1.1"
-        },
-        {
-          "appCount": 0,
-          "category": "Integrations",
-          "communityUrl": "https://community.hubitat.com/t/release-huawei-inverter-for-he-fusion-solar-openapi/158304",
-          "documentationUrl": "https://github.com/rngarcia/hubitat/tree/main/drivers/fusionsolar#readme",
-          "driverCount": 1,
-          "id": "hpm:4d8ff125-ffd3-43fa-8e1a-fb97794f8a7e",
-          "manifestUrl": "https://raw.githubusercontent.com/rngarcia/hubitat/main/drivers/fusionsolar/packageManifest.json",
-          "name": "FusionSolar OpenAPI",
-          "publisherDate": "2026-10-21",
-          "repositoryUrl": "https://raw.githubusercontent.com/rngarcia/hubitat/main/repository.json",
-          "version": "0.2.1"
-        },
-        {
-          "appCount": 0,
-          "category": "Integrations",
-          "communityUrl": "https://community.hubitat.com/t/release-goldshell-byte-miner-local/166998",
-          "documentationUrl": "https://github.com/rngarcia/hubitat/tree/main/drivers/goldshell-byte#readme",
-          "driverCount": 2,
-          "id": "hpm:d8467538-fb7e-4ad6-9b70-a48d4f245c81",
-          "manifestUrl": "https://raw.githubusercontent.com/rngarcia/hubitat/main/drivers/goldshell-byte/packageManifest.json",
-          "name": "Goldshell BYTE Miner",
-          "publisherDate": "2026-10-21",
-          "repositoryUrl": "https://raw.githubusercontent.com/rngarcia/hubitat/main/repository.json",
-          "version": "3.5.1"
-        },
-        {
-          "appCount": 0,
-          "category": "Integrations",
-          "communityUrl": null,
-          "documentationUrl": "https://github.com/rngarcia/hubitat/tree/main/drivers/heiman-hs2wd-e-siren#readme",
-          "driverCount": 1,
-          "id": "hpm:7babc831-66c6-4c43-ba0d-9db97bd6161b",
-          "manifestUrl": "https://raw.githubusercontent.com/rngarcia/hubitat/main/drivers/heiman-hs2wd-e-siren/packageManifest.json",
-          "name": "Heiman HS2WD-E Siren",
-          "publisherDate": "2026-10-30",
-          "repositoryUrl": "https://raw.githubusercontent.com/rngarcia/hubitat/main/repository.json",
-          "version": "1.1.1"
-        },
-        {
-          "appCount": 0,
-          "category": "Integrations",
-          "communityUrl": null,
-          "documentationUrl": "https://github.com/rngarcia/hubitat/tree/main/drivers/hikvision-audible-alarm#readme",
-          "driverCount": 1,
-          "id": "hpm:039d91e3-f3a4-4416-b389-726cbae56f23",
-          "manifestUrl": "https://raw.githubusercontent.com/rngarcia/hubitat/main/drivers/hikvision-audible-alarm/packageManifest.json",
-          "name": "Hikvision Audible Alarm Trigger (ISAPI)",
-          "publisherDate": "2026-10-21",
-          "repositoryUrl": "https://raw.githubusercontent.com/rngarcia/hubitat/main/repository.json",
-          "version": "1.5.1"
-        },
-        {
-          "appCount": 0,
-          "category": "Integrations",
-          "communityUrl": null,
-          "documentationUrl": "https://github.com/rngarcia/hubitat/tree/main/drivers/roomba-rest980#readme",
-          "driverCount": 1,
-          "id": "hpm:05ef8c40-8789-4bad-b678-4124e553bf22",
-          "manifestUrl": "https://raw.githubusercontent.com/rngarcia/hubitat/main/drivers/roomba-rest980/packageManifest.json",
-          "name": "Roomba (Rest980)",
-          "publisherDate": "2026-11-06",
-          "repositoryUrl": "https://raw.githubusercontent.com/rngarcia/hubitat/main/repository.json",
-          "version": "1.1.0"
-        },
-        {
-          "appCount": 0,
-          "category": "Integrations",
-          "communityUrl": null,
-          "documentationUrl": "https://github.com/rngarcia/hubitat/tree/main/drivers/tuya-garage-door-local#readme",
-          "driverCount": 1,
-          "id": "hpm:fb602a23-7b96-4d84-90b0-118a1213b03a",
-          "manifestUrl": "https://raw.githubusercontent.com/rngarcia/hubitat/main/drivers/tuya-garage-door-local/packageManifest.json",
-          "name": "Tuya Garage Door Opener (Wi-Fi) Local",
-          "publisherDate": "2026-11-28",
-          "repositoryUrl": "https://raw.githubusercontent.com/rngarcia/hubitat/main/repository.json",
-          "version": "1.2.0"
-        },
-        {
-          "appCount": 0,
-          "category": "Integrations",
-          "communityUrl": null,
-          "documentationUrl": "https://github.com/rngarcia/hubitat/tree/main/drivers/tuya-tank-level-local#readme",
-          "driverCount": 1,
-          "id": "hpm:e99e3731-a873-4595-9240-b4bb5d9cb3f3",
-          "manifestUrl": "https://raw.githubusercontent.com/rngarcia/hubitat/main/drivers/tuya-tank-level-local/packageManifest.json",
-          "name": "Tuya Tank Level Monitor (Wi-Fi) Local",
-          "publisherDate": "2026-10-25",
-          "repositoryUrl": "https://raw.githubusercontent.com/rngarcia/hubitat/main/repository.json",
-          "version": "2.3.0"
-        },
-        {
-          "appCount": 0,
-          "category": "Integrations",
-          "communityUrl": null,
-          "documentationUrl": "https://github.com/rngarcia/hubitat/tree/main/drivers/zemismart-sdm02t#readme",
-          "driverCount": 1,
-          "id": "hpm:27443e18-8ca5-4045-b182-92ee64037a55",
-          "manifestUrl": "https://raw.githubusercontent.com/rngarcia/hubitat/main/drivers/zemismart-sdm02t/packageManifest.json",
-          "name": "Zemismart SDM02T Energy Meter",
-          "publisherDate": "2026-10-21",
-          "repositoryUrl": "https://raw.githubusercontent.com/rngarcia/hubitat/main/repository.json",
-          "version": "1.4.2"
-        }
-      ]
-    },
-    {
-      "activity": [
-        {
-          "category": "Control",
-          "changeTypes": [
             "UPDATED"
           ],
           "declarationRole": "CURRENT_DECLARATION",
@@ -9965,6 +8249,20 @@ window.CONTRIBUTOR_ACTIVITY = {
           "packageId": "hpm:d96cd4ba-c6ef-4482-af94-1aa6186bf083",
           "packageName": "HVAC Apps",
           "summary": "HVAC Apps: updated."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:4f341dc00f79bf1e9ae14a3a",
+          "observedAt": "2026-11-30T08:45:52Z",
+          "observedCommit": null,
+          "packageId": "hpm:9e65df36-5605-4249-b3ae-d4cf300c91c8",
+          "packageName": "Matter RVC with Service Area",
+          "summary": "Matter RVC with Service Area: added."
         }
       ],
       "appCount": 6,
@@ -9975,19 +8273,19 @@ window.CONTRIBUTOR_ACTIVITY = {
         },
         {
           "name": "Integrations",
-          "packageCount": 1
+          "packageCount": 2
         },
         {
           "name": "Utility",
           "packageCount": 3
         }
       ],
-      "currentPackageCount": 10,
-      "currentRank": 21,
-      "driverCount": 15,
+      "currentPackageCount": 11,
+      "currentRank": 16,
+      "driverCount": 16,
       "id": "contributor:7875859b9cf29ece5325",
       "name": "hubitrep",
-      "observedActivityCount": 56,
+      "observedActivityCount": 57,
       "packages": [
         {
           "appCount": 1,
@@ -10082,6 +8380,19 @@ window.CONTRIBUTOR_ACTIVITY = {
         },
         {
           "appCount": 0,
+          "category": "Integrations",
+          "communityUrl": null,
+          "documentationUrl": "https://github.com/hubitrep/hubitat/tree/main/MatterRVC",
+          "driverCount": 1,
+          "id": "hpm:9e65df36-5605-4249-b3ae-d4cf300c91c8",
+          "manifestUrl": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/MatterRVC/packageManifest.json",
+          "name": "Matter RVC with Service Area",
+          "publisherDate": "2026-11-29",
+          "repositoryUrl": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/repository.json",
+          "version": "0.1.0"
+        },
+        {
+          "appCount": 0,
           "category": "Control",
           "communityUrl": null,
           "documentationUrl": "https://github.com/hubitrep/hubitat/tree/main/sinope",
@@ -10118,6 +8429,1722 @@ window.CONTRIBUTOR_ACTIVITY = {
           "publisherDate": "2026-11-22",
           "repositoryUrl": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/repository.json",
           "version": "0.1.9"
+        }
+      ]
+    },
+    {
+      "activity": [
+        {
+          "category": "Control",
+          "changeTypes": [
+            "BROKEN",
+            "DECLARED_DEFINITIONS_CHANGED",
+            "SOURCE_LOCATION_CHANGED",
+            "UPDATED"
+          ],
+          "declarationRole": "PREVIOUS_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:64a3f57d8100731d0ab1826a",
+          "observedAt": "2026-09-03T02:00:22Z",
+          "observedCommit": null,
+          "packageId": "manifest:3e874b873da2ba4628cc",
+          "packageName": "Centralite Pearl Zigbee Thermostat",
+          "summary": "Centralite Pearl Zigbee Thermostat: updated, changed source location, changed declared definitions, became unavailable."
+        },
+        {
+          "category": "Control",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:0300cc8e5b921108842d9ac1",
+          "observedAt": "2026-09-04T01:55:09Z",
+          "observedCommit": null,
+          "packageId": "manifest:9c0af0518852b6565165",
+          "packageName": "Date & Time Parser",
+          "summary": "Date & Time Parser: updated."
+        },
+        {
+          "category": "Control",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:adb9362b56a7cc87dba65462",
+          "observedAt": "2026-09-07T11:28:24Z",
+          "observedCommit": null,
+          "packageId": "manifest:d6513611d38422ced953",
+          "packageName": "Third Reality Custom Drivers",
+          "summary": "Third Reality Custom Drivers: added."
+        },
+        {
+          "category": "Control",
+          "changeTypes": [
+            "DECLARED_DEFINITIONS_CHANGED",
+            "SOURCE_LOCATION_CHANGED",
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:06ff4b7541e5f871ff42fb36",
+          "observedAt": "2026-09-11T01:59:52Z",
+          "observedCommit": null,
+          "packageId": "manifest:d6513611d38422ced953",
+          "packageName": "Third Reality Custom Drivers",
+          "summary": "Third Reality Custom Drivers: updated, changed source location, changed declared definitions."
+        },
+        {
+          "category": "Control",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:42d7942805d436d6ff33470f",
+          "observedAt": "2026-09-12T02:04:38Z",
+          "observedCommit": null,
+          "packageId": "manifest:9c0af0518852b6565165",
+          "packageName": "Date & Time Parser",
+          "summary": "Date & Time Parser: updated."
+        },
+        {
+          "category": "Control",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:510649a2f7422ccfa091e310",
+          "observedAt": "2026-09-12T02:04:38Z",
+          "observedCommit": null,
+          "packageId": "manifest:369cb29ec5aec5f3001d",
+          "packageName": "OpenWeatherMap Multi-API Weather Driver",
+          "summary": "OpenWeatherMap Multi-API Weather Driver: updated."
+        },
+        {
+          "category": "Control",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:c5b724493fac8a2034276e7f",
+          "observedAt": "2026-09-12T02:04:38Z",
+          "observedCommit": null,
+          "packageId": "manifest:13334e9f92b41eda17a5",
+          "packageName": "Centralite Pearl Zigbee Thermostat",
+          "summary": "Centralite Pearl Zigbee Thermostat: added."
+        },
+        {
+          "category": "Control",
+          "changeTypes": [
+            "REMOVED"
+          ],
+          "declarationRole": "PREVIOUS_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:a86a72275b5fcba72fc92ddb",
+          "observedAt": "2026-09-13T01:59:30Z",
+          "observedCommit": null,
+          "packageId": "manifest:13334e9f92b41eda17a5",
+          "packageName": "Centralite Pearl Zigbee Thermostat",
+          "summary": "Centralite Pearl Zigbee Thermostat: removed."
+        },
+        {
+          "category": "Control",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:aca353c72c515cc2b017f14d",
+          "observedAt": "2026-09-13T01:59:30Z",
+          "observedCommit": null,
+          "packageId": "manifest:d6513611d38422ced953",
+          "packageName": "Third Reality Custom Drivers",
+          "summary": "Third Reality Custom Drivers: updated."
+        },
+        {
+          "category": "Control",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:fb42466903b5eac7de7faa1d",
+          "observedAt": "2026-09-13T01:59:30Z",
+          "observedCommit": null,
+          "packageId": "manifest:3e874b873da2ba4628cc",
+          "packageName": "Centralite Pearl Zigbee Thermostat",
+          "summary": "Centralite Pearl Zigbee Thermostat: added."
+        },
+        {
+          "category": "Control",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:09af64922bc8d8bbba89ebcd",
+          "observedAt": "2026-09-15T02:22:29Z",
+          "observedCommit": null,
+          "packageId": "manifest:d6513611d38422ced953",
+          "packageName": "Third Reality Custom Drivers",
+          "summary": "Third Reality Custom Drivers: updated."
+        },
+        {
+          "category": "Control",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:aa07e3fd79aca2888463f52c",
+          "observedAt": "2026-09-15T02:22:29Z",
+          "observedCommit": null,
+          "packageId": "manifest:3e874b873da2ba4628cc",
+          "packageName": "Centralite Pearl Zigbee Thermostat",
+          "summary": "Centralite Pearl Zigbee Thermostat: updated."
+        },
+        {
+          "category": "Control",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:306bbed161de6f17513442f7",
+          "observedAt": "2026-09-20T02:16:28Z",
+          "observedCommit": null,
+          "packageId": "manifest:d6513611d38422ced953",
+          "packageName": "Third Reality Custom Drivers",
+          "summary": "Third Reality Custom Drivers: updated."
+        },
+        {
+          "category": "Control",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:c65c577093a9346fbf87fa8f",
+          "observedAt": "2026-09-21T02:16:17Z",
+          "observedCommit": null,
+          "packageId": "manifest:369cb29ec5aec5f3001d",
+          "packageName": "OpenWeatherMap Multi-API Weather Driver",
+          "summary": "OpenWeatherMap Multi-API Weather Driver: updated."
+        },
+        {
+          "category": "Control",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:b44be4c0d457192d1a13ff13",
+          "observedAt": "2026-09-25T05:08:44Z",
+          "observedCommit": null,
+          "packageId": "manifest:d6513611d38422ced953",
+          "packageName": "Third Reality Custom Drivers",
+          "summary": "Third Reality Custom Drivers: updated."
+        },
+        {
+          "category": "Control",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:e655181ac79cb4e897e2de5d",
+          "observedAt": "2026-09-26T05:11:36Z",
+          "observedCommit": null,
+          "packageId": "manifest:3e874b873da2ba4628cc",
+          "packageName": "Centralite Pearl Zigbee Thermostat",
+          "summary": "Centralite Pearl Zigbee Thermostat: updated."
+        },
+        {
+          "category": "Control",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:2b549bb5d3cee05f1ed7b015",
+          "observedAt": "2026-09-30T05:45:45Z",
+          "observedCommit": null,
+          "packageId": "manifest:d6513611d38422ced953",
+          "packageName": "Third Reality Custom Drivers",
+          "summary": "Third Reality Custom Drivers: updated."
+        },
+        {
+          "category": "Control",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:53e4e58095d17a51490331d4",
+          "observedAt": "2026-09-30T05:45:45Z",
+          "observedCommit": null,
+          "packageId": "manifest:ed35889c3dcd8b8813d9",
+          "packageName": "Zigbee eWeLink-CMARS-Seedan Outlet",
+          "summary": "Zigbee eWeLink-CMARS-Seedan Outlet: updated."
+        },
+        {
+          "category": "Control",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:b389568d2f94654fe8076122",
+          "observedAt": "2026-10-02T05:55:04Z",
+          "observedCommit": null,
+          "packageId": "manifest:d6513611d38422ced953",
+          "packageName": "Third Reality Custom Drivers",
+          "summary": "Third Reality Custom Drivers: updated."
+        },
+        {
+          "category": "Control",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:c5840d9165de6885b185a0f3",
+          "observedAt": "2026-10-09T06:23:25Z",
+          "observedCommit": null,
+          "packageId": "manifest:3e874b873da2ba4628cc",
+          "packageName": "Centralite Pearl Zigbee Thermostat",
+          "summary": "Centralite Pearl Zigbee Thermostat: updated."
+        },
+        {
+          "category": "Control",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:8d782d1bf949ae1a0d21accf",
+          "observedAt": "2026-10-12T06:13:28Z",
+          "observedCommit": null,
+          "packageId": "manifest:3e874b873da2ba4628cc",
+          "packageName": "Centralite Pearl Zigbee Thermostat",
+          "summary": "Centralite Pearl Zigbee Thermostat: updated."
+        },
+        {
+          "category": "Control",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:8383148eb237ea5bdc6e1c56",
+          "observedAt": "2026-10-15T04:55:28Z",
+          "observedCommit": null,
+          "packageId": "manifest:3e874b873da2ba4628cc",
+          "packageName": "Centralite Pearl Zigbee Thermostat",
+          "summary": "Centralite Pearl Zigbee Thermostat: updated."
+        },
+        {
+          "category": "Control",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:c7cc06f13405c4b4f5f8f4df",
+          "observedAt": "2026-10-15T04:55:28Z",
+          "observedCommit": null,
+          "packageId": "manifest:d6513611d38422ced953",
+          "packageName": "Third Reality Custom Drivers",
+          "summary": "Third Reality Custom Drivers: updated."
+        },
+        {
+          "category": "Control",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:ed4002de14c55114924ac0b5",
+          "observedAt": "2026-10-16T04:45:37Z",
+          "observedCommit": null,
+          "packageId": "manifest:d6513611d38422ced953",
+          "packageName": "Third Reality Custom Drivers",
+          "summary": "Third Reality Custom Drivers: updated."
+        },
+        {
+          "category": "Control",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:5ca19bd40e469cd528d50b2b",
+          "observedAt": "2026-10-19T04:57:03Z",
+          "observedCommit": null,
+          "packageId": "manifest:d6513611d38422ced953",
+          "packageName": "Third Reality Custom Drivers",
+          "summary": "Third Reality Custom Drivers: updated."
+        },
+        {
+          "category": "Convenience",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:3348ff8c375dcd7d052e5b9e",
+          "observedAt": "2026-10-21T05:02:56Z",
+          "observedCommit": null,
+          "packageId": "manifest:e10d3c6a081517fa751e",
+          "packageName": "Astro-Meteor Seasons",
+          "summary": "Astro-Meteor Seasons: updated."
+        },
+        {
+          "category": "Control",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:bb970197c57576de641a39c1",
+          "observedAt": "2026-10-29T06:04:01Z",
+          "observedCommit": null,
+          "packageId": "manifest:369cb29ec5aec5f3001d",
+          "packageName": "OpenWeatherMap Multi-API Weather Driver",
+          "summary": "OpenWeatherMap Multi-API Weather Driver: updated."
+        },
+        {
+          "category": "Control",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:9a85469015c608077710cd08",
+          "observedAt": "2026-11-16T06:51:34Z",
+          "observedCommit": null,
+          "packageId": "manifest:369cb29ec5aec5f3001d",
+          "packageName": "OpenWeatherMap Multi-API Weather Driver",
+          "summary": "OpenWeatherMap Multi-API Weather Driver: updated."
+        }
+      ],
+      "appCount": 2,
+      "categories": [
+        {
+          "name": "Control",
+          "packageCount": 6
+        },
+        {
+          "name": "Convenience",
+          "packageCount": 5
+        }
+      ],
+      "currentPackageCount": 11,
+      "currentRank": 17,
+      "driverCount": 16,
+      "id": "contributor:580a29544b06f5abedef",
+      "name": "James Shimota",
+      "observedActivityCount": 28,
+      "packages": [
+        {
+          "appCount": 0,
+          "category": "Convenience",
+          "communityUrl": null,
+          "documentationUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/astro_meteor_seasons/README.md",
+          "driverCount": 1,
+          "id": "manifest:e10d3c6a081517fa751e",
+          "manifestUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/astro_meteor_seasons/packageManifest.json",
+          "name": "Astro-Meteor Seasons",
+          "publisherDate": "2026-10-20",
+          "repositoryUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/repository.json",
+          "version": "0.4.1"
+        },
+        {
+          "appCount": 0,
+          "category": "Control",
+          "communityUrl": "https://community.hubitat.com/t/release-centralite-pearl-aka-model-3157100-zigbee-thermostat/164420",
+          "documentationUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/centralite_pearl_thermostat/README.md",
+          "driverCount": 1,
+          "id": "manifest:3e874b873da2ba4628cc",
+          "manifestUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/centralite_pearl_thermostat/packageManifest.json",
+          "name": "Centralite Pearl Zigbee Thermostat",
+          "publisherDate": "2026-10-14",
+          "repositoryUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/repository.json",
+          "version": "0.8.9"
+        },
+        {
+          "appCount": 0,
+          "category": "Control",
+          "communityUrl": "https://community.hubitat.com/t/alpha-release-date-time-parser-driver/87756/9",
+          "documentationUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/datetime_parser/README.md",
+          "driverCount": 1,
+          "id": "manifest:9c0af0518852b6565165",
+          "manifestUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/datetime_parser/packageManifest.json",
+          "name": "Date & Time Parser",
+          "publisherDate": "2026-09-11",
+          "repositoryUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/repository.json",
+          "version": "0.4.5"
+        },
+        {
+          "appCount": 2,
+          "category": "Convenience",
+          "communityUrl": "https://community.hubitat.com/t/release-inverse-link-two-switches/125687",
+          "documentationUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Apps/inverse_link/README.md",
+          "driverCount": 0,
+          "id": "manifest:2d0ae38b16be57dc0674",
+          "manifestUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Apps/inverse_link/packageManifest.json",
+          "name": "Inverse Link Two Switches",
+          "publisherDate": "2023-10-08",
+          "repositoryUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/repository.json",
+          "version": "0.1.0.5"
+        },
+        {
+          "appCount": 0,
+          "category": "Convenience",
+          "communityUrl": "https://community.hubitat.com/t/meteorological-seasons-driver/80450",
+          "documentationUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/meteorological_seasons/README.md",
+          "driverCount": 1,
+          "id": "manifest:f1dbd298ab3204c18ca8",
+          "manifestUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/meteorological_seasons/packageManifest.json",
+          "name": "Meteorological Seasons",
+          "publisherDate": "2021-10-04",
+          "repositoryUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/repository.json",
+          "version": "0.2.17"
+        },
+        {
+          "appCount": 0,
+          "category": "Control",
+          "communityUrl": "https://community.hubitat.com/t/release-openweathermap-multi-api-weather-driver/165312",
+          "documentationUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/owm_multi-API_weather/README.md",
+          "driverCount": 1,
+          "id": "manifest:369cb29ec5aec5f3001d",
+          "manifestUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/owm_multi-API_weather/packageManifest.json",
+          "name": "OpenWeatherMap Multi-API Weather Driver",
+          "publisherDate": "2026-11-15",
+          "repositoryUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/repository.json",
+          "version": "2.9.5"
+        },
+        {
+          "appCount": 0,
+          "category": "Control",
+          "communityUrl": "https://community.hubitat.com/",
+          "documentationUrl": "https://github.com/jshimota01/hubitat",
+          "driverCount": 7,
+          "id": "manifest:d6513611d38422ced953",
+          "manifestUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/third_reality_custom_drivers_packaging/packageManifest.json",
+          "name": "Third Reality Custom Drivers",
+          "publisherDate": "2026-10-18",
+          "repositoryUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/repository.json",
+          "version": "1.0.18"
+        },
+        {
+          "appCount": 0,
+          "category": "Control",
+          "communityUrl": null,
+          "documentationUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/twilight_parser/README.md",
+          "driverCount": 1,
+          "id": "manifest:d722aef5ebc7cb3c559a",
+          "manifestUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/twilight_parser/packageManifest.json",
+          "name": "Twilight Parser",
+          "publisherDate": "2024-11-10",
+          "repositoryUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/repository.json",
+          "version": "0.3.9"
+        },
+        {
+          "appCount": 0,
+          "category": "Convenience",
+          "communityUrl": "https://community.hubitat.com/t/release-virtual-inverse-able-switch/81028",
+          "documentationUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/virtual_inverse-able_switch/README.md",
+          "driverCount": 1,
+          "id": "manifest:46ea46475747881a58e5",
+          "manifestUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/virtual_inverse-able_switch/packageManifest.json",
+          "name": "Virtual Inverse-able Switch w-autoOff and Toggle",
+          "publisherDate": "2021-12-24",
+          "repositoryUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/repository.json",
+          "version": "0.2.6"
+        },
+        {
+          "appCount": 0,
+          "category": "Convenience",
+          "communityUrl": null,
+          "documentationUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/virtual_presence_openclose_switch/README.md",
+          "driverCount": 1,
+          "id": "manifest:c3801958aecfce51a594",
+          "manifestUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/virtual_presence_openclose_switch/packageManifest.json",
+          "name": "Virtual Presence Contact and Switch",
+          "publisherDate": "2023-08-02",
+          "repositoryUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/repository.json",
+          "version": "0.1.1.8"
+        },
+        {
+          "appCount": 0,
+          "category": "Control",
+          "communityUrl": "https://community.hubitat.com/t/release-zigbee-ewelink-cmars-seedan-outlet-driver/81319",
+          "documentationUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/ewelink_outlet/README.md",
+          "driverCount": 1,
+          "id": "manifest:ed35889c3dcd8b8813d9",
+          "manifestUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/ewelink_outlet/packageManifest.json",
+          "name": "Zigbee eWeLink-CMARS-Seedan Outlet",
+          "publisherDate": "2021-10-15",
+          "repositoryUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/repository.json",
+          "version": "0.1.2.4"
+        }
+      ]
+    },
+    {
+      "activity": [
+        {
+          "category": "Control",
+          "changeTypes": [
+            "BROKEN",
+            "DECLARED_DEFINITIONS_CHANGED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:b8c74fb81151d3fd7f987a70",
+          "observedAt": "2026-09-08T01:59:37Z",
+          "observedCommit": null,
+          "packageId": "hpm:96fdbcd8-5ebe-47a8-881a-748574f0917e",
+          "packageName": "Zooz Scene Controllers Advanced Drivers",
+          "summary": "Zooz Scene Controllers Advanced Drivers: changed declared definitions, became unavailable."
+        },
+        {
+          "category": "Control",
+          "changeTypes": [
+            "DECLARED_DEFINITIONS_CHANGED",
+            "RESTORED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:564f0e6a233cbcae3de0cd36",
+          "observedAt": "2026-09-09T02:04:35Z",
+          "observedCommit": null,
+          "packageId": "hpm:96fdbcd8-5ebe-47a8-881a-748574f0917e",
+          "packageName": "Zooz Scene Controllers Advanced Drivers",
+          "summary": "Zooz Scene Controllers Advanced Drivers: changed declared definitions, was restored."
+        }
+      ],
+      "appCount": 1,
+      "categories": [
+        {
+          "name": "Control",
+          "packageCount": 9
+        },
+        {
+          "name": "Utility",
+          "packageCount": 2
+        }
+      ],
+      "currentPackageCount": 11,
+      "currentRank": 18,
+      "driverCount": 28,
+      "id": "contributor:f660df350c7b06eed270",
+      "name": "Jeff Page (@jtp10181)",
+      "observedActivityCount": 2,
+      "packages": [
+        {
+          "appCount": 1,
+          "category": "Utility",
+          "communityUrl": "https://community.hubitat.com/t/smartstart-manager/137492",
+          "documentationUrl": "https://github.com/jtp10181/Hubitat/tree/main/Apps/smartstart-manager",
+          "driverCount": 0,
+          "id": "hpm:2efa6db6-c1a7-413b-bdc0-09bce9feb071",
+          "manifestUrl": "https://raw.githubusercontent.com/jtp10181/Hubitat/main/packageManifest/smartstart-manager.json",
+          "name": "SmartStart Manager App",
+          "publisherDate": "2024-06-10",
+          "repositoryUrl": "https://raw.githubusercontent.com/jtp10181/Hubitat/main/repository.json",
+          "version": "0.5.0"
+        },
+        {
+          "appCount": 0,
+          "category": "Control",
+          "communityUrl": "https://community.hubitat.com/t/universal-z-wave-drivers/140325",
+          "documentationUrl": "https://github.com/jtp10181/Hubitat/tree/main/Drivers/universal",
+          "driverCount": 3,
+          "id": "hpm:772da74e-af07-4205-beff-8bdaa3ec3e82",
+          "manifestUrl": "https://raw.githubusercontent.com/jtp10181/Hubitat/main/packageManifest/universal-zwave-drivers.json",
+          "name": "Universal Z-Wave Drivers",
+          "publisherDate": "2024-07-16",
+          "repositoryUrl": "https://raw.githubusercontent.com/jtp10181/Hubitat/main/repository.json",
+          "version": null
+        },
+        {
+          "appCount": 0,
+          "category": "Control",
+          "communityUrl": "https://community.hubitat.com/t/zooz-zen54/114592",
+          "documentationUrl": "https://github.com/jtp10181/Hubitat/tree/main/Drivers/zooz",
+          "driverCount": 3,
+          "id": "hpm:a25f3f5e-2121-465d-a349-4ee7702b5068",
+          "manifestUrl": "https://raw.githubusercontent.com/jtp10181/Hubitat/main/packageManifest/zooz-zen-modules.json",
+          "name": "Zooz Modules Advanced Drivers",
+          "publisherDate": "2024-09-14",
+          "repositoryUrl": "https://raw.githubusercontent.com/jtp10181/Hubitat/main/repository.json",
+          "version": null
+        },
+        {
+          "appCount": 0,
+          "category": "Control",
+          "communityUrl": "https://community.hubitat.com/t/zooz-smart-plugs/98333",
+          "documentationUrl": "https://github.com/jtp10181/Hubitat/tree/main/Drivers/zooz",
+          "driverCount": 2,
+          "id": "hpm:b6979742-7006-48f2-a1a4-5976510ff524",
+          "manifestUrl": "https://raw.githubusercontent.com/jtp10181/Hubitat/main/packageManifest/zooz-zen-plugs.json",
+          "name": "Zooz Plugs Advanced Drivers",
+          "publisherDate": "2024-06-15",
+          "repositoryUrl": "https://raw.githubusercontent.com/jtp10181/Hubitat/main/repository.json",
+          "version": "1.2.6"
+        },
+        {
+          "appCount": 0,
+          "category": "Control",
+          "communityUrl": "https://community.hubitat.com/t/zooz-relays-advanced/98194",
+          "documentationUrl": "https://github.com/jtp10181/Hubitat/tree/main/Drivers/zooz",
+          "driverCount": 4,
+          "id": "hpm:2cc22e33-72ed-47bb-b4d5-6efc2c570ca3",
+          "manifestUrl": "https://raw.githubusercontent.com/jtp10181/Hubitat/main/packageManifest/zooz-zen-relays.json",
+          "name": "Zooz Relays Advanced Drivers",
+          "publisherDate": "2025-02-14",
+          "repositoryUrl": "https://raw.githubusercontent.com/jtp10181/Hubitat/main/repository.json",
+          "version": null
+        },
+        {
+          "appCount": 0,
+          "category": "Control",
+          "communityUrl": "https://community.hubitat.com/t/zooz-zen37-wall-remote/129335",
+          "documentationUrl": "https://github.com/jtp10181/Hubitat/tree/main/Drivers/zooz",
+          "driverCount": 1,
+          "id": "hpm:96fdbcd8-5ebe-47a8-881a-748574f0917e",
+          "manifestUrl": "https://raw.githubusercontent.com/jtp10181/Hubitat/main/packageManifest/zooz-zen-scene.json",
+          "name": "Zooz Scene Controllers Advanced Drivers",
+          "publisherDate": "2024-06-15",
+          "repositoryUrl": "https://raw.githubusercontent.com/jtp10181/Hubitat/main/repository.json",
+          "version": null
+        },
+        {
+          "appCount": 0,
+          "category": "Utility",
+          "communityUrl": "https://community.hubitat.com/t/zooz-sensors/81074",
+          "documentationUrl": "https://github.com/jtp10181/Hubitat/tree/main/Drivers/zooz",
+          "driverCount": 8,
+          "id": "hpm:77f47cd6-9acd-47fa-9b3a-26c8a986123f",
+          "manifestUrl": "https://raw.githubusercontent.com/jtp10181/Hubitat/main/packageManifest/zooz-zen-sensors.json",
+          "name": "Zooz Sensors Advanced Drivers",
+          "publisherDate": "2024-06-28",
+          "repositoryUrl": "https://raw.githubusercontent.com/jtp10181/Hubitat/main/repository.json",
+          "version": "1.2.2"
+        },
+        {
+          "appCount": 0,
+          "category": "Control",
+          "communityUrl": "https://community.hubitat.com/t/zooz-zen-switches-dimmers-advanced/58649",
+          "documentationUrl": "https://github.com/jtp10181/Hubitat/tree/main/Drivers/zooz",
+          "driverCount": 4,
+          "id": "hpm:1b4a1f7e-7bff-44aa-8a65-5d0cb5ca6959",
+          "manifestUrl": "https://raw.githubusercontent.com/jtp10181/Hubitat/main/packageManifest/zooz-zen-switch-dimmer.json",
+          "name": "Zooz Switches Advanced Drivers",
+          "publisherDate": "2023-12-10",
+          "repositoryUrl": "https://raw.githubusercontent.com/jtp10181/Hubitat/main/repository.json",
+          "version": "2.0.2"
+        },
+        {
+          "appCount": 0,
+          "category": "Control",
+          "communityUrl": "https://community.hubitat.com/t/zooz-zac36/79426",
+          "documentationUrl": "https://github.com/jtp10181/Hubitat/tree/main/Drivers/zooz",
+          "driverCount": 1,
+          "id": "hpm:6598eaa9-f9d0-45c1-8b42-2479253be679",
+          "manifestUrl": "https://raw.githubusercontent.com/jtp10181/Hubitat/main/packageManifest/zooz-zac36.json",
+          "name": "Zooz ZAC36 Titan Valve Actuator",
+          "publisherDate": "2025-02-15",
+          "repositoryUrl": "https://raw.githubusercontent.com/jtp10181/Hubitat/main/repository.json",
+          "version": "1.0.6"
+        },
+        {
+          "appCount": 0,
+          "category": "Control",
+          "communityUrl": "https://community.hubitat.com/t/zooz-zac38/122755",
+          "documentationUrl": "https://github.com/jtp10181/Hubitat/tree/main/Drivers/zooz",
+          "driverCount": 1,
+          "id": "hpm:c6e5a406-4e1f-4d10-8612-75eedf4e1f05",
+          "manifestUrl": "https://raw.githubusercontent.com/jtp10181/Hubitat/main/packageManifest/zooz-zac38.json",
+          "name": "Zooz ZAC38 Range Extender",
+          "publisherDate": "2025-02-15",
+          "repositoryUrl": "https://raw.githubusercontent.com/jtp10181/Hubitat/main/repository.json",
+          "version": "1.0.6"
+        },
+        {
+          "appCount": 0,
+          "category": "Control",
+          "communityUrl": "https://community.hubitat.com/t/zooz-zen31-rgbw-dimmer-advanced/115212",
+          "documentationUrl": "https://github.com/jtp10181/Hubitat/tree/main/Drivers/zooz",
+          "driverCount": 1,
+          "id": "hpm:aaeb26b7-3156-452c-9424-d733c3df79ee",
+          "manifestUrl": "https://raw.githubusercontent.com/jtp10181/Hubitat/main/packageManifest/zooz-zen-rgbw.json",
+          "name": "Zooz ZEN31 RGBW Advanced Driver",
+          "publisherDate": "2023-03-25",
+          "repositoryUrl": "https://raw.githubusercontent.com/jtp10181/Hubitat/main/repository.json",
+          "version": "0.3.0"
+        }
+      ]
+    },
+    {
+      "activity": [],
+      "appCount": 13,
+      "categories": [
+        {
+          "name": "Control",
+          "packageCount": 8
+        },
+        {
+          "name": "Security",
+          "packageCount": 3
+        }
+      ],
+      "currentPackageCount": 11,
+      "currentRank": 19,
+      "driverCount": 7,
+      "id": "contributor:bb8dd3e723046510f0bc",
+      "name": "Joel Wetzel",
+      "observedActivityCount": 0,
+      "packages": [
+        {
+          "appCount": 2,
+          "category": "Control",
+          "communityUrl": null,
+          "documentationUrl": "https://github.com/joelwetzel/Hubitat-Auto-Shades",
+          "driverCount": 0,
+          "id": "manifest:e088f6eb90d53b458798",
+          "manifestUrl": "https://raw.githubusercontent.com/joelwetzel/Hubitat-Auto-Shades/master/packageManifest.json",
+          "name": "Auto Shades",
+          "publisherDate": "2024-2-15",
+          "repositoryUrl": "https://raw.githubusercontent.com/joelwetzel/HubitatPackages/master/repository.json",
+          "version": "1.1"
+        },
+        {
+          "appCount": 4,
+          "category": "Security",
+          "communityUrl": "https://community.hubitat.com/t/release-combined-presence",
+          "documentationUrl": "https://github.com/joelwetzel/Hubitat-Combined-Presence",
+          "driverCount": 0,
+          "id": "manifest:9ee83d4219dc409631fb",
+          "manifestUrl": "https://raw.githubusercontent.com/joelwetzel/Hubitat-Combined-Presence/master/packageManifest.json",
+          "name": "Combined Presence",
+          "publisherDate": "2026-01-19",
+          "repositoryUrl": "https://raw.githubusercontent.com/joelwetzel/HubitatPackages/master/repository.json",
+          "version": "2.2.2"
+        },
+        {
+          "appCount": 0,
+          "category": "Control",
+          "communityUrl": "https://community.hubitat.com/t/release-cooper-eaton-aspire-rfwc5-keypad-driver-for-hubitat",
+          "documentationUrl": "https://github.com/joelwetzel/Hubitat-Cooper-Aspire-Scene-Controller",
+          "driverCount": 3,
+          "id": "manifest:ca561de958c6571a48f9",
+          "manifestUrl": "https://raw.githubusercontent.com/joelwetzel/Hubitat-Cooper-Aspire-Scene-Controller/master/packageManifest.json",
+          "name": "Cooper Aspire RFWC5 Scene Controller Driver",
+          "publisherDate": "2020-07-16",
+          "repositoryUrl": "https://raw.githubusercontent.com/joelwetzel/HubitatPackages/master/repository.json",
+          "version": "1.02"
+        },
+        {
+          "appCount": 1,
+          "category": "Control",
+          "communityUrl": "https://community.hubitat.com/t/release-dimmer-minimums",
+          "documentationUrl": "https://github.com/joelwetzel/Hubitat-Dimmer-Minimums",
+          "driverCount": 0,
+          "id": "manifest:de59c69873525a766a8d",
+          "manifestUrl": "https://raw.githubusercontent.com/joelwetzel/Hubitat-Dimmer-Minimums/master/packageManifest.json",
+          "name": "Dimmer Minimums",
+          "publisherDate": "2024-01-18",
+          "repositoryUrl": "https://raw.githubusercontent.com/joelwetzel/HubitatPackages/master/repository.json",
+          "version": "1.4"
+        },
+        {
+          "appCount": 1,
+          "category": "Control",
+          "communityUrl": null,
+          "documentationUrl": "https://github.com/joelwetzel/DoubleTapToTheMax",
+          "driverCount": 0,
+          "id": "manifest:ef5cbde037060d910b10",
+          "manifestUrl": "https://raw.githubusercontent.com/joelwetzel/DoubleTapToTheMax/main/packageManifest.json",
+          "name": "Double Tap to the Max",
+          "publisherDate": "2024-1-18",
+          "repositoryUrl": "https://raw.githubusercontent.com/joelwetzel/HubitatPackages/master/repository.json",
+          "version": "1.3"
+        },
+        {
+          "appCount": 0,
+          "category": "Control",
+          "communityUrl": "https://community.hubitat.com/t/updated-http-presence-sensor",
+          "documentationUrl": "https://github.com/joelwetzel/Hubitat-HTTP-Presence-Sensor",
+          "driverCount": 1,
+          "id": "manifest:f7391117187dfe68cbfe",
+          "manifestUrl": "https://raw.githubusercontent.com/joelwetzel/Hubitat-HTTP-Presence-Sensor/master/packageManifest.json",
+          "name": "HTTP Presence Sensor",
+          "publisherDate": "2020-07-16",
+          "repositoryUrl": "https://raw.githubusercontent.com/joelwetzel/HubitatPackages/master/repository.json",
+          "version": "1.01"
+        },
+        {
+          "appCount": 0,
+          "category": "Control",
+          "communityUrl": "https://community.hubitat.com/t/release-ikea-tradfri-puck-driver",
+          "documentationUrl": "https://github.com/joelwetzel/Hubitat-IKEA-Tradfri",
+          "driverCount": 1,
+          "id": "manifest:958317301bf31dddd9c3",
+          "manifestUrl": "https://raw.githubusercontent.com/joelwetzel/Hubitat-IKEA-Tradfri/master/packageManifest.json",
+          "name": "IKEA Trådfri Puck Driver",
+          "publisherDate": "2021-03-10",
+          "repositoryUrl": "https://raw.githubusercontent.com/joelwetzel/HubitatPackages/master/repository.json",
+          "version": "1.1"
+        },
+        {
+          "appCount": 0,
+          "category": "Control",
+          "communityUrl": "https://community.hubitat.com/t/updated-iphone-wifi-presence-sensor",
+          "documentationUrl": "https://github.com/joelwetzel/Hubitat-iPhone-Presence-Sensor",
+          "driverCount": 1,
+          "id": "manifest:039e512fcf6379e05bcd",
+          "manifestUrl": "https://raw.githubusercontent.com/joelwetzel/Hubitat-iPhone-Presence-Sensor/master/packageManifest.json",
+          "name": "iPhone WiFi Presence Sensor",
+          "publisherDate": "2020-08-27",
+          "repositoryUrl": "https://raw.githubusercontent.com/joelwetzel/HubitatPackages/master/repository.json",
+          "version": "1.03"
+        },
+        {
+          "appCount": 1,
+          "category": "Security",
+          "communityUrl": "https://community.hubitat.com/t/release-lockdown",
+          "documentationUrl": "https://github.com/joelwetzel/Hubitat-Lockdown",
+          "driverCount": 0,
+          "id": "manifest:bfbba37464ba084b47ce",
+          "manifestUrl": "https://raw.githubusercontent.com/joelwetzel/Hubitat-Lockdown/master/packageManifest.json",
+          "name": "Lockdown",
+          "publisherDate": "2024-02-14",
+          "repositoryUrl": "https://raw.githubusercontent.com/joelwetzel/HubitatPackages/master/repository.json",
+          "version": "1.1"
+        },
+        {
+          "appCount": 2,
+          "category": "Security",
+          "communityUrl": "https://community.hubitat.com/t/release-reliable-locks",
+          "documentationUrl": "https://github.com/joelwetzel/Hubitat-Reliable-Locks",
+          "driverCount": 1,
+          "id": "manifest:0cc36becf34b70685c4e",
+          "manifestUrl": "https://raw.githubusercontent.com/joelwetzel/Hubitat-Reliable-Locks/master/packageManifest.json",
+          "name": "Reliable Locks",
+          "publisherDate": "2021-2-17",
+          "repositoryUrl": "https://raw.githubusercontent.com/joelwetzel/HubitatPackages/master/repository.json",
+          "version": "1.4"
+        },
+        {
+          "appCount": 2,
+          "category": "Control",
+          "communityUrl": "https://community.hubitat.com/t/release-switch-bindings",
+          "documentationUrl": "https://github.com/joelwetzel/Hubitat-Switch-Bindings",
+          "driverCount": 0,
+          "id": "manifest:cef806703984713dd287",
+          "manifestUrl": "https://raw.githubusercontent.com/joelwetzel/Hubitat-Switch-Bindings/master/packageManifest.json",
+          "name": "Switch Bindings",
+          "publisherDate": "2026-01-18",
+          "repositoryUrl": "https://raw.githubusercontent.com/joelwetzel/HubitatPackages/master/repository.json",
+          "version": "2.0.6"
+        }
+      ]
+    },
+    {
+      "activity": [
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "DECLARED_DEFINITIONS_CHANGED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:2f5f98f6b8cdbdd16271c98b",
+          "observedAt": "2026-09-16T03:36:32Z",
+          "observedCommit": null,
+          "packageId": "hpm:ea1bd527-214b-4a03-ac9e-8ef3c6e6fb34",
+          "packageName": "Dywarmic Towel Warmer Integration",
+          "summary": "Dywarmic Towel Warmer Integration: changed declared definitions."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "DECLARED_DEFINITIONS_CHANGED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:62a4fce6215ee887d5ba1ff2",
+          "observedAt": "2026-09-16T03:36:32Z",
+          "observedCommit": null,
+          "packageId": "hpm:1c28d98d-56ab-4c54-8346-76cf62844b6e",
+          "packageName": "BWA Spa Manager - Cloud Control",
+          "summary": "BWA Spa Manager - Cloud Control: changed declared definitions."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "DECLARED_DEFINITIONS_CHANGED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:9451b20eeb59294f93eb03f6",
+          "observedAt": "2026-09-16T03:36:32Z",
+          "observedCommit": null,
+          "packageId": "hpm:e2e6903b-cfa3-463c-901f-ed9364212df2",
+          "packageName": "Ambient Weather Station",
+          "summary": "Ambient Weather Station: changed declared definitions."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "DECLARED_DEFINITIONS_CHANGED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:97a9962cdc33c5861be77f5e",
+          "observedAt": "2026-09-16T03:36:32Z",
+          "observedCommit": null,
+          "packageId": "hpm:ebb61aa6-f4d7-47f7-98df-b66bd1a319fc",
+          "packageName": "BWA Spa Manager - Local TCP Direct Connection Device Driver",
+          "summary": "BWA Spa Manager - Local TCP Direct Connection Device Driver: changed declared definitions."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "DECLARED_DEFINITIONS_CHANGED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:abfe5cfe0f863134d138e57e",
+          "observedAt": "2026-09-16T03:36:32Z",
+          "observedCommit": null,
+          "packageId": "hpm:36ae3325-5561-426e-a706-384c151f8a7d",
+          "packageName": "Weight Guru Bathroom Scale Integration",
+          "summary": "Weight Guru Bathroom Scale Integration: changed declared definitions."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "DECLARED_DEFINITIONS_CHANGED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:b5bb75b587231cbdc8162bae",
+          "observedAt": "2026-09-16T03:36:32Z",
+          "observedCommit": null,
+          "packageId": "hpm:3a1f5145-0c95-476b-bf68-bfd7b26a7066",
+          "packageName": "EZsalt Tank Monitoring & Integration",
+          "summary": "EZsalt Tank Monitoring & Integration: changed declared definitions."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "DECLARED_DEFINITIONS_CHANGED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:c7f58673d500055ed4e613bb",
+          "observedAt": "2026-09-16T03:36:32Z",
+          "observedCommit": null,
+          "packageId": "hpm:49511ba9-436d-4db4-b5ef-fa70a04b7217",
+          "packageName": "Battery Level Watcher",
+          "summary": "Battery Level Watcher: changed declared definitions."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:2f4b26dde058b7f1fdb97a04",
+          "observedAt": "2026-11-22T07:08:54Z",
+          "observedCommit": null,
+          "packageId": "hpm:6296a84e-8169-4314-89ae-a98b077841a5",
+          "packageName": "Daikin HVAC Split Manager",
+          "summary": "Daikin HVAC Split Manager: added."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:ea82ebcd15f8854bac90c9e9",
+          "observedAt": "2026-11-23T07:55:28Z",
+          "observedCommit": null,
+          "packageId": "manifest:2d2cb474b2d79e379d00",
+          "packageName": "Ecovacs GOAT A3000 Mower (Home Assistant WebSocket)",
+          "summary": "Ecovacs GOAT A3000 Mower (Home Assistant WebSocket): added."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:175aa1da85837b76eab99653",
+          "observedAt": "2026-11-24T10:09:50Z",
+          "observedCommit": null,
+          "packageId": "hpm:ebb61aa6-f4d7-47f7-98df-b66bd1a319fc",
+          "packageName": "BWA Spa Manager - Local TCP Direct Connection Device Driver",
+          "summary": "BWA Spa Manager - Local TCP Direct Connection Device Driver: updated."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "DECLARED_DEFINITIONS_CHANGED",
+            "SOURCE_LOCATION_CHANGED",
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:27ff54335cbfc0a561889dba",
+          "observedAt": "2026-11-24T10:09:50Z",
+          "observedCommit": null,
+          "packageId": "hpm:e2e6903b-cfa3-463c-901f-ed9364212df2",
+          "packageName": "Ambient Weather Station",
+          "summary": "Ambient Weather Station: updated, changed source location, changed declared definitions."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:79e4f34358a6e45f9c6721eb",
+          "observedAt": "2026-11-25T08:54:56Z",
+          "observedCommit": null,
+          "packageId": "hpm:ea1bd527-214b-4a03-ac9e-8ef3c6e6fb34",
+          "packageName": "Dywarmic Towel Warmer Integration",
+          "summary": "Dywarmic Towel Warmer Integration: updated."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:d448334451f8fc3a28b5d283",
+          "observedAt": "2026-11-26T08:39:41Z",
+          "observedCommit": null,
+          "packageId": "hpm:ebb61aa6-f4d7-47f7-98df-b66bd1a319fc",
+          "packageName": "BWA Spa Manager - Local TCP Direct Connection Device Driver",
+          "summary": "BWA Spa Manager - Local TCP Direct Connection Device Driver: updated."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:6dbd3b2d83747411b51fa9e5",
+          "observedAt": "2026-11-27T08:50:37Z",
+          "observedCommit": null,
+          "packageId": "hpm:ebb61aa6-f4d7-47f7-98df-b66bd1a319fc",
+          "packageName": "BWA Spa Manager - Local TCP Direct Connection Device Driver",
+          "summary": "BWA Spa Manager - Local TCP Direct Connection Device Driver: updated."
+        }
+      ],
+      "appCount": 9,
+      "categories": [
+        {
+          "name": "Convenience",
+          "packageCount": 1
+        },
+        {
+          "name": "Integrations",
+          "packageCount": 10
+        }
+      ],
+      "currentPackageCount": 11,
+      "currentRank": 20,
+      "driverCount": 15,
+      "id": "contributor:076e5477ab8ec37a09b7",
+      "name": "Kurt Sanders",
+      "observedActivityCount": 14,
+      "packages": [
+        {
+          "appCount": 2,
+          "category": "Integrations",
+          "communityUrl": null,
+          "documentationUrl": "https://github.com/KurtSanders/STAmbientWeather/blob/master/README.md",
+          "driverCount": 3,
+          "id": "hpm:e2e6903b-cfa3-463c-901f-ed9364212df2",
+          "manifestUrl": "https://raw.githubusercontent.com/KurtSanders/STAmbientWeather/master/hubitat/packageManifest.json",
+          "name": "Ambient Weather Station",
+          "publisherDate": "2026-11-23",
+          "repositoryUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/master/repository.json",
+          "version": "7.0.0"
+        },
+        {
+          "appCount": 1,
+          "category": "Integrations",
+          "communityUrl": "https://community.hubitat.com/",
+          "documentationUrl": "https://github.com/KurtSanders/HubitatPackages/tree/master/resources/apps/Battery%20Level%20Watchert#readme",
+          "driverCount": 0,
+          "id": "hpm:49511ba9-436d-4db4-b5ef-fa70a04b7217",
+          "manifestUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/refs/heads/master/resources/apps/Battery%20Level%20Watcher/packageManifest.json",
+          "name": "Battery Level Watcher",
+          "publisherDate": "2026-06-10",
+          "repositoryUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/master/repository.json",
+          "version": null
+        },
+        {
+          "appCount": 1,
+          "category": "Integrations",
+          "communityUrl": "https://community.hubitat.com/t/release-hb-bwa-spamanager/128842",
+          "documentationUrl": "https://github.com/KurtSanders/HBBWASpaManager/blob/master/README.md",
+          "driverCount": 4,
+          "id": "hpm:1c28d98d-56ab-4c54-8346-76cf62844b6e",
+          "manifestUrl": "https://raw.githubusercontent.com/KurtSanders/HBBWASpaManager/refs/heads/master/Cloud-Control/packageManifest.json",
+          "name": "BWA Spa Manager - Cloud Control",
+          "publisherDate": "2025-03-07",
+          "repositoryUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/master/repository.json",
+          "version": "2.0.1"
+        },
+        {
+          "appCount": 1,
+          "category": "Integrations",
+          "communityUrl": "https://community.hubitat.com/t/release-new-bwa-spa-manager-cloud-control-direct-local-tcp/151421",
+          "documentationUrl": "https://github.com/KurtSanders/HBBWASpaManager/blob/master/README.md",
+          "driverCount": 2,
+          "id": "hpm:ebb61aa6-f4d7-47f7-98df-b66bd1a319fc",
+          "manifestUrl": "https://raw.githubusercontent.com/KurtSanders/HBBWASpaManager/refs/heads/master/Local-Control/packageManifest.json",
+          "name": "BWA Spa Manager - Local TCP Direct Connection Device Driver",
+          "publisherDate": "2026-11-26",
+          "repositoryUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/master/repository.json",
+          "version": "2.3.1"
+        },
+        {
+          "appCount": 1,
+          "category": "Integrations",
+          "communityUrl": null,
+          "documentationUrl": "https://github.com/kurtsanders/Hubitat-Daiken-Split-Manager#readme",
+          "driverCount": 1,
+          "id": "hpm:6296a84e-8169-4314-89ae-a98b077841a5",
+          "manifestUrl": "https://raw.githubusercontent.com/KurtSanders/Hubitat-Daiken-Split-Manager/refs/heads/main/packageManifest.json",
+          "name": "Daikin HVAC Split Manager",
+          "publisherDate": "2026-11-20",
+          "repositoryUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/master/repository.json",
+          "version": "1.0.0"
+        },
+        {
+          "appCount": 1,
+          "category": "Integrations",
+          "communityUrl": null,
+          "documentationUrl": "https://github.com/KurtSanders/Hubitat-Dywarmic-Integration/tree/main?tab=readme-ov-file#hubitat-dywarmic-integration",
+          "driverCount": 1,
+          "id": "hpm:ea1bd527-214b-4a03-ac9e-8ef3c6e6fb34",
+          "manifestUrl": "https://raw.githubusercontent.com/KurtSanders/Hubitat-Dywarmic-Integration/refs/heads/main/packageManifest.json",
+          "name": "Dywarmic Towel Warmer Integration",
+          "publisherDate": "2026-11-24",
+          "repositoryUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/master/repository.json",
+          "version": "1.0.0"
+        },
+        {
+          "appCount": 0,
+          "category": "Integrations",
+          "communityUrl": "https://community.hubitat.com/",
+          "documentationUrl": "https://github.com/kurtsanders/Hubitat-Ecovacs-GOAT-Mower/blob/main/README.md",
+          "driverCount": 1,
+          "id": "manifest:2d2cb474b2d79e379d00",
+          "manifestUrl": "https://raw.githubusercontent.com/kurtsanders/Hubitat-Ecovacs-GOAT-Mower/main/packageManifest.json",
+          "name": "Ecovacs GOAT A3000 Mower (Home Assistant WebSocket)",
+          "publisherDate": "2026-11-22",
+          "repositoryUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/master/repository.json",
+          "version": "1.1.1"
+        },
+        {
+          "appCount": 0,
+          "category": "Integrations",
+          "communityUrl": "https://community.hubitat.com/",
+          "documentationUrl": "https://github.com/KurtSanders/HubitatPackages/tree/master/resources/apps/EZSalt#readme",
+          "driverCount": 1,
+          "id": "hpm:3a1f5145-0c95-476b-bf68-bfd7b26a7066",
+          "manifestUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/refs/heads/master/resources/apps/EZSalt/packageManifest.json",
+          "name": "EZsalt Tank Monitoring & Integration",
+          "publisherDate": "2025-05-29",
+          "repositoryUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/master/repository.json",
+          "version": null
+        },
+        {
+          "appCount": 1,
+          "category": "Convenience",
+          "communityUrl": "https://community.hubitat.com/t/pre-release-new-hubitat-fun-api-response-app-idioms-jokes-trivia-poems-quotes-riddles/153331",
+          "documentationUrl": "https://github.com/KurtSanders/Hubitat-Fun-Api-Responses/tree/main?tab=readme-ov-file#hubitat-fun-api-responses-app",
+          "driverCount": 1,
+          "id": "hpm:fc591262-b4f6-43ad-9f22-6f3ac349227d",
+          "manifestUrl": "https://raw.githubusercontent.com/KurtSanders/Hubitat-Fun-Api-Responses/refs/heads/main/packageManifest.json",
+          "name": "Fun Api Responses",
+          "publisherDate": "2026-1-13",
+          "repositoryUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/master/repository.json",
+          "version": "0.1.6"
+        },
+        {
+          "appCount": 1,
+          "category": "Integrations",
+          "communityUrl": null,
+          "documentationUrl": "https://github.com/KurtSanders/Hubitat-Xbar#hubitat--xbar-for-use-with-hubitat-elevation--apple",
+          "driverCount": 0,
+          "id": "hpm:c2e721d7-a207-452c-b7f6-e77634e3d59b",
+          "manifestUrl": "https://raw.githubusercontent.com/KurtSanders/Hubitat-Xbar/main/packageManifest.json",
+          "name": "Hubitat on Apple Menubar",
+          "publisherDate": "2023-06-25",
+          "repositoryUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/master/repository.json",
+          "version": "1.0.4"
+        },
+        {
+          "appCount": 0,
+          "category": "Integrations",
+          "communityUrl": "https://community.hubitat.com/",
+          "documentationUrl": "https://github.com/KurtSanders/HubitatPackages/tree/master/resources/apps/Weight-Guru",
+          "driverCount": 1,
+          "id": "hpm:36ae3325-5561-426e-a706-384c151f8a7d",
+          "manifestUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/refs/heads/master/resources/apps/Weight-Guru/packageManifest.json",
+          "name": "Weight Guru Bathroom Scale Integration",
+          "publisherDate": "2025-05-29",
+          "repositoryUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/master/repository.json",
+          "version": null
+        }
+      ]
+    },
+    {
+      "activity": [
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:3890b269c07b973362b0eb30",
+          "observedAt": "2026-10-23T05:06:22Z",
+          "observedCommit": null,
+          "packageId": "hpm:1b86d6e2-cba2-4cac-8da2-c1494c01ff1f",
+          "packageName": "FoxESS Cloud OpenAPI",
+          "summary": "FoxESS Cloud OpenAPI: added."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:548a46f95f6237e01c90d036",
+          "observedAt": "2026-10-23T05:06:22Z",
+          "observedCommit": null,
+          "packageId": "hpm:d8467538-fb7e-4ad6-9b70-a48d4f245c81",
+          "packageName": "Goldshell BYTE Miner",
+          "summary": "Goldshell BYTE Miner: added."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:67f5d9a340538795ccd85c65",
+          "observedAt": "2026-10-23T05:06:22Z",
+          "observedCommit": null,
+          "packageId": "hpm:7babc831-66c6-4c43-ba0d-9db97bd6161b",
+          "packageName": "Heiman HS2WD-E Siren",
+          "summary": "Heiman HS2WD-E Siren: added."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:68040621558dd3cf0309ab2c",
+          "observedAt": "2026-10-23T05:06:22Z",
+          "observedCommit": null,
+          "packageId": "hpm:039d91e3-f3a4-4416-b389-726cbae56f23",
+          "packageName": "Hikvision Audible Alarm Trigger (ISAPI)",
+          "summary": "Hikvision Audible Alarm Trigger (ISAPI): added."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:851a82de068d5d558fb438f0",
+          "observedAt": "2026-10-23T05:06:22Z",
+          "observedCommit": null,
+          "packageId": "hpm:e99e3731-a873-4595-9240-b4bb5d9cb3f3",
+          "packageName": "Tuya Tank Level Monitor (Wi-Fi) Local",
+          "summary": "Tuya Tank Level Monitor (Wi-Fi) Local: added."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:94c26ff2c4e5b0c886620a33",
+          "observedAt": "2026-10-23T05:06:22Z",
+          "observedCommit": null,
+          "packageId": "hpm:4d8ff125-ffd3-43fa-8e1a-fb97794f8a7e",
+          "packageName": "FusionSolar OpenAPI",
+          "summary": "FusionSolar OpenAPI: added."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:af48cdf276616336d85740bf",
+          "observedAt": "2026-10-23T05:06:22Z",
+          "observedCommit": null,
+          "packageId": "hpm:27443e18-8ca5-4045-b182-92ee64037a55",
+          "packageName": "Zemismart SDM02T Energy Meter",
+          "summary": "Zemismart SDM02T Energy Meter: added."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:d564e96c959c823e6668f095",
+          "observedAt": "2026-10-23T05:06:22Z",
+          "observedCommit": null,
+          "packageId": "hpm:05ef8c40-8789-4bad-b678-4124e553bf22",
+          "packageName": "Roomba (Rest980)",
+          "summary": "Roomba (Rest980): added."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:34fbffc64fb7415b80753bdb",
+          "observedAt": "2026-10-24T04:49:57Z",
+          "observedCommit": null,
+          "packageId": "hpm:1b86d6e2-cba2-4cac-8da2-c1494c01ff1f",
+          "packageName": "FoxESS Cloud OpenAPI",
+          "summary": "FoxESS Cloud OpenAPI: updated."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:3a16965518d46867c7894206",
+          "observedAt": "2026-10-24T04:49:57Z",
+          "observedCommit": null,
+          "packageId": "hpm:d8467538-fb7e-4ad6-9b70-a48d4f245c81",
+          "packageName": "Goldshell BYTE Miner",
+          "summary": "Goldshell BYTE Miner: updated."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:cd881a9c5a8c47e1d8ad6d8e",
+          "observedAt": "2026-10-24T04:49:57Z",
+          "observedCommit": null,
+          "packageId": "hpm:4d8ff125-ffd3-43fa-8e1a-fb97794f8a7e",
+          "packageName": "FusionSolar OpenAPI",
+          "summary": "FusionSolar OpenAPI: updated."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:a0278fe6d14d70bc4ee130ea",
+          "observedAt": "2026-10-26T05:02:21Z",
+          "observedCommit": null,
+          "packageId": "hpm:e99e3731-a873-4595-9240-b4bb5d9cb3f3",
+          "packageName": "Tuya Tank Level Monitor (Wi-Fi) Local",
+          "summary": "Tuya Tank Level Monitor (Wi-Fi) Local: updated."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:080e9b09e06baacfaf778be1",
+          "observedAt": "2026-10-29T06:04:01Z",
+          "observedCommit": null,
+          "packageId": "hpm:7babc831-66c6-4c43-ba0d-9db97bd6161b",
+          "packageName": "Heiman HS2WD-E Siren",
+          "summary": "Heiman HS2WD-E Siren: updated."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:c71cf66942f04c55043fe0f0",
+          "observedAt": "2026-10-31T05:59:57Z",
+          "observedCommit": null,
+          "packageId": "hpm:7babc831-66c6-4c43-ba0d-9db97bd6161b",
+          "packageName": "Heiman HS2WD-E Siren",
+          "summary": "Heiman HS2WD-E Siren: updated."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:8aed657a88dea4d130e9cffd",
+          "observedAt": "2026-11-03T07:01:39Z",
+          "observedCommit": null,
+          "packageId": "hpm:a32694c9-cb9e-44f9-85e5-73a60fbada46",
+          "packageName": "Aeotec Dual Nano Switch with Power Meter",
+          "summary": "Aeotec Dual Nano Switch with Power Meter: added."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:d4294d327cdaf12b392d1146",
+          "observedAt": "2026-11-03T07:01:39Z",
+          "observedCommit": null,
+          "packageId": "hpm:d2e8e3e1-8090-49da-9e03-b2c6550c970c",
+          "packageName": "Aeon Micro Dimmer with Power Meter",
+          "summary": "Aeon Micro Dimmer with Power Meter: added."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:a378d1944fe672e2f43ea755",
+          "observedAt": "2026-11-07T06:16:30Z",
+          "observedCommit": null,
+          "packageId": "hpm:05ef8c40-8789-4bad-b678-4124e553bf22",
+          "packageName": "Roomba (Rest980)",
+          "summary": "Roomba (Rest980): updated."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:2e16bb9afada9aafdef4f079",
+          "observedAt": "2026-11-21T07:27:48Z",
+          "observedCommit": null,
+          "packageId": "hpm:fb602a23-7b96-4d84-90b0-118a1213b03a",
+          "packageName": "Tuya Garage Door Opener (Wi-Fi) Local",
+          "summary": "Tuya Garage Door Opener (Wi-Fi) Local: added."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:10cd82ff5acdc96bf1b609d9",
+          "observedAt": "2026-11-28T08:08:24Z",
+          "observedCommit": null,
+          "packageId": "hpm:fb602a23-7b96-4d84-90b0-118a1213b03a",
+          "packageName": "Tuya Garage Door Opener (Wi-Fi) Local",
+          "summary": "Tuya Garage Door Opener (Wi-Fi) Local: updated."
+        }
+      ],
+      "appCount": 0,
+      "categories": [
+        {
+          "name": "Integrations",
+          "packageCount": 11
+        }
+      ],
+      "currentPackageCount": 11,
+      "currentRank": 21,
+      "driverCount": 13,
+      "id": "contributor:94fb509243bfb3186ae7",
+      "name": "Ricardo Nogueira Garcia",
+      "observedActivityCount": 19,
+      "packages": [
+        {
+          "appCount": 0,
+          "category": "Integrations",
+          "communityUrl": null,
+          "documentationUrl": "https://github.com/rngarcia/hubitat/tree/main/drivers/aeon-micro-dimmer-power-meter#readme",
+          "driverCount": 1,
+          "id": "hpm:d2e8e3e1-8090-49da-9e03-b2c6550c970c",
+          "manifestUrl": "https://raw.githubusercontent.com/rngarcia/hubitat/main/drivers/aeon-micro-dimmer-power-meter/packageManifest.json",
+          "name": "Aeon Micro Dimmer with Power Meter",
+          "publisherDate": "2026-11-02",
+          "repositoryUrl": "https://raw.githubusercontent.com/rngarcia/hubitat/main/repository.json",
+          "version": "1.0.1"
+        },
+        {
+          "appCount": 0,
+          "category": "Integrations",
+          "communityUrl": null,
+          "documentationUrl": "https://github.com/rngarcia/hubitat/tree/main/drivers/aeotec-dual-nano-switch-power-meter#readme",
+          "driverCount": 2,
+          "id": "hpm:a32694c9-cb9e-44f9-85e5-73a60fbada46",
+          "manifestUrl": "https://raw.githubusercontent.com/rngarcia/hubitat/main/drivers/aeotec-dual-nano-switch-power-meter/packageManifest.json",
+          "name": "Aeotec Dual Nano Switch with Power Meter",
+          "publisherDate": "2026-11-02",
+          "repositoryUrl": "https://raw.githubusercontent.com/rngarcia/hubitat/main/repository.json",
+          "version": "1.0.0"
+        },
+        {
+          "appCount": 0,
+          "category": "Integrations",
+          "communityUrl": "https://community.hubitat.com/t/release-foxess-cloud-openapi-foxess-and-weg-inverters/166997",
+          "documentationUrl": "https://github.com/rngarcia/hubitat/tree/main/drivers/foxess-cloud#readme",
+          "driverCount": 1,
+          "id": "hpm:1b86d6e2-cba2-4cac-8da2-c1494c01ff1f",
+          "manifestUrl": "https://raw.githubusercontent.com/rngarcia/hubitat/main/drivers/foxess-cloud/packageManifest.json",
+          "name": "FoxESS Cloud OpenAPI",
+          "publisherDate": "2026-10-21",
+          "repositoryUrl": "https://raw.githubusercontent.com/rngarcia/hubitat/main/repository.json",
+          "version": "0.1.1"
+        },
+        {
+          "appCount": 0,
+          "category": "Integrations",
+          "communityUrl": "https://community.hubitat.com/t/release-huawei-inverter-for-he-fusion-solar-openapi/158304",
+          "documentationUrl": "https://github.com/rngarcia/hubitat/tree/main/drivers/fusionsolar#readme",
+          "driverCount": 1,
+          "id": "hpm:4d8ff125-ffd3-43fa-8e1a-fb97794f8a7e",
+          "manifestUrl": "https://raw.githubusercontent.com/rngarcia/hubitat/main/drivers/fusionsolar/packageManifest.json",
+          "name": "FusionSolar OpenAPI",
+          "publisherDate": "2026-10-21",
+          "repositoryUrl": "https://raw.githubusercontent.com/rngarcia/hubitat/main/repository.json",
+          "version": "0.2.1"
+        },
+        {
+          "appCount": 0,
+          "category": "Integrations",
+          "communityUrl": "https://community.hubitat.com/t/release-goldshell-byte-miner-local/166998",
+          "documentationUrl": "https://github.com/rngarcia/hubitat/tree/main/drivers/goldshell-byte#readme",
+          "driverCount": 2,
+          "id": "hpm:d8467538-fb7e-4ad6-9b70-a48d4f245c81",
+          "manifestUrl": "https://raw.githubusercontent.com/rngarcia/hubitat/main/drivers/goldshell-byte/packageManifest.json",
+          "name": "Goldshell BYTE Miner",
+          "publisherDate": "2026-10-21",
+          "repositoryUrl": "https://raw.githubusercontent.com/rngarcia/hubitat/main/repository.json",
+          "version": "3.5.1"
+        },
+        {
+          "appCount": 0,
+          "category": "Integrations",
+          "communityUrl": null,
+          "documentationUrl": "https://github.com/rngarcia/hubitat/tree/main/drivers/heiman-hs2wd-e-siren#readme",
+          "driverCount": 1,
+          "id": "hpm:7babc831-66c6-4c43-ba0d-9db97bd6161b",
+          "manifestUrl": "https://raw.githubusercontent.com/rngarcia/hubitat/main/drivers/heiman-hs2wd-e-siren/packageManifest.json",
+          "name": "Heiman HS2WD-E Siren",
+          "publisherDate": "2026-10-30",
+          "repositoryUrl": "https://raw.githubusercontent.com/rngarcia/hubitat/main/repository.json",
+          "version": "1.1.1"
+        },
+        {
+          "appCount": 0,
+          "category": "Integrations",
+          "communityUrl": null,
+          "documentationUrl": "https://github.com/rngarcia/hubitat/tree/main/drivers/hikvision-audible-alarm#readme",
+          "driverCount": 1,
+          "id": "hpm:039d91e3-f3a4-4416-b389-726cbae56f23",
+          "manifestUrl": "https://raw.githubusercontent.com/rngarcia/hubitat/main/drivers/hikvision-audible-alarm/packageManifest.json",
+          "name": "Hikvision Audible Alarm Trigger (ISAPI)",
+          "publisherDate": "2026-10-21",
+          "repositoryUrl": "https://raw.githubusercontent.com/rngarcia/hubitat/main/repository.json",
+          "version": "1.5.1"
+        },
+        {
+          "appCount": 0,
+          "category": "Integrations",
+          "communityUrl": null,
+          "documentationUrl": "https://github.com/rngarcia/hubitat/tree/main/drivers/roomba-rest980#readme",
+          "driverCount": 1,
+          "id": "hpm:05ef8c40-8789-4bad-b678-4124e553bf22",
+          "manifestUrl": "https://raw.githubusercontent.com/rngarcia/hubitat/main/drivers/roomba-rest980/packageManifest.json",
+          "name": "Roomba (Rest980)",
+          "publisherDate": "2026-11-06",
+          "repositoryUrl": "https://raw.githubusercontent.com/rngarcia/hubitat/main/repository.json",
+          "version": "1.1.0"
+        },
+        {
+          "appCount": 0,
+          "category": "Integrations",
+          "communityUrl": null,
+          "documentationUrl": "https://github.com/rngarcia/hubitat/tree/main/drivers/tuya-garage-door-local#readme",
+          "driverCount": 1,
+          "id": "hpm:fb602a23-7b96-4d84-90b0-118a1213b03a",
+          "manifestUrl": "https://raw.githubusercontent.com/rngarcia/hubitat/main/drivers/tuya-garage-door-local/packageManifest.json",
+          "name": "Tuya Garage Door Opener (Wi-Fi) Local",
+          "publisherDate": "2026-11-28",
+          "repositoryUrl": "https://raw.githubusercontent.com/rngarcia/hubitat/main/repository.json",
+          "version": "1.2.0"
+        },
+        {
+          "appCount": 0,
+          "category": "Integrations",
+          "communityUrl": null,
+          "documentationUrl": "https://github.com/rngarcia/hubitat/tree/main/drivers/tuya-tank-level-local#readme",
+          "driverCount": 1,
+          "id": "hpm:e99e3731-a873-4595-9240-b4bb5d9cb3f3",
+          "manifestUrl": "https://raw.githubusercontent.com/rngarcia/hubitat/main/drivers/tuya-tank-level-local/packageManifest.json",
+          "name": "Tuya Tank Level Monitor (Wi-Fi) Local",
+          "publisherDate": "2026-10-25",
+          "repositoryUrl": "https://raw.githubusercontent.com/rngarcia/hubitat/main/repository.json",
+          "version": "2.3.0"
+        },
+        {
+          "appCount": 0,
+          "category": "Integrations",
+          "communityUrl": null,
+          "documentationUrl": "https://github.com/rngarcia/hubitat/tree/main/drivers/zemismart-sdm02t#readme",
+          "driverCount": 1,
+          "id": "hpm:27443e18-8ca5-4045-b182-92ee64037a55",
+          "manifestUrl": "https://raw.githubusercontent.com/rngarcia/hubitat/main/drivers/zemismart-sdm02t/packageManifest.json",
+          "name": "Zemismart SDM02T Energy Meter",
+          "publisherDate": "2026-10-21",
+          "repositoryUrl": "https://raw.githubusercontent.com/rngarcia/hubitat/main/repository.json",
+          "version": "1.4.2"
         }
       ]
     },
@@ -11281,6 +11308,34 @@ window.CONTRIBUTOR_ACTIVITY = {
           "packageId": "manifest:c57015f573a94b304002",
           "packageName": "Sofabaton Integration",
           "summary": "Sofabaton Integration: updated."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:0bdad2d14b549df8c766661f",
+          "observedAt": "2026-11-30T08:45:52Z",
+          "observedCommit": null,
+          "packageId": "manifest:2198e51ff4278066f040",
+          "packageName": "Roborock Integration",
+          "summary": "Roborock Integration: updated."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:5ddbb59777872d2a28a77110",
+          "observedAt": "2026-11-30T08:45:52Z",
+          "observedCommit": null,
+          "packageId": "manifest:06f9636483d5a32c3cd6",
+          "packageName": "Battery Monitor 2.0",
+          "summary": "Battery Monitor 2.0: updated."
         }
       ],
       "appCount": 8,
@@ -11307,7 +11362,7 @@ window.CONTRIBUTOR_ACTIVITY = {
       "driverCount": 20,
       "id": "contributor:7eb31971c1852a991d3b",
       "name": "jdthomas24",
-      "observedActivityCount": 82,
+      "observedActivityCount": 84,
       "packages": [
         {
           "appCount": 1,
@@ -11331,9 +11386,9 @@ window.CONTRIBUTOR_ACTIVITY = {
           "id": "manifest:06f9636483d5a32c3cd6",
           "manifestUrl": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Battery%20Monitor%202.0/packageManifest.json",
           "name": "Battery Monitor 2.0",
-          "publisherDate": "2026-11-08",
+          "publisherDate": "2026-11-29",
           "repositoryUrl": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps/refs/heads/main/repo.json",
-          "version": "2.7.6"
+          "version": "2.8.0"
         },
         {
           "appCount": 1,
@@ -11409,9 +11464,9 @@ window.CONTRIBUTOR_ACTIVITY = {
           "id": "manifest:2198e51ff4278066f040",
           "manifestUrl": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Roborock%20Integration/packageManifest.json",
           "name": "Roborock Integration",
-          "publisherDate": "2026-11-18",
+          "publisherDate": "2026-11-29",
           "repositoryUrl": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps/refs/heads/main/repo.json",
-          "version": "1.0.5"
+          "version": "1.0.7"
         },
         {
           "appCount": 0,
@@ -14162,6 +14217,277 @@ window.CONTRIBUTOR_ACTIVITY = {
     {
       "activity": [
         {
+          "category": "Control",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:189c3c26b3cfcb4fecd6db8c",
+          "observedAt": "2026-10-20T10:03:43Z",
+          "observedCommit": null,
+          "packageId": "manifest:0bda14ae2df86991c999",
+          "packageName": "Aqara H2 EU Wall Outlet (Local Zigbee)",
+          "summary": "Aqara H2 EU Wall Outlet (Local Zigbee): added."
+        },
+        {
+          "category": "Control",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:756e02909f41c5fe7e084ded",
+          "observedAt": "2026-10-20T10:03:43Z",
+          "observedCommit": null,
+          "packageId": "manifest:1c420aaaf57544a0408d",
+          "packageName": "Aqara Smart Curtain Motor (Check-in Fix)",
+          "summary": "Aqara Smart Curtain Motor (Check-in Fix): added."
+        },
+        {
+          "category": "Control",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:7be1f44101cb9dba11add88f",
+          "observedAt": "2026-10-21T05:02:56Z",
+          "observedCommit": null,
+          "packageId": "manifest:c68b9433f62ec9343cc1",
+          "packageName": "Aqara H2 EU Wall Switch (WS-K08E)",
+          "summary": "Aqara H2 EU Wall Switch (WS-K08E): added."
+        },
+        {
+          "category": "Climate Control",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:7fa7d56950b6b66bd1282d7b",
+          "observedAt": "2026-10-22T05:05:54Z",
+          "observedCommit": null,
+          "packageId": "manifest:d7ab8807dc8b0326f418",
+          "packageName": "Aqara Floor Heating Thermostat W500",
+          "summary": "Aqara Floor Heating Thermostat W500: added."
+        },
+        {
+          "category": "Control",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:72b4a34986c39d57f2850926",
+          "observedAt": "2026-10-23T05:06:22Z",
+          "observedCommit": null,
+          "packageId": "manifest:0bda14ae2df86991c999",
+          "packageName": "Aqara H2 EU Wall Outlet (Local Zigbee)",
+          "summary": "Aqara H2 EU Wall Outlet (Local Zigbee): updated."
+        },
+        {
+          "category": "Control",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:8939872364faea4b577e41e4",
+          "observedAt": "2026-10-23T05:06:22Z",
+          "observedCommit": null,
+          "packageId": "manifest:c68b9433f62ec9343cc1",
+          "packageName": "Aqara H2 EU Wall Switch (WS-K08E)",
+          "summary": "Aqara H2 EU Wall Switch (WS-K08E): updated."
+        },
+        {
+          "category": "Control",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:b9f8a7cdcbb004577077c26c",
+          "observedAt": "2026-11-09T06:55:28Z",
+          "observedCommit": null,
+          "packageId": "manifest:faf7d90a85d43ede70f0",
+          "packageName": "Zemismart ZMS-206EU-2 Screen Switch",
+          "summary": "Zemismart ZMS-206EU-2 Screen Switch: added."
+        },
+        {
+          "category": "Security",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:c04ecaa0fb995d6e81cb1876",
+          "observedAt": "2026-11-17T08:11:21Z",
+          "observedCommit": null,
+          "packageId": "manifest:3557fc9e07b4ee9c743e",
+          "packageName": "Aqara SJCGQ11LM Water Leak Sensor",
+          "summary": "Aqara SJCGQ11LM Water Leak Sensor: added."
+        },
+        {
+          "category": "Control",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:e823d7faa0c0ab1d136eb514",
+          "observedAt": "2026-11-17T08:11:21Z",
+          "observedCommit": null,
+          "packageId": "manifest:776109b98e263878b79e",
+          "packageName": "MOES Star Feather Zigbee Switch",
+          "summary": "MOES Star Feather Zigbee Switch: added."
+        },
+        {
+          "category": "Climate Control",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:9e0ff03c0149c88a405d4667",
+          "observedAt": "2026-11-30T08:45:52Z",
+          "observedCommit": null,
+          "packageId": "manifest:36be57ef94bb2b633324",
+          "packageName": "Aqara Radiator Thermostat E1",
+          "summary": "Aqara Radiator Thermostat E1: added."
+        }
+      ],
+      "appCount": 0,
+      "categories": [
+        {
+          "name": "Climate Control",
+          "packageCount": 2
+        },
+        {
+          "name": "Control",
+          "packageCount": 5
+        },
+        {
+          "name": "Security",
+          "packageCount": 1
+        }
+      ],
+      "currentPackageCount": 8,
+      "currentRank": 31,
+      "driverCount": 8,
+      "id": "contributor:d8a27bb7f77d82f1c24b",
+      "name": "velkovb",
+      "observedActivityCount": 10,
+      "packages": [
+        {
+          "appCount": 0,
+          "category": "Climate Control",
+          "communityUrl": null,
+          "documentationUrl": "https://github.com/velkovb/hubitat-drivers/tree/main/drivers/aqara/floor-heating-thermostat-w500",
+          "driverCount": 1,
+          "id": "manifest:d7ab8807dc8b0326f418",
+          "manifestUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/drivers/aqara/floor-heating-thermostat-w500/packageManifest.json",
+          "name": "Aqara Floor Heating Thermostat W500",
+          "publisherDate": "2026-10-21",
+          "repositoryUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/repository.json",
+          "version": "0.1.1"
+        },
+        {
+          "appCount": 0,
+          "category": "Control",
+          "communityUrl": null,
+          "documentationUrl": "https://github.com/velkovb/hubitat-drivers/blob/main/drivers/aqara/h2-wall-outlet/README.md",
+          "driverCount": 1,
+          "id": "manifest:0bda14ae2df86991c999",
+          "manifestUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/drivers/aqara/h2-wall-outlet/packageManifest.json",
+          "name": "Aqara H2 EU Wall Outlet (Local Zigbee)",
+          "publisherDate": "2026-10-22",
+          "repositoryUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/repository.json",
+          "version": "0.7.0"
+        },
+        {
+          "appCount": 0,
+          "category": "Control",
+          "communityUrl": null,
+          "documentationUrl": "https://github.com/velkovb/hubitat-drivers/tree/main/drivers/aqara/h2-eu-wall-switch",
+          "driverCount": 1,
+          "id": "manifest:c68b9433f62ec9343cc1",
+          "manifestUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/drivers/aqara/h2-eu-wall-switch/packageManifest.json",
+          "name": "Aqara H2 EU Wall Switch (WS-K08E)",
+          "publisherDate": "2026-10-22",
+          "repositoryUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/repository.json",
+          "version": "0.2.0"
+        },
+        {
+          "appCount": 0,
+          "category": "Climate Control",
+          "communityUrl": null,
+          "documentationUrl": "https://github.com/velkovb/hubitat-drivers/tree/main/drivers/aqara/radiator-thermostat-e1",
+          "driverCount": 1,
+          "id": "manifest:36be57ef94bb2b633324",
+          "manifestUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/drivers/aqara/radiator-thermostat-e1/packageManifest.json",
+          "name": "Aqara Radiator Thermostat E1",
+          "publisherDate": "2026-11-30",
+          "repositoryUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/repository.json",
+          "version": "0.2.0"
+        },
+        {
+          "appCount": 0,
+          "category": "Security",
+          "communityUrl": null,
+          "documentationUrl": "https://github.com/velkovb/hubitat-drivers/tree/main/drivers/aqara/sjcgq11lm",
+          "driverCount": 1,
+          "id": "manifest:3557fc9e07b4ee9c743e",
+          "manifestUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/drivers/aqara/sjcgq11lm/packageManifest.json",
+          "name": "Aqara SJCGQ11LM Water Leak Sensor",
+          "publisherDate": "2026-11-16",
+          "repositoryUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/repository.json",
+          "version": "1.0.0"
+        },
+        {
+          "appCount": 0,
+          "category": "Control",
+          "communityUrl": null,
+          "documentationUrl": "https://github.com/velkovb/hubitat-drivers/tree/main/drivers/aqara/smart-curtain-motor",
+          "driverCount": 1,
+          "id": "manifest:1c420aaaf57544a0408d",
+          "manifestUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/drivers/aqara/smart-curtain-motor/packageManifest.json",
+          "name": "Aqara Smart Curtain Motor (Check-in Fix)",
+          "publisherDate": "2026-10-19",
+          "repositoryUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/repository.json",
+          "version": "1.0.3"
+        },
+        {
+          "appCount": 0,
+          "category": "Control",
+          "communityUrl": null,
+          "documentationUrl": "https://github.com/velkovb/hubitat-drivers/tree/main/drivers/moes/star-feather",
+          "driverCount": 1,
+          "id": "manifest:776109b98e263878b79e",
+          "manifestUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/drivers/moes/star-feather/packageManifest.json",
+          "name": "MOES Star Feather Zigbee Switch",
+          "publisherDate": "2026-11-16",
+          "repositoryUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/repository.json",
+          "version": "0.1.0"
+        },
+        {
+          "appCount": 0,
+          "category": "Control",
+          "communityUrl": null,
+          "documentationUrl": "https://github.com/velkovb/hubitat-drivers/tree/main/drivers/zemismart/zms-206eu-2",
+          "driverCount": 1,
+          "id": "manifest:faf7d90a85d43ede70f0",
+          "manifestUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/drivers/zemismart/zms-206eu-2/packageManifest.json",
+          "name": "Zemismart ZMS-206EU-2 Screen Switch",
+          "publisherDate": "2026-11-08",
+          "repositoryUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/repository.json",
+          "version": "0.2.0"
+        }
+      ]
+    },
+    {
+      "activity": [
+        {
           "category": "Utilities",
           "changeTypes": [
             "ADDED"
@@ -14202,7 +14528,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 7,
-      "currentRank": 31,
+      "currentRank": 32,
       "driverCount": 8,
       "id": "contributor:f1895a717b4477ee631c",
       "name": "Aniva",
@@ -14340,7 +14666,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 7,
-      "currentRank": 32,
+      "currentRank": 33,
       "driverCount": 4,
       "id": "contributor:0f0655b75747be44393e",
       "name": "csteele",
@@ -14476,7 +14802,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 7,
-      "currentRank": 33,
+      "currentRank": 34,
       "driverCount": 11,
       "id": "contributor:d322f323ee1e799e2f34",
       "name": "Robert Morris",
@@ -14572,250 +14898,6 @@ window.CONTRIBUTOR_ACTIVITY = {
           "publisherDate": "2025-02-09",
           "repositoryUrl": "https://raw.githubusercontent.com/RMoRobert/Hubitat/master/repository.json",
           "version": null
-        }
-      ]
-    },
-    {
-      "activity": [
-        {
-          "category": "Control",
-          "changeTypes": [
-            "ADDED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:189c3c26b3cfcb4fecd6db8c",
-          "observedAt": "2026-10-20T10:03:43Z",
-          "observedCommit": null,
-          "packageId": "manifest:0bda14ae2df86991c999",
-          "packageName": "Aqara H2 EU Wall Outlet (Local Zigbee)",
-          "summary": "Aqara H2 EU Wall Outlet (Local Zigbee): added."
-        },
-        {
-          "category": "Control",
-          "changeTypes": [
-            "ADDED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:756e02909f41c5fe7e084ded",
-          "observedAt": "2026-10-20T10:03:43Z",
-          "observedCommit": null,
-          "packageId": "manifest:1c420aaaf57544a0408d",
-          "packageName": "Aqara Smart Curtain Motor (Check-in Fix)",
-          "summary": "Aqara Smart Curtain Motor (Check-in Fix): added."
-        },
-        {
-          "category": "Control",
-          "changeTypes": [
-            "ADDED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:7be1f44101cb9dba11add88f",
-          "observedAt": "2026-10-21T05:02:56Z",
-          "observedCommit": null,
-          "packageId": "manifest:c68b9433f62ec9343cc1",
-          "packageName": "Aqara H2 EU Wall Switch (WS-K08E)",
-          "summary": "Aqara H2 EU Wall Switch (WS-K08E): added."
-        },
-        {
-          "category": "Climate Control",
-          "changeTypes": [
-            "ADDED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:7fa7d56950b6b66bd1282d7b",
-          "observedAt": "2026-10-22T05:05:54Z",
-          "observedCommit": null,
-          "packageId": "manifest:d7ab8807dc8b0326f418",
-          "packageName": "Aqara Floor Heating Thermostat W500",
-          "summary": "Aqara Floor Heating Thermostat W500: added."
-        },
-        {
-          "category": "Control",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:72b4a34986c39d57f2850926",
-          "observedAt": "2026-10-23T05:06:22Z",
-          "observedCommit": null,
-          "packageId": "manifest:0bda14ae2df86991c999",
-          "packageName": "Aqara H2 EU Wall Outlet (Local Zigbee)",
-          "summary": "Aqara H2 EU Wall Outlet (Local Zigbee): updated."
-        },
-        {
-          "category": "Control",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:8939872364faea4b577e41e4",
-          "observedAt": "2026-10-23T05:06:22Z",
-          "observedCommit": null,
-          "packageId": "manifest:c68b9433f62ec9343cc1",
-          "packageName": "Aqara H2 EU Wall Switch (WS-K08E)",
-          "summary": "Aqara H2 EU Wall Switch (WS-K08E): updated."
-        },
-        {
-          "category": "Control",
-          "changeTypes": [
-            "ADDED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:b9f8a7cdcbb004577077c26c",
-          "observedAt": "2026-11-09T06:55:28Z",
-          "observedCommit": null,
-          "packageId": "manifest:faf7d90a85d43ede70f0",
-          "packageName": "Zemismart ZMS-206EU-2 Screen Switch",
-          "summary": "Zemismart ZMS-206EU-2 Screen Switch: added."
-        },
-        {
-          "category": "Security",
-          "changeTypes": [
-            "ADDED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:c04ecaa0fb995d6e81cb1876",
-          "observedAt": "2026-11-17T08:11:21Z",
-          "observedCommit": null,
-          "packageId": "manifest:3557fc9e07b4ee9c743e",
-          "packageName": "Aqara SJCGQ11LM Water Leak Sensor",
-          "summary": "Aqara SJCGQ11LM Water Leak Sensor: added."
-        },
-        {
-          "category": "Control",
-          "changeTypes": [
-            "ADDED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:e823d7faa0c0ab1d136eb514",
-          "observedAt": "2026-11-17T08:11:21Z",
-          "observedCommit": null,
-          "packageId": "manifest:776109b98e263878b79e",
-          "packageName": "MOES Star Feather Zigbee Switch",
-          "summary": "MOES Star Feather Zigbee Switch: added."
-        }
-      ],
-      "appCount": 0,
-      "categories": [
-        {
-          "name": "Climate Control",
-          "packageCount": 1
-        },
-        {
-          "name": "Control",
-          "packageCount": 5
-        },
-        {
-          "name": "Security",
-          "packageCount": 1
-        }
-      ],
-      "currentPackageCount": 7,
-      "currentRank": 34,
-      "driverCount": 7,
-      "id": "contributor:d8a27bb7f77d82f1c24b",
-      "name": "velkovb",
-      "observedActivityCount": 9,
-      "packages": [
-        {
-          "appCount": 0,
-          "category": "Climate Control",
-          "communityUrl": null,
-          "documentationUrl": "https://github.com/velkovb/hubitat-drivers/tree/main/drivers/aqara/floor-heating-thermostat-w500",
-          "driverCount": 1,
-          "id": "manifest:d7ab8807dc8b0326f418",
-          "manifestUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/drivers/aqara/floor-heating-thermostat-w500/packageManifest.json",
-          "name": "Aqara Floor Heating Thermostat W500",
-          "publisherDate": "2026-10-21",
-          "repositoryUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/repository.json",
-          "version": "0.1.1"
-        },
-        {
-          "appCount": 0,
-          "category": "Control",
-          "communityUrl": null,
-          "documentationUrl": "https://github.com/velkovb/hubitat-drivers/blob/main/drivers/aqara/h2-wall-outlet/README.md",
-          "driverCount": 1,
-          "id": "manifest:0bda14ae2df86991c999",
-          "manifestUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/drivers/aqara/h2-wall-outlet/packageManifest.json",
-          "name": "Aqara H2 EU Wall Outlet (Local Zigbee)",
-          "publisherDate": "2026-10-22",
-          "repositoryUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/repository.json",
-          "version": "0.7.0"
-        },
-        {
-          "appCount": 0,
-          "category": "Control",
-          "communityUrl": null,
-          "documentationUrl": "https://github.com/velkovb/hubitat-drivers/tree/main/drivers/aqara/h2-eu-wall-switch",
-          "driverCount": 1,
-          "id": "manifest:c68b9433f62ec9343cc1",
-          "manifestUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/drivers/aqara/h2-eu-wall-switch/packageManifest.json",
-          "name": "Aqara H2 EU Wall Switch (WS-K08E)",
-          "publisherDate": "2026-10-22",
-          "repositoryUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/repository.json",
-          "version": "0.2.0"
-        },
-        {
-          "appCount": 0,
-          "category": "Security",
-          "communityUrl": null,
-          "documentationUrl": "https://github.com/velkovb/hubitat-drivers/tree/main/drivers/aqara/sjcgq11lm",
-          "driverCount": 1,
-          "id": "manifest:3557fc9e07b4ee9c743e",
-          "manifestUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/drivers/aqara/sjcgq11lm/packageManifest.json",
-          "name": "Aqara SJCGQ11LM Water Leak Sensor",
-          "publisherDate": "2026-11-16",
-          "repositoryUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/repository.json",
-          "version": "1.0.0"
-        },
-        {
-          "appCount": 0,
-          "category": "Control",
-          "communityUrl": null,
-          "documentationUrl": "https://github.com/velkovb/hubitat-drivers/tree/main/drivers/aqara/smart-curtain-motor",
-          "driverCount": 1,
-          "id": "manifest:1c420aaaf57544a0408d",
-          "manifestUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/drivers/aqara/smart-curtain-motor/packageManifest.json",
-          "name": "Aqara Smart Curtain Motor (Check-in Fix)",
-          "publisherDate": "2026-10-19",
-          "repositoryUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/repository.json",
-          "version": "1.0.3"
-        },
-        {
-          "appCount": 0,
-          "category": "Control",
-          "communityUrl": null,
-          "documentationUrl": "https://github.com/velkovb/hubitat-drivers/tree/main/drivers/moes/star-feather",
-          "driverCount": 1,
-          "id": "manifest:776109b98e263878b79e",
-          "manifestUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/drivers/moes/star-feather/packageManifest.json",
-          "name": "MOES Star Feather Zigbee Switch",
-          "publisherDate": "2026-11-16",
-          "repositoryUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/repository.json",
-          "version": "0.1.0"
-        },
-        {
-          "appCount": 0,
-          "category": "Control",
-          "communityUrl": null,
-          "documentationUrl": "https://github.com/velkovb/hubitat-drivers/tree/main/drivers/zemismart/zms-206eu-2",
-          "driverCount": 1,
-          "id": "manifest:faf7d90a85d43ede70f0",
-          "manifestUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/drivers/zemismart/zms-206eu-2/packageManifest.json",
-          "name": "Zemismart ZMS-206EU-2 Screen Switch",
-          "publisherDate": "2026-11-08",
-          "repositoryUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/repository.json",
-          "version": "0.2.0"
         }
       ]
     },
@@ -16925,6 +17007,20 @@ window.CONTRIBUTOR_ACTIVITY = {
           "packageId": "hpm:4611a36f-d271-4e2b-ab89-55a41a5ab133",
           "packageName": "HubiThings Replica [DEPRECATED]",
           "summary": "HubiThings Replica [DEPRECATED]: updated."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:dc15817ea8d7927012da7066",
+          "observedAt": "2026-11-30T08:45:52Z",
+          "observedCommit": null,
+          "packageId": "hpm:af491546-4b6f-41e4-9f19-cd10cef142ca",
+          "packageName": "Roborock Robot Vacuum",
+          "summary": "Roborock Robot Vacuum: updated."
         }
       ],
       "appCount": 3,
@@ -16939,7 +17035,7 @@ window.CONTRIBUTOR_ACTIVITY = {
       "driverCount": 29,
       "id": "contributor:332085944bf3fd241b9f",
       "name": "Bloodtick Jones",
-      "observedActivityCount": 3,
+      "observedActivityCount": 4,
       "packages": [
         {
           "appCount": 1,
@@ -17004,7 +17100,7 @@ window.CONTRIBUTOR_ACTIVITY = {
           "name": "Roborock Robot Vacuum",
           "publisherDate": "2024-04-18",
           "repositoryUrl": "https://raw.githubusercontent.com/bloodtick/Hubitat/main/hubitat-packages/repository.json",
-          "version": "1.1.13"
+          "version": "1.1.14"
         }
       ]
     },
@@ -18073,6 +18169,21 @@ window.CONTRIBUTOR_ACTIVITY = {
           "packageId": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
           "packageName": "Sonos Advanced Controller",
           "summary": "Sonos Advanced Controller: updated, changed source location."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "SOURCE_LOCATION_CHANGED",
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:3a29664168f192af2d5f6c05",
+          "observedAt": "2026-11-30T08:45:52Z",
+          "observedCommit": null,
+          "packageId": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
+          "packageName": "Sonos Advanced Controller",
+          "summary": "Sonos Advanced Controller: updated, changed source location."
         }
       ],
       "appCount": 7,
@@ -18103,7 +18214,7 @@ window.CONTRIBUTOR_ACTIVITY = {
       "driverCount": 16,
       "id": "contributor:2a573f71ae22762e7fa8",
       "name": "Daniel Winks",
-      "observedActivityCount": 20,
+      "observedActivityCount": 21,
       "packages": [
         {
           "appCount": 1,
@@ -18155,7 +18266,7 @@ window.CONTRIBUTOR_ACTIVITY = {
           "name": "Sonos Advanced Controller",
           "publisherDate": "2026-11-29",
           "repositoryUrl": "https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/repository.json",
-          "version": "0.19.4"
+          "version": "0.19.5"
         },
         {
           "appCount": 0,
@@ -32625,13 +32736,13 @@ window.CONTRIBUTOR_ACTIVITY = {
     }
   ],
   "currentContributorCount": 271,
-  "currentPackageCount": 989,
+  "currentPackageCount": 991,
   "dataset": "contributor-activity",
   "history": {
-    "attributedEventCount": 1000,
-    "eventCount": 998,
+    "attributedEventCount": 1006,
+    "eventCount": 1004,
     "firstObservedAt": "2026-08-13T08:50:24Z",
-    "lastObservedAt": "2026-11-29T07:45:11Z"
+    "lastObservedAt": "2026-11-30T08:45:52Z"
   },
   "method": {
     "aliases": "not merged without explicit reviewed evidence",
@@ -32643,9 +32754,9 @@ window.CONTRIBUTOR_ACTIVITY = {
     "ranking": "unique packages in the current successful community package snapshot"
   },
   "observedContributorCount": 276,
-  "rankedPackageCount": 987,
+  "rankedPackageCount": 989,
   "schemaVersion": "1.0",
-  "snapshotGenerated": "2026-11-29T07:45:11Z",
+  "snapshotGenerated": "2026-11-30T08:45:52Z",
   "sources": {
     "changes": "package_changes.json",
     "definitions": "definitions.json",

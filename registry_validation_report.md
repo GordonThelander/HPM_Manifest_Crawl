@@ -1,9 +1,9 @@
 # Registry validation report
 
-- Snapshot: `2026-11-29T07:45:11Z`
+- Snapshot: `2026-11-30T08:45:52Z`
 - HPM repositories in master list: **230**
 - Repositories fetched successfully: **229**
-- Packages indexed: **989**
+- Packages indexed: **991**
 - Source-definition pass completed: **true**
 - Cache used: No - first/network run; 0 network fetches and zero cache hits.
 - Recorded fetch/parse errors: **13**
@@ -138,7 +138,7 @@ Live-HPM note: no HPM package currently matches the canary substring.
 | shelly-native | Shelly Integration | driverName | Shelly | 9 |
 | shelly-mqtt | Shelly MQTT Variant | driverName | Shelly | 9 |
 | ring | Ring Integration | driverName | Ring | 19 |
-| matter-bridge | Matter Bridge / Controller | driverName | Matter | 6 |
+| matter-bridge | Matter Bridge / Controller | driverName | Matter | 7 |
 
 ## D. Entries with no dependencies
 
@@ -197,7 +197,7 @@ Maker API three-entry false-collision canary: **PASS** if neither `home-assistan
 
 ## G. Unrepresented packages
 
-Total packages not matched by any registry entry: **886**
+Total packages not matched by any registry entry: **887**
 
 Candidate subset below is limited to category `Integrations` or tags containing `LAN` or `Cloud`, as specified.
 
@@ -632,7 +632,7 @@ Candidate subset below is limited to category `Integrations` or tags containing 
 | E. Schema defects | 0 |
 | F1. Duplicate identifiers | 0 |
 | F2. Genuine overlap pairs | 6 |
-| G. Unrepresented packages | 886 |
+| G. Unrepresented packages | 887 |
 | G candidate subset | 399 |
 
 ## H. Enrichment summary
@@ -643,13 +643,13 @@ The source pass is static and non-executing. Observations are implementation fac
 
 | Measure | Count |
 | --- | --- |
-| Distinct source URLs | 2434 |
-| Source URLs fetched | 2424 |
+| Distinct source URLs | 2436 |
+| Source URLs fetched | 2426 |
 | Source URLs failed | 10 |
-| Components attempted | 2450 |
-| Components fetched | 2440 |
-| Literal definitions verified | 2429 |
-| Components with observations | 2300 |
+| Components attempted | 2452 |
+| Components fetched | 2442 |
+| Literal definitions verified | 2431 |
+| Components with observations | 2302 |
 
 ### Official Hubitat documentation pass
 

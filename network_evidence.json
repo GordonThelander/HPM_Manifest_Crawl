@@ -3,7 +3,7 @@
     "BOTH": 187,
     "CLOUD": 281,
     "INSUFFICIENT": 313,
-    "LAN": 208
+    "LAN": 210
   },
   "dataset": "network-evidence-guide",
   "method": {
@@ -13,7 +13,7 @@
     "observed": "literal external hosts after a source definition and Hubitat LAN primitives found by bounded static analysis",
     "reviewed": "Automation Map dependency conclusions matched using its reviewed rules"
   },
-  "packageCount": 989,
+  "packageCount": 991,
   "packages": [
     {
       "author": "Jo Rhett",
@@ -2036,6 +2036,31 @@
       "tags": [
         "Pets & Animals"
       ]
+    },
+    {
+      "author": "velkovb",
+      "category": "Climate Control",
+      "classification": "LAN",
+      "communityUrl": null,
+      "declared": {
+        "cloudTag": false,
+        "lanTag": false
+      },
+      "description": "SRTS-A01 E1 preview following Zigbee2MQTT mappings: heat/off, targets, presets, settings and heartbeat reports; no fabricated valve state.",
+      "documentationUrl": "https://github.com/velkovb/hubitat-drivers/tree/main/drivers/aqara/radiator-thermostat-e1",
+      "id": "manifest:36be57ef94bb2b633324",
+      "manifestUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/drivers/aqara/radiator-thermostat-e1/packageManifest.json",
+      "name": "Aqara Radiator Thermostat E1",
+      "observed": {
+        "externalHosts": [],
+        "lanPrimitives": [
+          "SEND_HUB_COMMAND"
+        ],
+        "sourceFilesAnalysed": 1,
+        "urlLiteralCount": 1
+      },
+      "reviewed": [],
+      "tags": []
     },
     {
       "author": "velkovb",
@@ -14762,6 +14787,50 @@
       ]
     },
     {
+      "author": "hubitrep",
+      "category": "Integrations",
+      "classification": "LAN",
+      "communityUrl": null,
+      "declared": {
+        "cloudTag": false,
+        "lanTag": false
+      },
+      "description": "Driver for Matter robot vacuums that adds room cleaning through the Matter Service Area cluster, plus start, pause, resume, return to dock and clean mode selection.",
+      "documentationUrl": "https://github.com/hubitrep/hubitat/tree/main/MatterRVC",
+      "id": "hpm:9e65df36-5605-4249-b3ae-d4cf300c91c8",
+      "manifestUrl": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/MatterRVC/packageManifest.json",
+      "name": "Matter RVC with Service Area",
+      "observed": {
+        "externalHosts": [],
+        "lanPrimitives": [
+          "HUB_ACTION",
+          "SEND_HUB_COMMAND"
+        ],
+        "sourceFilesAnalysed": 1,
+        "urlLiteralCount": 1
+      },
+      "reviewed": [
+        {
+          "dependencies": [
+            {
+              "class": "LOCAL_BRIDGE",
+              "name": "Matter Fabric / Bridge",
+              "runtimeCriticality": "RUNTIME",
+              "transport": "MATTER_IP"
+            }
+          ],
+          "documentation": [],
+          "id": "matter-bridge",
+          "name": "Matter Bridge / Controller",
+          "status": "COMMUNITY_SEED"
+        }
+      ],
+      "tags": [
+        "Cleaning Devices",
+        "Matter"
+      ]
+    },
+    {
       "author": "kingpanther13",
       "category": "Integrations",
       "classification": "INSUFFICIENT",
@@ -20124,7 +20193,7 @@
         ],
         "lanPrimitives": [],
         "sourceFilesAnalysed": 1,
-        "urlLiteralCount": 12
+        "urlLiteralCount": 13
       },
       "reviewed": [],
       "tags": [
@@ -29822,5 +29891,5 @@
     }
   ],
   "schemaVersion": "1.0",
-  "snapshotGenerated": "2026-11-29T07:45:11Z"
+  "snapshotGenerated": "2026-11-30T08:45:52Z"
 }

@@ -66,7 +66,7 @@
       "url": "https://raw.githubusercontent.com/lgkahn/hubitat/master/stg814v4.groovey"
     }
   ],
-  "packageCount": 989,
+  "packageCount": 991,
   "packages": [
     {
       "apps": [],
@@ -16989,8 +16989,18 @@
               }
             },
             {
+              "evidence": "// https://raw.githubusercontent.com/Python-roborock/python-roborock/cd6f263f5910b9f67f1cfbbbcd40f8bbed39a61e/roborock/data/v1/v1_code_mappings.py",
+              "line": 1298,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "raw.githubusercontent.com",
+                "scheme": "https",
+                "url": "https://raw.githubusercontent.com/Python-roborock/python-roborock/cd6f263f5910b9f67f1cfbbbcd40f8bbed39a61e/roborock/data/v1/v1_code_mappings.py"
+              }
+            },
+            {
               "evidence": "// https://github.com/marcelrv/XiaomiRobotVacuumProtocol/blob/master/water_box_custom_mode.md",
-              "line": 1340,
+              "line": 1370,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "github.com",
@@ -17000,7 +17010,7 @@
             },
             {
               "evidence": "//https://github.com/humbertogontijo/python-roborock/blob/main/roborock/code_mappings.py",
-              "line": 1351,
+              "line": 1381,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "github.com",
@@ -17009,9 +17019,9 @@
               }
             }
           ],
-          "sourceBytes": 55094,
+          "sourceBytes": 56037,
           "sourceFetched": true,
-          "sourceSha256": "c4c12c2fb67a9ba81dca71fe099799e4f7c1b60dcc76bfae5c47af0ba986037c",
+          "sourceSha256": "dde3de39824e51b5cd506156c084092c7e295d64989067340406c1bbe59e72a4",
           "sourceUrl": "https://raw.githubusercontent.com/bloodtick/Hubitat/main/roborockRobotVacuum/roborockRobotVacuum.groovy"
         }
       ],
@@ -17026,7 +17036,7 @@
         "Automations & Groups",
         "Cloud"
       ],
-      "version": "1.1.13"
+      "version": "1.1.14"
     },
     {
       "apps": [],
@@ -50392,8 +50402,14 @@
               }
             },
             {
+              "evidence": "RETIRED_SCHEDULE_HANDLERS.each { String handler -> unschedule(handler) }",
+              "line": 947,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
               "evidence": "return \"https://${ipAddress}/api/v1\"",
-              "line": 1053,
+              "line": 1070,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "${ipaddress",
@@ -50403,13 +50419,13 @@
             },
             {
               "evidence": "asynchttpGet(callback, params, callbackData ?: [ipAddress: ipAddress])",
-              "line": 1061,
+              "line": 1078,
               "type": "HTTP_CALL",
               "value": "asynchttpGet"
             },
             {
               "evidence": "Map params = [uri: \"http://${ipAddress}:1400/xml/device_description.xml\", timeout: 3,",
-              "line": 1070,
+              "line": 1087,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "${ipaddress",
@@ -50419,13 +50435,13 @@
             },
             {
               "evidence": "asynchttpGet(callback, params, data)",
-              "line": 1076,
+              "line": 1093,
               "type": "HTTP_CALL",
               "value": "asynchttpGet"
             },
             {
               "evidence": "return ip ? \"http://${ip}:1400\" : null",
-              "line": 1107,
+              "line": 1124,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "${ip",
@@ -50435,7 +50451,7 @@
             },
             {
               "evidence": "return ip ? \"https://${ip}:1443/api/v1/\" : null",
-              "line": 1112,
+              "line": 1129,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "${ip",
@@ -50445,253 +50461,253 @@
             },
             {
               "evidence": "runIn(1, 'applyChildManagedSettings', [overwrite: true])",
-              "line": 1336,
+              "line": 1353,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(1, 'drainGroupConfigurationRequests', [overwrite: false])",
-              "line": 1605,
+              "line": 1622,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(1, 'drainGroupConfigurationRequests', [overwrite: false])",
-              "line": 1642,
+              "line": 1659,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(1, 'subscribeToGroupCommandRequests')",
-              "line": 1687,
+              "line": 1704,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "if(queue) { runIn(1, 'drainGroupConfigurationRequests', [overwrite: false]) }",
-              "line": 1694,
+              "line": 1711,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(1, 'drainPlayerProvisioningRequests', [overwrite: false])",
-              "line": 1745,
+              "line": 1762,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(1, 'drainPlayerProvisioningRequests', [overwrite: false])",
-              "line": 1807,
+              "line": 1824,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(1, 'subscribeToGroupCommandRequests')",
-              "line": 1839,
+              "line": 1856,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(3, 'finalizeProvisionedPlayerCreation', [data: [requestId: requestId, created: created ? 1 : 0]])",
-              "line": 1842,
+              "line": 1859,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "if(queue) { runIn(1, 'drainPlayerProvisioningRequests', [overwrite: false]) }",
-              "line": 1849,
+              "line": 1866,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "(children ?: app.getChildDevices() ?: []).each { ChildDeviceWrapper child ->",
-              "line": 1861,
+              "line": 1878,
               "type": "CHILD_DEVICE_ACCESS",
               "value": true
             },
             {
               "evidence": "unschedule('drainAnnouncementPolicyRefreshQueue')",
-              "line": 1881,
+              "line": 1898,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "subscribe(location, 'systemStart', 'systemStartHandler')",
-              "line": 1882,
+              "line": 1899,
               "type": "EVENT_SUBSCRIPTION",
               "value": true
             },
             {
               "evidence": "unschedule('refreshStaticDriverActivePlayerRoster') // retired 5-minute roster schedule from older versions",
-              "line": 1896,
-              "type": "SCHEDULING",
-              "value": true
-            },
-            {
-              "evidence": "runIn(1, 'advanceGroupTopologyOperation', [",
-              "line": 1901,
-              "type": "SCHEDULING",
-              "value": true
-            },
-            {
-              "evidence": "runIn(1, 'drainPlayerProvisioningRequests', [overwrite: false])",
-              "line": 1907,
-              "type": "SCHEDULING",
-              "value": true
-            },
-            {
-              "evidence": "unschedule('appGetFavoritesLocal')",
-              "line": 1910,
-              "type": "SCHEDULING",
-              "value": true
-            },
-            {
-              "evidence": "unschedule('refreshTTSVoiceCache')",
               "line": 1913,
               "type": "SCHEDULING",
               "value": true
             },
             {
-              "evidence": "runIn(30, 'refreshTTSVoiceCache')",
-              "line": 1914,
-              "type": "SCHEDULING",
-              "value": true
-            },
-            {
-              "evidence": "schedule('0 0 3 * * ?', 'refreshTTSVoiceCache')",
-              "line": 1915,
-              "type": "SCHEDULING",
-              "value": true
-            },
-            {
-              "evidence": "unschedule('refreshFavoritesAndPlaylists')",
+              "evidence": "runIn(1, 'advanceGroupTopologyOperation', [",
               "line": 1918,
               "type": "SCHEDULING",
               "value": true
             },
             {
+              "evidence": "runIn(1, 'drainPlayerProvisioningRequests', [overwrite: false])",
+              "line": 1924,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule('appGetFavoritesLocal')",
+              "line": 1927,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule('refreshTTSVoiceCache')",
+              "line": 1930,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(30, 'refreshTTSVoiceCache')",
+              "line": 1931,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "schedule('0 0 3 * * ?', 'refreshTTSVoiceCache')",
+              "line": 1932,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule('refreshFavoritesAndPlaylists')",
+              "line": 1935,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
               "evidence": "unschedule('recalculateVolumeStateCallback')",
-              "line": 2036,
+              "line": 2053,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule('startupZgtTimeout')",
-              "line": 2869,
+              "line": 2886,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule('startupZgtTimeout')",
-              "line": 2929,
+              "line": 2946,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule('startupZgtQuietTimeout')",
-              "line": 2930,
+              "line": 2947,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule('startupZgtTimeout')",
-              "line": 2977,
+              "line": 2994,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule('startupZgtQuietTimeout')",
-              "line": 2978,
+              "line": 2995,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule('startupPlayerAckTimeout')",
-              "line": 3177,
+              "line": 3194,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule('startupCatalogTimeout')",
-              "line": 3244,
+              "line": 3261,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule('startupLagProbe')",
-              "line": 3253,
+              "line": 3270,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule('startupZgtTimeout')",
-              "line": 3254,
+              "line": 3271,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule('startupZgtQuietTimeout')",
-              "line": 3255,
+              "line": 3272,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule('startupPlayerAckTimeout')",
-              "line": 3256,
+              "line": 3273,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule('startupCatalogTimeout')",
-              "line": 3257,
+              "line": 3274,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule('recalculateVolumeStateCallback')",
-              "line": 3258,
+              "line": 3275,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule('refreshAllSonosAlarms')",
-              "line": 3455,
+              "line": 3472,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule('refreshAllSonosAlarms')",
-              "line": 3458,
+              "line": 3475,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "schedule('0 */15 * * * ?', 'refreshAllSonosAlarms')",
-              "line": 3459,
+              "line": 3476,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "manager = addChildDevice('dwinks', 'Sonos Advanced Alarm Manager', dni,",
-              "line": 3499,
+              "line": 3516,
               "type": "CHILD_DEVICE_CREATE",
               "value": true
             },
             {
               "evidence": "getChildDevices().findAll { ChildDeviceWrapper child ->",
-              "line": 3512,
+              "line": 3529,
               "type": "CHILD_DEVICE_ACCESS",
               "value": true
             },
             {
               "evidence": "getChildDevices().findAll { ChildDeviceWrapper child ->",
-              "line": 3521,
+              "line": 3538,
               "type": "CHILD_DEVICE_ACCESS",
               "value": true
             },
             {
               "evidence": "Map params = [uri: \"http://${host}${SONOS_ALARM_CONTROL_URL}\", contentType: 'text/xml', requestContentType: 'text/xml',",
-              "line": 3541,
+              "line": 3558,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "${host",
@@ -50701,13 +50717,13 @@
             },
             {
               "evidence": "asynchttpPost('sonosAlarmListCallback', params, [householdId: householdId, playerDni: player.deviceNetworkId, requestId: requestId])",
-              "line": 3543,
+              "line": 3560,
               "type": "HTTP_CALL",
               "value": "asynchttpPost"
             },
             {
               "evidence": "xml.'s:Envelope'('xmlns:s': 'http://schemas.xmlsoap.org/soap/envelope/', 's:encodingStyle': 'http://schemas.xmlsoap.org/soap/encoding/') {",
-              "line": 3731,
+              "line": 3748,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "schemas.xmlsoap.org",
@@ -50717,7 +50733,7 @@
             },
             {
               "evidence": "xml.'s:Envelope'('xmlns:s': 'http://schemas.xmlsoap.org/soap/envelope/', 's:encodingStyle': 'http://schemas.xmlsoap.org/soap/encoding/') {",
-              "line": 3731,
+              "line": 3748,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "schemas.xmlsoap.org",
@@ -50727,19 +50743,19 @@
             },
             {
               "evidence": "try { child = addChildDevice('dwinks', 'Sonos Advanced Alarm Switch', dni,",
-              "line": 3844,
+              "line": 3861,
               "type": "CHILD_DEVICE_CREATE",
               "value": true
             },
             {
               "evidence": "getChildDevices().findAll { ChildDeviceWrapper child -> child.getDeviceNetworkId()?.contains(ALARM_SWITCH_DNI_MARKER) && child.getDeviceNetworkId()?.contains(\"${ALARM_SWITCH_DNI_MARKER}${householdId}-\") && !keep.contains(child.getDeviceNetw",
-              "line": 3874,
+              "line": 3891,
               "type": "CHILD_DEVICE_ACCESS",
               "value": true
             },
             {
               "evidence": "Map params = [uri: \"http://${host}${SONOS_ALARM_CONTROL_URL}\", contentType: 'text/xml', requestContentType: 'text/xml',",
-              "line": 3893,
+              "line": 3910,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "${host",
@@ -50749,13 +50765,13 @@
             },
             {
               "evidence": "asynchttpPost('sonosAlarmCreateCallback', params, [householdId: householdId, playerDni: player.deviceNetworkId])",
-              "line": 3895,
+              "line": 3912,
               "type": "HTTP_CALL",
               "value": "asynchttpPost"
             },
             {
               "evidence": "metadataValue = \"<DIDL-Lite xmlns:dc=\\\"http://purl.org/dc/elements/1.1/\\\" xmlns:upnp=\\\"urn:schemas-upnp-org:metadata-1-0/upnp/\\\" xmlns:r=\\\"urn:schemas-rinconnetworks-com:metadata-1-0/\\\" xmlns=\\\"urn:schemas-upnp-org:metadata-1-0/DIDL-Lite/\\\"",
-              "line": 3919,
+              "line": 3936,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "purl.org",
@@ -50765,7 +50781,7 @@
             },
             {
               "evidence": "metadataValue = \"<DIDL-Lite xmlns:dc=\\\"http://purl.org/dc/elements/1.1/\\\" xmlns:upnp=\\\"urn:schemas-upnp-org:metadata-1-0/upnp/\\\" xmlns:r=\\\"urn:schemas-rinconnetworks-com:metadata-1-0/\\\" xmlns=\\\"urn:schemas-upnp-org:metadata-1-0/DIDL-Lite/\\\"",
-              "line": 3923,
+              "line": 3940,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "purl.org",
@@ -50775,7 +50791,7 @@
             },
             {
               "evidence": "Map params = [uri: \"http://${host}${SONOS_ALARM_CONTROL_URL}\", contentType: 'text/xml', requestContentType: 'text/xml',",
-              "line": 3957,
+              "line": 3974,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "${host",
@@ -50785,13 +50801,13 @@
             },
             {
               "evidence": "asynchttpPost('sonosAlarmDestroyCallback', params, [householdId: householdId, playerDni: player.deviceNetworkId])",
-              "line": 3959,
+              "line": 3976,
               "type": "HTTP_CALL",
               "value": "asynchttpPost"
             },
             {
               "evidence": "Map params = [uri: \"http://${requestHost}${SONOS_ALARM_CONTROL_URL}\", contentType: 'text/xml', requestContentType: 'text/xml',",
-              "line": 3997,
+              "line": 4014,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "${requesthost",
@@ -50801,25 +50817,25 @@
             },
             {
               "evidence": "asynchttpPost('sonosAlarmUpdateCallback', params, [householdId: child.getDataValue('householdId')?.toString(), playerDni: targetPlayer?.deviceNetworkId ?: child.getDataValue('playerDni')?.toString(), alarmDni: dni])",
-              "line": 3999,
+              "line": 4016,
               "type": "HTTP_CALL",
               "value": "asynchttpPost"
             },
             {
               "evidence": "if(householdId && player) { runIn(1, 'refreshSonosAlarmsDeferred', [data: [householdId: householdId, playerDni: player.deviceNetworkId]]) }",
-              "line": 4009,
+              "line": 4026,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "asynchttpGet('refreshTTSVoiceCacheCallback', [",
-              "line": 4084,
+              "line": 4101,
               "type": "HTTP_CALL",
               "value": "asynchttpGet"
             },
             {
               "evidence": "uri: 'http://127.0.0.1:8080/hub/details/json?reloadAccounts=false',",
-              "line": 4085,
+              "line": 4102,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "127.0.0.1",
@@ -50829,61 +50845,61 @@
             },
             {
               "evidence": "device = app.addChildDevice('dwinks', 'Sonos Advanced Group', dni,",
-              "line": 4143,
+              "line": 4160,
               "type": "CHILD_DEVICE_CREATE",
               "value": true
             },
             {
               "evidence": "app.getChildDevices().each { ChildDeviceWrapper child ->",
-              "line": 4165,
+              "line": 4182,
               "type": "CHILD_DEVICE_ACCESS",
               "value": true
             },
             {
               "evidence": "subscribe(child, ALARM_REQUEST_ATTRIBUTE, 'alarmRequestHandler')",
-              "line": 4169,
+              "line": 4186,
               "type": "EVENT_SUBSCRIPTION",
               "value": true
             },
             {
               "evidence": "subscribe(playerDevice, 'groupCoordinatorId', 'topologyAttributeHandler')",
-              "line": 4180,
+              "line": 4197,
               "type": "EVENT_SUBSCRIPTION",
               "value": true
             },
             {
               "evidence": "subscribe(playerDevice, 'groupMemberCount', 'topologyAttributeHandler')",
-              "line": 4181,
+              "line": 4198,
               "type": "EVENT_SUBSCRIPTION",
               "value": true
             },
             {
               "evidence": "subscribe(playerDevice, 'isGroupCoordinator', 'topologyAttributeHandler')",
-              "line": 4182,
+              "line": 4199,
               "type": "EVENT_SUBSCRIPTION",
               "value": true
             },
             {
               "evidence": "subscribe(playerDevice, 'groupPlayerIds', 'topologyAttributeHandler')",
-              "line": 4183,
+              "line": 4200,
               "type": "EVENT_SUBSCRIPTION",
               "value": true
             },
             {
               "evidence": "runIn(1, 'subscribeToGroupCommandRequests')",
-              "line": 4231,
+              "line": 4248,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "httpGet([uri: \"http://${deviceIp}:${port}/status/batterystatus\".toString(), timeout: BATTERY_PROBE_TIMEOUT_SECONDS]) { resp ->",
-              "line": 4284,
+              "line": 4301,
               "type": "HTTP_CALL",
               "value": "httpGet"
             },
             {
               "evidence": "httpGet([uri: \"http://${deviceIp}:${port}/status/batterystatus\".toString(), timeout: BATTERY_PROBE_TIMEOUT_SECONDS]) { resp ->",
-              "line": 4284,
+              "line": 4301,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "${deviceip",
@@ -50893,176 +50909,170 @@
             },
             {
               "evidence": "cd = addChildDevice('dwinks', 'Sonos Advanced Player', dni,",
-              "line": 4339,
+              "line": 4356,
               "type": "CHILD_DEVICE_CREATE",
               "value": true
             },
             {
               "evidence": "* Wrapper for runIn() to allow calls from @CompileStatic methods.",
-              "line": 4605,
+              "line": 4622,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "* The dynamic method lookup for runIn() is incompatible with static compilation.",
-              "line": 4606,
+              "line": 4623,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(seconds, methodName)",
-              "line": 4609,
+              "line": 4626,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "app.getChildDevices().each { child ->",
-              "line": 4623,
+              "line": 4640,
               "type": "CHILD_DEVICE_ACCESS",
               "value": true
             },
             {
               "evidence": "return app.getChildDevices().find { it.getDataValue('id') == rincon }",
-              "line": 4635,
+              "line": 4652,
               "type": "CHILD_DEVICE_ACCESS",
               "value": true
             },
             {
               "evidence": "runIn(1, 'advanceGroupTopologyOperation', [",
-              "line": 4944,
+              "line": 4961,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule('checkZgtElectionPayload')",
-              "line": 5099,
+              "line": 5116,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "List<String> candidates = getChildDevices().findAll { ChildDeviceWrapper child ->",
-              "line": 5176,
+              "line": 5193,
               "type": "CHILD_DEVICE_ACCESS",
               "value": true
             },
             {
               "evidence": "asynchttpPost('audioClipPostCallback', (Map)post.params, (Map)post.data)",
-              "line": 5447,
+              "line": 5464,
               "type": "HTTP_CALL",
               "value": "asynchttpPost"
             },
             {
               "evidence": "runIn(2, 'startNextGroupAnnouncementCallback', [data: [groupDni: groupDni], overwrite: true])",
-              "line": 5883,
+              "line": 5900,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(1, 'drainDeferredGroupOperationCommands', [overwrite: true])",
-              "line": 6891,
+              "line": 6908,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(GROUP_OPERATION_POLL_SECONDS, 'advanceGroupTopologyOperation', [",
-              "line": 7237,
+              "line": 7254,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(GROUP_OPERATION_POLL_SECONDS, 'advanceGroupTopologyOperation', [",
-              "line": 7262,
+              "line": 7279,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(1, 'refreshGroupOperationTopology', [overwrite: true, data: [operationId: operation.operationId]])",
-              "line": 7768,
+              "line": 7785,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(1, 'refreshGroupOperationTopology', [",
-              "line": 7821,
+              "line": 7838,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(1, 'refreshGroupOperationTopology', [",
-              "line": 7873,
+              "line": 7890,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(1, 'refreshGroupOperationTopology', [",
-              "line": 7969,
+              "line": 7986,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(1, 'refreshGroupOperationTopology', [",
-              "line": 7994,
+              "line": 8011,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(1, 'refreshGroupOperationTopology', [",
-              "line": 8030,
+              "line": 8047,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(1, 'refreshGroupOperationTopology', [",
-              "line": 8063,
+              "line": 8080,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(GROUP_OPERATION_POLL_SECONDS, 'advanceGroupTopologyOperation', [",
-              "line": 8238,
+              "line": 8255,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(GROUP_OPERATION_POLL_SECONDS, 'advanceGroupTopologyOperation', [",
-              "line": 8252,
+              "line": 8269,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(GROUP_OPERATION_POLL_SECONDS, 'advanceGroupTopologyOperation', [",
-              "line": 8284,
+              "line": 8301,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(1, 'advanceGroupTopologyOperation', [overwrite: true, data: [operationId: operation.operationId]])",
-              "line": 9623,
+              "line": 9640,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(1, 'drainDeferredGroupOperationCommands', [overwrite: true])",
-              "line": 9661,
+              "line": 9678,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(1, 'drainDeferredGroupPlayerCommands', [overwrite: true])",
-              "line": 9664,
+              "line": 9681,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(1, 'drainDeferredGroupPlayerCommands', [overwrite: true])",
-              "line": 9729,
+              "line": 9746,
               "type": "SCHEDULING",
-              "value": true
-            },
-            {
-              "evidence": "app.getChildDevices().each{child ->",
-              "line": 10209,
-              "type": "CHILD_DEVICE_ACCESS",
               "value": true
             },
             {
@@ -51072,20 +51082,26 @@
               "value": true
             },
             {
+              "evidence": "app.getChildDevices().each{child ->",
+              "line": 10243,
+              "type": "CHILD_DEVICE_ACCESS",
+              "value": true
+            },
+            {
               "evidence": "* NOT @CompileStatic — requires dynamic access to app.getChildDevices().",
-              "line": 10238,
+              "line": 10255,
               "type": "CHILD_DEVICE_ACCESS",
               "value": true
             },
             {
               "evidence": "app.getChildDevices().each { child ->",
-              "line": 10242,
+              "line": 10259,
               "type": "CHILD_DEVICE_ACCESS",
               "value": true
             },
             {
               "evidence": "versionCheckRequest(job, 'appList', [uri:'http://127.0.0.1:8080', path:'/hub2/userAppTypes', headers:hubSessionHeaders(), timeout:15, ignoreSSLIssues:true])",
-              "line": 10419,
+              "line": 10436,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "127.0.0.1",
@@ -51095,19 +51111,19 @@
             },
             {
               "evidence": "if(method == 'POST') { asynchttpPost('versionCheckCallback', params, data) }",
-              "line": 10431,
+              "line": 10448,
               "type": "HTTP_CALL",
               "value": "asynchttpPost"
             },
             {
               "evidence": "else { asynchttpGet('versionCheckCallback', params, data) }",
-              "line": 10432,
+              "line": 10449,
               "type": "HTTP_CALL",
               "value": "asynchttpGet"
             },
             {
               "evidence": "versionCheckRequest(job, 'appList', [uri:'http://127.0.0.1:8080', path:'/hub2/userAppTypes', headers:hubSessionHeaders(), timeout:15, ignoreSSLIssues:true])",
-              "line": 10449,
+              "line": 10466,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "127.0.0.1",
@@ -51117,7 +51133,7 @@
             },
             {
               "evidence": "versionCheckRequest(job, 'appCode', [uri:'http://127.0.0.1:8080', path:'/app/ajax/code', query:[id:target.id], headers:hubSessionHeaders(), timeout:15, ignoreSSLIssues:true])",
-              "line": 10456,
+              "line": 10473,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "127.0.0.1",
@@ -51127,7 +51143,7 @@
             },
             {
               "evidence": "versionCheckRequest(job, 'manifestFallback', [uri:'https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json', contentType:'application/json', timeout:15])",
-              "line": 10470,
+              "line": 10487,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "raw.githubusercontent.com",
@@ -51137,7 +51153,7 @@
             },
             {
               "evidence": "} catch(Exception e) { logWarn(\"Version check stage ${stage} failed: ${e.message}\"); if(stage == 'manifest') { versionCheckRequest(job, 'manifestFallback', [uri:'https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManif",
-              "line": 10501,
+              "line": 10518,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "raw.githubusercontent.com",
@@ -51147,7 +51163,7 @@
             },
             {
               "evidence": "versionCheckRequest(job, 'manifest', [uri:\"https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/v${job.appVersion}/PackageManifests/SonosAdvancedController/packageManifest.json\", contentType:'application/json', timeout:15])",
-              "line": 10506,
+              "line": 10523,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "raw.githubusercontent.com",
@@ -51157,7 +51173,7 @@
             },
             {
               "evidence": "versionCheckRequest(job, 'driverList', [uri:'http://127.0.0.1:8080', path:'/device/drivers', headers:hubSessionHeaders(), timeout:15])",
-              "line": 10510,
+              "line": 10527,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "127.0.0.1",
@@ -51167,7 +51183,7 @@
             },
             {
               "evidence": "versionCheckRequest(job, 'driverCode', [uri:'http://127.0.0.1:8080', path:'/driver/ajax/code', query:[id:driver.id], headers:hubSessionHeaders(), timeout:15])",
-              "line": 10521,
+              "line": 10538,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "127.0.0.1",
@@ -51177,43 +51193,43 @@
             },
             {
               "evidence": "asynchttpPost(callbackMethod, params, callbackData)",
-              "line": 10631,
+              "line": 10648,
               "type": "HTTP_CALL",
               "value": "asynchttpPost"
             },
             {
               "evidence": "asynchttpGet(callbackMethod, params, callbackData)",
-              "line": 10643,
+              "line": 10660,
               "type": "HTTP_CALL",
               "value": "asynchttpGet"
             },
             {
               "evidence": "asynchttpPost(callbackMethod, params, callbackData)",
-              "line": 10658,
+              "line": 10675,
               "type": "HTTP_CALL",
               "value": "asynchttpPost"
             },
             {
               "evidence": "asynchttpGet(retryRequest.callbackMethod as String, params, callbackData)",
-              "line": 10698,
+              "line": 10715,
               "type": "HTTP_CALL",
               "value": "asynchttpGet"
             },
             {
               "evidence": "asynchttpPost(retryRequest.callbackMethod as String, params, callbackData)",
-              "line": 10700,
+              "line": 10717,
               "type": "HTTP_CALL",
               "value": "asynchttpPost"
             },
             {
               "evidence": "asynchttpGet('updateCheckCallback', [",
-              "line": 10747,
+              "line": 10764,
               "type": "HTTP_CALL",
               "value": "asynchttpGet"
             },
             {
               "evidence": "uri: 'https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json',",
-              "line": 10748,
+              "line": 10765,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "raw.githubusercontent.com",
@@ -51223,19 +51239,19 @@
             },
             {
               "evidence": "asynchttpPost('updateCheckLoginCallback', hubLoginParams(), next)",
-              "line": 10778,
+              "line": 10795,
               "type": "HTTP_CALL",
               "value": "asynchttpPost"
             },
             {
               "evidence": "asynchttpGet('updateCheckAppListCallback', [uri: 'http://127.0.0.1:8080', path: '/hub2/userAppTypes',",
-              "line": 10804,
+              "line": 10821,
               "type": "HTTP_CALL",
               "value": "asynchttpGet"
             },
             {
               "evidence": "asynchttpGet('updateCheckAppListCallback', [uri: 'http://127.0.0.1:8080', path: '/hub2/userAppTypes',",
-              "line": 10804,
+              "line": 10821,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "127.0.0.1",
@@ -51245,13 +51261,13 @@
             },
             {
               "evidence": "asynchttpGet('updateCheckAppCodeCallback', [uri: 'http://127.0.0.1:8080', path: '/app/ajax/code',",
-              "line": 10821,
+              "line": 10838,
               "type": "HTTP_CALL",
               "value": "asynchttpGet"
             },
             {
               "evidence": "asynchttpGet('updateCheckAppCodeCallback', [uri: 'http://127.0.0.1:8080', path: '/app/ajax/code',",
-              "line": 10821,
+              "line": 10838,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "127.0.0.1",
@@ -51261,7 +51277,7 @@
             },
             {
               "evidence": "state.latestReleaseUrl = \"https://github.com/DanielWinks/Hubitat-Public/releases/tag/v${latestVersion}\"",
-              "line": 10858,
+              "line": 10875,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "github.com",
@@ -51271,31 +51287,31 @@
             },
             {
               "evidence": "if(manual) { runIn(1, 'refreshPage') }",
-              "line": 10861,
+              "line": 10878,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "if(method == 'POST') { asynchttpPost('maintenanceHttpCallback', params, requestData) }",
-              "line": 10926,
+              "line": 10943,
               "type": "HTTP_CALL",
               "value": "asynchttpPost"
             },
             {
               "evidence": "else { asynchttpGet('maintenanceHttpCallback', params, requestData) }",
-              "line": 10927,
+              "line": 10944,
               "type": "HTTP_CALL",
               "value": "asynchttpGet"
             },
             {
               "evidence": "asynchttpPost('maintenanceHttpCallback', hubLoginParams(), [jobId:job.id, requestId:requestId, stage:'login'])",
-              "line": 10946,
+              "line": 10963,
               "type": "HTTP_CALL",
               "value": "asynchttpPost"
             },
             {
               "evidence": "if(stage == 'downloadApp') { maintenanceRequest(job, 'appList', [uri:'http://127.0.0.1:8080', path:'/hub2/userAppTypes', timeout:15, ignoreSSLIssues:true]) }",
-              "line": 10965,
+              "line": 10982,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "127.0.0.1",
@@ -51305,16 +51321,6 @@
             },
             {
               "evidence": "else { maintenanceRequest(job, 'driverList', [uri:'http://127.0.0.1:8080', path:'/device/drivers', headers:hubSessionHeaders(), timeout:15]) }",
-              "line": 10966,
-              "type": "NETWORK_URL_LITERAL",
-              "value": {
-                "host": "127.0.0.1",
-                "scheme": "http",
-                "url": "http://127.0.0.1:8080"
-              }
-            },
-            {
-              "evidence": "maintenanceRequest(job, 'appCode', [uri:'http://127.0.0.1:8080', path:'/app/ajax/code', query:[id:target.id], headers:hubSessionHeaders(), timeout:15, ignoreSSLIssues:true])",
               "line": 10983,
               "type": "NETWORK_URL_LITERAL",
               "value": {
@@ -51324,8 +51330,18 @@
               }
             },
             {
+              "evidence": "maintenanceRequest(job, 'appCode', [uri:'http://127.0.0.1:8080', path:'/app/ajax/code', query:[id:target.id], headers:hubSessionHeaders(), timeout:15, ignoreSSLIssues:true])",
+              "line": 11000,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "127.0.0.1",
+                "scheme": "http",
+                "url": "http://127.0.0.1:8080"
+              }
+            },
+            {
               "evidence": "maintenanceRequest(job, 'duplicateDrivers', [uri:'http://127.0.0.1:8080', path:'/device/drivers', headers:hubSessionHeaders(), timeout:15])",
-              "line": 10990,
+              "line": 11007,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "127.0.0.1",
@@ -51335,7 +51351,7 @@
             },
             {
               "evidence": "maintenanceRequest(job, 'appUpdate', [uri:'http://127.0.0.1:8080', path:'/app/ajax/update', requestContentType:'application/x-www-form-urlencoded', headers:hubSessionHeaders(), body:[id:job.appId, version:payload.version, source:job.source]",
-              "line": 11017,
+              "line": 11034,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "127.0.0.1",
@@ -51345,13 +51361,13 @@
             },
             {
               "evidence": "if(payload.status == 'success') { job.updated = true; runIn(2, 'refreshPage') }",
-              "line": 11022,
+              "line": 11039,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "maintenanceRequest(job, 'driverCreate', [uri:'http://127.0.0.1:8080', path:'/driver/save', requestContentType:'application/x-www-form-urlencoded', headers:hubSessionHeaders(), body:[id:'', version:'', create:'', source:job.source], timeout:",
-              "line": 11033,
+              "line": 11050,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "127.0.0.1",
@@ -51361,7 +51377,7 @@
             },
             {
               "evidence": "maintenanceRequest(job, 'driverCode', [uri:'http://127.0.0.1:8080', path:'/driver/ajax/code', query:[id:target.id], headers:hubSessionHeaders(), timeout:15, ignoreSSLIssues:true])",
-              "line": 11036,
+              "line": 11053,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "127.0.0.1",
@@ -51371,7 +51387,7 @@
             },
             {
               "evidence": "maintenanceRequest(job, 'driverUpdate', [uri:'http://127.0.0.1:8080', path:'/driver/ajax/update', requestContentType:'application/x-www-form-urlencoded', headers:hubSessionHeaders(), body:[id:job.driverId, version:payload.version, source:jo",
-              "line": 11043,
+              "line": 11060,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "127.0.0.1",
@@ -51381,7 +51397,7 @@
             },
             {
               "evidence": "maintenanceRequest(job, stage, [uri:'http://127.0.0.1:8080', path:path, headers:hubSessionHeaders(), timeout:30, ignoreSSLIssues:true])",
-              "line": 11116,
+              "line": 11133,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "127.0.0.1",
@@ -51391,31 +51407,31 @@
             },
             {
               "evidence": "if(job.errors.isEmpty()) { runIn(2, 'checkInstalledVersions') }",
-              "line": 11132,
+              "line": 11149,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule('performScheduledInstall')",
-              "line": 11143,
+              "line": 11160,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(3, 'refreshPage')",
-              "line": 11144,
+              "line": 11161,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "if(job.updated) { runIn(3, 'refreshPage') }",
-              "line": 11147,
+              "line": 11164,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "uri: 'http://127.0.0.1:8080',",
-              "line": 11155,
+              "line": 11172,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "127.0.0.1",
@@ -51425,39 +51441,39 @@
             },
             {
               "evidence": "unschedule('checkForUpdates')",
-              "line": 11224,
+              "line": 11241,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "schedule('0 0 2 * * ?', 'checkForUpdates') // 2 AM daily",
-              "line": 11228,
+              "line": 11245,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "schedule('0 0 2 ? * MON', 'checkForUpdates') // 2 AM Monday",
-              "line": 11230,
+              "line": 11247,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule('performScheduledInstall')",
-              "line": 11237,
+              "line": 11254,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "schedule(cronExpression, 'performScheduledInstall')",
-              "line": 11269,
+              "line": 11286,
               "type": "SCHEDULING",
               "value": true
             }
           ],
-          "sourceBytes": 570739,
+          "sourceBytes": 571499,
           "sourceFetched": true,
-          "sourceSha256": "d5084003b1693605057a7e26dcb999672965c91df49d2527815f3ec0b4cbcd57",
-          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.4/SonosAdvancedApp.groovy"
+          "sourceSha256": "2e278d52119db172be4ca19f0040ef712623d17f2203cb6faa401004305ea0e7",
+          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.5/SonosAdvancedApp.groovy"
         },
         {
           "definitionLine": 42,
@@ -51737,8 +51753,8 @@
           ],
           "sourceBytes": 129844,
           "sourceFetched": true,
-          "sourceSha256": "2ff9c67a695338e45136c20580fe6b84c2bbd1b0d0d5b37dfe509169a93f0f6a",
-          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.4/SonosAdvancedDiscoveryApp.groovy"
+          "sourceSha256": "712b7d8080099448722172503fbc3c55982c22db315ca1052afacf4f6d621ef7",
+          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.5/SonosAdvancedDiscoveryApp.groovy"
         },
         {
           "definitionLine": 30,
@@ -51760,8 +51776,8 @@
           ],
           "sourceBytes": 11268,
           "sourceFetched": true,
-          "sourceSha256": "ca0a5ef5099b6d014e50c9b93b70e51affd1591ab977b2e0c2bdce6625de1710",
-          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.4/SonosAdvancedFavoritesApp.groovy"
+          "sourceSha256": "412ea46cdc8ded1441ca25132dcafdcc9200c827ded16bb3d7bd5017c59516c7",
+          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.5/SonosAdvancedFavoritesApp.groovy"
         },
         {
           "definitionLine": 30,
@@ -51783,8 +51799,8 @@
           ],
           "sourceBytes": 11268,
           "sourceFetched": true,
-          "sourceSha256": "ad18f87284c8abbaa532351e88dc4173547c684cb21178b9281d004d020b3f5b",
-          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.4/SonosAdvancedPlaylistsApp.groovy"
+          "sourceSha256": "999431922d9d14268450a94464c806a75db28cd9bc1b265c8c4ee285026ee603",
+          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.5/SonosAdvancedPlaylistsApp.groovy"
         }
       ],
       "author": "Daniel Winks",
@@ -51862,8 +51878,8 @@
           ],
           "sourceBytes": 47667,
           "sourceFetched": true,
-          "sourceSha256": "d2a67c47e069071d454c4cf620e46ce8f90fbceacec23868297732b3c77256d2",
-          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.4/SonosAdvGroup.groovy"
+          "sourceSha256": "3d332bb47cae5f05c674b767a43674c22736561f0c1fa6438df83a62b80abb86",
+          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.5/SonosAdvGroup.groovy"
         },
         {
           "definitionLine": 779,
@@ -52761,8 +52777,8 @@
           ],
           "sourceBytes": 492213,
           "sourceFetched": true,
-          "sourceSha256": "f45a7b76f17f47da7df2b53e9932fd39d770b8b2db760211cd6477032cadcc45",
-          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.4/SonosAdvPlayer.groovy"
+          "sourceSha256": "6ab51dcf4c93d97dcd0565bb369ba56166187431085f78b4a8a57db36f6467fa",
+          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.5/SonosAdvPlayer.groovy"
         },
         {
           "definitionLine": 25,
@@ -52784,8 +52800,8 @@
           ],
           "sourceBytes": 1932,
           "sourceFetched": true,
-          "sourceSha256": "0b67cd1276216e2b52ce32316caab4027d7fd6a4eea89992d88f5361f72a62c4",
-          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.4/SonosAdvSnapshot.groovy"
+          "sourceSha256": "d88445c9da25499e16c51c23275d309c31bfe587d874530ca99f182dd9d7d301",
+          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.5/SonosAdvSnapshot.groovy"
         },
         {
           "definitionLine": 105,
@@ -52813,8 +52829,8 @@
           ],
           "sourceBytes": 8984,
           "sourceFetched": true,
-          "sourceSha256": "c3b775527f25f226fb475f88c942b93a34665e21878aa6af44de31dfef77922c",
-          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.4/SonosAdvBatteryStats.groovy"
+          "sourceSha256": "4bcce6eae75e0c3ffc1738657f296410f84a22bb86e6b7b7112d8c8f36f08a97",
+          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.5/SonosAdvBatteryStats.groovy"
         },
         {
           "definitionLine": 25,
@@ -52836,8 +52852,8 @@
           ],
           "sourceBytes": 5747,
           "sourceFetched": true,
-          "sourceSha256": "d08a604a7c99f828960e38cc0e5502bb1d6ea50652c7329a20f135298de5c413",
-          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.4/SonosAdvFavorites.groovy"
+          "sourceSha256": "34a133428012345740357c51dffb782b27dc4ea79cd2404f69ac18864dd13683",
+          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.5/SonosAdvFavorites.groovy"
         },
         {
           "definitionLine": 99,
@@ -52879,8 +52895,8 @@
           ],
           "sourceBytes": 11350,
           "sourceFetched": true,
-          "sourceSha256": "33933395482591e4a484f69d0f6ff28b87f15a5e3169be1fd87d94d7b4aa26f5",
-          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.4/SonosAdvSecondaries.groovy"
+          "sourceSha256": "4216fb46b99b4fc2b8ed21ff7d42996a66d749b56cef464f2a9ef00dbf7091d6",
+          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.5/SonosAdvSecondaries.groovy"
         },
         {
           "definitionLine": 25,
@@ -52902,8 +52918,8 @@
           ],
           "sourceBytes": 6039,
           "sourceFetched": true,
-          "sourceSha256": "736ff6db16dadc6d3937ed1f34c9cda3592c72f91f3d2289dba4b4b4ef9c3320",
-          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.4/SonosAdvPlaylist.groovy"
+          "sourceSha256": "19bb003d0127f00506bf9897c2bcdc7cf2ec43095f10820e3f90e90bd902374e",
+          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.5/SonosAdvPlaylist.groovy"
         },
         {
           "definitionLine": 21,
@@ -52926,7 +52942,7 @@
           "sourceBytes": 2172,
           "sourceFetched": true,
           "sourceSha256": "a5079febc94ff1a217f1e3bfb3b6ec0c567a3a088f05b1744f468d3b6dd1f02a",
-          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.4/SonosAdvQueue.groovy"
+          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.5/SonosAdvQueue.groovy"
         },
         {
           "definitionLine": 101,
@@ -52955,7 +52971,7 @@
           "sourceBytes": 8872,
           "sourceFetched": true,
           "sourceSha256": "9559379dd776f7eae4659cc54a8fa0fd32f5192585d17aee2988d1a6e5c2075d",
-          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.4/SonosAdvSleepTimer.groovy"
+          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.5/SonosAdvSleepTimer.groovy"
         },
         {
           "definitionLine": 107,
@@ -52984,7 +53000,7 @@
           "sourceBytes": 11788,
           "sourceFetched": true,
           "sourceSha256": "050bd766e72909495ec3909a970ba5bf06e0149410f0fcd1168ffe127b4c4e52",
-          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.4/SonosAdvAlarmSwitch.groovy"
+          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.5/SonosAdvAlarmSwitch.groovy"
         },
         {
           "definitionLine": 100,
@@ -53007,7 +53023,7 @@
           "sourceBytes": 12129,
           "sourceFetched": true,
           "sourceSha256": "87b67686edb284ec99e707e3f0e77e1780ba8621a6aaece475c9fc8bfe7a9f5b",
-          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.4/SonosAdvAlarmManager.groovy"
+          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.19.5/SonosAdvAlarmManager.groovy"
         }
       ],
       "manifestFetched": true,
@@ -53022,7 +53038,7 @@
         "Multimedia",
         "LAN"
       ],
-      "version": "0.19.4"
+      "version": "0.19.5"
     },
     {
       "apps": [],
@@ -96110,7 +96126,7 @@
     {
       "apps": [
         {
-          "definitionLine": 41,
+          "definitionLine": 44,
           "definitionName": "Battery Monitor 2.0",
           "definitionNamespace": "jdthomas24",
           "manifestName": "Battery Monitor 2.0",
@@ -96118,7 +96134,7 @@
           "observations": [
             {
               "evidence": "importUrl: \"https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Battery%20Monitor%202.0/BatteryMonitor2.0.groovy\",",
-              "line": 47,
+              "line": 50,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "raw.githubusercontent.com",
@@ -96128,13 +96144,13 @@
             },
             {
               "evidence": "oauth: true",
-              "line": 52,
+              "line": 55,
               "type": "OAUTH_ENABLED",
               "value": true
             },
             {
               "evidence": "@Field static final String COMMUNITY_URL = \"https://community.hubitat.com/t/release-battery-monitor-2-0/162329\"",
-              "line": 56,
+              "line": 59,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "community.hubitat.com",
@@ -96144,7 +96160,7 @@
             },
             {
               "evidence": "@Field static final String COFFEE_URL = \"https://paypal.me/jdthomas24?locale.x=en_US&country.x=US\"",
-              "line": 57,
+              "line": 60,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "paypal.me",
@@ -96154,7 +96170,7 @@
             },
             {
               "evidence": "@Field static final String DHM_URL = \"https://community.hubitat.com/t/release-device-health-monitor/163229\"",
-              "line": 59,
+              "line": 62,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "community.hubitat.com",
@@ -96164,79 +96180,79 @@
             },
             {
               "evidence": "mappings {",
-              "line": 74,
+              "line": 77,
               "type": "OAUTH_API_MAPPINGS",
               "value": true
             },
             {
               "evidence": "unschedule()",
-              "line": 91,
+              "line": 94,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(1800, disableDebugLogging)",
-              "line": 96,
+              "line": 99,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "createAccessToken()",
-              "line": 205,
+              "line": 210,
               "type": "OAUTH_ACCESS_TOKEN",
               "value": true
             },
             {
               "evidence": "subscribe(devList, \"battery\", batteryHandler)",
-              "line": 216,
+              "line": 221,
               "type": "EVENT_SUBSCRIPTION",
               "value": true
             },
             {
               "evidence": "input \"autoDevices\", \"capability.battery\",",
-              "line": 470,
+              "line": 515,
               "type": "CAPABILITY_REFERENCE",
               "value": "battery"
             },
             {
               "evidence": "input \"notifyDevices\", \"capability.notification\", title: \"Notification devices\", multiple: true, required: false, width: 6",
-              "line": 506,
+              "line": 551,
               "type": "CAPABILITY_REFERENCE",
               "value": "notification"
             },
             {
               "evidence": "input \"pushoverDevices\", \"capability.notification\",",
-              "line": 508,
+              "line": 553,
               "type": "CAPABILITY_REFERENCE",
               "value": "notification"
             },
             {
               "evidence": "unschedule(\"reportScheduler\")",
-              "line": 611,
+              "line": 656,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "schedule(summaryTime, reportScheduler)",
-              "line": 614,
+              "line": 659,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule(\"scanAllDevices\")",
-              "line": 618,
+              "line": 663,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "schedule(cronExpr, scanAllDevices)",
-              "line": 627,
+              "line": 672,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "def htmlLink = \"\\n🔗 <a href='http://${hubIp}/installedapp/configure/${app.id}/mainPage'>Battery Monitor</a>\"",
-              "line": 834,
+              "line": 879,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "${hubip",
@@ -96246,7 +96262,7 @@
             },
             {
               "evidence": "def plainLink = \"\\n🔗 Battery Monitor: http://${hubIp}/installedapp/configure/${app.id}/mainPage\"",
-              "line": 835,
+              "line": 880,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "${hubip",
@@ -96256,13 +96272,13 @@
             },
             {
               "evidence": "runIn(1, \"scanAllDevices\", [overwrite: true])",
-              "line": 1484,
+              "line": 1529,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "<link rel='stylesheet' href='https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css'>",
-              "line": 1504,
+              "line": 1549,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "cdnjs.cloudflare.com",
@@ -96271,16 +96287,16 @@
               }
             }
           ],
-          "sourceBytes": 178336,
+          "sourceBytes": 182924,
           "sourceFetched": true,
-          "sourceSha256": "1262fba35733110c9a24b1bc0a07471c9cb1734b2b077ded703cd219b8bdac86",
+          "sourceSha256": "6e8226c9e66402154b507ea07b0f8f800d841bf7d17863ac9dd4ce0bf112fbbe",
           "sourceUrl": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Battery%20Monitor%202.0/BatteryMonitor2.0.groovy"
         }
       ],
       "author": "jdthomas24",
       "category": "Utility",
       "communityLink": "https://community.hubitat.com/t/release-battery-monitor-2-0/162329",
-      "dateReleased": "2026-11-08",
+      "dateReleased": "2026-11-29",
       "description": "Advanced Hubitat battery monitoring with analytics, trends, and replacement tracking. Auto-discover devices, monitor battery health, track replacements, and receive daily reports.",
       "documentationLink": "https://github.com/jdthomas24/Hubitat-Apps-Drivers/tree/main/Battery%20Monitor%202.0",
       "drivers": [],
@@ -96295,7 +96311,7 @@
         "Energy Monitoring",
         "Monitoring"
       ],
-      "version": "2.7.6"
+      "version": "2.8.0"
     },
     {
       "apps": [
@@ -98299,7 +98315,7 @@
     {
       "apps": [
         {
-          "definitionLine": 49,
+          "definitionLine": 54,
           "definitionName": "Roborock Integration",
           "definitionNamespace": "jdthomas24",
           "manifestName": "Roborock Integration",
@@ -98307,7 +98323,7 @@
           "observations": [
             {
               "evidence": "@Field static final String COFFEE_URL = \"https://paypal.me/jdthomas24?locale.x=en_US&country.x=US\"",
-              "line": 43,
+              "line": 48,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "paypal.me",
@@ -98317,7 +98333,7 @@
             },
             {
               "evidence": "@Field static final Map REGIONS = [\"https://usiot.roborock.com\": \"US\", \"https://euiot.roborock.com\": \"EU\",",
-              "line": 44,
+              "line": 49,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "euiot.roborock.com",
@@ -98327,7 +98343,7 @@
             },
             {
               "evidence": "@Field static final Map REGIONS = [\"https://usiot.roborock.com\": \"US\", \"https://euiot.roborock.com\": \"EU\",",
-              "line": 44,
+              "line": 49,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "usiot.roborock.com",
@@ -98337,7 +98353,7 @@
             },
             {
               "evidence": "\"https://cniot.roborock.com\": \"CN\", \"https://ruiot.roborock.com\": \"RU\"]",
-              "line": 45,
+              "line": 50,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "cniot.roborock.com",
@@ -98347,7 +98363,7 @@
             },
             {
               "evidence": "\"https://cniot.roborock.com\": \"CN\", \"https://ruiot.roborock.com\": \"RU\"]",
-              "line": 45,
+              "line": 50,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "ruiot.roborock.com",
@@ -98357,7 +98373,7 @@
             },
             {
               "evidence": "importUrl: \"https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/main/Roborock%20Integration/ParentApp.groovy\",",
-              "line": 53,
+              "line": 58,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "raw.githubusercontent.com",
@@ -98367,7 +98383,7 @@
             },
             {
               "evidence": "input \"region\", \"enum\", title: \"Region\", options: REGIONS, defaultValue: \"https://usiot.roborock.com\", width: 4",
-              "line": 82,
+              "line": 87,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "usiot.roborock.com",
@@ -98377,91 +98393,91 @@
             },
             {
               "evidence": "def uninstalled() { getChildDevices().each { deleteChildDevice(it.deviceNetworkId) } }",
-              "line": 182,
+              "line": 188,
               "type": "CHILD_DEVICE_ACCESS",
               "value": true
             },
             {
-              "evidence": "unschedule(\"fullLogsOff\")",
-              "line": 185,
+              "evidence": "if (!state.fullSince) { state.fullSince = now(); runIn(FULL_LOG_SEC, \"fullLogsOff\") }",
+              "line": 202,
               "type": "SCHEDULING",
               "value": true
             },
             {
-              "evidence": "if (settings.logLevel == \"Full\") runIn(FULL_LOG_SEC, \"fullLogsOff\")",
-              "line": 186,
+              "evidence": "} else if (state.fullSince) { state.remove(\"fullSince\"); unschedule(\"fullLogsOff\") }",
+              "line": 203,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "httpGet([uri: state.base, path: \"/api/v3/app/agreement/latest\", query: [country: state.country],",
-              "line": 271,
+              "line": 284,
               "type": "HTTP_CALL",
               "value": "httpGet"
             },
             {
-              "evidence": "getChildDevices().findAll { it.deviceNetworkId != CLOUD_DNI }.each { it.configChanged() } // helper has no configChanged",
-              "line": 357,
-              "type": "CHILD_DEVICE_ACCESS",
-              "value": true
-            },
-            {
               "evidence": "try { addChildDevice(NS, CLOUD_DRIVER, CLOUD_DNI, [name: CLOUD_DRIVER, label: \"Roborock Cloud Helper\", isComponent: true]) }",
-              "line": 365,
+              "line": 381,
               "type": "CHILD_DEVICE_CREATE",
               "value": true
             },
             {
               "evidence": "child = addChildDevice(NS, DRIVER, dni, [name: \"Roborock ${v.model ?: 'Vacuum'}\", label: v.name, isComponent: false])",
-              "line": 418,
+              "line": 434,
               "type": "CHILD_DEVICE_CREATE",
               "value": true
             },
             {
+              "evidence": "private void pushConfig() { runIn(1, \"pushConfigNow\") }",
+              "line": 449,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "def pushConfigNow() { getChildDevices().findAll { it.deviceNetworkId != CLOUD_DNI }.each { it.configChanged() } }",
+              "line": 451,
+              "type": "CHILD_DEVICE_ACCESS",
+              "value": true
+            },
+            {
               "evidence": "asynchttpPost(\"sceneDone\", [uri: rriot.r.a, path: path, contentType: \"application/json\", body: [sceneId: sceneId],",
-              "line": 443,
+              "line": 466,
               "type": "HTTP_CALL",
               "value": "asynchttpPost"
             },
             {
               "evidence": "unschedule(\"dailyScenes\")",
-              "line": 462,
+              "line": 485,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "schedule(\"0 ${state.scenesAt[1]} ${state.scenesAt[0]} * * ?\", \"dailyScenes\")",
-              "line": 463,
+              "line": 486,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "asynchttpGet(\"roomsFetched\", [uri: state.auth.rriot.r.a, path: path, contentType: \"application/json\", headers: [\"Authorization\": hawk(path)]])",
-              "line": 476,
+              "line": 499,
               "type": "HTTP_CALL",
               "value": "asynchttpGet"
             },
             {
-              "evidence": "getChildDevices().findAll { it.deviceNetworkId != CLOUD_DNI }.each { it.configChanged() }",
-              "line": 491,
-              "type": "CHILD_DEVICE_ACCESS",
-              "value": true
-            },
-            {
               "evidence": "runIn(3, \"scenesQueued\")",
-              "line": 512,
+              "line": 535,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "asynchttpGet(\"scenesFetched\", [uri: state.auth.rriot.r.a, path: path, contentType: \"application/json\", headers: [\"Authorization\": hawk(path)]],",
-              "line": 539,
+              "line": 562,
               "type": "HTTP_CALL",
               "value": "asynchttpGet"
             },
             {
               "evidence": "Map r = post(settings.region ?: \"https://usiot.roborock.com\", \"/api/v1/getUrlByEmail\", \"email=${enc(settings.email)}&needtwostepauth=false\")",
-              "line": 590,
+              "line": 617,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "usiot.roborock.com",
@@ -98471,32 +98487,32 @@
             },
             {
               "evidence": "httpPost([uri: uri, path: path, requestContentType: \"application/x-www-form-urlencoded\", body: body,",
-              "line": 599,
+              "line": 626,
               "type": "HTTP_CALL",
               "value": "httpPost"
             },
             {
               "evidence": "httpGet([uri: uri, path: path, headers: headers]) { resp -> out = asMap(resp.data) }",
-              "line": 612,
+              "line": 639,
               "type": "HTTP_CALL",
               "value": "httpGet"
             }
           ],
-          "sourceBytes": 70772,
+          "sourceBytes": 72417,
           "sourceFetched": true,
-          "sourceSha256": "d9cbb483a70e19e95c534430893064dd5d1e1e88013c4cd0f4165f0231764786",
+          "sourceSha256": "67fad3999ad8c4041f88eea28818f9e33d6b25a83c42fbabfbd024ec4b5c561e",
           "sourceUrl": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/main/Roborock%20Integration/ParentApp.groovy"
         }
       ],
       "author": "jdthomas24",
       "category": "Integrations",
       "communityLink": "https://community.hubitat.com/t/167268",
-      "dateReleased": "2026-11-18",
+      "dateReleased": "2026-11-29",
       "description": "Local control of Roborock robot vacuums after a one-time sign-in: live status, start, pause, dock and room cleaning, fan and mop settings, consumables, Roborock scenes, automatic IP recovery and an optional dashboard tile.",
       "documentationLink": "https://github.com/jdthomas24/Hubitat-Apps-Drivers/tree/main/Roborock%20Integration",
       "drivers": [
         {
-          "definitionLine": 106,
+          "definitionLine": 110,
           "definitionName": "Roborock Vacuum",
           "definitionNamespace": "jdthomas24",
           "manifestName": "Roborock Vacuum",
@@ -98504,7 +98520,7 @@
           "observations": [
             {
               "evidence": "definition(name: \"Roborock Vacuum\", namespace: \"jdthomas24\", author: \"jdthomas24\", importUrl: \"https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/main/Roborock%20Integration/VacuumDriver.groovy\")",
-              "line": 106,
+              "line": 110,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "raw.githubusercontent.com",
@@ -98514,170 +98530,176 @@
             },
             {
               "evidence": "if (settings.tileEnable) runIn(2, \"updateTile\") // after reconnect(), which unschedules everything",
-              "line": 172,
+              "line": 176,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule()",
-              "line": 181,
+              "line": 185,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(8, \"refreshTimeout\")",
-              "line": 200,
+              "line": 204,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(3, \"poll\")",
-              "line": 259,
+              "line": 264,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "interfaces.rawSocket.connect(state.cfgIp, PORT, byteInterface: true)",
-              "line": 291,
+              "line": 296,
               "type": "RAW_SOCKET_INTERFACE",
               "value": true
             },
             {
               "evidence": "runIn(5, \"helloTimeout\", [data: [ver: ver, next: next]])",
-              "line": 299,
+              "line": 304,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(delay, \"connect\")",
-              "line": 316,
+              "line": 321,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "if (q.size() > 1) runIn(2, \"sendPending\", [data: [q: q.drop(1)]])",
+              "line": 331,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "else { ensureConnected(\"Diagnostics\"); runIn(10, \"diagAfterConnect\") }",
-              "line": 328,
+              "line": 337,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(5, \"diagReport\")",
-              "line": 335,
+              "line": 344,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(30, \"ping\")",
-              "line": 362,
+              "line": 371,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(2, \"connect\")",
-              "line": 375,
+              "line": 384,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(GRACE_SEC, \"graceExpired\")",
-              "line": 386,
+              "line": 395,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule(\"ping\")",
-              "line": 409,
+              "line": 418,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule(\"connect\")",
-              "line": 410,
+              "line": 419,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule(\"helloTimeout\")",
-              "line": 411,
+              "line": 420,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "try { interfaces.rawSocket.close() } catch (e) { }",
-              "line": 414,
+              "line": 423,
               "type": "RAW_SOCKET_INTERFACE",
               "value": true
             },
             {
-              "evidence": "unschedule(\"poll\")",
-              "line": 422,
+              "evidence": "runIn(device.currentValue(\"switch\") == \"on\" ? 40 : ((settings.dockedPoll ?: \"120\") as int) + 30, \"poll\") // fallback",
+              "line": 431,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "private void send(byte[] f) { interfaces.rawSocket.sendMessage(toHex(f)) }",
-              "line": 450,
+              "line": 459,
               "type": "RAW_SOCKET_INTERFACE",
               "value": true
             },
             {
               "evidence": "unschedule(\"helloTimeout\")",
-              "line": 477,
+              "line": 486,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule(\"graceExpired\")",
-              "line": 483,
-              "type": "SCHEDULING",
-              "value": true
-            },
-            {
-              "evidence": "if (pc && now() - (pc.at as long) < 60000L) runIn(2, \"sendPending\", [data: pc])",
-              "line": 491,
-              "type": "SCHEDULING",
-              "value": true
-            },
-            {
-              "evidence": "runIn(30, \"ping\")",
               "line": 492,
               "type": "SCHEDULING",
               "value": true
             },
             {
+              "evidence": "if (q) runIn(2, \"sendPending\", [data: [q: q]])",
+              "line": 500,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(30, \"ping\")",
+              "line": 501,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
               "evidence": "runIn(1, \"poll\")",
-              "line": 495,
+              "line": 504,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(4, \"askNetworkInfo\")",
-              "line": 496,
+              "line": 505,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(active ? 20 : ((settings.dockedPoll ?: \"120\") as int), \"poll\")",
-              "line": 575,
+              "line": 584,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "if (n != null) { unschedule(\"refreshTimeout\"); logN(n == 0 ? \"Refreshed, no changes\" : \"Refreshed, ${n} value${n == 1 ? '' : 's'} changed\") }",
-              "line": 577,
+              "line": 586,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(wait > 0 ? Math.max(2, (int) (wait / 1000L) + 1) : 2, \"updateTile\")",
-              "line": 680,
+              "line": 689,
               "type": "SCHEDULING",
               "value": true
             }
           ],
-          "sourceBytes": 45348,
+          "sourceBytes": 46383,
           "sourceFetched": true,
-          "sourceSha256": "c0244a43792a0288db1ed865fe1bf77c8111d06569600d616729fb6102cfe3bc",
+          "sourceSha256": "7604b1515da5c1bd3382b5ab04a8507beb1f49b2c06700352f9bd1922333d879",
           "sourceUrl": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/main/Roborock%20Integration/VacuumDriver.groovy"
         },
         {
@@ -98722,9 +98744,9 @@
               "value": true
             }
           ],
-          "sourceBytes": 6945,
+          "sourceBytes": 6947,
           "sourceFetched": true,
-          "sourceSha256": "2c1a6945eb3305c8f80c2af71437ec586540d45e6dddde3fa5b454d6daa51f4e",
+          "sourceSha256": "a83c65a7813a1e976f37081399a4d40ce93fa8173fa4474976b2d94241e00c43",
           "sourceUrl": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/main/Roborock%20Integration/CloudHelper.groovy"
         }
       ],
@@ -98739,7 +98761,7 @@
         "Cleaning",
         "Appliances"
       ],
-      "version": "1.0.5"
+      "version": "1.0.7"
     },
     {
       "apps": [],
@@ -302014,6 +302036,226 @@
       "version": "1.2.5"
     },
     {
+      "apps": [],
+      "author": "hubitrep",
+      "category": "Integrations",
+      "communityLink": null,
+      "dateReleased": "2026-11-29",
+      "description": "Driver for Matter robot vacuums that adds room cleaning through the Matter Service Area cluster, plus start, pause, resume, return to dock and clean mode selection.",
+      "documentationLink": "https://github.com/hubitrep/hubitat/tree/main/MatterRVC",
+      "drivers": [
+        {
+          "definitionLine": 71,
+          "definitionName": "Matter RVC with Service Area",
+          "definitionNamespace": "hubitrep",
+          "manifestName": "Matter RVC with Service Area",
+          "manifestNamespace": "hubitrep",
+          "observations": [
+            {
+              "evidence": "matter.parseDescriptionAsMap() garbles lists of structures (SupportedAreas, SupportedModes),",
+              "line": 21,
+              "type": "MATTER_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "importUrl: 'https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/MatterRVC/MatterRVC.groovy') {",
+              "line": 73,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "raw.githubusercontent.com",
+                "scheme": "https",
+                "url": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/MatterRVC/MatterRVC.groovy"
+              }
+            },
+            {
+              "evidence": "unschedule('logsOff')",
+              "line": 123,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "if (debugEnable || traceEnable) runIn(1800, 'logsOff')",
+              "line": 124,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "if (debugEnable || traceEnable) runIn(1800, 'logsOff')",
+              "line": 135,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(SELECT_TIMEOUT_S, 'selectAreasTimeout')",
+              "line": 239,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "sendCommands([matter.readAttributes([matter.attributePath(ep(), CL_AREA, 0x0002)])])",
+              "line": 249,
+              "type": "MATTER_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "runIn(SELECT_TIMEOUT_S, 'selectAreasTimeout')",
+              "line": 250,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule('selectAreasTimeout')",
+              "line": 261,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "[0x0000, 0x0001].each { paths << matter.attributePath(ep(), CL_RUN_MODE, it) }",
+              "line": 273,
+              "type": "MATTER_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "[0x0000, 0x0001].each { paths << matter.attributePath(ep(), CL_CLEAN_MODE, it) }",
+              "line": 274,
+              "type": "MATTER_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "[0x0004, 0x0005, 0xFFF9].each { paths << matter.attributePath(ep(), CL_OP_STATE, it) }",
+              "line": 275,
+              "type": "MATTER_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "[0x0000, 0x0001, 0x0002, 0xFFFB].each { paths << matter.attributePath(ep(), CL_AREA, it) }",
+              "line": 276,
+              "type": "MATTER_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "areaOptionalAttrs().each { paths << matter.attributePath(ep(), CL_AREA, it) }",
+              "line": 278,
+              "type": "MATTER_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "paths << matter.attributePath(ep(), CL_POWER, 0x000C)",
+              "line": 279,
+              "type": "MATTER_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "return matter.readAttributes(paths)",
+              "line": 280,
+              "type": "MATTER_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "[0x0000, 0x0001].each { paths << matter.attributePath(ep(), CL_RUN_MODE, it) }",
+              "line": 285,
+              "type": "MATTER_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "[0x0000, 0x0001].each { paths << matter.attributePath(ep(), CL_CLEAN_MODE, it) }",
+              "line": 286,
+              "type": "MATTER_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "[0x0004, 0x0005].each { paths << matter.attributePath(ep(), CL_OP_STATE, it) }",
+              "line": 287,
+              "type": "MATTER_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "[0x0000, 0x0001, 0x0002].each { paths << matter.attributePath(ep(), CL_AREA, it) }",
+              "line": 288,
+              "type": "MATTER_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "areaOptionalAttrs().each { paths << matter.attributePath(ep(), CL_AREA, it) }",
+              "line": 289,
+              "type": "MATTER_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "paths << matter.attributePath(ep(), CL_POWER, 0x000C)",
+              "line": 290,
+              "type": "MATTER_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "return matter.cleanSubscribe(0, 0xFFFF, paths)",
+              "line": 291,
+              "type": "MATTER_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "return matter.invoke(ep(), cluster, cmd, 0, '1518')",
+              "line": 301,
+              "type": "MATTER_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "return matter.invoke(ep(), cluster, 0x00, 0, [matter.cmdField(0x04, 0x00, hexByte(mode))])",
+              "line": 306,
+              "type": "MATTER_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "return matter.invoke(ep(), CL_AREA, 0x00, 0, sb.toString())",
+              "line": 315,
+              "type": "MATTER_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "sendHubCommand(new hubitat.device.HubAction(c, hubitat.device.Protocol.MATTER))",
+              "line": 321,
+              "type": "HUB_ACTION",
+              "value": true
+            },
+            {
+              "evidence": "sendHubCommand(new hubitat.device.HubAction(c, hubitat.device.Protocol.MATTER))",
+              "line": 321,
+              "type": "SEND_HUB_COMMAND",
+              "value": true
+            },
+            {
+              "evidence": "d = matter.parseDescriptionAsMap(description)",
+              "line": 484,
+              "type": "MATTER_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "unschedule('selectAreasTimeout')",
+              "line": 509,
+              "type": "SCHEDULING",
+              "value": true
+            }
+          ],
+          "sourceBytes": 28484,
+          "sourceFetched": true,
+          "sourceSha256": "2ca1ff67468e6d3ffabff4823eb7d1f1b1fb2227f0b8d57440add5db458de104",
+          "sourceUrl": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/MatterRVC/MatterRVC.groovy"
+        }
+      ],
+      "manifestFetched": true,
+      "manifestUrl": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/MatterRVC/packageManifest.json",
+      "packageId": "9e65df36-5605-4249-b3ae-d4cf300c91c8",
+      "packageName": "Matter RVC with Service Area",
+      "repoAuthor": "hubitrep",
+      "repoName": "hubitrep",
+      "repoUrl": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/repository.json",
+      "tags": [
+        "Matter",
+        "Cleaning Devices"
+      ],
+      "version": "0.1.0"
+    },
+    {
       "apps": [
         {
           "definitionLine": 11,
@@ -371345,6 +371587,103 @@
     {
       "apps": [],
       "author": "velkovb",
+      "category": "Climate Control",
+      "communityLink": null,
+      "dateReleased": "2026-11-30",
+      "description": "SRTS-A01 E1 preview following Zigbee2MQTT mappings: heat/off, targets, presets, settings and heartbeat reports; no fabricated valve state.",
+      "documentationLink": "https://github.com/velkovb/hubitat-drivers/tree/main/drivers/aqara/radiator-thermostat-e1",
+      "drivers": [
+        {
+          "definitionLine": 18,
+          "definitionName": "Aqara Radiator Thermostat E1",
+          "definitionNamespace": "velkovb",
+          "manifestName": "Aqara Radiator Thermostat E1",
+          "manifestNamespace": "velkovb",
+          "observations": [
+            {
+              "evidence": "importUrl:'https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/drivers/aqara/radiator-thermostat-e1/aqara-e1.groovy') {",
+              "line": 19,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "raw.githubusercontent.com",
+                "scheme": "https",
+                "url": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/drivers/aqara/radiator-thermostat-e1/aqara-e1.groovy"
+              }
+            },
+            {
+              "evidence": "unschedule()",
+              "line": 67,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "if (settings.pollEnabled != false) runEvery15Minutes('poll')",
+              "line": 68,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "if (settings.debugLogging == true) runIn(1800,'logsOff')",
+              "line": 69,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "if (commands) sendHubCommand(new hubitat.device.HubMultiAction(commands,hubitat.device.Protocol.ZIGBEE))",
+              "line": 81,
+              "type": "SEND_HUB_COMMAND",
+              "value": true
+            },
+            {
+              "evidence": "List<String> readAttr(Integer cluster,Object attributes) { zigbee.readAttribute(cluster,attributes,params(cluster),250) }",
+              "line": 85,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "zigbee.writeAttribute(cluster,attr,type,value,params(cluster),300) + readAttr(cluster,attr)",
+              "line": 87,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "List<String> identify() { dispatch(zigbee.command(0x0003,0x00,[destEndpoint:1],200,'0300')) }",
+              "line": 126,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "dispatch(zigbee.writeAttribute(0xFCC0,0x0276,0x41,'1A' + encodeSchedule(schedule),params(0xFCC0),1000) +",
+              "line": 133,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "try { Map msg = zigbee.parseDescriptionAsMap(description); if (msg) parseMap(msg) }",
+              "line": 200,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            }
+          ],
+          "sourceBytes": 15075,
+          "sourceFetched": true,
+          "sourceSha256": "81eba92e2fc2784d3d6c16c116210e3a0bffa9a603a1c672fc6e026c5b11933d",
+          "sourceUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/drivers/aqara/radiator-thermostat-e1/aqara-e1.groovy"
+        }
+      ],
+      "manifestFetched": true,
+      "manifestUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/drivers/aqara/radiator-thermostat-e1/packageManifest.json",
+      "packageId": null,
+      "packageName": "Aqara Radiator Thermostat E1",
+      "repoAuthor": "velkovb",
+      "repoName": "velkovb Hubitat Drivers",
+      "repoUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/repository.json",
+      "tags": [],
+      "version": "0.2.0"
+    },
+    {
+      "apps": [],
+      "author": "velkovb",
       "category": "Security",
       "communityLink": null,
       "dateReleased": "2026-11-16",
@@ -375748,18 +376087,18 @@
   "repositoriesFetched": 229,
   "repositoryCount": 230,
   "schemaVersion": "1",
-  "snapshotGenerated": "2026-11-29T07:45:11Z",
+  "snapshotGenerated": "2026-11-30T08:45:52Z",
   "source": "https://raw.githubusercontent.com/HubitatCommunity/hubitat-packagerepositories/master/repositories.json",
   "sourceAnalysisVersion": "1",
   "sourcePassCompleted": true,
   "sourceStats": {
-    "componentsAttempted": 2450,
+    "componentsAttempted": 2452,
     "componentsFailed": 10,
-    "componentsFetched": 2440,
-    "componentsWithObservations": 2300,
-    "definitionsVerified": 2429,
-    "distinctSourceUrls": 2434,
+    "componentsFetched": 2442,
+    "componentsWithObservations": 2302,
+    "definitionsVerified": 2431,
+    "distinctSourceUrls": 2436,
     "sourceUrlsFailed": 10,
-    "sourceUrlsFetched": 2424
+    "sourceUrlsFetched": 2426
   }
 }
