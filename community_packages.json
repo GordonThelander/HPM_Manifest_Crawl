@@ -1,6 +1,6 @@
 {
   "dataset": "community-packages",
-  "packageCount": 991,
+  "packageCount": 994,
   "packages": [
     {
       "author": "Konnected Inc.",
@@ -1842,7 +1842,7 @@
           "definition:95444b4d0e31965fd6fa"
         ]
       },
-      "dateReleased": "2025-02-22",
+      "dateReleased": "2026-11-30",
       "description": "App to schedule sprinkler valves on a daily basis.",
       "hpmPackageId": "1bd62e6f-11b6-43a3-af69-3d2b46a4e6b8",
       "id": "hpm:1bd62e6f-11b6-43a3-af69-3d2b46a4e6b8",
@@ -1864,7 +1864,7 @@
         "Irrigation",
         "Timers"
       ],
-      "version": null
+      "version": "1.0.13"
     },
     {
       "author": "Kurt Sanders",
@@ -9048,6 +9048,43 @@
       "version": "1.4.7"
     },
     {
+      "author": "Kurt Sanders",
+      "category": "Safety & Security",
+      "components": {
+        "apps": [
+          "definition:acb23550fa188d979010"
+        ],
+        "drivers": [
+          "definition:6b0cba69b6fa79bf17a9"
+        ]
+      },
+      "dateReleased": "2026-11-29",
+      "description": "Parent app and child display device that syncs Ring Alarm modes from Alexa virtual switches (or Ring Location) to a color-coded Hubitat Dashboard tile and optional Ring Location device.",
+      "hpmPackageId": "7b3e8c4a-9d12-4f6a-8e3b-5a9c1d2e4f7b",
+      "id": "hpm:7b3e8c4a-9d12-4f6a-8e3b-5a9c1d2e4f7b",
+      "links": {
+        "community": null,
+        "documentation": "https://github.com/KurtSanders/Hubitat-Ring-Alarm-Display-Dashboard"
+      },
+      "manifest": {
+        "fetched": true,
+        "url": "https://raw.githubusercontent.com/KurtSanders/Hubitat-Ring-Alarm-Display-Dashboard/main/packageManifest.json"
+      },
+      "name": "Alexa Ring Location & Dashboard Sync",
+      "repository": {
+        "author": "Kurt Sanders",
+        "name": "Kurt Sanders (kurtsanders)",
+        "url": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/master/repository.json"
+      },
+      "tags": [
+        "Dashboards",
+        "Monitoring",
+        "Safety & Security",
+        "Tools & Utilities"
+      ],
+      "version": "1.0.0"
+    },
+    {
       "author": "Dominick Meglio",
       "category": "Convenience",
       "components": {
@@ -11205,7 +11242,7 @@
           "definition:8eb68d19ce3c653e3a76"
         ]
       },
-      "dateReleased": "2026-10-29",
+      "dateReleased": "2026-11-30",
       "description": "Drivers for Rheem EcoNet thermostats and water heaters via the ClearBlade cloud API.",
       "hpmPackageId": "978f896a-dbae-408f-858b-1bace96468a6",
       "id": "hpm:978f896a-dbae-408f-858b-1bace96468a6",
@@ -11229,7 +11266,7 @@
         "Temperature & Humidity",
         "Water Heater"
       ],
-      "version": "0.5.0"
+      "version": "0.5.1"
     },
     {
       "author": "Jean P. May, Jr.",
@@ -14011,6 +14048,46 @@
         "Zigbee"
       ],
       "version": "1.2.7"
+    },
+    {
+      "author": "Rasmus Christiansen",
+      "category": "Utility",
+      "components": {
+        "apps": [
+          "definition:494fd67d61bedf2ea66c",
+          "definition:fca83698db1124d225a2"
+        ],
+        "drivers": []
+      },
+      "dateReleased": "2026-11-30",
+      "description": "Self-contained Hubitat Elevation numeric & binary sensor historian supporting 25 device capabilities with Hybrid Event + 1-minute collection, history backfill, nightly Columnar Delta v2 + GZIP File Manager compression, non-destructive curve smoothing, and Child Graph View Sub-Apps (Fullscreen Chart.js & SVG).",
+      "hpmPackageId": "b7e8c9d0-3f4a-4576-aa8b-9c0d1e2f3a07",
+      "id": "hpm:b7e8c9d0-3f4a-4576-aa8b-9c0d1e2f3a07",
+      "links": {
+        "community": null,
+        "documentation": "https://github.com/rcconsult-hubitat/Hub_Sensor_Graphing#readme"
+      },
+      "manifest": {
+        "fetched": true,
+        "url": "https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Sensor_Graphing/main/packageManifest.json"
+      },
+      "name": "Hub Sensor Graphing",
+      "repository": {
+        "author": "Rasmus Christiansen",
+        "name": "Rasmus Christiansen",
+        "url": "https://raw.githubusercontent.com/rcconsult-hubitat/HPM/main/repository.json"
+      },
+      "tags": [
+        "Dashboards",
+        "Doors & Windows",
+        "Energy Monitoring",
+        "Locks",
+        "Monitoring",
+        "Safety & Security",
+        "Temperature & Humidity",
+        "Tools & Utilities"
+      ],
+      "version": "1.1.0"
     },
     {
       "author": "Craig Dewar",
@@ -17346,6 +17423,41 @@
       },
       "tags": [],
       "version": "0.0.5"
+    },
+    {
+      "author": "Rasmus Christiansen",
+      "category": "Utility",
+      "components": {
+        "apps": [
+          "definition:0ac737e3d396db488b43",
+          "definition:342ed152872907647039"
+        ],
+        "drivers": []
+      },
+      "dateReleased": "2026-11-30",
+      "description": "Self-contained Hubitat Elevation diagnostic monitor recording 12 hub & network health metrics at 1-minute resolution with automatic system/radio/mode event annotations, nightly Columnar Delta v2 + GZIP File Manager compression, and Child Graph View Sub-Apps (Fullscreen Chart.js & SVG).",
+      "hpmPackageId": "e4b5f6a7-0c1d-4243-bd5e-6f7a8b9c0d04",
+      "id": "hpm:e4b5f6a7-0c1d-4243-bd5e-6f7a8b9c0d04",
+      "links": {
+        "community": null,
+        "documentation": "https://github.com/rcconsult-hubitat/Hub_Metric_Graphing#readme"
+      },
+      "manifest": {
+        "fetched": true,
+        "url": "https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Metric_Graphing/main/packageManifest.json"
+      },
+      "name": "Hub Metric Graphing",
+      "repository": {
+        "author": "Rasmus Christiansen",
+        "name": "Rasmus Christiansen",
+        "url": "https://raw.githubusercontent.com/rcconsult-hubitat/HPM/main/repository.json"
+      },
+      "tags": [
+        "Dashboards",
+        "Monitoring",
+        "Tools & Utilities"
+      ],
+      "version": "1.1.0"
     },
     {
       "author": "Krassimir Kossev",
@@ -22279,7 +22391,7 @@
         ],
         "drivers": []
       },
-      "dateReleased": "2026-11-28",
+      "dateReleased": "2026-12-01",
       "description": "Sends lock, contact, temperature, humidity and battery events to SignalBricks; telemetry doesn't send lock PINs unless the off-by-default \"Include door codes\" setting is on (SignalBricks then keeps only a keyed hash). Optional, off-by-default lock code management for admin and managed codes, and lock and device control for the devices you select.",
       "hpmPackageId": null,
       "id": "manifest:38e3d4685eb4cf17e6c0",
@@ -22304,7 +22416,7 @@
         "Monitoring",
         "Temperature & Humidity"
       ],
-      "version": "1.9.5"
+      "version": "1.9.6"
     },
     {
       "author": "Justin Walker (augoisms)",
@@ -25912,7 +26024,7 @@
         ],
         "drivers": []
       },
-      "dateReleased": "2026-11-27",
+      "dateReleased": "2026-11-30",
       "description": "Native MCP server for Hubitat with built-in rule engine. Control devices and create automations via Claude AI or other MCP clients.",
       "hpmPackageId": null,
       "id": "manifest:7afca99889f23291349b",
@@ -25931,7 +26043,7 @@
         "url": "https://raw.githubusercontent.com/kingpanther13/Hubitat-local-MCP-server/main/repository.json"
       },
       "tags": [],
-      "version": "5.2.2"
+      "version": "5.3.0"
     },
     {
       "author": "Bryan Copeland",
@@ -34453,7 +34565,7 @@
     }
   ],
   "schemaVersion": "1.0",
-  "snapshotGenerated": "2026-11-30T08:45:52Z",
+  "snapshotGenerated": "2026-12-01T16:19:12Z",
   "source": {
     "file": "hpm_package_index.json",
     "schemaVersion": "1",

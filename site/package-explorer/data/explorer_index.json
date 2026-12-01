@@ -2,7 +2,7 @@
   "counts": {
     "COMMUNITY_APP": 80,
     "COMMUNITY_DRIVER": 536,
-    "HPM_PACKAGE": 991,
+    "HPM_PACKAGE": 994,
     "OFFICIAL_DEVICE": 1089
   },
   "dataset": "package-explorer",
@@ -11,7 +11,7 @@
     "claimBoundaries": "Official, community, HPM, source and network evidence remain separately labelled.",
     "remoteContentRenderedAsText": true
   },
-  "recordCount": 2696,
+  "recordCount": 2699,
   "records": [
     {
       "category": "Button Controller Apps",
@@ -21880,6 +21880,115 @@
         "Zigbee"
       ],
       "version": null
+    },
+    {
+      "author": "Kurt Sanders",
+      "category": "Safety & Security",
+      "classification": "HPM_PACKAGE_AVAILABLE",
+      "dateReleased": "2026-11-29",
+      "definitions": [
+        {
+          "id": "definition:acb23550fa188d979010",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "APP",
+          "name": "Alexa Ring Location & Dashboard Sync",
+          "namespace": "kurtsanders",
+          "sourceUrl": "https://raw.githubusercontent.com/KurtSanders/Hubitat-Ring-Alarm-Display-Dashboard/main/app/RingAlarmTileDisplay.groovy"
+        },
+        {
+          "id": "definition:6b0cba69b6fa79bf17a9",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": "Alarm Status Display Child",
+          "namespace": "kurtsanders",
+          "sourceUrl": "https://raw.githubusercontent.com/KurtSanders/Hubitat-Ring-Alarm-Display-Dashboard/main/driver/RingAlarmTileDisplayChildDevice.groovy"
+        }
+      ],
+      "description": "Parent app and child display device that syncs Ring Alarm modes from Alexa virtual switches (or Ring Location) to a color-coded Hubitat Dashboard tile and optional Ring Location device.",
+      "evidence": [
+        {
+          "classification": "HPM_PACKAGE_AVAILABLE",
+          "label": "HPM metadata"
+        },
+        {
+          "classification": "SOURCE_IDENTITY_MATCH",
+          "label": "Source identity"
+        }
+      ],
+      "hasDocumentation": true,
+      "health": {
+        "checks": [
+          {
+            "name": "communityLink",
+            "status": "MISSING"
+          },
+          {
+            "name": "definitionIdentity",
+            "status": "MISMATCH"
+          },
+          {
+            "name": "documentationLink",
+            "status": "PRESENT"
+          },
+          {
+            "name": "httpsTransport",
+            "status": "PASS"
+          },
+          {
+            "name": "manifestFetch",
+            "status": "PASS"
+          },
+          {
+            "name": "sourceFetch",
+            "status": "PASS"
+          }
+        ],
+        "classification": "ATTENTION"
+      },
+      "id": "hpm:7b3e8c4a-9d12-4f6a-8e3b-5a9c1d2e4f7b",
+      "kinds": [
+        "APP",
+        "DRIVER"
+      ],
+      "links": {
+        "community": null,
+        "documentation": "https://github.com/KurtSanders/Hubitat-Ring-Alarm-Display-Dashboard",
+        "manifest": "https://raw.githubusercontent.com/KurtSanders/Hubitat-Ring-Alarm-Display-Dashboard/main/packageManifest.json",
+        "repository": "https://github.com/KurtSanders/Hubitat-Ring-Alarm-Display-Dashboard"
+      },
+      "name": "Alexa Ring Location & Dashboard Sync",
+      "network": {
+        "classification": "CLOUD",
+        "declared": {
+          "cloudTag": false,
+          "lanTag": false
+        },
+        "externalHosts": [],
+        "reviewed": [
+          {
+            "dependencies": [
+              {
+                "class": "EXTERNAL_SERVICE",
+                "name": "Ring Cloud",
+                "runtimeCriticality": "RUNTIME",
+                "transport": "CLOUD_API"
+              }
+            ],
+            "documentation": [],
+            "id": "ring",
+            "name": "Ring Integration",
+            "status": "COMMUNITY_SEED"
+          }
+        ]
+      },
+      "recordType": "HPM_PACKAGE",
+      "tags": [
+        "Dashboards",
+        "Monitoring",
+        "Safety & Security",
+        "Tools & Utilities"
+      ],
+      "version": "1.0.0"
     },
     {
       "author": "Larry Kahn",
@@ -49519,6 +49628,101 @@
       "version": "6.4.3"
     },
     {
+      "author": "Rasmus Christiansen",
+      "category": "Utility",
+      "classification": "HPM_PACKAGE_AVAILABLE",
+      "dateReleased": "2026-11-30",
+      "definitions": [
+        {
+          "id": "definition:342ed152872907647039",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "APP",
+          "name": "Hub Metric Graphing",
+          "namespace": "rcHubMetricGraph",
+          "sourceUrl": "https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Metric_Graphing/main/Hub_Metric_Graphing.groovy"
+        },
+        {
+          "id": "definition:0ac737e3d396db488b43",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "APP",
+          "name": "Hub Metric Graphing View",
+          "namespace": "rcHubMetricGraph",
+          "sourceUrl": "https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Metric_Graphing/main/Hub_Metric_Graphing_View.groovy"
+        }
+      ],
+      "description": "Self-contained Hubitat Elevation diagnostic monitor recording 12 hub & network health metrics at 1-minute resolution with automatic system/radio/mode event annotations, nightly Columnar Delta v2 + GZIP File Manager compression, and Child Graph View Sub-Apps (Fullscreen Chart.js & SVG).",
+      "evidence": [
+        {
+          "classification": "HPM_PACKAGE_AVAILABLE",
+          "label": "HPM metadata"
+        },
+        {
+          "classification": "SOURCE_IDENTITY_MATCH",
+          "label": "Source identity"
+        }
+      ],
+      "hasDocumentation": true,
+      "health": {
+        "checks": [
+          {
+            "name": "communityLink",
+            "status": "MISSING"
+          },
+          {
+            "name": "definitionIdentity",
+            "status": "MATCH"
+          },
+          {
+            "name": "documentationLink",
+            "status": "PRESENT"
+          },
+          {
+            "name": "httpsTransport",
+            "status": "PASS"
+          },
+          {
+            "name": "manifestFetch",
+            "status": "PASS"
+          },
+          {
+            "name": "sourceFetch",
+            "status": "PASS"
+          }
+        ],
+        "classification": "PASS"
+      },
+      "id": "hpm:e4b5f6a7-0c1d-4243-bd5e-6f7a8b9c0d04",
+      "kinds": [
+        "APP"
+      ],
+      "links": {
+        "community": null,
+        "documentation": "https://github.com/rcconsult-hubitat/Hub_Metric_Graphing#readme",
+        "manifest": "https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Metric_Graphing/main/packageManifest.json",
+        "repository": "https://github.com/rcconsult-hubitat/Hub_Metric_Graphing"
+      },
+      "name": "Hub Metric Graphing",
+      "network": {
+        "classification": "CLOUD",
+        "declared": {
+          "cloudTag": false,
+          "lanTag": false
+        },
+        "externalHosts": [
+          "cdn.jsdelivr.net",
+          "www.w3.org"
+        ],
+        "reviewed": []
+      },
+      "recordType": "HPM_PACKAGE",
+      "tags": [
+        "Dashboards",
+        "Monitoring",
+        "Tools & Utilities"
+      ],
+      "version": "1.1.0"
+    },
+    {
       "author": "Jean P. May, Jr.",
       "category": "Convenience",
       "classification": "HPM_PACKAGE_AVAILABLE",
@@ -49682,6 +49886,106 @@
       },
       "recordType": "HPM_PACKAGE",
       "tags": [
+        "Tools & Utilities"
+      ],
+      "version": "1.1.0"
+    },
+    {
+      "author": "Rasmus Christiansen",
+      "category": "Utility",
+      "classification": "HPM_PACKAGE_AVAILABLE",
+      "dateReleased": "2026-11-30",
+      "definitions": [
+        {
+          "id": "definition:fca83698db1124d225a2",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "APP",
+          "name": "Hub Sensor Graphing",
+          "namespace": "rcHubSensorGraph",
+          "sourceUrl": "https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Sensor_Graphing/main/Hub_Sensor_Graphing.groovy"
+        },
+        {
+          "id": "definition:494fd67d61bedf2ea66c",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "APP",
+          "name": "Hub Sensor Graphing View",
+          "namespace": "rcHubSensorGraph",
+          "sourceUrl": "https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Sensor_Graphing/main/Hub_Sensor_Graphing_View.groovy"
+        }
+      ],
+      "description": "Self-contained Hubitat Elevation numeric & binary sensor historian supporting 25 device capabilities with Hybrid Event + 1-minute collection, history backfill, nightly Columnar Delta v2 + GZIP File Manager compression, non-destructive curve smoothing, and Child Graph View Sub-Apps (Fullscreen Chart.js & SVG).",
+      "evidence": [
+        {
+          "classification": "HPM_PACKAGE_AVAILABLE",
+          "label": "HPM metadata"
+        },
+        {
+          "classification": "SOURCE_IDENTITY_MATCH",
+          "label": "Source identity"
+        }
+      ],
+      "hasDocumentation": true,
+      "health": {
+        "checks": [
+          {
+            "name": "communityLink",
+            "status": "MISSING"
+          },
+          {
+            "name": "definitionIdentity",
+            "status": "MATCH"
+          },
+          {
+            "name": "documentationLink",
+            "status": "PRESENT"
+          },
+          {
+            "name": "httpsTransport",
+            "status": "PASS"
+          },
+          {
+            "name": "manifestFetch",
+            "status": "PASS"
+          },
+          {
+            "name": "sourceFetch",
+            "status": "PASS"
+          }
+        ],
+        "classification": "PASS"
+      },
+      "id": "hpm:b7e8c9d0-3f4a-4576-aa8b-9c0d1e2f3a07",
+      "kinds": [
+        "APP"
+      ],
+      "links": {
+        "community": null,
+        "documentation": "https://github.com/rcconsult-hubitat/Hub_Sensor_Graphing#readme",
+        "manifest": "https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Sensor_Graphing/main/packageManifest.json",
+        "repository": "https://github.com/rcconsult-hubitat/Hub_Sensor_Graphing"
+      },
+      "name": "Hub Sensor Graphing",
+      "network": {
+        "classification": "CLOUD",
+        "declared": {
+          "cloudTag": false,
+          "lanTag": false
+        },
+        "externalHosts": [
+          "cdn.jsdelivr.net",
+          "www.w3.org"
+        ],
+        "reviewed": []
+      },
+      "recordType": "HPM_PACKAGE",
+      "tags": [
+        "Dashboards",
+        "Doors & Windows",
+        "Energy Monitoring",
+        "Locks",
+        "Monitoring",
+        "Safety & Security",
+        "Temperature & Humidity",
         "Tools & Utilities"
       ],
       "version": "1.1.0"
@@ -66017,7 +66321,7 @@
       "author": "kingpanther13",
       "category": "Integrations",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-11-27",
+      "dateReleased": "2026-11-30",
       "definitions": [
         {
           "id": "definition:d758132dcd74db160242",
@@ -66099,7 +66403,7 @@
       },
       "recordType": "HPM_PACKAGE",
       "tags": [],
-      "version": "5.2.2"
+      "version": "5.3.0"
     },
     {
       "author": "Justin Leonard",
@@ -81928,7 +82232,7 @@
       "author": "brossow",
       "category": "Integrations",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-10-29",
+      "dateReleased": "2026-11-30",
       "definitions": [
         {
           "id": "definition:8eb68d19ce3c653e3a76",
@@ -82017,7 +82321,7 @@
         "Temperature & Humidity",
         "Water Heater"
       ],
-      "version": "0.5.0"
+      "version": "0.5.1"
     },
     {
       "author": "Dominick Meglio",
@@ -88366,7 +88670,7 @@
       "author": "Chris Ogden",
       "category": "Integrations",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-11-28",
+      "dateReleased": "2026-12-01",
       "definitions": [
         {
           "id": "definition:ec844bf06d43a411ed84",
@@ -88446,7 +88750,7 @@
         "Monitoring",
         "Temperature & Humidity"
       ],
-      "version": "1.9.5"
+      "version": "1.9.6"
     },
     {
       "author": "Krassimir Kossev",
@@ -93945,7 +94249,7 @@
       "author": "C Steele",
       "category": null,
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2025-02-22",
+      "dateReleased": "2026-11-30",
       "definitions": [
         {
           "id": "definition:391a77fbf4a1d856dcae",
@@ -94051,7 +94355,7 @@
         "Irrigation",
         "Timers"
       ],
-      "version": null
+      "version": "1.0.13"
     },
     {
       "author": "Larry Kahn",
@@ -139981,5 +140285,5 @@
     }
   ],
   "schemaVersion": "1.0",
-  "snapshotGenerated": "2026-11-30T08:45:52Z"
+  "snapshotGenerated": "2026-12-01T16:19:12Z"
 }

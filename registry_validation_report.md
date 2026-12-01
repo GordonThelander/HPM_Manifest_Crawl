@@ -1,9 +1,9 @@
 # Registry validation report
 
-- Snapshot: `2026-11-30T08:45:52Z`
-- HPM repositories in master list: **230**
-- Repositories fetched successfully: **229**
-- Packages indexed: **991**
+- Snapshot: `2026-12-01T16:19:12Z`
+- HPM repositories in master list: **231**
+- Repositories fetched successfully: **230**
+- Packages indexed: **994**
 - Source-definition pass completed: **true**
 - Cache used: No - first/network run; 0 network fetches and zero cache hits.
 - Recorded fetch/parse errors: **13**
@@ -197,7 +197,7 @@ Maker API three-entry false-collision canary: **PASS** if neither `home-assistan
 
 ## G. Unrepresented packages
 
-Total packages not matched by any registry entry: **887**
+Total packages not matched by any registry entry: **889**
 
 Candidate subset below is limited to category `Integrations` or tags containing `LAN` or `Cloud`, as specified.
 
@@ -632,7 +632,7 @@ Candidate subset below is limited to category `Integrations` or tags containing 
 | E. Schema defects | 0 |
 | F1. Duplicate identifiers | 0 |
 | F2. Genuine overlap pairs | 6 |
-| G. Unrepresented packages | 887 |
+| G. Unrepresented packages | 889 |
 | G candidate subset | 399 |
 
 ## H. Enrichment summary
@@ -643,13 +643,13 @@ The source pass is static and non-executing. Observations are implementation fac
 
 | Measure | Count |
 | --- | --- |
-| Distinct source URLs | 2436 |
-| Source URLs fetched | 2426 |
+| Distinct source URLs | 2442 |
+| Source URLs fetched | 2432 |
 | Source URLs failed | 10 |
-| Components attempted | 2452 |
-| Components fetched | 2442 |
-| Literal definitions verified | 2431 |
-| Components with observations | 2302 |
+| Components attempted | 2458 |
+| Components fetched | 2448 |
+| Literal definitions verified | 2437 |
+| Components with observations | 2308 |
 
 ### Official Hubitat documentation pass
 

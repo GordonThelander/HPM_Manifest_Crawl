@@ -1,9 +1,16 @@
 # HPM package changes - weekly digest
 
-Latest observation: `2026-11-30T08:45:52Z`.
+Latest observation: `2026-12-01T16:19:12Z`.
 
-**50 package change(s):** added 3, broken 2, declared definitions changed 6, removed 1, restored 2, source location changed 10, updated 46
+**47 package change(s):** added 6, broken 1, declared definitions changed 4, removed 1, restored 2, source location changed 8, updated 40
 
+- [Sprinkler Schedule Manager: updated.](https://raw.githubusercontent.com/csteele-PD/Hubitat-public/master/SprinklerSchedule/PackageManifest.json)
+- [SignalBricks Telemetry: updated.](https://raw.githubusercontent.com/spinrag/hubitat/main/signalbricksTelemetry/packageManifest.json)
+- [Rheem EcoNet: updated.](https://raw.githubusercontent.com/brossow/hubitat-drivers/main/rheem-econet/packageManifest.json)
+- [MCP Rule Server: updated.](https://raw.githubusercontent.com/kingpanther13/Hubitat-local-MCP-server/main/packageManifest.json)
+- [Hub Sensor Graphing: added.](https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Sensor_Graphing/main/packageManifest.json)
+- [Hub Metric Graphing: added.](https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Metric_Graphing/main/packageManifest.json)
+- [Alexa Ring Location & Dashboard Sync: added.](https://raw.githubusercontent.com/KurtSanders/Hubitat-Ring-Alarm-Display-Dashboard/main/packageManifest.json)
 - [Sonos Advanced Controller: updated, changed source location.](https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json)
 - [Roborock Robot Vacuum: updated.](https://raw.githubusercontent.com/bloodtick/Hubitat/main/hubitat-packages/manifests/manifestRoborockRobotVacuum.json)
 - [Roborock Integration: updated.](https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Roborock%20Integration/packageManifest.json)
@@ -44,15 +51,5 @@ Latest observation: `2026-11-30T08:45:52Z`.
 - [Husqvarna AutoMower Manager: updated.](https://raw.githubusercontent.com/imnotbob/AutoMower/master/HE/packageManager.json)
 - [HERMES Home Dispatch Solution: updated, changed source location, changed declared definitions, was restored.](https://hermes-automation.com/app-code/home-dispatch/hubitat/manifests/hermes-home-dispatch-package.json)
 - [Dywarmic Towel Warmer Integration: updated.](https://raw.githubusercontent.com/KurtSanders/Hubitat-Dywarmic-Integration/refs/heads/main/packageManifest.json)
-- [Smart Oil Gauge: updated.](https://raw.githubusercontent.com/dlaporte/Hubitat/main/SmartOilGauge/packageManifest.json)
-- [SignalBricks Integration: updated.](https://raw.githubusercontent.com/spinrag/hubitat/main/signalbricksIntegration/packageManifest.json)
-- [Reolink Integration: updated.](https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Reolink%20Integration/packagemanifest.json)
-- [Reolink Floodlight Camera: updated.](https://raw.githubusercontent.com/dlaporte/Hubitat/main/ReolinkFloodlight/packageManifest.json)
-- [Presence Manager: updated.](https://raw.githubusercontent.com/GordonThelander/hubitat-Presence-Manager/main/packageManifest.json)
-- [LG TV (Glasshouse): updated.](https://raw.githubusercontent.com/dlaporte/Hubitat/main/LGglasshouse/packageManifest.json)
-- [HERMES Home Dispatch Solution: updated, changed source location, changed declared definitions, became unavailable.](https://hermes-automation.com/app-code/home-dispatch/hubitat/manifests/hermes-home-dispatch-package.json)
-- [BWA Spa Manager - Local TCP Direct Connection Device Driver: updated.](https://raw.githubusercontent.com/KurtSanders/HBBWASpaManager/refs/heads/master/Local-Control/packageManifest.json)
-- [Amcrest ASH26: updated.](https://raw.githubusercontent.com/dlaporte/Hubitat/main/ASH26/packageManifest.json)
-- [Ambient Weather Station: updated, changed source location, changed declared definitions.](https://raw.githubusercontent.com/KurtSanders/STAmbientWeather/master/hubitat/packageManifest.json)
 
 [Browse the complete changelog](https://github.com/GordonThelander/HPM_Manifest_Crawl/tree/main/site/package-feed)

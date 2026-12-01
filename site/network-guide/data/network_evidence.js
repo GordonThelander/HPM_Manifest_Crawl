@@ -1,7 +1,7 @@
 window.NETWORK_EVIDENCE = {
   "counts": {
     "BOTH": 187,
-    "CLOUD": 281,
+    "CLOUD": 284,
     "INSUFFICIENT": 313,
     "LAN": 210
   },
@@ -13,7 +13,7 @@ window.NETWORK_EVIDENCE = {
     "observed": "literal external hosts after a source definition and Hubitat LAN primitives found by bounded static analysis",
     "reviewed": "Automation Map dependency conclusions matched using its reviewed rules"
   },
-  "packageCount": 991,
+  "packageCount": 994,
   "packages": [
     {
       "author": "Jo Rhett",
@@ -1332,6 +1332,49 @@ window.NETWORK_EVIDENCE = {
         "Safety & Security",
         "Temperature & Humidity",
         "Zigbee"
+      ]
+    },
+    {
+      "author": "Kurt Sanders",
+      "category": "Safety & Security",
+      "classification": "CLOUD",
+      "communityUrl": null,
+      "declared": {
+        "cloudTag": false,
+        "lanTag": false
+      },
+      "description": "Parent app and child display device that syncs Ring Alarm modes from Alexa virtual switches (or Ring Location) to a color-coded Hubitat Dashboard tile and optional Ring Location device.",
+      "documentationUrl": "https://github.com/KurtSanders/Hubitat-Ring-Alarm-Display-Dashboard",
+      "id": "hpm:7b3e8c4a-9d12-4f6a-8e3b-5a9c1d2e4f7b",
+      "manifestUrl": "https://raw.githubusercontent.com/KurtSanders/Hubitat-Ring-Alarm-Display-Dashboard/main/packageManifest.json",
+      "name": "Alexa Ring Location & Dashboard Sync",
+      "observed": {
+        "externalHosts": [],
+        "lanPrimitives": [],
+        "sourceFilesAnalysed": 2,
+        "urlLiteralCount": 2
+      },
+      "reviewed": [
+        {
+          "dependencies": [
+            {
+              "class": "EXTERNAL_SERVICE",
+              "name": "Ring Cloud",
+              "runtimeCriticality": "RUNTIME",
+              "transport": "CLOUD_API"
+            }
+          ],
+          "documentation": [],
+          "id": "ring",
+          "name": "Ring Integration",
+          "status": "COMMUNITY_SEED"
+        }
+      ],
+      "tags": [
+        "Dashboards",
+        "Monitoring",
+        "Safety & Security",
+        "Tools & Utilities"
       ]
     },
     {
@@ -9909,6 +9952,36 @@ window.NETWORK_EVIDENCE = {
       ]
     },
     {
+      "author": "Rasmus Christiansen",
+      "category": "Utility",
+      "classification": "CLOUD",
+      "communityUrl": null,
+      "declared": {
+        "cloudTag": false,
+        "lanTag": false
+      },
+      "description": "Self-contained Hubitat Elevation diagnostic monitor recording 12 hub & network health metrics at 1-minute resolution with automatic system/radio/mode event annotations, nightly Columnar Delta v2 + GZIP File Manager compression, and Child Graph View Sub-Apps (Fullscreen Chart.js & SVG).",
+      "documentationUrl": "https://github.com/rcconsult-hubitat/Hub_Metric_Graphing#readme",
+      "id": "hpm:e4b5f6a7-0c1d-4243-bd5e-6f7a8b9c0d04",
+      "manifestUrl": "https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Metric_Graphing/main/packageManifest.json",
+      "name": "Hub Metric Graphing",
+      "observed": {
+        "externalHosts": [
+          "cdn.jsdelivr.net",
+          "www.w3.org"
+        ],
+        "lanPrimitives": [],
+        "sourceFilesAnalysed": 2,
+        "urlLiteralCount": 29
+      },
+      "reviewed": [],
+      "tags": [
+        "Dashboards",
+        "Monitoring",
+        "Tools & Utilities"
+      ]
+    },
+    {
       "author": "Jean P. May, Jr.",
       "category": "Convenience",
       "classification": "INSUFFICIENT",
@@ -9959,6 +10032,41 @@ window.NETWORK_EVIDENCE = {
       },
       "reviewed": [],
       "tags": [
+        "Tools & Utilities"
+      ]
+    },
+    {
+      "author": "Rasmus Christiansen",
+      "category": "Utility",
+      "classification": "CLOUD",
+      "communityUrl": null,
+      "declared": {
+        "cloudTag": false,
+        "lanTag": false
+      },
+      "description": "Self-contained Hubitat Elevation numeric & binary sensor historian supporting 25 device capabilities with Hybrid Event + 1-minute collection, history backfill, nightly Columnar Delta v2 + GZIP File Manager compression, non-destructive curve smoothing, and Child Graph View Sub-Apps (Fullscreen Chart.js & SVG).",
+      "documentationUrl": "https://github.com/rcconsult-hubitat/Hub_Sensor_Graphing#readme",
+      "id": "hpm:b7e8c9d0-3f4a-4576-aa8b-9c0d1e2f3a07",
+      "manifestUrl": "https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Sensor_Graphing/main/packageManifest.json",
+      "name": "Hub Sensor Graphing",
+      "observed": {
+        "externalHosts": [
+          "cdn.jsdelivr.net",
+          "www.w3.org"
+        ],
+        "lanPrimitives": [],
+        "sourceFilesAnalysed": 2,
+        "urlLiteralCount": 20
+      },
+      "reviewed": [],
+      "tags": [
+        "Dashboards",
+        "Doors & Windows",
+        "Energy Monitoring",
+        "Locks",
+        "Monitoring",
+        "Safety & Security",
+        "Temperature & Humidity",
         "Tools & Utilities"
       ]
     },
@@ -23460,7 +23568,7 @@ window.NETWORK_EVIDENCE = {
         ],
         "lanPrimitives": [],
         "sourceFilesAnalysed": 4,
-        "urlLiteralCount": 22
+        "urlLiteralCount": 21
       },
       "reviewed": [],
       "tags": [
@@ -29891,5 +29999,5 @@ window.NETWORK_EVIDENCE = {
     }
   ],
   "schemaVersion": "1.0",
-  "snapshotGenerated": "2026-11-30T08:45:52Z"
+  "snapshotGenerated": "2026-12-01T16:19:12Z"
 };

@@ -4,7 +4,7 @@
     "browserOnly": true,
     "uploadsHubInventory": false
   },
-  "recordCount": 512,
+  "recordCount": 515,
   "records": [
     {
       "author": null,
@@ -5850,6 +5850,47 @@
       "summary": "Hubitat driver to monitor internet connection"
     },
     {
+      "author": "Kurt Sanders",
+      "authority": "HPM_PACKAGE",
+      "definitionIdentities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "Alexa Ring Location & Dashboard Sync",
+          "namespace": "kurtsanders"
+        },
+        {
+          "basis": "manifestIdentity",
+          "name": "Ring Alarm Display Dashboard",
+          "namespace": "kurtsanders"
+        }
+      ],
+      "displayName": "Alexa Ring Location & Dashboard Sync",
+      "evidenceChecks": {
+        "communityLink": "MISSING",
+        "definitionIdentity": "MISMATCH",
+        "documentationLink": "PRESENT",
+        "httpsTransport": "PASS",
+        "manifestFetch": "PASS",
+        "sourceFetch": "PASS"
+      },
+      "id": "hpm:7b3e8c4a-9d12-4f6a-8e3b-5a9c1d2e4f7b",
+      "kind": "APP",
+      "lifecycleFlags": [],
+      "links": {
+        "documentation": "https://github.com/KurtSanders/Hubitat-Ring-Alarm-Display-Dashboard",
+        "source": "https://raw.githubusercontent.com/KurtSanders/Hubitat-Ring-Alarm-Display-Dashboard/main/app/RingAlarmTileDisplay.groovy"
+      },
+      "networkEvidence": {
+        "classification": "INSUFFICIENT",
+        "reviewed": false
+      },
+      "packageName": "Alexa Ring Location & Dashboard Sync",
+      "qualityFlags": [
+        "IDENTITY_MISMATCH"
+      ],
+      "summary": "Parent app and child display device that syncs Ring Alarm modes from Alexa virtual switches (or Ring Location) to a color-coded Hubitat Dashboard tile and optional Ring Location device."
+    },
+    {
       "author": "Dominick Meglio",
       "authority": "HPM_PACKAGE",
       "definitionIdentities": [
@@ -7656,6 +7697,44 @@
       "summary": "Integration for Actron Connect"
     },
     {
+      "author": "Rasmus Christiansen",
+      "authority": "HPM_PACKAGE",
+      "definitionIdentities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "Hub Sensor Graphing",
+          "namespace": "rcHubSensorGraph"
+        },
+        {
+          "basis": "sourceIdentity",
+          "name": "Hub Sensor Graphing View",
+          "namespace": "rcHubSensorGraph"
+        }
+      ],
+      "displayName": "Hub Sensor Graphing",
+      "evidenceChecks": {
+        "communityLink": "MISSING",
+        "definitionIdentity": "MATCH",
+        "documentationLink": "PRESENT",
+        "httpsTransport": "PASS",
+        "manifestFetch": "PASS",
+        "sourceFetch": "PASS"
+      },
+      "id": "hpm:b7e8c9d0-3f4a-4576-aa8b-9c0d1e2f3a07",
+      "kind": "APP",
+      "lifecycleFlags": [],
+      "links": {
+        "documentation": "https://github.com/rcconsult-hubitat/Hub_Sensor_Graphing#readme"
+      },
+      "networkEvidence": {
+        "classification": "INSUFFICIENT",
+        "reviewed": false
+      },
+      "packageName": "Hub Sensor Graphing",
+      "qualityFlags": [],
+      "summary": "Self-contained Hubitat Elevation numeric & binary sensor historian supporting 25 device capabilities with Hybrid Event + 1-minute collection, history backfill, nightly Columnar Delta v2 + GZIP File Manager compression, non-destructive curve smoothing, and Child Graph View Sub-Apps (Fullscreen Chart."
+    },
+    {
       "author": "Craig Dewar",
       "authority": "HPM_PACKAGE",
       "definitionIdentities": [
@@ -9302,6 +9381,44 @@
       "packageName": "CSV Visualization",
       "qualityFlags": [],
       "summary": "CSV Visualization - Local graphing of CSV files uitlizing the chart.js library"
+    },
+    {
+      "author": "Rasmus Christiansen",
+      "authority": "HPM_PACKAGE",
+      "definitionIdentities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "Hub Metric Graphing",
+          "namespace": "rcHubMetricGraph"
+        },
+        {
+          "basis": "sourceIdentity",
+          "name": "Hub Metric Graphing View",
+          "namespace": "rcHubMetricGraph"
+        }
+      ],
+      "displayName": "Hub Metric Graphing",
+      "evidenceChecks": {
+        "communityLink": "MISSING",
+        "definitionIdentity": "MATCH",
+        "documentationLink": "PRESENT",
+        "httpsTransport": "PASS",
+        "manifestFetch": "PASS",
+        "sourceFetch": "PASS"
+      },
+      "id": "hpm:e4b5f6a7-0c1d-4243-bd5e-6f7a8b9c0d04",
+      "kind": "APP",
+      "lifecycleFlags": [],
+      "links": {
+        "documentation": "https://github.com/rcconsult-hubitat/Hub_Metric_Graphing#readme"
+      },
+      "networkEvidence": {
+        "classification": "INSUFFICIENT",
+        "reviewed": false
+      },
+      "packageName": "Hub Metric Graphing",
+      "qualityFlags": [],
+      "summary": "Self-contained Hubitat Elevation diagnostic monitor recording 12 hub & network health metrics at 1-minute resolution with automatic system/radio/mode event annotations, nightly Columnar Delta v2 + GZIP File Manager compression, and Child Graph View Sub-Apps (Fullscreen Chart.js & SVG)."
     },
     {
       "author": "Rob Cummings",
@@ -17365,5 +17482,5 @@
     }
   ],
   "schemaVersion": "1.0",
-  "snapshotGenerated": "2026-11-30T08:45:52Z"
+  "snapshotGenerated": "2026-12-01T16:19:12Z"
 }
