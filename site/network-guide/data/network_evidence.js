@@ -9843,6 +9843,42 @@ window.NETWORK_EVIDENCE = {
       "tags": []
     },
     {
+      "author": "Rasmus Christiansen",
+      "category": "Utility",
+      "classification": "CLOUD",
+      "communityUrl": null,
+      "declared": {
+        "cloudTag": false,
+        "lanTag": false
+      },
+      "description": "Monitor and track your smart home devices and sensors over time on customizable graphs-easily configured and displayed in any dashboard via a shortlink or URL parameters.",
+      "documentationUrl": "https://github.com/rcconsult-hubitat/Hub_Device_Graphing#readme",
+      "id": "hpm:b7e8c9d0-3f4a-4576-aa8b-9c0d1e2f3a07",
+      "manifestUrl": "https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Device_Graphing/main/packageManifest.json",
+      "name": "Hub Device Graphing",
+      "observed": {
+        "externalHosts": [
+          "cdn.jsdelivr.net",
+          "www.w3.org"
+        ],
+        "lanPrimitives": [],
+        "sourceFilesAnalysed": 2,
+        "urlLiteralCount": 20
+      },
+      "reviewed": [],
+      "tags": [
+        "Dashboards",
+        "Doors & Windows",
+        "Energy Monitoring",
+        "Lights & Switches",
+        "Locks",
+        "Monitoring",
+        "Safety & Security",
+        "Temperature & Humidity",
+        "Tools & Utilities"
+      ]
+    },
+    {
       "author": "Jean P. May, Jr.",
       "category": "Utility",
       "classification": "INSUFFICIENT",
@@ -9960,7 +9996,7 @@ window.NETWORK_EVIDENCE = {
         "cloudTag": false,
         "lanTag": false
       },
-      "description": "Self-contained Hubitat Elevation diagnostic monitor recording 12 hub & network health metrics at 1-minute resolution with automatic system/radio/mode event annotations, nightly Columnar Delta v2 + GZIP File Manager compression, and Child Graph View Sub-Apps (Fullscreen Chart.js & SVG).",
+      "description": "Monitor your Hubitat hub's health, performance, and system events over time on customizable graphs-easily configured and displayed in any dashboard via a shortlink or URL parameters.",
       "documentationUrl": "https://github.com/rcconsult-hubitat/Hub_Metric_Graphing#readme",
       "id": "hpm:e4b5f6a7-0c1d-4243-bd5e-6f7a8b9c0d04",
       "manifestUrl": "https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Metric_Graphing/main/packageManifest.json",
@@ -9972,7 +10008,7 @@ window.NETWORK_EVIDENCE = {
         ],
         "lanPrimitives": [],
         "sourceFilesAnalysed": 2,
-        "urlLiteralCount": 29
+        "urlLiteralCount": 30
       },
       "reviewed": [],
       "tags": [
@@ -10032,41 +10068,6 @@ window.NETWORK_EVIDENCE = {
       },
       "reviewed": [],
       "tags": [
-        "Tools & Utilities"
-      ]
-    },
-    {
-      "author": "Rasmus Christiansen",
-      "category": "Utility",
-      "classification": "CLOUD",
-      "communityUrl": null,
-      "declared": {
-        "cloudTag": false,
-        "lanTag": false
-      },
-      "description": "Self-contained Hubitat Elevation numeric & binary sensor historian supporting 25 device capabilities with Hybrid Event + 1-minute collection, history backfill, nightly Columnar Delta v2 + GZIP File Manager compression, non-destructive curve smoothing, and Child Graph View Sub-Apps (Fullscreen Chart.js & SVG).",
-      "documentationUrl": "https://github.com/rcconsult-hubitat/Hub_Sensor_Graphing#readme",
-      "id": "hpm:b7e8c9d0-3f4a-4576-aa8b-9c0d1e2f3a07",
-      "manifestUrl": "https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Sensor_Graphing/main/packageManifest.json",
-      "name": "Hub Sensor Graphing",
-      "observed": {
-        "externalHosts": [
-          "cdn.jsdelivr.net",
-          "www.w3.org"
-        ],
-        "lanPrimitives": [],
-        "sourceFilesAnalysed": 2,
-        "urlLiteralCount": 20
-      },
-      "reviewed": [],
-      "tags": [
-        "Dashboards",
-        "Doors & Windows",
-        "Energy Monitoring",
-        "Locks",
-        "Monitoring",
-        "Safety & Security",
-        "Temperature & Humidity",
         "Tools & Utilities"
       ]
     },
@@ -12243,8 +12244,8 @@ window.NETWORK_EVIDENCE = {
           "HUB_ACTION",
           "SEND_HUB_COMMAND"
         ],
-        "sourceFilesAnalysed": 18,
-        "urlLiteralCount": 70
+        "sourceFilesAnalysed": 22,
+        "urlLiteralCount": 84
       },
       "reviewed": [],
       "tags": []
@@ -23234,7 +23235,7 @@ window.NETWORK_EVIDENCE = {
           "SEND_HUB_COMMAND"
         ],
         "sourceFilesAnalysed": 15,
-        "urlLiteralCount": 71
+        "urlLiteralCount": 74
       },
       "reviewed": [
         {
@@ -29999,5 +30000,5 @@ window.NETWORK_EVIDENCE = {
     }
   ],
   "schemaVersion": "1.0",
-  "snapshotGenerated": "2026-12-01T16:19:12Z"
+  "snapshotGenerated": "2026-12-02T21:46:19Z"
 };

@@ -1,9 +1,19 @@
 # HPM package changes - weekly digest
 
-Latest observation: `2026-12-01T16:19:12Z`.
+Latest observation: `2026-12-02T21:46:19Z`.
 
-**47 package change(s):** added 6, broken 1, declared definitions changed 4, removed 1, restored 2, source location changed 8, updated 40
+**47 package change(s):** added 6, broken 1, declared definitions changed 5, manifest changed 1, removed 1, restored 1, source location changed 9, updated 39
 
+- [Sonos Advanced Controller: updated, changed source location.](https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json)
+- [Roborock Integration: updated.](https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Roborock%20Integration/packageManifest.json)
+- [Reolink Integration: updated.](https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Reolink%20Integration/packagemanifest.json)
+- [ReBLLED LED Controller: updated.](https://raw.githubusercontent.com/brossow/hubitat-drivers/main/reblled/packageManifest.json)
+- [Netatmo Weather Station: updated.](https://raw.githubusercontent.com/brossow/hubitat-drivers/main/netatmo-weather-station/packageManifest.json)
+- [Modern Dashboard: updated.](https://raw.githubusercontent.com/evdev/hubitat-modern-dashboard/master/hubitat/packageManifest.json)
+- [Inovelli Drivers (Gen 2): changed source location, changed declared definitions.](https://raw.githubusercontent.com/InovelliUSA/Hubitat/master/Drivers/driversG2.json)
+- [Hub Metric Graphing: updated.](https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Metric_Graphing/main/packageManifest.json)
+- [Hub Device Graphing: updated, changed manifest location, changed source location, changed declared definitions.](https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Device_Graphing/main/packageManifest.json)
+- [Flair Vents: updated.](https://raw.githubusercontent.com/ljbotero/hubitat-flair-vents/main/packageManifest.json)
 - [Sprinkler Schedule Manager: updated.](https://raw.githubusercontent.com/csteele-PD/Hubitat-public/master/SprinklerSchedule/PackageManifest.json)
 - [SignalBricks Telemetry: updated.](https://raw.githubusercontent.com/spinrag/hubitat/main/signalbricksTelemetry/packageManifest.json)
 - [Rheem EcoNet: updated.](https://raw.githubusercontent.com/brossow/hubitat-drivers/main/rheem-econet/packageManifest.json)
@@ -41,15 +51,5 @@ Latest observation: `2026-12-01T16:19:12Z`.
 - [MyFuelPortal Propane Integration: updated.](https://raw.githubusercontent.com/mpalermo73/hubitat/main/myfuelportal/packageManifest.json)
 - [Hub Inspector: updated.](https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/HubInspector/packageManifest.json)
 - [BWA Spa Manager - Local TCP Direct Connection Device Driver: updated.](https://raw.githubusercontent.com/KurtSanders/HBBWASpaManager/refs/heads/master/Local-Control/packageManifest.json)
-- [Zigbee Sonoff - generic relays: updated.](https://raw.githubusercontent.com/tmastersmart/hubitat-code/main/packages/zigbee-sonoff-relays-new.json)
-- [Zigbee Map: updated, changed source location.](https://codeberg.org/dan-danache/hubitat/raw/branch/main/zigbee-map-app/packageManifest.json)
-- [TankUtility: updated.](https://raw.githubusercontent.com/imnotbob/tankUtility/master/packageManager.json)
-- [Sofabaton Integration: updated.](https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/SofaBaton%20Integration/packagemanifest.json)
-- [NuHeat: updated.](https://raw.githubusercontent.com/imnotbob/Hubitat-NuHeat/master/packageManager.json)
-- [MyFuelPortal Propane Integration: updated.](https://raw.githubusercontent.com/mpalermo73/hubitat/main/myfuelportal/packageManifest.json)
-- [Iris Utilitech Siren driver: updated.](https://raw.githubusercontent.com/tmastersmart/hubitat-code/main/packages/iris-utilitech-siren.json)
-- [Husqvarna AutoMower Manager: updated.](https://raw.githubusercontent.com/imnotbob/AutoMower/master/HE/packageManager.json)
-- [HERMES Home Dispatch Solution: updated, changed source location, changed declared definitions, was restored.](https://hermes-automation.com/app-code/home-dispatch/hubitat/manifests/hermes-home-dispatch-package.json)
-- [Dywarmic Towel Warmer Integration: updated.](https://raw.githubusercontent.com/KurtSanders/Hubitat-Dywarmic-Integration/refs/heads/main/packageManifest.json)
 
 [Browse the complete changelog](https://github.com/GordonThelander/HPM_Manifest_Crawl/tree/main/site/package-feed)

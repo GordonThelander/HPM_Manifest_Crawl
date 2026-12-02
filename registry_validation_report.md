@@ -1,6 +1,6 @@
 # Registry validation report
 
-- Snapshot: `2026-12-01T16:19:12Z`
+- Snapshot: `2026-12-02T21:46:19Z`
 - HPM repositories in master list: **231**
 - Repositories fetched successfully: **230**
 - Packages indexed: **994**
@@ -643,13 +643,13 @@ The source pass is static and non-executing. Observations are implementation fac
 
 | Measure | Count |
 | --- | --- |
-| Distinct source URLs | 2442 |
-| Source URLs fetched | 2432 |
+| Distinct source URLs | 2446 |
+| Source URLs fetched | 2436 |
 | Source URLs failed | 10 |
-| Components attempted | 2458 |
-| Components fetched | 2448 |
-| Literal definitions verified | 2437 |
-| Components with observations | 2308 |
+| Components attempted | 2462 |
+| Components fetched | 2452 |
+| Literal definitions verified | 2441 |
+| Components with observations | 2312 |
 
 ### Official Hubitat documentation pass
 
