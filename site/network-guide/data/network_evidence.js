@@ -1,7 +1,7 @@
 window.NETWORK_EVIDENCE = {
   "counts": {
     "BOTH": 187,
-    "CLOUD": 284,
+    "CLOUD": 285,
     "INSUFFICIENT": 313,
     "LAN": 210
   },
@@ -13,7 +13,7 @@ window.NETWORK_EVIDENCE = {
     "observed": "literal external hosts after a source definition and Hubitat LAN primitives found by bounded static analysis",
     "reviewed": "Automation Map dependency conclusions matched using its reviewed rules"
   },
-  "packageCount": 994,
+  "packageCount": 995,
   "packages": [
     {
       "author": "Jo Rhett",
@@ -5372,6 +5372,33 @@ window.NETWORK_EVIDENCE = {
       ]
     },
     {
+      "author": "Hubitat Eight Sleep Project",
+      "category": "Integrations",
+      "classification": "CLOUD",
+      "communityUrl": null,
+      "declared": {
+        "cloudTag": false,
+        "lanTag": false
+      },
+      "description": "Unofficial cloud control of Eight Sleep Pod temperature and side power from Hubitat.",
+      "documentationUrl": "https://github.com/mateomanzari/hubitat-eight-sleep",
+      "id": "manifest:ceb14cd02c1abefade67",
+      "manifestUrl": "https://raw.githubusercontent.com/mateomanzari/hubitat-eight-sleep/main/packageManifest.json",
+      "name": "Eight Sleep Pod (Unofficial)",
+      "observed": {
+        "externalHosts": [
+          "app-api.8slp.net",
+          "auth-api.8slp.net",
+          "client-api.8slp.net"
+        ],
+        "lanPrimitives": [],
+        "sourceFilesAnalysed": 3,
+        "urlLiteralCount": 4
+      },
+      "reviewed": [],
+      "tags": []
+    },
+    {
       "author": "Kestutis Triponis",
       "category": "Integrations",
       "classification": "INSUFFICIENT",
@@ -9150,8 +9177,8 @@ window.NETWORK_EVIDENCE = {
       "observed": {
         "externalHosts": [],
         "lanPrimitives": [],
-        "sourceFilesAnalysed": 36,
-        "urlLiteralCount": 74
+        "sourceFilesAnalysed": 37,
+        "urlLiteralCount": 76
       },
       "reviewed": [
         {
@@ -30000,5 +30027,5 @@ window.NETWORK_EVIDENCE = {
     }
   ],
   "schemaVersion": "1.0",
-  "snapshotGenerated": "2026-12-02T21:46:19Z"
+  "snapshotGenerated": "2026-12-04T01:15:51Z"
 };

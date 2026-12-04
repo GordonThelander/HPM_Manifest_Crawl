@@ -1,9 +1,9 @@
 # Registry validation report
 
-- Snapshot: `2026-12-02T21:46:19Z`
-- HPM repositories in master list: **231**
-- Repositories fetched successfully: **230**
-- Packages indexed: **994**
+- Snapshot: `2026-12-04T01:15:51Z`
+- HPM repositories in master list: **232**
+- Repositories fetched successfully: **231**
+- Packages indexed: **995**
 - Source-definition pass completed: **true**
 - Cache used: No - first/network run; 0 network fetches and zero cache hits.
 - Recorded fetch/parse errors: **13**
@@ -197,7 +197,7 @@ Maker API three-entry false-collision canary: **PASS** if neither `home-assistan
 
 ## G. Unrepresented packages
 
-Total packages not matched by any registry entry: **889**
+Total packages not matched by any registry entry: **890**
 
 Candidate subset below is limited to category `Integrations` or tags containing `LAN` or `Cloud`, as specified.
 
@@ -554,6 +554,7 @@ Candidate subset below is limited to category `Integrations` or tags containing 
 | kkossev | ESPHome Apollo Automation Drivers | Integrations | Climate Control, LAN, Monitoring, Motion Control, Multi Sensors, Temperature & Humidity | https://raw.githubusercontent.com/kkossev/Hubitat-ESPHome-Apollo/main/apolloManifest.json |
 | kkossev | Matter Advanced Bridge | Integrations | Tools & Utilities, Matter | https://raw.githubusercontent.com/kkossev/Hubitat---Matter-Advanced-Bridge/main/packageManifest.json |
 | kkossev | Tuya Zigbee Control Screen Panel | Integrations | Buttons, Misc. Devices, Zigbee | https://raw.githubusercontent.com/kkossev/Hubitat/development/Drivers/Tuya%20Zigbee%20Control%20Screen%20Panel/packageManifest.json |
+| mateomanzari | Eight Sleep Pod (Unofficial) | Integrations |  | https://raw.githubusercontent.com/mateomanzari/hubitat-eight-sleep/main/packageManifest.json |
 | mbarone | SABnzbd | Integrations | LAN, Multimedia, Tools & Utilities | https://raw.githubusercontent.com/michaelbarone/hubitat/master/packagemanager/SABnzbd.json |
 | mbarone | iFrameAdvanced | Integrations | LAN, Multimedia, Tools & Utilities | https://raw.githubusercontent.com/michaelbarone/hubitat/master/packagemanager/iFrameAdvanced.json |
 | mikec85 | Aqualink-Driver | Integrations | Tools & Utilities, Monitoring, Notifications | https://raw.githubusercontent.com/mikec85/hubitatdrivers/master/aqualink/packageManifest.json |
@@ -632,8 +633,8 @@ Candidate subset below is limited to category `Integrations` or tags containing 
 | E. Schema defects | 0 |
 | F1. Duplicate identifiers | 0 |
 | F2. Genuine overlap pairs | 6 |
-| G. Unrepresented packages | 889 |
-| G candidate subset | 399 |
+| G. Unrepresented packages | 890 |
+| G candidate subset | 400 |
 
 ## H. Enrichment summary
 
@@ -643,13 +644,13 @@ The source pass is static and non-executing. Observations are implementation fac
 
 | Measure | Count |
 | --- | --- |
-| Distinct source URLs | 2446 |
-| Source URLs fetched | 2436 |
+| Distinct source URLs | 2450 |
+| Source URLs fetched | 2440 |
 | Source URLs failed | 10 |
-| Components attempted | 2462 |
-| Components fetched | 2452 |
-| Literal definitions verified | 2441 |
-| Components with observations | 2312 |
+| Components attempted | 2466 |
+| Components fetched | 2456 |
+| Literal definitions verified | 2445 |
+| Components with observations | 2316 |
 
 ### Official Hubitat documentation pass
 

@@ -1,25 +1,27 @@
 # HPM package health summary
 
-Snapshot: `2026-12-02T21:46:19Z`
+Snapshot: `2026-12-04T01:15:51Z`
 
 These are factual crawl observations, not package quality, safety, or abandonment scores.
 
 ## Current observations
 
-- Failing: **210**
-- Passing: **462**
-- Warning: **322**
+- Failing: **212**
+- Passing: **453**
+- Warning: **330**
 
 ## Changes since the previous successful snapshot
 
-- New Failure: **1**
-- Persistent Failure: **209**
-- Unchanged: **784**
+- Baseline: **1**
+- New Failure: **2**
+- Persistent Failure: **210**
+- Unchanged: **782**
 
 ## Introduced and resolved failures
 
 | Change | Package | Author | Evidence |
 | --- | --- | --- | --- |
-| NEW_FAILURE | Mysa Thermostat Integration | Craig Dewar | documentationReachability |
+| NEW_FAILURE | Unified Thermostat | Simon Burke (sburke781) | communityReachability |
+| NEW_FAILURE | Switch Bindings | Joel Wetzel | communityReachability |
 
 A request failure can be transient. Persistent status means the same package was observed failing in consecutive successful snapshots; it does not prove that the project is unmaintained.
