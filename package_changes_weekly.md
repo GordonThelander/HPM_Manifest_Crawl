@@ -1,9 +1,21 @@
 # HPM package changes - weekly digest
 
-Latest observation: `2026-12-04T01:15:51Z`.
+Latest observation: `2026-12-05T08:06:37Z`.
 
-**51 package change(s):** added 7, broken 1, declared definitions changed 6, manifest changed 1, restored 1, source location changed 11, updated 43
+**57 package change(s):** added 7, declared definitions changed 7, manifest changed 1, restored 1, source location changed 13, updated 49
 
+- [Zooz Switches Advanced Drivers: updated.](https://raw.githubusercontent.com/jtp10181/Hubitat/main/packageManifest/zooz-zen-switch-dimmer.json)
+- [YoLink™ Local Hub Connector: updated, changed source location, changed declared definitions.](https://raw.githubusercontent.com/almulder/Hubitat-Drivers/main/hpm/yolink-local-hub.json)
+- [Sonos Advanced Controller: updated, changed source location.](https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json)
+- [Mysa Thermostat Integration: updated.](https://raw.githubusercontent.com/craigde/hubitat-mysa/main/packageManifest.json)
+- [MCP Rule Server: updated.](https://raw.githubusercontent.com/kingpanther13/Hubitat-local-MCP-server/main/packageManifest.json)
+- [Hub Metric Graphing: updated, changed source location, changed declared definitions.](https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Metric_Graphing/main/packageManifest.json)
+- [Hub Device Graphing: updated, changed source location, changed declared definitions.](https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Device_Graphing/main/packageManifest.json)
+- [Home Connect Integration V3: updated.](https://raw.githubusercontent.com/craigde/hubitat-homeconnect-v3/main/packageManifest.json)
+- [HAI Engine: updated.](https://raw.githubusercontent.com/GordonThelander/HAI-Engine/main/packageManifest.json)
+- [Automation Map: updated.](https://raw.githubusercontent.com/GordonThelander/hubitat-automation-map/main/packageManifest.json)
+- [Ambient Weather Station: updated.](https://raw.githubusercontent.com/KurtSanders/STAmbientWeather/master/hubitat/packageManifest.json)
+- [Abode Alarm 2024: updated.](https://raw.githubusercontent.com/x86cpu/hubitat-abode/master/packageManifest.json)
 - [YoLink™ Local Hub Connector: updated.](https://raw.githubusercontent.com/almulder/Hubitat-Drivers/main/hpm/yolink-local-hub.json)
 - [Sonos Advanced Controller: updated, changed source location.](https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json)
 - [Presence Manager: updated.](https://raw.githubusercontent.com/GordonThelander/hubitat-Presence-Manager/main/packageManifest.json)
@@ -49,11 +61,5 @@ Latest observation: `2026-12-04T01:15:51Z`.
 - [MCP Rule Server: updated.](https://raw.githubusercontent.com/kingpanther13/Hubitat-local-MCP-server/main/packageManifest.json)
 - [Hub Inspector: updated.](https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/HubInspector/packageManifest.json)
 - [HVAC Apps: updated.](https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/hvac/packageManifest.json)
-- [iStore Heat Pump: updated, changed source location, changed declared definitions, became unavailable.](https://github.com/jc21/hubitat-istore-heat-pump/releases/latest/download/packageManifest.json)
-- [Sonos Advanced Controller: updated, changed source location, changed declared definitions.](https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json)
-- [Pushover: updated.](https://raw.githubusercontent.com/ogiewon/Hubitat/refs/heads/master/Drivers/pushover-notifications.src/pushover-notifications.json)
-- [LG ThinQ Connect Integration: updated.](https://raw.githubusercontent.com/jonozzz/hubitat-thinqconnect/refs/heads/main/packageManifest.json)
-- [Honeywell Thermo Parent: updated.](https://raw.githubusercontent.com/HubitatCommunity/HoneywellThermoParent/main/docs/HoneywellThermoParent.json)
-- [BWA Spa Manager - Local TCP Direct Connection Device Driver: updated.](https://raw.githubusercontent.com/KurtSanders/HBBWASpaManager/refs/heads/master/Local-Control/packageManifest.json)
 
 [Browse the complete changelog](https://github.com/GordonThelander/HPM_Manifest_Crawl/tree/main/site/package-feed)

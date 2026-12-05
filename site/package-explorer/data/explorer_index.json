@@ -17662,7 +17662,7 @@
       "author": "Eric Meddaugh",
       "category": "Security",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-11-06",
+      "dateReleased": "2026-11-20",
       "definitions": [
         {
           "id": "definition:a658395b1780fa959e99",
@@ -17799,7 +17799,7 @@
         "Monitoring",
         "Safety & Security"
       ],
-      "version": "2.1.0"
+      "version": "2.1.1"
     },
     {
       "author": "Dale Coghlan",
@@ -22365,7 +22365,7 @@
       "author": "Kurt Sanders",
       "category": "Integrations",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-11-23",
+      "dateReleased": "2026-12-03",
       "definitions": [
         {
           "id": "definition:352835a284ce77b3427d",
@@ -22496,7 +22496,7 @@
         "Temperature & Humidity",
         "Weather"
       ],
-      "version": "7.0.0"
+      "version": "7.1.0"
     },
     {
       "author": "David LaPorte",
@@ -25751,7 +25751,7 @@
         "Monitoring",
         "Tools & Utilities"
       ],
-      "version": "2.4.52"
+      "version": "2.4.56"
     },
     {
       "author": "csteele",
@@ -44461,7 +44461,7 @@
       "author": "Gordon Thelander",
       "category": "Automations",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-11-22",
+      "dateReleased": "2026-12-05",
       "definitions": [
         {
           "id": "definition:bf9eee43f621fb8512e0",
@@ -44564,7 +44564,7 @@
       "tags": [
         "Tools & Utilities"
       ],
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
       "author": "Botched1 (Jason Bottjen)",
@@ -47073,7 +47073,7 @@
       "author": "Craig Dewar",
       "category": "Integrations",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-07-08",
+      "dateReleased": "2026-12-02",
       "definitions": [
         {
           "id": "definition:1cf557f67232c37989e3",
@@ -47274,7 +47274,7 @@
         "Appliances",
         "Cloud"
       ],
-      "version": "3.3.25"
+      "version": "3.3.26"
     },
     {
       "author": "Jeffrey Zimmerman",
@@ -49403,7 +49403,7 @@
       "author": "Rasmus Christiansen",
       "category": "Utility",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-12-02",
+      "dateReleased": "2026-12-04",
       "definitions": [
         {
           "id": "definition:b8f7e1dbbc7fe4b98ed4",
@@ -49414,12 +49414,12 @@
           "sourceUrl": "https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Device_Graphing/main/Hub_Device_Graphing.groovy"
         },
         {
-          "id": "definition:8dd8649df15d65ef1371",
+          "id": "definition:545a3642a18f1ee9710c",
           "identityEvidence": "SOURCE_IDENTITY",
           "kind": "APP",
-          "name": "Hub Device Graphing View",
+          "name": "Hub Device Graphing Graph",
           "namespace": "rcHubDeviceGraph",
-          "sourceUrl": "https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Device_Graphing/main/Hub_Device_Graphing_View.groovy"
+          "sourceUrl": "https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Device_Graphing/main/Hub_Device_Graphing_Graph.groovy"
         }
       ],
       "description": "Monitor and track your smart home devices and sensors over time on customizable graphs-easily configured and displayed in any dashboard via a shortlink or URL parameters.",
@@ -49475,15 +49475,12 @@
       },
       "name": "Hub Device Graphing",
       "network": {
-        "classification": "CLOUD",
+        "classification": "INSUFFICIENT",
         "declared": {
           "cloudTag": false,
           "lanTag": false
         },
-        "externalHosts": [
-          "cdn.jsdelivr.net",
-          "www.w3.org"
-        ],
+        "externalHosts": [],
         "reviewed": []
       },
       "recordType": "HPM_PACKAGE",
@@ -49498,7 +49495,7 @@
         "Temperature & Humidity",
         "Tools & Utilities"
       ],
-      "version": "1.1.1"
+      "version": "1.2.0"
     },
     {
       "author": "Jean P. May, Jr.",
@@ -49841,7 +49838,7 @@
       "author": "Rasmus Christiansen",
       "category": "Utility",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-12-02",
+      "dateReleased": "2026-12-04",
       "definitions": [
         {
           "id": "definition:342ed152872907647039",
@@ -49852,12 +49849,12 @@
           "sourceUrl": "https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Metric_Graphing/main/Hub_Metric_Graphing.groovy"
         },
         {
-          "id": "definition:0ac737e3d396db488b43",
+          "id": "definition:63ebfaedc9010b56405d",
           "identityEvidence": "SOURCE_IDENTITY",
           "kind": "APP",
-          "name": "Hub Metric Graphing View",
+          "name": "Hub Metric Graphing Graph",
           "namespace": "rcHubMetricGraph",
-          "sourceUrl": "https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Metric_Graphing/main/Hub_Metric_Graphing_View.groovy"
+          "sourceUrl": "https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Metric_Graphing/main/Hub_Metric_Graphing_Graph.groovy"
         }
       ],
       "description": "Monitor your Hubitat hub's health, performance, and system events over time on customizable graphs-easily configured and displayed in any dashboard via a shortlink or URL parameters.",
@@ -49913,15 +49910,12 @@
       },
       "name": "Hub Metric Graphing",
       "network": {
-        "classification": "CLOUD",
+        "classification": "INSUFFICIENT",
         "declared": {
           "cloudTag": false,
           "lanTag": false
         },
-        "externalHosts": [
-          "cdn.jsdelivr.net",
-          "www.w3.org"
-        ],
+        "externalHosts": [],
         "reviewed": []
       },
       "recordType": "HPM_PACKAGE",
@@ -49930,7 +49924,7 @@
         "Monitoring",
         "Tools & Utilities"
       ],
-      "version": "1.1.1"
+      "version": "1.2.0"
     },
     {
       "author": "Jean P. May, Jr.",
@@ -66463,7 +66457,7 @@
       "author": "kingpanther13",
       "category": "Integrations",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-11-30",
+      "dateReleased": "2026-12-04",
       "definitions": [
         {
           "id": "definition:d758132dcd74db160242",
@@ -66545,7 +66539,7 @@
       },
       "recordType": "HPM_PACKAGE",
       "tags": [],
-      "version": "5.3.0"
+      "version": "5.3.1"
     },
     {
       "author": "Justin Leonard",
@@ -71300,7 +71294,7 @@
       "author": "Craig Dewar",
       "category": "Climate Control",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-11-17",
+      "dateReleased": "2026-12-04",
       "definitions": [
         {
           "id": "definition:aa875edb7453bed3c0d6",
@@ -71401,7 +71395,7 @@
         "Climate Control",
         "Thermostat"
       ],
-      "version": "2.6.2"
+      "version": "2.7.0"
     },
     {
       "author": "jlslate",
@@ -93339,127 +93333,127 @@
       "author": "Daniel Winks",
       "category": "Integrations",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-12-02",
+      "dateReleased": "2026-12-04",
       "definitions": [
         {
-          "id": "definition:202b4c8873f8ff183d2a",
+          "id": "definition:af961ff2d6e4de64d49a",
           "identityEvidence": "SOURCE_IDENTITY",
           "kind": "APP",
           "name": "Sonos Advanced Controller",
           "namespace": "dwinks",
-          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.1/SonosAdvancedApp.groovy"
+          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.2/SonosAdvancedApp.groovy"
         },
         {
-          "id": "definition:668a4da01b41abe53aab",
+          "id": "definition:e59a2d67fd2ece1646d6",
           "identityEvidence": "SOURCE_IDENTITY",
           "kind": "APP",
           "name": "Sonos Advanced Controller - Discovery & Management",
           "namespace": "dwinks",
-          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.1/SonosAdvancedDiscoveryApp.groovy"
+          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.2/SonosAdvancedDiscoveryApp.groovy"
         },
         {
-          "id": "definition:84b02f5f200a595447d6",
+          "id": "definition:e96bb6b84551f52282e7",
           "identityEvidence": "SOURCE_IDENTITY",
           "kind": "APP",
           "name": "Sonos Advanced Controller - Favorites",
           "namespace": "dwinks",
-          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.1/SonosAdvancedFavoritesApp.groovy"
+          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.2/SonosAdvancedFavoritesApp.groovy"
         },
         {
-          "id": "definition:060a9c78ade2341aab4d",
+          "id": "definition:97525696d9c2f48123a6",
           "identityEvidence": "SOURCE_IDENTITY",
           "kind": "APP",
           "name": "Sonos Advanced Controller - Playlists",
           "namespace": "dwinks",
-          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.1/SonosAdvancedPlaylistsApp.groovy"
+          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.2/SonosAdvancedPlaylistsApp.groovy"
         },
         {
-          "id": "definition:20a2f28ee20a5b953e4c",
+          "id": "definition:87319fe44868bcd23ea3",
           "identityEvidence": "SOURCE_IDENTITY",
           "kind": "DRIVER",
           "name": "Sonos Advanced Alarm Manager",
           "namespace": "dwinks",
-          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.1/SonosAdvAlarmManager.groovy"
+          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.2/SonosAdvAlarmManager.groovy"
         },
         {
-          "id": "definition:7af22a0623f048414fcc",
+          "id": "definition:85cee08eac4fef5e7c73",
           "identityEvidence": "SOURCE_IDENTITY",
           "kind": "DRIVER",
           "name": "Sonos Advanced Alarm Switch",
           "namespace": "dwinks",
-          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.1/SonosAdvAlarmSwitch.groovy"
+          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.2/SonosAdvAlarmSwitch.groovy"
         },
         {
-          "id": "definition:a409a515ef9467f61683",
+          "id": "definition:e8d352f192bb9e19a9b1",
           "identityEvidence": "SOURCE_IDENTITY",
           "kind": "DRIVER",
           "name": "Sonos Advanced Battery Status",
           "namespace": "dwinks",
-          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.1/SonosAdvBatteryStats.groovy"
+          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.2/SonosAdvBatteryStats.groovy"
         },
         {
-          "id": "definition:e493fc9eec99250b5c74",
+          "id": "definition:fc9838b58e42278684dd",
           "identityEvidence": "SOURCE_IDENTITY",
           "kind": "DRIVER",
           "name": "Sonos Advanced Favorites",
           "namespace": "dwinks",
-          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.1/SonosAdvFavorites.groovy"
+          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.2/SonosAdvFavorites.groovy"
         },
         {
-          "id": "definition:77b38e7feac5c47f68bf",
+          "id": "definition:1b0dae9a94bafd765f4b",
           "identityEvidence": "SOURCE_IDENTITY",
           "kind": "DRIVER",
           "name": "Sonos Advanced Group",
           "namespace": "dwinks",
-          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.1/SonosAdvGroup.groovy"
+          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.2/SonosAdvGroup.groovy"
         },
         {
-          "id": "definition:06008e89d1ece49e70a4",
+          "id": "definition:ae52a0f5c5ae8839dba7",
           "identityEvidence": "SOURCE_IDENTITY",
           "kind": "DRIVER",
           "name": "Sonos Advanced Player",
           "namespace": "dwinks",
-          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.1/SonosAdvPlayer.groovy"
+          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.2/SonosAdvPlayer.groovy"
         },
         {
-          "id": "definition:36b4ba948c2f290a7def",
+          "id": "definition:126982a0441cbd93c664",
           "identityEvidence": "SOURCE_IDENTITY",
           "kind": "DRIVER",
           "name": "Sonos Advanced Playlist",
           "namespace": "dwinks",
-          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.1/SonosAdvPlaylist.groovy"
+          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.2/SonosAdvPlaylist.groovy"
         },
         {
-          "id": "definition:71695adb42af03aa3abf",
+          "id": "definition:ab62782448ef59808363",
           "identityEvidence": "SOURCE_IDENTITY",
           "kind": "DRIVER",
           "name": "Sonos Advanced Queue",
           "namespace": "dwinks",
-          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.1/SonosAdvQueue.groovy"
+          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.2/SonosAdvQueue.groovy"
         },
         {
-          "id": "definition:935a6492f36346af6c66",
+          "id": "definition:43f368edd05232a8215c",
           "identityEvidence": "SOURCE_IDENTITY",
           "kind": "DRIVER",
           "name": "Sonos Advanced Secondaries",
           "namespace": "dwinks",
-          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.1/SonosAdvSecondaries.groovy"
+          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.2/SonosAdvSecondaries.groovy"
         },
         {
-          "id": "definition:778821924d1ff46744cf",
+          "id": "definition:d00924db64a18944860b",
           "identityEvidence": "SOURCE_IDENTITY",
           "kind": "DRIVER",
           "name": "Sonos Advanced Sleep Timer",
           "namespace": "dwinks",
-          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.1/SonosAdvSleepTimer.groovy"
+          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.2/SonosAdvSleepTimer.groovy"
         },
         {
-          "id": "definition:674278218cdd1fb9ecf6",
+          "id": "definition:8d9be4ac11477a58b804",
           "identityEvidence": "SOURCE_IDENTITY",
           "kind": "DRIVER",
           "name": "Sonos Advanced Snapshot",
           "namespace": "dwinks",
-          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.1/SonosAdvSnapshot.groovy"
+          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.2/SonosAdvSnapshot.groovy"
         }
       ],
       "description": "Advanced app and driver for Sonos speakers. Allows non-interrupting TTS, grouping control, and more.",
@@ -93555,7 +93549,7 @@
         "Multimedia",
         "Speakers"
       ],
-      "version": "0.20.1"
+      "version": "0.20.2"
     },
     {
       "author": "Schwark Satyavolu",
@@ -110874,7 +110868,7 @@
       "author": "Albert Mulder",
       "category": "Integrations",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-12-03",
+      "dateReleased": "2026-12-04",
       "definitions": [
         {
           "id": "definition:9ff933129b9aaad58110",
@@ -110931,6 +110925,22 @@
           "name": "YoLink PowerFailureAlarm Device Local",
           "namespace": "almulder",
           "sourceUrl": "https://raw.githubusercontent.com/almulder/Hubitat-Drivers/main/Yolink%20Local%20Hub/Drivers/YoLink%20PowerFailureAlarm%20Device%20Local.groovy"
+        },
+        {
+          "id": "definition:af18042c23b822d2033e",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": "YoLink SmartRemoter Device Local",
+          "namespace": "almulder",
+          "sourceUrl": "https://raw.githubusercontent.com/almulder/Hubitat-Drivers/main/Yolink%20Local%20Hub/Drivers/YoLink%20SmartRemoter%20Device%20Local.groovy"
+        },
+        {
+          "id": "definition:5a8992947bc118fb84a0",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": "YoLink Switch Device Local",
+          "namespace": "almulder",
+          "sourceUrl": "https://raw.githubusercontent.com/almulder/Hubitat-Drivers/main/Yolink%20Local%20Hub/Drivers/YoLink%20Switch%20Device%20Local.groovy"
         },
         {
           "id": "definition:6fb2b36951cbe84f5e31",
@@ -114040,7 +114050,7 @@
       "author": "Jeff Page (@jtp10181)",
       "category": "Control",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2023-12-10",
+      "dateReleased": "2026-12-04",
       "definitions": [
         {
           "id": "definition:3e510b3ba2c1889f7944",
@@ -114143,7 +114153,7 @@
         "Lights & Switches",
         "ZWave"
       ],
-      "version": "2.0.2"
+      "version": "2.0.4"
     },
     {
       "author": "Denny Page",
@@ -140427,5 +140437,5 @@
     }
   ],
   "schemaVersion": "1.0",
-  "snapshotGenerated": "2026-12-04T01:15:51Z"
+  "snapshotGenerated": "2026-12-05T08:06:37Z"
 }
