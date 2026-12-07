@@ -1,9 +1,27 @@
 # HPM package changes - weekly digest
 
-Latest observation: `2026-12-06T07:53:12Z`.
+Latest observation: `2026-12-07T08:39:21Z`.
 
-**57 package change(s):** added 6, declared definitions changed 6, manifest changed 1, source location changed 10, updated 50
+**75 package change(s):** added 8, declared definitions changed 6, manifest changed 1, removed 10, source location changed 11, updated 56
 
+- [zigbee-graph: removed.](https://codeberg.org/dan-danache/hubitat/raw/branch/main/zigbee-graph-app/packageManifest.json)
+- [Zigbee Map: removed.](https://codeberg.org/dan-danache/hubitat/raw/branch/main/zigbee-map-app/packageManifest.json)
+- [Watchtower: removed.](https://codeberg.org/dan-danache/hubitat/raw/branch/main/watchtower-app/packageManifest.json)
+- [Sonos Advanced Controller: updated, changed source location.](https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json)
+- [Minoston Mini Plug Dimmer (100%): added.](https://raw.githubusercontent.com/heatvent/hubitat-drivers/main/packageManifest/minoston-mini-plug-dimmer.json)
+- [MCP Rule Server: updated.](https://raw.githubusercontent.com/kingpanther13/Hubitat-local-MCP-server/main/packageManifest.json)
+- [Lumos: removed.](https://codeberg.org/dan-danache/hubitat/raw/branch/main/lumos-app/packageManifest.json)
+- [LGTV with webOS: removed.](https://codeberg.org/dan-danache/hubitat/raw/branch/main/lgtv-drivers/packageManifest.json)
+- [IKEA Zigbee drivers: removed.](https://codeberg.org/dan-danache/hubitat/raw/branch/main/ikea-zigbee-drivers/packageManifest.json)
+- [Hubitat drivers for NodOn smart devices.: removed.](https://codeberg.org/dan-danache/hubitat/raw/branch/main/nodon-drivers/packageManifest.json)
+- [Hub-a-Dashery: removed.](https://codeberg.org/dan-danache/hubitat/raw/branch/main/hub-a-dashery-app/packageManifest.json)
+- [Hub Metric Graphing: updated.](https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Metric_Graphing/main/packageManifest.json)
+- [Hub Flow Builder: added.](https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Flow_Builder/main/packageManifest.json)
+- [Hub Device Graphing: updated.](https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Device_Graphing/main/packageManifest.json)
+- [GE/Jasco Enbrighten Switch & Dimmer (Multi): updated.](https://raw.githubusercontent.com/heatvent/hubitat-drivers/main/packageManifest.json)
+- [EMS-ESP Gateway: removed.](https://codeberg.org/dan-danache/hubitat/raw/branch/main/ems-esp-driver/packageManifest.json)
+- [Dashboard Widgets: removed.](https://codeberg.org/dan-danache/hubitat/raw/branch/main/dashboard-widgets-driver/packageManifest.json)
+- [Automation Map: updated.](https://raw.githubusercontent.com/GordonThelander/hubitat-automation-map/main/packageManifest.json)
 - [Tuya Temperature Humidity Illuminance LCD Display with a Clock: updated.](https://raw.githubusercontent.com/kkossev/Hubitat/development/Drivers/Tuya%20Temperature%20Humidity%20Illuminance%20LCD%20Display%20with%20a%20Clock/packageManifest.json)
 - [ThirdReality Zigbee Drivers: updated.](https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/thirdreality/packageManifest.json)
 - [Sinopé Drivers: updated.](https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/sinope/packageManifest.json)
