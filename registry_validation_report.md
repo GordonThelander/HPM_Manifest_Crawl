@@ -1,12 +1,12 @@
 # Registry validation report
 
-- Snapshot: `2026-12-07T08:39:21Z`
+- Snapshot: `2026-12-08T11:03:21Z`
 - HPM repositories in master list: **232**
-- Repositories fetched successfully: **230**
-- Packages indexed: **987**
+- Repositories fetched successfully: **231**
+- Packages indexed: **998**
 - Source-definition pass completed: **true**
 - Cache used: No - first/network run; 0 network fetches and zero cache hits.
-- Recorded fetch/parse errors: **14**
+- Recorded fetch/parse errors: **13**
 
 ## A. Dead rules
 
@@ -137,7 +137,7 @@ Live-HPM note: no HPM package currently matches the canary substring.
 | --- | --- | --- | --- | --- |
 | shelly-native | Shelly Integration | driverName | Shelly | 9 |
 | shelly-mqtt | Shelly MQTT Variant | driverName | Shelly | 9 |
-| ring | Ring Integration | driverName | Ring | 17 |
+| ring | Ring Integration | driverName | Ring | 19 |
 | matter-bridge | Matter Bridge / Controller | driverName | Matter | 7 |
 
 ## D. Entries with no dependencies
@@ -197,7 +197,7 @@ Maker API three-entry false-collision canary: **PASS** if neither `home-assistan
 
 ## G. Unrepresented packages
 
-Total packages not matched by any registry entry: **884**
+Total packages not matched by any registry entry: **893**
 
 Candidate subset below is limited to category `Integrations` or tags containing `LAN` or `Cloud`, as specified.
 
@@ -243,6 +243,8 @@ Candidate subset below is limited to category `Integrations` or tags containing 
 | Community Code | WLED Driver | Integrations | LAN, Lights & Switches, Automations & Groups | https://www.hubitatcommunity.com/hpm/WLEDDriver/packageManifest.json |
 | Dale Coghlan (@dcoghlan) | Actron Connect Integration | Integrations | Cloud, Temperature & Humidity, Climate Control | https://raw.githubusercontent.com/dcoghlan/hubitat/main/Actron_Connect_Integration/packageManifest.json |
 | Dan Cox (level99) | Levoit Air Purifiers, Humidifiers, and Fans | Integrations | Cloud, Air Quality, Humidifier, Air Purifier, Fan | https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/levoitManifest.json |
+| Dan Danache | EMS-ESP Gateway | Utility | Climate Control, LAN | https://codeberg.org/dan-danache/hubitat/raw/branch/main/ems-esp-driver/packageManifest.json |
+| Dan Danache | LGTV with webOS | Utility | Appliances, LAN, Multimedia | https://codeberg.org/dan-danache/hubitat/raw/branch/main/lgtv-drivers/packageManifest.json |
 | Dan Healy (TheDanHealy) | Rental Automator | Integrations | Alarm Systems, Automations & Groups, Locks, Tools & Utilities | https://raw.githubusercontent.com/TheDanHealy/hubitat-rental-automator/main/packageManifest.json |
 | Daniel Winks | Gemini Text Rewriter | Utilities | Tools & Utilities, Cloud | https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/GeminiTextRewriter/packageManifest.json |
 | DarwinsDen | Tesla Powerwall Manager | Integrations | Energy Monitoring | https://raw.githubusercontent.com/DarwinsDen/Tesla-Powerwall-Manager/main/packageManifest.json |
@@ -609,7 +611,6 @@ Candidate subset below is limited to category `Integrations` or tags containing 
 | manifest | https://raw.githubusercontent.com/GaryMilne/Hubitat-TileBuilder/main/packageManifestTileBuilder.json | JSON parse error: JSONDecodeError: Illegal trailing comma before end of object: line 61 column 139 (char 3182) |
 | manifest | https://raw.githubusercontent.com/HubitatCommunity/Hubitat-BetterLaundryMonitor/master/docs/Hubitat-BetterLaundryMonitor.json | JSON parse error: JSONDecodeError: Invalid control character at: line 3 column 89 (char 139) |
 | repository | http://hubconnect.hubitatcommunity.com/HPM/HubConnectManifest.json | non-HTTPS URL rejected: http://hubconnect.hubitatcommunity.com/HPM/HubConnectManifest.json |
-| repository | https://codeberg.org/dan-danache/hubitat/raw/branch/main/repository.json | The read operation timed out |
 | source | https://raw.githubusercontent.com/JeffreyZimms/Home-Environment-Aggregator/main/Home_Environment_Aggregator_and_Logic.groovy | HTTP 404 |
 | source | https://raw.githubusercontent.com/brianblank/HubitatHaywardAquaConnect/main/src/driver-HaywardTemperatureSensor.groovy | UTF-8 decode error: 'utf-8' codec can't decode byte 0xb0 in position 599: invalid start byte |
 | source | https://raw.githubusercontent.com/dcmeglio/hubitat-petnet/master/apps/Petnet_Integration.groovy | HTTP 404 |
@@ -632,8 +633,8 @@ Candidate subset below is limited to category `Integrations` or tags containing 
 | E. Schema defects | 0 |
 | F1. Duplicate identifiers | 0 |
 | F2. Genuine overlap pairs | 6 |
-| G. Unrepresented packages | 884 |
-| G candidate subset | 398 |
+| G. Unrepresented packages | 893 |
+| G candidate subset | 400 |
 
 ## H. Enrichment summary
 
@@ -643,13 +644,13 @@ The source pass is static and non-executing. Observations are implementation fac
 
 | Measure | Count |
 | --- | --- |
-| Distinct source URLs | 2411 |
-| Source URLs fetched | 2401 |
+| Distinct source URLs | 2456 |
+| Source URLs fetched | 2446 |
 | Source URLs failed | 10 |
-| Components attempted | 2427 |
-| Components fetched | 2417 |
-| Literal definitions verified | 2406 |
-| Components with observations | 2276 |
+| Components attempted | 2472 |
+| Components fetched | 2462 |
+| Literal definitions verified | 2451 |
+| Components with observations | 2321 |
 
 ### Official Hubitat documentation pass
 
