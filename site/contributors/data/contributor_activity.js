@@ -7495,415 +7495,6 @@ window.CONTRIBUTOR_ACTIVITY = {
     {
       "activity": [
         {
-          "category": "Integrations",
-          "changeTypes": [
-            "DECLARED_DEFINITIONS_CHANGED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:2f5f98f6b8cdbdd16271c98b",
-          "observedAt": "2026-09-16T03:36:32Z",
-          "observedCommit": null,
-          "packageId": "hpm:ea1bd527-214b-4a03-ac9e-8ef3c6e6fb34",
-          "packageName": "Dywarmic Towel Warmer Integration",
-          "summary": "Dywarmic Towel Warmer Integration: changed declared definitions."
-        },
-        {
-          "category": "Integrations",
-          "changeTypes": [
-            "DECLARED_DEFINITIONS_CHANGED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:62a4fce6215ee887d5ba1ff2",
-          "observedAt": "2026-09-16T03:36:32Z",
-          "observedCommit": null,
-          "packageId": "hpm:1c28d98d-56ab-4c54-8346-76cf62844b6e",
-          "packageName": "BWA Spa Manager - Cloud Control",
-          "summary": "BWA Spa Manager - Cloud Control: changed declared definitions."
-        },
-        {
-          "category": "Integrations",
-          "changeTypes": [
-            "DECLARED_DEFINITIONS_CHANGED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:9451b20eeb59294f93eb03f6",
-          "observedAt": "2026-09-16T03:36:32Z",
-          "observedCommit": null,
-          "packageId": "hpm:e2e6903b-cfa3-463c-901f-ed9364212df2",
-          "packageName": "Ambient Weather Station",
-          "summary": "Ambient Weather Station: changed declared definitions."
-        },
-        {
-          "category": "Integrations",
-          "changeTypes": [
-            "DECLARED_DEFINITIONS_CHANGED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:97a9962cdc33c5861be77f5e",
-          "observedAt": "2026-09-16T03:36:32Z",
-          "observedCommit": null,
-          "packageId": "hpm:ebb61aa6-f4d7-47f7-98df-b66bd1a319fc",
-          "packageName": "BWA Spa Manager - Local TCP Direct Connection Device Driver",
-          "summary": "BWA Spa Manager - Local TCP Direct Connection Device Driver: changed declared definitions."
-        },
-        {
-          "category": "Integrations",
-          "changeTypes": [
-            "DECLARED_DEFINITIONS_CHANGED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:abfe5cfe0f863134d138e57e",
-          "observedAt": "2026-09-16T03:36:32Z",
-          "observedCommit": null,
-          "packageId": "hpm:36ae3325-5561-426e-a706-384c151f8a7d",
-          "packageName": "Weight Guru Bathroom Scale Integration",
-          "summary": "Weight Guru Bathroom Scale Integration: changed declared definitions."
-        },
-        {
-          "category": "Integrations",
-          "changeTypes": [
-            "DECLARED_DEFINITIONS_CHANGED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:b5bb75b587231cbdc8162bae",
-          "observedAt": "2026-09-16T03:36:32Z",
-          "observedCommit": null,
-          "packageId": "hpm:3a1f5145-0c95-476b-bf68-bfd7b26a7066",
-          "packageName": "EZsalt Tank Monitoring & Integration",
-          "summary": "EZsalt Tank Monitoring & Integration: changed declared definitions."
-        },
-        {
-          "category": "Integrations",
-          "changeTypes": [
-            "DECLARED_DEFINITIONS_CHANGED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:c7f58673d500055ed4e613bb",
-          "observedAt": "2026-09-16T03:36:32Z",
-          "observedCommit": null,
-          "packageId": "hpm:49511ba9-436d-4db4-b5ef-fa70a04b7217",
-          "packageName": "Battery Level Watcher",
-          "summary": "Battery Level Watcher: changed declared definitions."
-        },
-        {
-          "category": "Integrations",
-          "changeTypes": [
-            "ADDED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:2f4b26dde058b7f1fdb97a04",
-          "observedAt": "2026-11-22T07:08:54Z",
-          "observedCommit": null,
-          "packageId": "hpm:6296a84e-8169-4314-89ae-a98b077841a5",
-          "packageName": "Daikin HVAC Split Manager",
-          "summary": "Daikin HVAC Split Manager: added."
-        },
-        {
-          "category": "Integrations",
-          "changeTypes": [
-            "ADDED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:ea82ebcd15f8854bac90c9e9",
-          "observedAt": "2026-11-23T07:55:28Z",
-          "observedCommit": null,
-          "packageId": "manifest:2d2cb474b2d79e379d00",
-          "packageName": "Ecovacs GOAT A3000 Mower (Home Assistant WebSocket)",
-          "summary": "Ecovacs GOAT A3000 Mower (Home Assistant WebSocket): added."
-        },
-        {
-          "category": "Integrations",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:175aa1da85837b76eab99653",
-          "observedAt": "2026-11-24T10:09:50Z",
-          "observedCommit": null,
-          "packageId": "hpm:ebb61aa6-f4d7-47f7-98df-b66bd1a319fc",
-          "packageName": "BWA Spa Manager - Local TCP Direct Connection Device Driver",
-          "summary": "BWA Spa Manager - Local TCP Direct Connection Device Driver: updated."
-        },
-        {
-          "category": "Integrations",
-          "changeTypes": [
-            "DECLARED_DEFINITIONS_CHANGED",
-            "SOURCE_LOCATION_CHANGED",
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:27ff54335cbfc0a561889dba",
-          "observedAt": "2026-11-24T10:09:50Z",
-          "observedCommit": null,
-          "packageId": "hpm:e2e6903b-cfa3-463c-901f-ed9364212df2",
-          "packageName": "Ambient Weather Station",
-          "summary": "Ambient Weather Station: updated, changed source location, changed declared definitions."
-        },
-        {
-          "category": "Integrations",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:79e4f34358a6e45f9c6721eb",
-          "observedAt": "2026-11-25T08:54:56Z",
-          "observedCommit": null,
-          "packageId": "hpm:ea1bd527-214b-4a03-ac9e-8ef3c6e6fb34",
-          "packageName": "Dywarmic Towel Warmer Integration",
-          "summary": "Dywarmic Towel Warmer Integration: updated."
-        },
-        {
-          "category": "Integrations",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:d448334451f8fc3a28b5d283",
-          "observedAt": "2026-11-26T08:39:41Z",
-          "observedCommit": null,
-          "packageId": "hpm:ebb61aa6-f4d7-47f7-98df-b66bd1a319fc",
-          "packageName": "BWA Spa Manager - Local TCP Direct Connection Device Driver",
-          "summary": "BWA Spa Manager - Local TCP Direct Connection Device Driver: updated."
-        },
-        {
-          "category": "Integrations",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:6dbd3b2d83747411b51fa9e5",
-          "observedAt": "2026-11-27T08:50:37Z",
-          "observedCommit": null,
-          "packageId": "hpm:ebb61aa6-f4d7-47f7-98df-b66bd1a319fc",
-          "packageName": "BWA Spa Manager - Local TCP Direct Connection Device Driver",
-          "summary": "BWA Spa Manager - Local TCP Direct Connection Device Driver: updated."
-        },
-        {
-          "category": "Safety & Security",
-          "changeTypes": [
-            "ADDED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:cb37bd3e3c4896171cc76ac9",
-          "observedAt": "2026-12-01T16:19:12Z",
-          "observedCommit": null,
-          "packageId": "hpm:7b3e8c4a-9d12-4f6a-8e3b-5a9c1d2e4f7b",
-          "packageName": "Alexa Ring Location & Dashboard Sync",
-          "summary": "Alexa Ring Location & Dashboard Sync: added."
-        },
-        {
-          "category": "Integrations",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:362f557f404c230d55d4d596",
-          "observedAt": "2026-12-05T08:06:37Z",
-          "observedCommit": null,
-          "packageId": "hpm:e2e6903b-cfa3-463c-901f-ed9364212df2",
-          "packageName": "Ambient Weather Station",
-          "summary": "Ambient Weather Station: updated."
-        }
-      ],
-      "appCount": 10,
-      "categories": [
-        {
-          "name": "Convenience",
-          "packageCount": 1
-        },
-        {
-          "name": "Integrations",
-          "packageCount": 10
-        },
-        {
-          "name": "Safety & Security",
-          "packageCount": 1
-        }
-      ],
-      "currentPackageCount": 12,
-      "currentRank": 16,
-      "driverCount": 16,
-      "id": "contributor:076e5477ab8ec37a09b7",
-      "name": "Kurt Sanders",
-      "observedActivityCount": 16,
-      "packages": [
-        {
-          "appCount": 1,
-          "category": "Safety & Security",
-          "communityUrl": null,
-          "documentationUrl": "https://github.com/KurtSanders/Hubitat-Ring-Alarm-Display-Dashboard",
-          "driverCount": 1,
-          "id": "hpm:7b3e8c4a-9d12-4f6a-8e3b-5a9c1d2e4f7b",
-          "manifestUrl": "https://raw.githubusercontent.com/KurtSanders/Hubitat-Ring-Alarm-Display-Dashboard/main/packageManifest.json",
-          "name": "Alexa Ring Location & Dashboard Sync",
-          "publisherDate": "2026-11-29",
-          "repositoryUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/master/repository.json",
-          "version": "1.0.0"
-        },
-        {
-          "appCount": 2,
-          "category": "Integrations",
-          "communityUrl": null,
-          "documentationUrl": "https://github.com/KurtSanders/STAmbientWeather/blob/master/README.md",
-          "driverCount": 3,
-          "id": "hpm:e2e6903b-cfa3-463c-901f-ed9364212df2",
-          "manifestUrl": "https://raw.githubusercontent.com/KurtSanders/STAmbientWeather/master/hubitat/packageManifest.json",
-          "name": "Ambient Weather Station",
-          "publisherDate": "2026-12-03",
-          "repositoryUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/master/repository.json",
-          "version": "7.1.0"
-        },
-        {
-          "appCount": 1,
-          "category": "Integrations",
-          "communityUrl": "https://community.hubitat.com/",
-          "documentationUrl": "https://github.com/KurtSanders/HubitatPackages/tree/master/resources/apps/Battery%20Level%20Watchert#readme",
-          "driverCount": 0,
-          "id": "hpm:49511ba9-436d-4db4-b5ef-fa70a04b7217",
-          "manifestUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/refs/heads/master/resources/apps/Battery%20Level%20Watcher/packageManifest.json",
-          "name": "Battery Level Watcher",
-          "publisherDate": "2026-06-10",
-          "repositoryUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/master/repository.json",
-          "version": null
-        },
-        {
-          "appCount": 1,
-          "category": "Integrations",
-          "communityUrl": "https://community.hubitat.com/t/release-hb-bwa-spamanager/128842",
-          "documentationUrl": "https://github.com/KurtSanders/HBBWASpaManager/blob/master/README.md",
-          "driverCount": 4,
-          "id": "hpm:1c28d98d-56ab-4c54-8346-76cf62844b6e",
-          "manifestUrl": "https://raw.githubusercontent.com/KurtSanders/HBBWASpaManager/refs/heads/master/Cloud-Control/packageManifest.json",
-          "name": "BWA Spa Manager - Cloud Control",
-          "publisherDate": "2025-03-07",
-          "repositoryUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/master/repository.json",
-          "version": "2.0.1"
-        },
-        {
-          "appCount": 1,
-          "category": "Integrations",
-          "communityUrl": "https://community.hubitat.com/t/release-new-bwa-spa-manager-cloud-control-direct-local-tcp/151421",
-          "documentationUrl": "https://github.com/KurtSanders/HBBWASpaManager/blob/master/README.md",
-          "driverCount": 2,
-          "id": "hpm:ebb61aa6-f4d7-47f7-98df-b66bd1a319fc",
-          "manifestUrl": "https://raw.githubusercontent.com/KurtSanders/HBBWASpaManager/refs/heads/master/Local-Control/packageManifest.json",
-          "name": "BWA Spa Manager - Local TCP Direct Connection Device Driver",
-          "publisherDate": "2026-11-26",
-          "repositoryUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/master/repository.json",
-          "version": "2.3.1"
-        },
-        {
-          "appCount": 1,
-          "category": "Integrations",
-          "communityUrl": null,
-          "documentationUrl": "https://github.com/kurtsanders/Hubitat-Daiken-Split-Manager#readme",
-          "driverCount": 1,
-          "id": "hpm:6296a84e-8169-4314-89ae-a98b077841a5",
-          "manifestUrl": "https://raw.githubusercontent.com/KurtSanders/Hubitat-Daiken-Split-Manager/refs/heads/main/packageManifest.json",
-          "name": "Daikin HVAC Split Manager",
-          "publisherDate": "2026-11-20",
-          "repositoryUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/master/repository.json",
-          "version": "1.0.0"
-        },
-        {
-          "appCount": 1,
-          "category": "Integrations",
-          "communityUrl": null,
-          "documentationUrl": "https://github.com/KurtSanders/Hubitat-Dywarmic-Integration/tree/main?tab=readme-ov-file#hubitat-dywarmic-integration",
-          "driverCount": 1,
-          "id": "hpm:ea1bd527-214b-4a03-ac9e-8ef3c6e6fb34",
-          "manifestUrl": "https://raw.githubusercontent.com/KurtSanders/Hubitat-Dywarmic-Integration/refs/heads/main/packageManifest.json",
-          "name": "Dywarmic Towel Warmer Integration",
-          "publisherDate": "2026-11-24",
-          "repositoryUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/master/repository.json",
-          "version": "1.0.0"
-        },
-        {
-          "appCount": 0,
-          "category": "Integrations",
-          "communityUrl": "https://community.hubitat.com/",
-          "documentationUrl": "https://github.com/kurtsanders/Hubitat-Ecovacs-GOAT-Mower/blob/main/README.md",
-          "driverCount": 1,
-          "id": "manifest:2d2cb474b2d79e379d00",
-          "manifestUrl": "https://raw.githubusercontent.com/kurtsanders/Hubitat-Ecovacs-GOAT-Mower/main/packageManifest.json",
-          "name": "Ecovacs GOAT A3000 Mower (Home Assistant WebSocket)",
-          "publisherDate": "2026-11-22",
-          "repositoryUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/master/repository.json",
-          "version": "1.1.1"
-        },
-        {
-          "appCount": 0,
-          "category": "Integrations",
-          "communityUrl": "https://community.hubitat.com/",
-          "documentationUrl": "https://github.com/KurtSanders/HubitatPackages/tree/master/resources/apps/EZSalt#readme",
-          "driverCount": 1,
-          "id": "hpm:3a1f5145-0c95-476b-bf68-bfd7b26a7066",
-          "manifestUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/refs/heads/master/resources/apps/EZSalt/packageManifest.json",
-          "name": "EZsalt Tank Monitoring & Integration",
-          "publisherDate": "2025-05-29",
-          "repositoryUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/master/repository.json",
-          "version": null
-        },
-        {
-          "appCount": 1,
-          "category": "Convenience",
-          "communityUrl": "https://community.hubitat.com/t/pre-release-new-hubitat-fun-api-response-app-idioms-jokes-trivia-poems-quotes-riddles/153331",
-          "documentationUrl": "https://github.com/KurtSanders/Hubitat-Fun-Api-Responses/tree/main?tab=readme-ov-file#hubitat-fun-api-responses-app",
-          "driverCount": 1,
-          "id": "hpm:fc591262-b4f6-43ad-9f22-6f3ac349227d",
-          "manifestUrl": "https://raw.githubusercontent.com/KurtSanders/Hubitat-Fun-Api-Responses/refs/heads/main/packageManifest.json",
-          "name": "Fun Api Responses",
-          "publisherDate": "2026-1-13",
-          "repositoryUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/master/repository.json",
-          "version": "0.1.6"
-        },
-        {
-          "appCount": 1,
-          "category": "Integrations",
-          "communityUrl": null,
-          "documentationUrl": "https://github.com/KurtSanders/Hubitat-Xbar#hubitat--xbar-for-use-with-hubitat-elevation--apple",
-          "driverCount": 0,
-          "id": "hpm:c2e721d7-a207-452c-b7f6-e77634e3d59b",
-          "manifestUrl": "https://raw.githubusercontent.com/KurtSanders/Hubitat-Xbar/main/packageManifest.json",
-          "name": "Hubitat on Apple Menubar",
-          "publisherDate": "2023-06-25",
-          "repositoryUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/master/repository.json",
-          "version": "1.0.4"
-        },
-        {
-          "appCount": 0,
-          "category": "Integrations",
-          "communityUrl": "https://community.hubitat.com/",
-          "documentationUrl": "https://github.com/KurtSanders/HubitatPackages/tree/master/resources/apps/Weight-Guru",
-          "driverCount": 1,
-          "id": "hpm:36ae3325-5561-426e-a706-384c151f8a7d",
-          "manifestUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/refs/heads/master/resources/apps/Weight-Guru/packageManifest.json",
-          "name": "Weight Guru Bathroom Scale Integration",
-          "publisherDate": "2025-05-29",
-          "repositoryUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/master/repository.json",
-          "version": null
-        }
-      ]
-    },
-    {
-      "activity": [
-        {
           "category": "Control",
           "changeTypes": [
             "UPDATED"
@@ -8826,6 +8417,20 @@ window.CONTRIBUTOR_ACTIVITY = {
           "packageId": "hpm:118e71c2-286f-418d-8966-45934dbd0584",
           "packageName": "Android TV Remote",
           "summary": "Android TV Remote: updated."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:04107bfce75cfa892c7da067",
+          "observedAt": "2026-12-09T11:45:08Z",
+          "observedCommit": null,
+          "packageId": "hpm:def8f260-cdb5-40c2-9226-000c38272e6a",
+          "packageName": "Log Monitor",
+          "summary": "Log Monitor: updated."
         }
       ],
       "appCount": 6,
@@ -8844,11 +8449,11 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 11,
-      "currentRank": 17,
+      "currentRank": 16,
       "driverCount": 16,
       "id": "contributor:7875859b9cf29ece5325",
       "name": "hubitrep",
-      "observedActivityCount": 66,
+      "observedActivityCount": 67,
       "packages": [
         {
           "appCount": 1,
@@ -8937,9 +8542,9 @@ window.CONTRIBUTOR_ACTIVITY = {
           "id": "hpm:def8f260-cdb5-40c2-9226-000c38272e6a",
           "manifestUrl": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/LogMonitor/packageManifest.json",
           "name": "Log Monitor",
-          "publisherDate": "2026-12-05",
+          "publisherDate": "2026-12-08",
           "repositoryUrl": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/repository.json",
-          "version": "1.2.6"
+          "version": "1.2.7"
         },
         {
           "appCount": 0,
@@ -9407,7 +9012,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 11,
-      "currentRank": 18,
+      "currentRank": 17,
       "driverCount": 16,
       "id": "contributor:580a29544b06f5abedef",
       "name": "James Shimota",
@@ -9617,7 +9222,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 11,
-      "currentRank": 19,
+      "currentRank": 18,
       "driverCount": 28,
       "id": "contributor:f660df350c7b06eed270",
       "name": "Jeff Page (@jtp10181)",
@@ -9782,7 +9387,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 11,
-      "currentRank": 20,
+      "currentRank": 19,
       "driverCount": 7,
       "id": "contributor:bb8dd3e723046510f0bc",
       "name": "Joel Wetzel",
@@ -9930,6 +9535,472 @@ window.CONTRIBUTOR_ACTIVITY = {
           "publisherDate": "2026-01-18",
           "repositoryUrl": "https://raw.githubusercontent.com/joelwetzel/HubitatPackages/master/repository.json",
           "version": "2.0.6"
+        }
+      ]
+    },
+    {
+      "activity": [
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "DECLARED_DEFINITIONS_CHANGED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:2f5f98f6b8cdbdd16271c98b",
+          "observedAt": "2026-09-16T03:36:32Z",
+          "observedCommit": null,
+          "packageId": "hpm:ea1bd527-214b-4a03-ac9e-8ef3c6e6fb34",
+          "packageName": "Dywarmic Towel Warmer Integration",
+          "summary": "Dywarmic Towel Warmer Integration: changed declared definitions."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "DECLARED_DEFINITIONS_CHANGED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:62a4fce6215ee887d5ba1ff2",
+          "observedAt": "2026-09-16T03:36:32Z",
+          "observedCommit": null,
+          "packageId": "hpm:1c28d98d-56ab-4c54-8346-76cf62844b6e",
+          "packageName": "BWA Spa Manager - Cloud Control",
+          "summary": "BWA Spa Manager - Cloud Control: changed declared definitions."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "DECLARED_DEFINITIONS_CHANGED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:9451b20eeb59294f93eb03f6",
+          "observedAt": "2026-09-16T03:36:32Z",
+          "observedCommit": null,
+          "packageId": "hpm:e2e6903b-cfa3-463c-901f-ed9364212df2",
+          "packageName": "Ambient Weather Station",
+          "summary": "Ambient Weather Station: changed declared definitions."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "DECLARED_DEFINITIONS_CHANGED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:97a9962cdc33c5861be77f5e",
+          "observedAt": "2026-09-16T03:36:32Z",
+          "observedCommit": null,
+          "packageId": "hpm:ebb61aa6-f4d7-47f7-98df-b66bd1a319fc",
+          "packageName": "BWA Spa Manager - Local TCP Direct Connection Device Driver",
+          "summary": "BWA Spa Manager - Local TCP Direct Connection Device Driver: changed declared definitions."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "DECLARED_DEFINITIONS_CHANGED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:abfe5cfe0f863134d138e57e",
+          "observedAt": "2026-09-16T03:36:32Z",
+          "observedCommit": null,
+          "packageId": "hpm:36ae3325-5561-426e-a706-384c151f8a7d",
+          "packageName": "Weight Guru Bathroom Scale Integration",
+          "summary": "Weight Guru Bathroom Scale Integration: changed declared definitions."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "DECLARED_DEFINITIONS_CHANGED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:b5bb75b587231cbdc8162bae",
+          "observedAt": "2026-09-16T03:36:32Z",
+          "observedCommit": null,
+          "packageId": "hpm:3a1f5145-0c95-476b-bf68-bfd7b26a7066",
+          "packageName": "EZsalt Tank Monitoring & Integration",
+          "summary": "EZsalt Tank Monitoring & Integration: changed declared definitions."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "DECLARED_DEFINITIONS_CHANGED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:c7f58673d500055ed4e613bb",
+          "observedAt": "2026-09-16T03:36:32Z",
+          "observedCommit": null,
+          "packageId": "hpm:49511ba9-436d-4db4-b5ef-fa70a04b7217",
+          "packageName": "Battery Level Watcher",
+          "summary": "Battery Level Watcher: changed declared definitions."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:2f4b26dde058b7f1fdb97a04",
+          "observedAt": "2026-11-22T07:08:54Z",
+          "observedCommit": null,
+          "packageId": "hpm:6296a84e-8169-4314-89ae-a98b077841a5",
+          "packageName": "Daikin HVAC Split Manager",
+          "summary": "Daikin HVAC Split Manager: added."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:ea82ebcd15f8854bac90c9e9",
+          "observedAt": "2026-11-23T07:55:28Z",
+          "observedCommit": null,
+          "packageId": "manifest:2d2cb474b2d79e379d00",
+          "packageName": "Ecovacs GOAT A3000 Mower (Home Assistant WebSocket)",
+          "summary": "Ecovacs GOAT A3000 Mower (Home Assistant WebSocket): added."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:175aa1da85837b76eab99653",
+          "observedAt": "2026-11-24T10:09:50Z",
+          "observedCommit": null,
+          "packageId": "hpm:ebb61aa6-f4d7-47f7-98df-b66bd1a319fc",
+          "packageName": "BWA Spa Manager - Local TCP Direct Connection Device Driver",
+          "summary": "BWA Spa Manager - Local TCP Direct Connection Device Driver: updated."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "DECLARED_DEFINITIONS_CHANGED",
+            "SOURCE_LOCATION_CHANGED",
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:27ff54335cbfc0a561889dba",
+          "observedAt": "2026-11-24T10:09:50Z",
+          "observedCommit": null,
+          "packageId": "hpm:e2e6903b-cfa3-463c-901f-ed9364212df2",
+          "packageName": "Ambient Weather Station",
+          "summary": "Ambient Weather Station: updated, changed source location, changed declared definitions."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:79e4f34358a6e45f9c6721eb",
+          "observedAt": "2026-11-25T08:54:56Z",
+          "observedCommit": null,
+          "packageId": "hpm:ea1bd527-214b-4a03-ac9e-8ef3c6e6fb34",
+          "packageName": "Dywarmic Towel Warmer Integration",
+          "summary": "Dywarmic Towel Warmer Integration: updated."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:d448334451f8fc3a28b5d283",
+          "observedAt": "2026-11-26T08:39:41Z",
+          "observedCommit": null,
+          "packageId": "hpm:ebb61aa6-f4d7-47f7-98df-b66bd1a319fc",
+          "packageName": "BWA Spa Manager - Local TCP Direct Connection Device Driver",
+          "summary": "BWA Spa Manager - Local TCP Direct Connection Device Driver: updated."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:6dbd3b2d83747411b51fa9e5",
+          "observedAt": "2026-11-27T08:50:37Z",
+          "observedCommit": null,
+          "packageId": "hpm:ebb61aa6-f4d7-47f7-98df-b66bd1a319fc",
+          "packageName": "BWA Spa Manager - Local TCP Direct Connection Device Driver",
+          "summary": "BWA Spa Manager - Local TCP Direct Connection Device Driver: updated."
+        },
+        {
+          "category": "Safety & Security",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:cb37bd3e3c4896171cc76ac9",
+          "observedAt": "2026-12-01T16:19:12Z",
+          "observedCommit": null,
+          "packageId": "hpm:7b3e8c4a-9d12-4f6a-8e3b-5a9c1d2e4f7b",
+          "packageName": "Alexa Ring Location & Dashboard Sync",
+          "summary": "Alexa Ring Location & Dashboard Sync: added."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:362f557f404c230d55d4d596",
+          "observedAt": "2026-12-05T08:06:37Z",
+          "observedCommit": null,
+          "packageId": "hpm:e2e6903b-cfa3-463c-901f-ed9364212df2",
+          "packageName": "Ambient Weather Station",
+          "summary": "Ambient Weather Station: updated."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "REMOVED"
+          ],
+          "declarationRole": "PREVIOUS_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:073ae3545f56298da86d71ee",
+          "observedAt": "2026-12-09T11:45:08Z",
+          "observedCommit": null,
+          "packageId": "hpm:36ae3325-5561-426e-a706-384c151f8a7d",
+          "packageName": "Weight Guru Bathroom Scale Integration",
+          "summary": "Weight Guru Bathroom Scale Integration: removed."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "REMOVED"
+          ],
+          "declarationRole": "PREVIOUS_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:2cf8aa6b121509dbe85617eb",
+          "observedAt": "2026-12-09T11:45:08Z",
+          "observedCommit": null,
+          "packageId": "hpm:c2e721d7-a207-452c-b7f6-e77634e3d59b",
+          "packageName": "Hubitat on Apple Menubar",
+          "summary": "Hubitat on Apple Menubar: removed."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "REMOVED"
+          ],
+          "declarationRole": "PREVIOUS_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:424e8b23e19c31ee6fdd6661",
+          "observedAt": "2026-12-09T11:45:08Z",
+          "observedCommit": null,
+          "packageId": "hpm:1c28d98d-56ab-4c54-8346-76cf62844b6e",
+          "packageName": "BWA Spa Manager - Cloud Control",
+          "summary": "BWA Spa Manager - Cloud Control: removed."
+        },
+        {
+          "category": "Convenience",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:6ea32e8971d22d93641a23fa",
+          "observedAt": "2026-12-09T11:45:08Z",
+          "observedCommit": null,
+          "packageId": "hpm:a8c3e5f7-2d94-4b1e-9a6c-7e4f2d1b8a39",
+          "packageName": "Mailbox Watcher & Notifier",
+          "summary": "Mailbox Watcher & Notifier: added."
+        },
+        {
+          "category": "Convenience",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:81c3d042ca67105432b32c66",
+          "observedAt": "2026-12-09T11:45:08Z",
+          "observedCommit": null,
+          "packageId": "hpm:d4e7f2a1-8c3b-4e9d-a612-3f5b8e9c1d40",
+          "packageName": "Date & Time Utilities",
+          "summary": "Date & Time Utilities: added."
+        }
+      ],
+      "appCount": 9,
+      "categories": [
+        {
+          "name": "Convenience",
+          "packageCount": 3
+        },
+        {
+          "name": "Integrations",
+          "packageCount": 7
+        },
+        {
+          "name": "Safety & Security",
+          "packageCount": 1
+        }
+      ],
+      "currentPackageCount": 11,
+      "currentRank": 20,
+      "driverCount": 13,
+      "id": "contributor:076e5477ab8ec37a09b7",
+      "name": "Kurt Sanders",
+      "observedActivityCount": 21,
+      "packages": [
+        {
+          "appCount": 1,
+          "category": "Safety & Security",
+          "communityUrl": null,
+          "documentationUrl": "https://github.com/KurtSanders/Hubitat-Ring-Alarm-Display-Dashboard",
+          "driverCount": 1,
+          "id": "hpm:7b3e8c4a-9d12-4f6a-8e3b-5a9c1d2e4f7b",
+          "manifestUrl": "https://raw.githubusercontent.com/KurtSanders/Hubitat-Ring-Alarm-Display-Dashboard/main/packageManifest.json",
+          "name": "Alexa Ring Location & Dashboard Sync",
+          "publisherDate": "2026-11-29",
+          "repositoryUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/master/repository.json",
+          "version": "1.0.0"
+        },
+        {
+          "appCount": 2,
+          "category": "Integrations",
+          "communityUrl": null,
+          "documentationUrl": "https://github.com/KurtSanders/STAmbientWeather/blob/master/README.md",
+          "driverCount": 3,
+          "id": "hpm:e2e6903b-cfa3-463c-901f-ed9364212df2",
+          "manifestUrl": "https://raw.githubusercontent.com/KurtSanders/STAmbientWeather/master/hubitat/packageManifest.json",
+          "name": "Ambient Weather Station",
+          "publisherDate": "2026-12-03",
+          "repositoryUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/master/repository.json",
+          "version": "7.1.0"
+        },
+        {
+          "appCount": 1,
+          "category": "Integrations",
+          "communityUrl": "https://community.hubitat.com/",
+          "documentationUrl": "https://github.com/KurtSanders/HubitatPackages/tree/master/resources/apps/Battery%20Level%20Watchert#readme",
+          "driverCount": 0,
+          "id": "hpm:49511ba9-436d-4db4-b5ef-fa70a04b7217",
+          "manifestUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/refs/heads/master/resources/apps/Battery%20Level%20Watcher/packageManifest.json",
+          "name": "Battery Level Watcher",
+          "publisherDate": "2026-06-10",
+          "repositoryUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/master/repository.json",
+          "version": null
+        },
+        {
+          "appCount": 1,
+          "category": "Integrations",
+          "communityUrl": "https://community.hubitat.com/t/release-new-bwa-spa-manager-cloud-control-direct-local-tcp/151421",
+          "documentationUrl": "https://github.com/KurtSanders/HBBWASpaManager/blob/master/README.md",
+          "driverCount": 2,
+          "id": "hpm:ebb61aa6-f4d7-47f7-98df-b66bd1a319fc",
+          "manifestUrl": "https://raw.githubusercontent.com/KurtSanders/HBBWASpaManager/refs/heads/master/Local-Control/packageManifest.json",
+          "name": "BWA Spa Manager - Local TCP Direct Connection Device Driver",
+          "publisherDate": "2026-11-26",
+          "repositoryUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/master/repository.json",
+          "version": "2.3.1"
+        },
+        {
+          "appCount": 1,
+          "category": "Integrations",
+          "communityUrl": null,
+          "documentationUrl": "https://github.com/kurtsanders/Hubitat-Daiken-Split-Manager#readme",
+          "driverCount": 1,
+          "id": "hpm:6296a84e-8169-4314-89ae-a98b077841a5",
+          "manifestUrl": "https://raw.githubusercontent.com/KurtSanders/Hubitat-Daiken-Split-Manager/refs/heads/main/packageManifest.json",
+          "name": "Daikin HVAC Split Manager",
+          "publisherDate": "2026-11-20",
+          "repositoryUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/master/repository.json",
+          "version": "1.0.0"
+        },
+        {
+          "appCount": 0,
+          "category": "Convenience",
+          "communityUrl": null,
+          "documentationUrl": "https://github.com/KurtSanders/HubitatPackages/blob/master/resources/apps/Date-Time-Utilities/README.md",
+          "driverCount": 1,
+          "id": "hpm:d4e7f2a1-8c3b-4e9d-a612-3f5b8e9c1d40",
+          "manifestUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/refs/heads/master/resources/apps/Date-Time-Utilities/packageManifest.json",
+          "name": "Date & Time Utilities",
+          "publisherDate": "2026-12-06",
+          "repositoryUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/master/repository.json",
+          "version": "1.1.0"
+        },
+        {
+          "appCount": 1,
+          "category": "Integrations",
+          "communityUrl": null,
+          "documentationUrl": "https://github.com/KurtSanders/Hubitat-Dywarmic-Integration/tree/main?tab=readme-ov-file#hubitat-dywarmic-integration",
+          "driverCount": 1,
+          "id": "hpm:ea1bd527-214b-4a03-ac9e-8ef3c6e6fb34",
+          "manifestUrl": "https://raw.githubusercontent.com/KurtSanders/Hubitat-Dywarmic-Integration/refs/heads/main/packageManifest.json",
+          "name": "Dywarmic Towel Warmer Integration",
+          "publisherDate": "2026-11-24",
+          "repositoryUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/master/repository.json",
+          "version": "1.0.0"
+        },
+        {
+          "appCount": 0,
+          "category": "Integrations",
+          "communityUrl": "https://community.hubitat.com/",
+          "documentationUrl": "https://github.com/kurtsanders/Hubitat-Ecovacs-GOAT-Mower/blob/main/README.md",
+          "driverCount": 1,
+          "id": "manifest:2d2cb474b2d79e379d00",
+          "manifestUrl": "https://raw.githubusercontent.com/kurtsanders/Hubitat-Ecovacs-GOAT-Mower/main/packageManifest.json",
+          "name": "Ecovacs GOAT A3000 Mower (Home Assistant WebSocket)",
+          "publisherDate": "2026-11-22",
+          "repositoryUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/master/repository.json",
+          "version": "1.1.1"
+        },
+        {
+          "appCount": 0,
+          "category": "Integrations",
+          "communityUrl": "https://community.hubitat.com/",
+          "documentationUrl": "https://github.com/KurtSanders/HubitatPackages/tree/master/resources/apps/EZSalt#readme",
+          "driverCount": 1,
+          "id": "hpm:3a1f5145-0c95-476b-bf68-bfd7b26a7066",
+          "manifestUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/refs/heads/master/resources/apps/EZSalt/packageManifest.json",
+          "name": "EZsalt Tank Monitoring & Integration",
+          "publisherDate": "2025-05-29",
+          "repositoryUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/master/repository.json",
+          "version": null
+        },
+        {
+          "appCount": 1,
+          "category": "Convenience",
+          "communityUrl": "https://community.hubitat.com/t/pre-release-new-hubitat-fun-api-response-app-idioms-jokes-trivia-poems-quotes-riddles/153331",
+          "documentationUrl": "https://github.com/KurtSanders/Hubitat-Fun-Api-Responses/tree/main?tab=readme-ov-file#hubitat-fun-api-responses-app",
+          "driverCount": 1,
+          "id": "hpm:fc591262-b4f6-43ad-9f22-6f3ac349227d",
+          "manifestUrl": "https://raw.githubusercontent.com/KurtSanders/Hubitat-Fun-Api-Responses/refs/heads/main/packageManifest.json",
+          "name": "Fun Api Responses",
+          "publisherDate": "2026-1-13",
+          "repositoryUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/master/repository.json",
+          "version": "0.1.6"
+        },
+        {
+          "appCount": 1,
+          "category": "Convenience",
+          "communityUrl": null,
+          "documentationUrl": "https://github.com/KurtSanders/HubitatPackages/blob/master/resources/apps/Malbox-Watcher-Notifier/README.md",
+          "driverCount": 1,
+          "id": "hpm:a8c3e5f7-2d94-4b1e-9a6c-7e4f2d1b8a39",
+          "manifestUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/refs/heads/master/resources/apps/Malbox-Watcher-Notifier/packageManifest.json",
+          "name": "Mailbox Watcher & Notifier",
+          "publisherDate": "2026-12-07",
+          "repositoryUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/master/repository.json",
+          "version": "1.1.0"
         }
       ]
     },
@@ -11577,6 +11648,20 @@ window.CONTRIBUTOR_ACTIVITY = {
           "packageId": "manifest:2198e51ff4278066f040",
           "packageName": "Roborock Integration",
           "summary": "Roborock Integration: updated."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:a77c57b48f734377e543befe",
+          "observedAt": "2026-12-09T11:45:08Z",
+          "observedCommit": null,
+          "packageId": "manifest:c57015f573a94b304002",
+          "packageName": "Sofabaton Integration",
+          "summary": "Sofabaton Integration: updated."
         }
       ],
       "appCount": 8,
@@ -11603,7 +11688,7 @@ window.CONTRIBUTOR_ACTIVITY = {
       "driverCount": 20,
       "id": "contributor:7eb31971c1852a991d3b",
       "name": "jdthomas24",
-      "observedActivityCount": 86,
+      "observedActivityCount": 87,
       "packages": [
         {
           "appCount": 1,
@@ -11731,9 +11816,9 @@ window.CONTRIBUTOR_ACTIVITY = {
           "id": "manifest:c57015f573a94b304002",
           "manifestUrl": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/SofaBaton%20Integration/packagemanifest.json",
           "name": "Sofabaton Integration",
-          "publisherDate": "2026-11-24",
+          "publisherDate": "2026-12-08",
           "repositoryUrl": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps/refs/heads/main/repo.json",
-          "version": "1.1.8"
+          "version": "1.1.9"
         }
       ]
     },
@@ -16415,6 +16500,20 @@ window.CONTRIBUTOR_ACTIVITY = {
           "packageId": "manifest:0e790c104c5764474664",
           "packageName": "SignalBricks Yale Lock",
           "summary": "SignalBricks Yale Lock: added."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:c8c019d19a21585c8b875d86",
+          "observedAt": "2026-12-09T11:45:08Z",
+          "observedCommit": null,
+          "packageId": "manifest:38e3d4685eb4cf17e6c0",
+          "packageName": "SignalBricks Telemetry",
+          "summary": "SignalBricks Telemetry: updated."
         }
       ],
       "appCount": 2,
@@ -16437,7 +16536,7 @@ window.CONTRIBUTOR_ACTIVITY = {
       "driverCount": 4,
       "id": "contributor:34f08322d454ddb6c2eb",
       "name": "Chris Ogden",
-      "observedActivityCount": 34,
+      "observedActivityCount": 35,
       "packages": [
         {
           "appCount": 0,
@@ -16500,9 +16599,9 @@ window.CONTRIBUTOR_ACTIVITY = {
           "id": "manifest:38e3d4685eb4cf17e6c0",
           "manifestUrl": "https://raw.githubusercontent.com/spinrag/hubitat/main/signalbricksTelemetry/packageManifest.json",
           "name": "SignalBricks Telemetry",
-          "publisherDate": "2026-12-01",
+          "publisherDate": "2026-12-09",
           "repositoryUrl": "https://raw.githubusercontent.com/spinrag/hubitat/main/repository.json",
-          "version": "1.9.6"
+          "version": "1.9.7"
         },
         {
           "appCount": 0,
@@ -19420,6 +19519,20 @@ window.CONTRIBUTOR_ACTIVITY = {
           "packageId": "hpm:09e55dc6-79f7-4c6e-91e6-48ca516b83bf",
           "packageName": "Automation Map",
           "summary": "Automation Map: updated."
+        },
+        {
+          "category": "Automations",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:59fa33a703d96929ea55ab26",
+          "observedAt": "2026-12-09T11:45:08Z",
+          "observedCommit": null,
+          "packageId": "hpm:4d7a2e91-0c35-4b8f-a6e2-9f1c3b5d7e80",
+          "packageName": "HAI Engine",
+          "summary": "HAI Engine: updated."
         }
       ],
       "appCount": 7,
@@ -19450,7 +19563,7 @@ window.CONTRIBUTOR_ACTIVITY = {
       "driverCount": 8,
       "id": "contributor:eeb2e858a103a96d7ff9",
       "name": "Gordon Thelander",
-      "observedActivityCount": 29,
+      "observedActivityCount": 30,
       "packages": [
         {
           "appCount": 1,
@@ -19487,9 +19600,9 @@ window.CONTRIBUTOR_ACTIVITY = {
           "id": "hpm:4d7a2e91-0c35-4b8f-a6e2-9f1c3b5d7e80",
           "manifestUrl": "https://raw.githubusercontent.com/GordonThelander/HAI-Engine/main/packageManifest.json",
           "name": "HAI Engine",
-          "publisherDate": "2026-12-06",
+          "publisherDate": "2026-12-09",
           "repositoryUrl": "https://raw.githubusercontent.com/GordonThelander/hubitat-LIFX-Light-Manager/main/repository.json",
-          "version": "1.0.4"
+          "version": "1.0.5"
         },
         {
           "appCount": 1,
@@ -30926,6 +31039,20 @@ window.CONTRIBUTOR_ACTIVITY = {
           "packageId": "hpm:01ae3fea-6b6a-4c58-8981-10140b1fefc8",
           "packageName": "OwnTracks",
           "summary": "OwnTracks: updated."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:b094c4118dded2c2ff0ffb5b",
+          "observedAt": "2026-12-09T11:45:08Z",
+          "observedCommit": null,
+          "packageId": "hpm:01ae3fea-6b6a-4c58-8981-10140b1fefc8",
+          "packageName": "OwnTracks",
+          "summary": "OwnTracks: updated."
         }
       ],
       "appCount": 1,
@@ -30940,7 +31067,7 @@ window.CONTRIBUTOR_ACTIVITY = {
       "driverCount": 2,
       "id": "contributor:87306824ba4899e14679",
       "name": "Lyle Pakula",
-      "observedActivityCount": 6,
+      "observedActivityCount": 7,
       "packages": [
         {
           "appCount": 1,
@@ -30951,7 +31078,7 @@ window.CONTRIBUTOR_ACTIVITY = {
           "id": "hpm:01ae3fea-6b6a-4c58-8981-10140b1fefc8",
           "manifestUrl": "https://raw.githubusercontent.com/wir3z/hubitat/main/owntracks-hubitat/packageManifest.json",
           "name": "OwnTracks",
-          "publisherDate": "2026-12-03",
+          "publisherDate": "2026-12-07",
           "repositoryUrl": "https://raw.githubusercontent.com/wir3z/hubitat/main/repository.json",
           "version": null
         }
@@ -34043,13 +34170,13 @@ window.CONTRIBUTOR_ACTIVITY = {
     }
   ],
   "currentContributorCount": 273,
-  "currentPackageCount": 998,
+  "currentPackageCount": 997,
   "dataset": "contributor-activity",
   "history": {
-    "attributedEventCount": 1088,
-    "eventCount": 1086,
+    "attributedEventCount": 1098,
+    "eventCount": 1096,
     "firstObservedAt": "2026-08-13T08:50:24Z",
-    "lastObservedAt": "2026-12-08T11:03:21Z"
+    "lastObservedAt": "2026-12-09T11:45:08Z"
   },
   "method": {
     "aliases": "not merged without explicit reviewed evidence",
@@ -34061,9 +34188,9 @@ window.CONTRIBUTOR_ACTIVITY = {
     "ranking": "unique packages in the current successful community package snapshot"
   },
   "observedContributorCount": 278,
-  "rankedPackageCount": 996,
+  "rankedPackageCount": 995,
   "schemaVersion": "1.0",
-  "snapshotGenerated": "2026-12-08T11:03:21Z",
+  "snapshotGenerated": "2026-12-09T11:45:08Z",
   "sources": {
     "changes": "package_changes.json",
     "definitions": "definitions.json",

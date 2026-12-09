@@ -433,7 +433,23 @@ window.IDENTITY_INDEX = {
     },
     {
       "evidence": "COMMUNITY_APP_LISTED",
-      "hpmMatches": [],
+      "hpmMatches": [
+        {
+          "basis": [
+            "EXACT_LINK"
+          ],
+          "packageId": "hpm:23b507e6-22ac-4a4e-bcda-f1969c174cd6",
+          "packageName": "Lumos"
+        },
+        {
+          "basis": [
+            "EXACT_LINK",
+            "EXACT_NAME"
+          ],
+          "packageId": "hpm:46ce50b6-6513-4ae9-b4a3-1d392294b35f",
+          "packageName": "Zigbee Map"
+        }
+      ],
       "id": "community-app:22d9c1d7e2597e342ec5",
       "kind": "APP",
       "lifecycleFlags": [],
@@ -1107,7 +1123,15 @@ window.IDENTITY_INDEX = {
     },
     {
       "evidence": "COMMUNITY_APP_LISTED",
-      "hpmMatches": [],
+      "hpmMatches": [
+        {
+          "basis": [
+            "EXACT_LINK"
+          ],
+          "packageId": "hpm:3762a0c1-b4dd-4e61-a521-04e36d8eadde",
+          "packageName": "Watchtower"
+        }
+      ],
       "id": "community-app:b7525ab8164d671dbde7",
       "kind": "APP",
       "lifecycleFlags": [],
@@ -1533,7 +1557,7 @@ window.IDENTITY_INDEX = {
     }
   ],
   "dataset": "identity-resolver",
-  "definitionCount": 2472,
+  "definitionCount": 2468,
   "definitions": [
     {
       "id": "definition:00e3747a40065d2c0645",
@@ -1554,31 +1578,6 @@ window.IDENTITY_INDEX = {
         "name": "Honeywell Home Integration Lyric and T Series Devices (cloud)"
       },
       "sourceUrl": "https://raw.githubusercontent.com/tyuhl/hubitat-honeywell-Maintenance/refs/heads/main/honeywellhomeapp.groovy"
-    },
-    {
-      "id": "definition:00f16df6024e131cbd7e",
-      "identities": [
-        {
-          "basis": "sourceIdentity",
-          "name": "Hubitat → XBar Plugin",
-          "namespace": "kurtsanders"
-        },
-        {
-          "basis": "manifestIdentity",
-          "name": "Hubitat → Xbar",
-          "namespace": "kurtsanders"
-        }
-      ],
-      "kind": "APP",
-      "package": {
-        "author": "Kurt Sanders",
-        "communityUrl": null,
-        "documentationUrl": "https://github.com/KurtSanders/Hubitat-Xbar#hubitat--xbar-for-use-with-hubitat-elevation--apple",
-        "id": "hpm:c2e721d7-a207-452c-b7f6-e77634e3d59b",
-        "manifestUrl": "https://raw.githubusercontent.com/KurtSanders/Hubitat-Xbar/main/packageManifest.json",
-        "name": "Hubitat on Apple Menubar"
-      },
-      "sourceUrl": "https://raw.githubusercontent.com/KurtSanders/Hubitat-Xbar/main/Hubitat%20%E2%86%92%20XBar%20Plugin.groovy"
     },
     {
       "id": "definition:0190c4366efb576a70ca",
@@ -6116,6 +6115,26 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://raw.githubusercontent.com/dennypage/hubitat/master/applications/simple-contact-reminders/simple-contact-reminders.groovy"
     },
     {
+      "id": "definition:60c7b6472be55c8fac6f",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "Mailbox Watcher & Notifier",
+          "namespace": "kurtsanders"
+        }
+      ],
+      "kind": "APP",
+      "package": {
+        "author": "Kurt Sanders",
+        "communityUrl": null,
+        "documentationUrl": "https://github.com/KurtSanders/HubitatPackages/blob/master/resources/apps/Malbox-Watcher-Notifier/README.md",
+        "id": "hpm:a8c3e5f7-2d94-4b1e-9a6c-7e4f2d1b8a39",
+        "manifestUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/refs/heads/master/resources/apps/Malbox-Watcher-Notifier/packageManifest.json",
+        "name": "Mailbox Watcher & Notifier"
+      },
+      "sourceUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/master/resources/apps/Malbox-Watcher-Notifier/MailboxWatcherNotifier.groovy"
+    },
+    {
       "id": "definition:6165461d3b6f037e3521",
       "identities": [
         {
@@ -7999,31 +8018,6 @@ window.IDENTITY_INDEX = {
         "name": "LockShare"
       },
       "sourceUrl": "https://raw.githubusercontent.com/eliotstocker/hubitat-lockshare/main/LockShare-Setup.groovy"
-    },
-    {
-      "id": "definition:8d44c11ca8b6fd973be4",
-      "identities": [
-        {
-          "basis": "sourceIdentity",
-          "name": "BWA Spa Manager",
-          "namespace": null
-        },
-        {
-          "basis": "manifestIdentity",
-          "name": "BWA Spa Manager",
-          "namespace": "kurtsanders"
-        }
-      ],
-      "kind": "APP",
-      "package": {
-        "author": "Kurt Sanders",
-        "communityUrl": "https://community.hubitat.com/t/release-hb-bwa-spamanager/128842",
-        "documentationUrl": "https://github.com/KurtSanders/HBBWASpaManager/blob/master/README.md",
-        "id": "hpm:1c28d98d-56ab-4c54-8346-76cf62844b6e",
-        "manifestUrl": "https://raw.githubusercontent.com/KurtSanders/HBBWASpaManager/refs/heads/master/Cloud-Control/packageManifest.json",
-        "name": "BWA Spa Manager - Cloud Control"
-      },
-      "sourceUrl": "https://raw.githubusercontent.com/KurtSanders/HBBWASpaManager/refs/heads/master/Cloud-Control/HBBWASpaManager_App.groovy"
     },
     {
       "id": "definition:8d72ed47c19f1126e152",
@@ -26231,31 +26225,6 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://raw.githubusercontent.com/HubitatCommunity/hubitat_ring_integration/v0.5.9/src/drivers/ring-virtual-light-with-siren.groovy"
     },
     {
-      "id": "definition:586cf6686dbe4d74199e",
-      "identities": [
-        {
-          "basis": "sourceIdentity",
-          "name": "HB BPA SPA Parent",
-          "namespace": null
-        },
-        {
-          "basis": "manifestIdentity",
-          "name": "HB BPA SPA Parent",
-          "namespace": "kurtsanders"
-        }
-      ],
-      "kind": "DRIVER",
-      "package": {
-        "author": "Kurt Sanders",
-        "communityUrl": "https://community.hubitat.com/t/release-hb-bwa-spamanager/128842",
-        "documentationUrl": "https://github.com/KurtSanders/HBBWASpaManager/blob/master/README.md",
-        "id": "hpm:1c28d98d-56ab-4c54-8346-76cf62844b6e",
-        "manifestUrl": "https://raw.githubusercontent.com/KurtSanders/HBBWASpaManager/refs/heads/master/Cloud-Control/packageManifest.json",
-        "name": "BWA Spa Manager - Cloud Control"
-      },
-      "sourceUrl": "https://raw.githubusercontent.com/KurtSanders/HBBWASpaManager/refs/heads/master/Cloud-Control/HBBWASpaManager_Parent_Device.groovy"
-    },
-    {
       "id": "definition:5871c52a058740bcc4f1",
       "identities": [
         {
@@ -34231,31 +34200,6 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://raw.githubusercontent.com/HubitatCommunity/CoCoHue/master/drivers/cocohue-rgb-bulb-driver.groovy"
     },
     {
-      "id": "definition:8de4bacdff80937ec312",
-      "identities": [
-        {
-          "basis": "sourceIdentity",
-          "name": "HB BWA SPA Switch",
-          "namespace": null
-        },
-        {
-          "basis": "manifestIdentity",
-          "name": "HB BWA SPA Switch",
-          "namespace": "kurtsanders"
-        }
-      ],
-      "kind": "DRIVER",
-      "package": {
-        "author": "Kurt Sanders",
-        "communityUrl": "https://community.hubitat.com/t/release-hb-bwa-spamanager/128842",
-        "documentationUrl": "https://github.com/KurtSanders/HBBWASpaManager/blob/master/README.md",
-        "id": "hpm:1c28d98d-56ab-4c54-8346-76cf62844b6e",
-        "manifestUrl": "https://raw.githubusercontent.com/KurtSanders/HBBWASpaManager/refs/heads/master/Cloud-Control/packageManifest.json",
-        "name": "BWA Spa Manager - Cloud Control"
-      },
-      "sourceUrl": "https://raw.githubusercontent.com/KurtSanders/HBBWASpaManager/refs/heads/master/Cloud-Control/HBBWASpaManager_Switch_Device.groovy"
-    },
-    {
       "id": "definition:8de654e17bf47912bec7",
       "identities": [
         {
@@ -39031,31 +38975,6 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://raw.githubusercontent.com/lgkahn/hubitat/master/rf9500.groovey"
     },
     {
-      "id": "definition:ab2233175c22938b07e2",
-      "identities": [
-        {
-          "basis": "sourceIdentity",
-          "name": "HB BWA SPA Pump",
-          "namespace": null
-        },
-        {
-          "basis": "manifestIdentity",
-          "name": "HB BWA SPA Pump",
-          "namespace": "kurtsanders"
-        }
-      ],
-      "kind": "DRIVER",
-      "package": {
-        "author": "Kurt Sanders",
-        "communityUrl": "https://community.hubitat.com/t/release-hb-bwa-spamanager/128842",
-        "documentationUrl": "https://github.com/KurtSanders/HBBWASpaManager/blob/master/README.md",
-        "id": "hpm:1c28d98d-56ab-4c54-8346-76cf62844b6e",
-        "manifestUrl": "https://raw.githubusercontent.com/KurtSanders/HBBWASpaManager/refs/heads/master/Cloud-Control/packageManifest.json",
-        "name": "BWA Spa Manager - Cloud Control"
-      },
-      "sourceUrl": "https://raw.githubusercontent.com/KurtSanders/HBBWASpaManager/refs/heads/master/Cloud-Control/HBBWASpaManager_Pump_Device.groovy"
-    },
-    {
       "id": "definition:ab248312ea6896d2bc4c",
       "identities": [
         {
@@ -39134,6 +39053,26 @@ window.IDENTITY_INDEX = {
         "name": "Eight Sleep Pod (Unofficial)"
       },
       "sourceUrl": "https://raw.githubusercontent.com/mateomanzari/hubitat-eight-sleep/main/drivers/EightSleepVoiceThermostat.groovy"
+    },
+    {
+      "id": "definition:ab58ebcbb2fc50cd4077",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "Mailbox Watcher Child",
+          "namespace": "kurtsanders"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Kurt Sanders",
+        "communityUrl": null,
+        "documentationUrl": "https://github.com/KurtSanders/HubitatPackages/blob/master/resources/apps/Malbox-Watcher-Notifier/README.md",
+        "id": "hpm:a8c3e5f7-2d94-4b1e-9a6c-7e4f2d1b8a39",
+        "manifestUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/refs/heads/master/resources/apps/Malbox-Watcher-Notifier/packageManifest.json",
+        "name": "Mailbox Watcher & Notifier"
+      },
+      "sourceUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/master/resources/apps/Malbox-Watcher-Notifier/MailboxWatcherChild.groovy"
     },
     {
       "id": "definition:ab7a19a3ebecc471c429",
@@ -41609,31 +41548,6 @@ window.IDENTITY_INDEX = {
         "name": "WLED Controller"
       },
       "sourceUrl": "https://raw.githubusercontent.com/almulder/Hubitat-Drivers/main/WLED/Drivers/WLED%20Controller.groovy"
-    },
-    {
-      "id": "definition:b8e470646b2c445247af",
-      "identities": [
-        {
-          "basis": "sourceIdentity",
-          "name": "Weight Guru Driver",
-          "namespace": null
-        },
-        {
-          "basis": "manifestIdentity",
-          "name": "Weight Guru Driver",
-          "namespace": "kurtsanders"
-        }
-      ],
-      "kind": "DRIVER",
-      "package": {
-        "author": "Kurt Sanders",
-        "communityUrl": "https://community.hubitat.com/",
-        "documentationUrl": "https://github.com/KurtSanders/HubitatPackages/tree/master/resources/apps/Weight-Guru",
-        "id": "hpm:36ae3325-5561-426e-a706-384c151f8a7d",
-        "manifestUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/refs/heads/master/resources/apps/Weight-Guru/packageManifest.json",
-        "name": "Weight Guru Bathroom Scale Integration"
-      },
-      "sourceUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/refs/heads/master/resources/apps/Weight-Guru/Weight%20Guru%20Driver.groovy"
     },
     {
       "id": "definition:b910d86b82bf89a34435",
@@ -48056,31 +47970,6 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://github.com/ShellyUSA/Hubitat-Drivers/releases/download/v2.17.8/ShellyDuoWWCW-v2.17.8.groovy"
     },
     {
-      "id": "definition:e165e73d80bff5b31605",
-      "identities": [
-        {
-          "basis": "sourceIdentity",
-          "name": "HB BWA SPA Thermostat",
-          "namespace": null
-        },
-        {
-          "basis": "manifestIdentity",
-          "name": "HB BWA SPA Thermostat",
-          "namespace": "kurtsanders"
-        }
-      ],
-      "kind": "DRIVER",
-      "package": {
-        "author": "Kurt Sanders",
-        "communityUrl": "https://community.hubitat.com/t/release-hb-bwa-spamanager/128842",
-        "documentationUrl": "https://github.com/KurtSanders/HBBWASpaManager/blob/master/README.md",
-        "id": "hpm:1c28d98d-56ab-4c54-8346-76cf62844b6e",
-        "manifestUrl": "https://raw.githubusercontent.com/KurtSanders/HBBWASpaManager/refs/heads/master/Cloud-Control/packageManifest.json",
-        "name": "BWA Spa Manager - Cloud Control"
-      },
-      "sourceUrl": "https://raw.githubusercontent.com/KurtSanders/HBBWASpaManager/refs/heads/master/Cloud-Control/HBBWASpaManager_Thermostat_Device.groovy"
-    },
-    {
       "id": "definition:e16de505224f40ded66f",
       "identities": [
         {
@@ -51301,6 +51190,26 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://raw.githubusercontent.com/augoisms/hubitat/master/rainforest-eagle/rainforest-eagle.driver.groovy"
     },
     {
+      "id": "definition:f69ce13fc60aa1b85461",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "Date & Time Utilities",
+          "namespace": "kurtsanders"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Kurt Sanders",
+        "communityUrl": null,
+        "documentationUrl": "https://github.com/KurtSanders/HubitatPackages/blob/master/resources/apps/Date-Time-Utilities/README.md",
+        "id": "hpm:d4e7f2a1-8c3b-4e9d-a612-3f5b8e9c1d40",
+        "manifestUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/refs/heads/master/resources/apps/Date-Time-Utilities/packageManifest.json",
+        "name": "Date & Time Utilities"
+      },
+      "sourceUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/master/resources/apps/Date-Time-Utilities/Date-Time-Utilities.groovy"
+    },
+    {
       "id": "definition:f6c0fd7ec640aca55a0a",
       "identities": [
         {
@@ -52579,5 +52488,5 @@ window.IDENTITY_INDEX = {
     "uploadsHubInventory": false
   },
   "schemaVersion": "1.0",
-  "snapshotGenerated": "2026-12-08T11:03:21Z"
+  "snapshotGenerated": "2026-12-09T11:45:08Z"
 };

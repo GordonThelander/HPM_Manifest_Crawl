@@ -2,7 +2,7 @@
   "counts": {
     "COMMUNITY_APP": 80,
     "COMMUNITY_DRIVER": 536,
-    "HPM_PACKAGE": 998,
+    "HPM_PACKAGE": 997,
     "OFFICIAL_DEVICE": 1089
   },
   "dataset": "package-explorer",
@@ -11,7 +11,7 @@
     "claimBoundaries": "Official, community, HPM, source and network evidence remain separately labelled.",
     "remoteContentRenderedAsText": true
   },
-  "recordCount": 2703,
+  "recordCount": 2702,
   "records": [
     {
       "category": "Button Controller Apps",
@@ -27756,126 +27756,6 @@
       "author": "Kurt Sanders",
       "category": "Integrations",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2025-03-07",
-      "definitions": [
-        {
-          "id": "definition:8d44c11ca8b6fd973be4",
-          "identityEvidence": "SOURCE_IDENTITY",
-          "kind": "APP",
-          "name": "BWA Spa Manager",
-          "namespace": null,
-          "sourceUrl": "https://raw.githubusercontent.com/KurtSanders/HBBWASpaManager/refs/heads/master/Cloud-Control/HBBWASpaManager_App.groovy"
-        },
-        {
-          "id": "definition:586cf6686dbe4d74199e",
-          "identityEvidence": "SOURCE_IDENTITY",
-          "kind": "DRIVER",
-          "name": "HB BPA SPA Parent",
-          "namespace": null,
-          "sourceUrl": "https://raw.githubusercontent.com/KurtSanders/HBBWASpaManager/refs/heads/master/Cloud-Control/HBBWASpaManager_Parent_Device.groovy"
-        },
-        {
-          "id": "definition:ab2233175c22938b07e2",
-          "identityEvidence": "SOURCE_IDENTITY",
-          "kind": "DRIVER",
-          "name": "HB BWA SPA Pump",
-          "namespace": null,
-          "sourceUrl": "https://raw.githubusercontent.com/KurtSanders/HBBWASpaManager/refs/heads/master/Cloud-Control/HBBWASpaManager_Pump_Device.groovy"
-        },
-        {
-          "id": "definition:8de4bacdff80937ec312",
-          "identityEvidence": "SOURCE_IDENTITY",
-          "kind": "DRIVER",
-          "name": "HB BWA SPA Switch",
-          "namespace": null,
-          "sourceUrl": "https://raw.githubusercontent.com/KurtSanders/HBBWASpaManager/refs/heads/master/Cloud-Control/HBBWASpaManager_Switch_Device.groovy"
-        },
-        {
-          "id": "definition:e165e73d80bff5b31605",
-          "identityEvidence": "SOURCE_IDENTITY",
-          "kind": "DRIVER",
-          "name": "HB BWA SPA Thermostat",
-          "namespace": null,
-          "sourceUrl": "https://raw.githubusercontent.com/KurtSanders/HBBWASpaManager/refs/heads/master/Cloud-Control/HBBWASpaManager_Thermostat_Device.groovy"
-        }
-      ],
-      "description": "Integrates your internet connected Hot Tub/Spa system with Balboa Cloud Spa Controller into the Hubitat environment.  Use this app/driver version if your SPA can only connect to the cloud based BWA Spa Control app.",
-      "evidence": [
-        {
-          "classification": "HPM_PACKAGE_AVAILABLE",
-          "label": "HPM metadata"
-        },
-        {
-          "classification": "SOURCE_IDENTITY_MATCH",
-          "label": "Source identity"
-        }
-      ],
-      "hasDocumentation": true,
-      "health": {
-        "checks": [
-          {
-            "name": "communityLink",
-            "status": "PRESENT"
-          },
-          {
-            "name": "definitionIdentity",
-            "status": "PARTIAL"
-          },
-          {
-            "name": "documentationLink",
-            "status": "PRESENT"
-          },
-          {
-            "name": "httpsTransport",
-            "status": "PASS"
-          },
-          {
-            "name": "manifestFetch",
-            "status": "PASS"
-          },
-          {
-            "name": "sourceFetch",
-            "status": "PASS"
-          }
-        ],
-        "classification": "PASS"
-      },
-      "id": "hpm:1c28d98d-56ab-4c54-8346-76cf62844b6e",
-      "kinds": [
-        "APP",
-        "DRIVER"
-      ],
-      "links": {
-        "community": "https://community.hubitat.com/t/release-hb-bwa-spamanager/128842",
-        "documentation": "https://github.com/KurtSanders/HBBWASpaManager/blob/master/README.md",
-        "manifest": "https://raw.githubusercontent.com/KurtSanders/HBBWASpaManager/refs/heads/master/Cloud-Control/packageManifest.json",
-        "repository": "https://github.com/KurtSanders/HBBWASpaManager"
-      },
-      "name": "BWA Spa Manager - Cloud Control",
-      "network": {
-        "classification": "CLOUD",
-        "declared": {
-          "cloudTag": false,
-          "lanTag": false
-        },
-        "externalHosts": [
-          "www.balboawatergroup.com"
-        ],
-        "reviewed": []
-      },
-      "recordType": "HPM_PACKAGE",
-      "tags": [
-        "Monitoring",
-        "Pools & Spas",
-        "Temperature & Humidity",
-        "Water"
-      ],
-      "version": "2.0.1"
-    },
-    {
-      "author": "Kurt Sanders",
-      "category": "Integrations",
-      "classification": "HPM_PACKAGE_AVAILABLE",
       "dateReleased": "2026-11-26",
       "definitions": [
         {
@@ -31414,6 +31294,89 @@
         "Virtual"
       ],
       "version": "0.4.5"
+    },
+    {
+      "author": "Kurt Sanders",
+      "category": "Convenience",
+      "classification": "HPM_PACKAGE_AVAILABLE",
+      "dateReleased": "2026-12-06",
+      "definitions": [
+        {
+          "id": "definition:f69ce13fc60aa1b85461",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": "Date & Time Utilities",
+          "namespace": "kurtsanders",
+          "sourceUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/master/resources/apps/Date-Time-Utilities/Date-Time-Utilities.groovy"
+        }
+      ],
+      "description": "Virtual driver providing rich date, time, season, quarter, day/year progress, weekend/weekday, and formatted dashboard tile attributes for Hubitat rules and dashboards.",
+      "evidence": [
+        {
+          "classification": "HPM_PACKAGE_AVAILABLE",
+          "label": "HPM metadata"
+        },
+        {
+          "classification": "SOURCE_IDENTITY_MATCH",
+          "label": "Source identity"
+        }
+      ],
+      "hasDocumentation": true,
+      "health": {
+        "checks": [
+          {
+            "name": "communityLink",
+            "status": "MISSING"
+          },
+          {
+            "name": "definitionIdentity",
+            "status": "MATCH"
+          },
+          {
+            "name": "documentationLink",
+            "status": "PRESENT"
+          },
+          {
+            "name": "httpsTransport",
+            "status": "PASS"
+          },
+          {
+            "name": "manifestFetch",
+            "status": "PASS"
+          },
+          {
+            "name": "sourceFetch",
+            "status": "PASS"
+          }
+        ],
+        "classification": "PASS"
+      },
+      "id": "hpm:d4e7f2a1-8c3b-4e9d-a612-3f5b8e9c1d40",
+      "kinds": [
+        "DRIVER"
+      ],
+      "links": {
+        "community": null,
+        "documentation": "https://github.com/KurtSanders/HubitatPackages/blob/master/resources/apps/Date-Time-Utilities/README.md",
+        "manifest": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/refs/heads/master/resources/apps/Date-Time-Utilities/packageManifest.json",
+        "repository": "https://github.com/KurtSanders/HubitatPackages"
+      },
+      "name": "Date & Time Utilities",
+      "network": {
+        "classification": "INSUFFICIENT",
+        "declared": {
+          "cloudTag": false,
+          "lanTag": false
+        },
+        "externalHosts": [],
+        "reviewed": []
+      },
+      "recordType": "HPM_PACKAGE",
+      "tags": [
+        "Dashboards",
+        "Tools & Utilities"
+      ],
+      "version": "1.1.0"
     },
     {
       "author": "Neil Jackson",
@@ -44461,7 +44424,7 @@
       "author": "Gordon Thelander",
       "category": "Automations",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-12-06",
+      "dateReleased": "2026-12-09",
       "definitions": [
         {
           "id": "definition:bf9eee43f621fb8512e0",
@@ -44564,7 +44527,7 @@
       "tags": [
         "Tools & Utilities"
       ],
-      "version": "1.0.4"
+      "version": "1.0.5"
     },
     {
       "author": "Botched1 (Jason Bottjen)",
@@ -52100,95 +52063,6 @@
         "Tools & Utilities"
       ],
       "version": "4.94"
-    },
-    {
-      "author": "Kurt Sanders",
-      "category": "Integrations",
-      "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2023-06-25",
-      "definitions": [
-        {
-          "id": "definition:00f16df6024e131cbd7e",
-          "identityEvidence": "SOURCE_IDENTITY",
-          "kind": "APP",
-          "name": "Hubitat → XBar Plugin",
-          "namespace": "kurtsanders",
-          "sourceUrl": "https://raw.githubusercontent.com/KurtSanders/Hubitat-Xbar/main/Hubitat%20%E2%86%92%20XBar%20Plugin.groovy"
-        }
-      ],
-      "description": "Monitor and control Hubitat devices, sensors, Hubitat Safety Monitor and Modes quickly from the Apple Menu Bar.  Requires freeware Xbar 2.17-Beta, Python3 v3.11+, Apple macOS v13+",
-      "evidence": [
-        {
-          "classification": "HPM_PACKAGE_AVAILABLE",
-          "label": "HPM metadata"
-        },
-        {
-          "classification": "SOURCE_IDENTITY_MATCH",
-          "label": "Source identity"
-        }
-      ],
-      "hasDocumentation": true,
-      "health": {
-        "checks": [
-          {
-            "name": "communityLink",
-            "status": "MISSING"
-          },
-          {
-            "name": "definitionIdentity",
-            "status": "MISMATCH"
-          },
-          {
-            "name": "documentationLink",
-            "status": "PRESENT"
-          },
-          {
-            "name": "httpsTransport",
-            "status": "PASS"
-          },
-          {
-            "name": "manifestFetch",
-            "status": "PASS"
-          },
-          {
-            "name": "sourceFetch",
-            "status": "PASS"
-          }
-        ],
-        "classification": "ATTENTION"
-      },
-      "id": "hpm:c2e721d7-a207-452c-b7f6-e77634e3d59b",
-      "kinds": [
-        "APP"
-      ],
-      "links": {
-        "community": null,
-        "documentation": "https://github.com/KurtSanders/Hubitat-Xbar#hubitat--xbar-for-use-with-hubitat-elevation--apple",
-        "manifest": "https://raw.githubusercontent.com/KurtSanders/Hubitat-Xbar/main/packageManifest.json",
-        "repository": "https://github.com/KurtSanders/Hubitat-Xbar"
-      },
-      "name": "Hubitat on Apple Menubar",
-      "network": {
-        "classification": "CLOUD",
-        "declared": {
-          "cloudTag": false,
-          "lanTag": false
-        },
-        "externalHosts": [
-          "emojipedia.org",
-          "github-emoji-picker.vercel.app",
-          "upload.wikimedia.org",
-          "www.paypal.com",
-          "www.webpagefx.com"
-        ],
-        "reviewed": []
-      },
-      "recordType": "HPM_PACKAGE",
-      "tags": [
-        "Monitoring",
-        "Tools & Utilities"
-      ],
-      "version": "1.0.4"
     },
     {
       "author": "Jean P. May, Jr.",
@@ -65148,7 +65022,7 @@
       "author": "hubitrep",
       "category": "Utility",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-12-05",
+      "dateReleased": "2026-12-08",
       "definitions": [
         {
           "id": "definition:068c42d708666e225b0e",
@@ -65237,7 +65111,7 @@
         "Notifications",
         "Tools & Utilities"
       ],
-      "version": "1.2.6"
+      "version": "1.2.7"
     },
     {
       "author": "Dan Ogorchock",
@@ -66182,6 +66056,100 @@
       "recordType": "HPM_PACKAGE",
       "tags": [],
       "version": "1.8.8"
+    },
+    {
+      "author": "Kurt Sanders",
+      "category": "Convenience",
+      "classification": "HPM_PACKAGE_AVAILABLE",
+      "dateReleased": "2026-12-07",
+      "definitions": [
+        {
+          "id": "definition:60c7b6472be55c8fac6f",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "APP",
+          "name": "Mailbox Watcher & Notifier",
+          "namespace": "kurtsanders",
+          "sourceUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/master/resources/apps/Malbox-Watcher-Notifier/MailboxWatcherNotifier.groovy"
+        },
+        {
+          "id": "definition:ab58ebcbb2fc50cd4077",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": "Mailbox Watcher Child",
+          "namespace": "kurtsanders",
+          "sourceUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/master/resources/apps/Malbox-Watcher-Notifier/MailboxWatcherChild.groovy"
+        }
+      ],
+      "description": "Tracks mailbox contact sensors with a child status device and sends configurable Push, TTS, and audio alerts, repeat/uncollected mail reminders, and presence arrival announcements.",
+      "evidence": [
+        {
+          "classification": "HPM_PACKAGE_AVAILABLE",
+          "label": "HPM metadata"
+        },
+        {
+          "classification": "SOURCE_IDENTITY_MATCH",
+          "label": "Source identity"
+        }
+      ],
+      "hasDocumentation": true,
+      "health": {
+        "checks": [
+          {
+            "name": "communityLink",
+            "status": "MISSING"
+          },
+          {
+            "name": "definitionIdentity",
+            "status": "MATCH"
+          },
+          {
+            "name": "documentationLink",
+            "status": "PRESENT"
+          },
+          {
+            "name": "httpsTransport",
+            "status": "PASS"
+          },
+          {
+            "name": "manifestFetch",
+            "status": "PASS"
+          },
+          {
+            "name": "sourceFetch",
+            "status": "PASS"
+          }
+        ],
+        "classification": "PASS"
+      },
+      "id": "hpm:a8c3e5f7-2d94-4b1e-9a6c-7e4f2d1b8a39",
+      "kinds": [
+        "APP",
+        "DRIVER"
+      ],
+      "links": {
+        "community": null,
+        "documentation": "https://github.com/KurtSanders/HubitatPackages/blob/master/resources/apps/Malbox-Watcher-Notifier/README.md",
+        "manifest": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/refs/heads/master/resources/apps/Malbox-Watcher-Notifier/packageManifest.json",
+        "repository": "https://github.com/KurtSanders/HubitatPackages"
+      },
+      "name": "Mailbox Watcher & Notifier",
+      "network": {
+        "classification": "INSUFFICIENT",
+        "declared": {
+          "cloudTag": false,
+          "lanTag": false
+        },
+        "externalHosts": [],
+        "reviewed": []
+      },
+      "recordType": "HPM_PACKAGE",
+      "tags": [
+        "Monitoring",
+        "Notifications",
+        "Tools & Utilities",
+        "Voice Assistants"
+      ],
+      "version": "1.1.0"
     },
     {
       "author": "Krassimir Kossev",
@@ -75210,7 +75178,7 @@
       "author": "Lyle Pakula",
       "category": "Integrations",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-12-03",
+      "dateReleased": "2026-12-07",
       "definitions": [
         {
           "id": "definition:a15e50f3eeece83b0086",
@@ -88989,7 +88957,7 @@
       "author": "Chris Ogden",
       "category": "Integrations",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-12-01",
+      "dateReleased": "2026-12-09",
       "definitions": [
         {
           "id": "definition:ec844bf06d43a411ed84",
@@ -89069,7 +89037,7 @@
         "Monitoring",
         "Temperature & Humidity"
       ],
-      "version": "1.9.6"
+      "version": "1.9.7"
     },
     {
       "author": "Chris Ogden",
@@ -92075,7 +92043,7 @@
       "author": "jdthomas24",
       "category": "Integrations",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-11-24",
+      "dateReleased": "2026-12-08",
       "definitions": [
         {
           "id": "definition:64472c13a4527d781dee",
@@ -92180,7 +92148,7 @@
         "Entertainment",
         "Remotes & Buttons"
       ],
-      "version": "1.1.8"
+      "version": "1.1.9"
     },
     {
       "author": "Derek Osborn",
@@ -107601,94 +107569,6 @@
         "Weather"
       ],
       "version": "1.2.0"
-    },
-    {
-      "author": "Kurt Sanders",
-      "category": "Integrations",
-      "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2025-05-29",
-      "definitions": [
-        {
-          "id": "definition:b8e470646b2c445247af",
-          "identityEvidence": "SOURCE_IDENTITY",
-          "kind": "DRIVER",
-          "name": "Weight Guru Driver",
-          "namespace": null,
-          "sourceUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/refs/heads/master/resources/apps/Weight-Guru/Weight%20Guru%20Driver.groovy"
-        }
-      ],
-      "description": "Provides a device driver to access to your Weight Guru bathroom scale biometric data.",
-      "evidence": [
-        {
-          "classification": "HPM_PACKAGE_AVAILABLE",
-          "label": "HPM metadata"
-        },
-        {
-          "classification": "SOURCE_IDENTITY_MATCH",
-          "label": "Source identity"
-        }
-      ],
-      "hasDocumentation": true,
-      "health": {
-        "checks": [
-          {
-            "name": "communityLink",
-            "status": "PRESENT"
-          },
-          {
-            "name": "definitionIdentity",
-            "status": "PARTIAL"
-          },
-          {
-            "name": "documentationLink",
-            "status": "PRESENT"
-          },
-          {
-            "name": "httpsTransport",
-            "status": "PASS"
-          },
-          {
-            "name": "manifestFetch",
-            "status": "PASS"
-          },
-          {
-            "name": "sourceFetch",
-            "status": "PASS"
-          }
-        ],
-        "classification": "PASS"
-      },
-      "id": "hpm:36ae3325-5561-426e-a706-384c151f8a7d",
-      "kinds": [
-        "DRIVER"
-      ],
-      "links": {
-        "community": "https://community.hubitat.com/",
-        "documentation": "https://github.com/KurtSanders/HubitatPackages/tree/master/resources/apps/Weight-Guru",
-        "manifest": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/refs/heads/master/resources/apps/Weight-Guru/packageManifest.json",
-        "repository": "https://github.com/KurtSanders/HubitatPackages"
-      },
-      "name": "Weight Guru Bathroom Scale Integration",
-      "network": {
-        "classification": "CLOUD",
-        "declared": {
-          "cloudTag": false,
-          "lanTag": false
-        },
-        "externalHosts": [
-          "api.weightgurus.com"
-        ],
-        "reviewed": []
-      },
-      "recordType": "HPM_PACKAGE",
-      "tags": [
-        "Bathroom",
-        "Health & Fitness",
-        "Monitoring",
-        "Multi Sensors",
-        "Scales"
-      ],
-      "version": null
     },
     {
       "author": "Aniva",
@@ -140704,5 +140584,5 @@
     }
   ],
   "schemaVersion": "1.0",
-  "snapshotGenerated": "2026-12-08T11:03:21Z"
+  "snapshotGenerated": "2026-12-09T11:45:08Z"
 }

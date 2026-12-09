@@ -66,7 +66,7 @@
       "url": "https://raw.githubusercontent.com/lgkahn/hubitat/master/stg814v4.groovey"
     }
   ],
-  "packageCount": 998,
+  "packageCount": 997,
   "packages": [
     {
       "apps": [],
@@ -70529,13 +70529,13 @@
             },
             {
               "evidence": "mappings {",
-              "line": 31,
+              "line": 41,
               "type": "OAUTH_API_MAPPINGS",
               "value": true
             },
             {
               "evidence": "@Field static final String AM_REPO_URL = 'https://github.com/GordonThelander/hubitat-automation-map'",
-              "line": 61,
+              "line": 71,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "github.com",
@@ -70545,7 +70545,7 @@
             },
             {
               "evidence": "@Field static final String HAI_DOCS_URL = 'https://github.com/GordonThelander/HAI-Engine/blob/main/docs'",
-              "line": 62,
+              "line": 72,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "github.com",
@@ -70555,7 +70555,7 @@
             },
             {
               "evidence": "@Field static final String HAI_ISSUES_URL = 'https://github.com/GordonThelander/HAI-Engine/issues/new/choose'",
-              "line": 63,
+              "line": 73,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "github.com",
@@ -70565,7 +70565,7 @@
             },
             {
               "evidence": "@Field static final String CLAUDE_KEYS_URL = 'https://platform.claude.com/settings/keys'",
-              "line": 64,
+              "line": 74,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "platform.claude.com",
@@ -70575,13 +70575,13 @@
             },
             {
               "evidence": "httpGet([uri: 'http://127.0.0.1:8080/hub2/devicesList', timeout: 30]) { resp -> ids = haiDeviceListIds(resp.data) }",
-              "line": 101,
+              "line": 111,
               "type": "HTTP_CALL",
               "value": "httpGet"
             },
             {
               "evidence": "httpGet([uri: 'http://127.0.0.1:8080/hub2/devicesList', timeout: 30]) { resp -> ids = haiDeviceListIds(resp.data) }",
-              "line": 101,
+              "line": 111,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "127.0.0.1",
@@ -70591,13 +70591,13 @@
             },
             {
               "evidence": "httpGet([uri: 'http://127.0.0.1:8080/hub2/devicesList', timeout: 30]) { resp -> all = haiDeviceListIds(resp.data) }",
-              "line": 116,
+              "line": 126,
               "type": "HTTP_CALL",
               "value": "httpGet"
             },
             {
               "evidence": "httpGet([uri: 'http://127.0.0.1:8080/hub2/devicesList', timeout: 30]) { resp -> all = haiDeviceListIds(resp.data) }",
-              "line": 116,
+              "line": 126,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "127.0.0.1",
@@ -70607,13 +70607,13 @@
             },
             {
               "evidence": "httpGet([uri: 'http://127.0.0.1:8080/hub2/appsList', timeout: 15]) { resp ->",
-              "line": 131,
+              "line": 145,
               "type": "HTTP_CALL",
               "value": "httpGet"
             },
             {
               "evidence": "httpGet([uri: 'http://127.0.0.1:8080/hub2/appsList', timeout: 15]) { resp ->",
-              "line": 131,
+              "line": 145,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "127.0.0.1",
@@ -70623,13 +70623,13 @@
             },
             {
               "evidence": "httpGet([uri: \"http://127.0.0.1:8080/device/fullJson/${id}\".toString(), contentType: 'application/json', timeout: 8]) { resp ->",
-              "line": 190,
+              "line": 204,
               "type": "HTTP_CALL",
               "value": "httpGet"
             },
             {
               "evidence": "httpGet([uri: \"http://127.0.0.1:8080/device/fullJson/${id}\".toString(), contentType: 'application/json', timeout: 8]) { resp ->",
-              "line": 190,
+              "line": 204,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "127.0.0.1",
@@ -70639,13 +70639,13 @@
             },
             {
               "evidence": "httpGet([uri: \"http://127.0.0.1:8080/device/fullJson/${id}\".toString(), contentType: 'application/json', timeout: 8]) { resp ->",
-              "line": 208,
+              "line": 222,
               "type": "HTTP_CALL",
               "value": "httpGet"
             },
             {
               "evidence": "httpGet([uri: \"http://127.0.0.1:8080/device/fullJson/${id}\".toString(), contentType: 'application/json', timeout: 8]) { resp ->",
-              "line": 208,
+              "line": 222,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "127.0.0.1",
@@ -70655,61 +70655,67 @@
             },
             {
               "evidence": "if (queue) runIn(2, 'haiEverydayStep', [overwrite: true])",
-              "line": 254,
+              "line": 270,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "if (queue) runIn(3, 'haiEverydayStep', [overwrite: true])",
-              "line": 285,
+              "line": 302,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "if (RT_COLD_KEYS.any { state[it as String] != null }) runIn(2, 'haiColdFlush', [overwrite: true])",
+              "line": 327,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "if (!state.accessToken) { try { createAccessToken() } catch (Exception e) { } }",
-              "line": 479,
+              "line": 500,
               "type": "OAUTH_ACCESS_TOKEN",
               "value": true
             },
             {
               "evidence": "input 'everydayWeatherDevice', 'capability.temperatureMeasurement', title: 'Weather device', required: false, multiple: false",
-              "line": 616,
+              "line": 735,
               "type": "CAPABILITY_REFERENCE",
               "value": "temperatureMeasurement"
             },
             {
               "evidence": "unschedule('logsOff')",
-              "line": 665,
+              "line": 774,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "if (settings.debugEnable == true) runIn(1800, 'logsOff')",
-              "line": 666,
+              "line": 775,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(3600, 'haiDiagnosticsExpire')",
-              "line": 670,
+              "line": 779,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "try { createAccessToken() } catch (Exception e) { haiOAuthSelf('HAI Engine') }",
-              "line": 736,
+              "line": 845,
               "type": "OAUTH_ACCESS_TOKEN",
               "value": true
             },
             {
               "evidence": "httpGet([uri: \"http://127.0.0.1:8080/installedapp/json/${app.id}\".toString(), contentType: 'application/json', timeout: 10]) { resp ->",
-              "line": 744,
+              "line": 853,
               "type": "HTTP_CALL",
               "value": "httpGet"
             },
             {
               "evidence": "httpGet([uri: \"http://127.0.0.1:8080/installedapp/json/${app.id}\".toString(), contentType: 'application/json', timeout: 10]) { resp ->",
-              "line": 744,
+              "line": 853,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "127.0.0.1",
@@ -70719,13 +70725,13 @@
             },
             {
               "evidence": "httpGet([uri: \"http://127.0.0.1:8080/app/ajax/code?id=${typeId}\".toString(), contentType: 'application/json', timeout: 10]) { resp ->",
-              "line": 751,
+              "line": 860,
               "type": "HTTP_CALL",
               "value": "httpGet"
             },
             {
               "evidence": "httpGet([uri: \"http://127.0.0.1:8080/app/ajax/code?id=${typeId}\".toString(), contentType: 'application/json', timeout: 10]) { resp ->",
-              "line": 751,
+              "line": 860,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "127.0.0.1",
@@ -70735,13 +70741,13 @@
             },
             {
               "evidence": "httpPost([uri: 'http://127.0.0.1:8080/app/edit/update', requestContentType: 'application/x-www-form-urlencoded', timeout: 20,",
-              "line": 755,
+              "line": 864,
               "type": "HTTP_CALL",
               "value": "httpPost"
             },
             {
               "evidence": "httpPost([uri: 'http://127.0.0.1:8080/app/edit/update', requestContentType: 'application/x-www-form-urlencoded', timeout: 20,",
-              "line": 755,
+              "line": 864,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "127.0.0.1",
@@ -70751,61 +70757,95 @@
             },
             {
               "evidence": "createAccessToken()",
-              "line": 758,
+              "line": 867,
               "type": "OAUTH_ACCESS_TOKEN",
               "value": true
             },
             {
               "evidence": "unschedule('engineResend')",
-              "line": 1003,
+              "line": 1168,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "asynchttpPost('engineReply', params, prep.tag)",
-              "line": 1056,
+              "line": 1221,
               "type": "HTTP_CALL",
               "value": "asynchttpPost"
             },
             {
               "evidence": "runIn(wait, 'engineResend', [data: [generation: session.generation]])",
-              "line": 1116,
+              "line": 1281,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "httpPost([",
-              "line": 1147,
+              "line": 1312,
               "type": "HTTP_CALL",
               "value": "httpPost"
             },
             {
+              "evidence": "runIn(30, 'haiFiledRetry', [overwrite: true])",
+              "line": 1411,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
               "evidence": "if (old != null) runIn(2, 'haiFiledMove', [overwrite: true])",
-              "line": 1251,
+              "line": 1431,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "if (state[name] != null) runIn(2, 'haiFiledMove', [overwrite: true])",
-              "line": 1254,
+              "line": 1434,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(30, 'haiFiledRetry', [overwrite: true])",
+              "line": 1471,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "if (state[name] != null) runIn(2, 'haiFiledMove', [overwrite: true])",
-              "line": 1285,
+              "line": 1474,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "httpGet([uri: 'http://127.0.0.1:8080/hub/fileManager/json', timeout: 10]) { resp ->",
+              "line": 1479,
+              "type": "HTTP_CALL",
+              "value": "httpGet"
+            },
+            {
+              "evidence": "httpGet([uri: 'http://127.0.0.1:8080/hub/fileManager/json', timeout: 10]) { resp ->",
+              "line": 1479,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "127.0.0.1",
+                "scheme": "http",
+                "url": "http://127.0.0.1:8080/hub/fileManager/json"
+              }
+            },
+            {
+              "evidence": "if (left) { log.warn \"HAI Engine: ${left.keySet().join(', ')} still not written; trying again in 5 minutes\"; runIn(300, 'haiFiledRetry', [overwrite: true]) }",
+              "line": 1505,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "createAccessToken()",
-              "line": 1749,
+              "line": 2035,
               "type": "OAUTH_ACCESS_TOKEN",
               "value": true
             },
             {
               "evidence": "@Field static final String HAI_REPORT_URL = 'https://github.com/GordonThelander/HAI-Engine/issues/new/choose'",
-              "line": 1816,
+              "line": 2102,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "github.com",
@@ -70815,25 +70855,31 @@
             },
             {
               "evidence": "def haiShadowRelight() { runIn(15, 'haiShadowRelightNow', [overwrite: true]) }",
-              "line": 1849,
+              "line": 2135,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "if (!pairsOnly && state.haiCodeVersion != ENGINE_APP_VERSION) runIn(1, 'haiCodeCheckSoon', [overwrite: true])",
-              "line": 1926,
+              "line": 2220,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(1, 'haiApproveNewDevicesSoon', [overwrite: true])",
+              "line": 2224,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "httpGet([uri: 'http://127.0.0.1:8080/hub2/appsList', contentType: 'application/json', timeout: 20]) { resp ->",
-              "line": 1996,
+              "line": 2312,
               "type": "HTTP_CALL",
               "value": "httpGet"
             },
             {
               "evidence": "httpGet([uri: 'http://127.0.0.1:8080/hub2/appsList', contentType: 'application/json', timeout: 20]) { resp ->",
-              "line": 1996,
+              "line": 2312,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "127.0.0.1",
@@ -70843,25 +70889,25 @@
             },
             {
               "evidence": "if (out.ok) runIn(1, 'haiReconcileSoon', [overwrite: false, data: [ids: [c.ruleId as String]]])",
-              "line": 2127,
+              "line": 2537,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "if ((out.ok || unconfirmed) && rid) runIn(1, 'haiReconcileSoon', [overwrite: false, data: [ids: [rid]]])",
-              "line": 2167,
+              "line": 2579,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "httpGet([uri: \"http://127.0.0.1:8080/installedapp/statusJson/${rmId}\".toString(),",
-              "line": 2177,
+              "line": 2589,
               "type": "HTTP_CALL",
               "value": "httpGet"
             },
             {
               "evidence": "httpGet([uri: \"http://127.0.0.1:8080/installedapp/statusJson/${rmId}\".toString(),",
-              "line": 2177,
+              "line": 2589,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "127.0.0.1",
@@ -70870,8 +70916,14 @@
               }
             },
             {
+              "evidence": "if (now() - ((job.lastStepAt ?: 0L) as long) > 180000L) runIn(1, 'editorDeleteManyStep', [overwrite: true])",
+              "line": 2633,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
               "evidence": "@Field static final String HAI_VERSION_URL = 'https://raw.githubusercontent.com/GordonThelander/HAI-Engine/main/VERSION'",
-              "line": 2393,
+              "line": 2833,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "raw.githubusercontent.com",
@@ -70881,19 +70933,19 @@
             },
             {
               "evidence": "try { asynchttpGet('haiUpdateAnswer', [uri: HAI_VERSION_URL, contentType: 'text/plain', timeout: 20]) }",
-              "line": 2396,
+              "line": 2836,
               "type": "HTTP_CALL",
               "value": "asynchttpGet"
             },
             {
               "evidence": "httpGet([uri: 'http://127.0.0.1:8080/hub/fileManager/json', timeout: 15]) { resp ->",
-              "line": 2523,
+              "line": 2964,
               "type": "HTTP_CALL",
               "value": "httpGet"
             },
             {
               "evidence": "httpGet([uri: 'http://127.0.0.1:8080/hub/fileManager/json', timeout: 15]) { resp ->",
-              "line": 2523,
+              "line": 2964,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "127.0.0.1",
@@ -70903,175 +70955,187 @@
             },
             {
               "evidence": "runIn(1, 'editorDeleteManyStep', [overwrite: true])",
-              "line": 2715,
+              "line": 3162,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "if (job?.state == 'running' && now() - ((job.lastStepAt ?: 0L) as long) > 180000L) runIn(1, 'editorDeleteManyStep', [overwrite: true])",
-              "line": 2721,
+              "line": 3168,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "if (from + these.size() < rules.size() || job.drafts) { runIn(1, 'editorDeleteManyStep', [overwrite: true]); return }",
-              "line": 2771,
+              "line": 3218,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule()",
-              "line": 2990,
+              "line": 3448,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule('haiWatchdog')",
-              "line": 3028,
+              "line": 3487,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "schedule(RT_WATCHDOG_CRON, 'haiWatchdog')",
-              "line": 3030,
+              "line": 3489,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule('haiReconcileSoon')",
-              "line": 3031,
+              "line": 3490,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule('haiAutoActivateQueued')",
-              "line": 3032,
+              "line": 3491,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule('haiWatchdogMore')",
-              "line": 3033,
+              "line": 3492,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "if (staging) runIn(5, 'haiReconcileSoon', [overwrite: true, data: [ids: staging]])",
-              "line": 3036,
+              "line": 3495,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "if (state.runtimeAutoQueue) runIn(5, 'haiAutoActivateQueued', [overwrite: true])",
-              "line": 3038,
+              "line": 3497,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(8, 'haiWriteAmStateNow')",
-              "line": 3039,
+              "line": 3499,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(30, 'haiSpareFill', [overwrite: true])",
+              "line": 3500,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "subscribe(location, 'systemStart', 'haiSystemStart')",
-              "line": 3040,
+              "line": 3502,
               "type": "EVENT_SUBSCRIPTION",
               "value": true
             },
             {
               "evidence": "subscribe(location, 'haiRuleSubmit', 'haiRuleSubmit')",
-              "line": 3042,
+              "line": 3504,
               "type": "EVENT_SUBSCRIPTION",
               "value": true
             },
             {
               "evidence": "subscribe(location, RT_API_EVENT, 'haiRuleApi')",
-              "line": 3043,
+              "line": 3505,
               "type": "EVENT_SUBSCRIPTION",
               "value": true
             },
             {
               "evidence": "subscribe(location, RT_COMMITTED_EVENT, 'haiRuleCommitted')",
-              "line": 3044,
+              "line": 3506,
               "type": "EVENT_SUBSCRIPTION",
               "value": true
             },
             {
               "evidence": "unschedule('haiBackupDaily')",
-              "line": 3045,
+              "line": 3507,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "schedule(HAI_BACKUP_CRON, 'haiBackupDaily')",
-              "line": 3046,
+              "line": 3508,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule('haiUpdateCheck')",
-              "line": 3047,
+              "line": 3509,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "if (HAI_ENVIRONMENT == 'PREVIEW') { schedule(HAI_UPDATE_CRON, 'haiUpdateCheck'); if (state.haiLatest == null) runIn(30, 'haiUpdateCheck') }",
-              "line": 3048,
+              "line": 3510,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "if (settings.haiAutoApproveNew != false) subscribe(location, 'deviceJoin', 'haiDeviceJoined')",
-              "line": 3049,
+              "line": 3511,
               "type": "EVENT_SUBSCRIPTION",
               "value": true
             },
             {
               "evidence": "try { createAccessToken() } catch (Exception e) { haiOAuthSelf('HAI Engine') }",
-              "line": 3051,
+              "line": 3513,
               "type": "OAUTH_ACCESS_TOKEN",
               "value": true
             },
             {
               "evidence": "runIn(1, 'haiReconcileSoon', [overwrite: false, data: [ids: [rid]]])",
-              "line": 3086,
+              "line": 3548,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "claimed.each { Object r -> runIn(1, 'haiReconcileSoon', [overwrite: false, data: [ids: [r as String]]]) }",
-              "line": 3165,
+              "line": 3627,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(1, 'haiRemoveLater', [overwrite: false, data: [ruleId: chk.ruleId as String, stopFirst: stopFirst, sig: chk.sig, sentAt: chk.sentAt]])",
+              "line": 3679,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "if (out.ok && out.op != 'list') runIn(2, 'haiReconcileSoon', out.rule ? [overwrite: false, data: [ids: [out.rule as String]]] : [overwrite: false])",
-              "line": 3261,
+              "line": 3774,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(1, 'haiReconcileSoon', soon)",
-              "line": 3288,
+              "line": 3801,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "if (out.code == 'STAGE_UNCONFIRMED') runIn(15, 'haiReconcileSoon', soon)",
-              "line": 3289,
+              "line": 3802,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "httpGet([uri: \"http://127.0.0.1:8080/device/fullJson/${devId}\".toString(),",
-              "line": 3315,
+              "line": 3828,
               "type": "HTTP_CALL",
               "value": "httpGet"
             },
             {
               "evidence": "httpGet([uri: \"http://127.0.0.1:8080/device/fullJson/${devId}\".toString(),",
-              "line": 3315,
+              "line": 3828,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "127.0.0.1",
@@ -71081,31 +71145,31 @@
             },
             {
               "evidence": "runIn(15, 'haiReconcileSoon', [overwrite: false, data: [ids: [ruleId]]])",
-              "line": 3342,
+              "line": 3855,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(((RT_INLINE_AWAIT_MS / 1000L) as int) + 2, 'haiSettleAwait', [overwrite: true])",
-              "line": 3343,
+              "line": 3856,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(3, 'haiWatchdogMore', [overwrite: true, data: [round: round + 1]])",
-              "line": 3413,
+              "line": 3928,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "try { asynchttpGet('haiRmAppsList', [uri: 'http://127.0.0.1:8080/hub2/appsList', contentType: 'application/json', timeout: 20], [ids: ids]) }",
-              "line": 3450,
+              "line": 4006,
               "type": "HTTP_CALL",
               "value": "asynchttpGet"
             },
             {
               "evidence": "try { asynchttpGet('haiRmAppsList', [uri: 'http://127.0.0.1:8080/hub2/appsList', contentType: 'application/json', timeout: 20], [ids: ids]) }",
-              "line": 3450,
+              "line": 4006,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "127.0.0.1",
@@ -71114,50 +71178,92 @@
               }
             },
             {
+              "evidence": "runIn(1, 'haiRemoveLater', [overwrite: false, data: [ruleId: ruleId, stopFirst: false, orphanOf: rmId]])",
+              "line": 4050,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(delaySeconds, 'haiSummaryRebuild', [overwrite: true, data: [round: 1]])",
+              "line": 4174,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(1, 'haiSummaryRebuild', [overwrite: true, data: [round: round + 1]])",
+              "line": 4186,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
               "evidence": "runIn(15, 'haiRefreshEditorLinksNow', [overwrite: true])",
-              "line": 3591,
+              "line": 4280,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(30, 'haiWriteAmStateNow', [overwrite: true])",
-              "line": 3667,
+              "line": 4374,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "if (runtimeAmStateKey(pp) != state.runtimeAmStateKey) runIn(2, 'haiWriteAmStateNow', [overwrite: true])",
-              "line": 3681,
+              "line": 4388,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule('haiWatchdog')",
-              "line": 3713,
+              "line": 4420,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "schedule(RT_WATCHDOG_CRON, 'haiWatchdog')",
-              "line": 3714,
+              "line": 4421,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "if (state.everydayQueue) runIn(5, 'haiEverydayStep', [overwrite: true])",
-              "line": 3715,
+              "line": 4422,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "if (state.runtimeAutoQueue) runIn(5, 'haiAutoActivateQueued', [overwrite: true])",
-              "line": 3716,
+              "line": 4423,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(2, 'haiColdFlush', [overwrite: true])",
+              "line": 4472,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(2, 'haiColdFlush', [overwrite: true])",
+              "line": 4476,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(2, 'haiColdFlush', [overwrite: true])",
+              "line": 4486,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "if (q == null || q.isEmpty()) runIn(1, 'haiRuntimeAfter', [overwrite: true])",
+              "line": 4785,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "@Field static final String AUTHOR_API_URL = 'https://api.anthropic.com/v1/messages'",
-              "line": 5437,
+              "line": 6378,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "api.anthropic.com",
@@ -71166,9 +71272,9 @@
               }
             }
           ],
-          "sourceBytes": 453079,
+          "sourceBytes": 511787,
           "sourceFetched": true,
-          "sourceSha256": "6320e6187daff64589d5b7cd4043761f4f6279f413c554def6d73703529b0bcf",
+          "sourceSha256": "dd49034ece2b2956dd46f8f8a8f2e8837ad138347ac5fd5b3aba883e2c9b429d",
           "sourceUrl": "https://raw.githubusercontent.com/GordonThelander/HAI-Engine/main/apps/hai_engine_app.groovy"
         },
         {
@@ -71210,31 +71316,37 @@
             },
             {
               "evidence": "selfCheck : { Object at -> unschedule('haiSelfCheck'); if (at instanceof Number) runOnce(new Date(Math.max((at as long), now() + 1000L)), 'haiSelfCheck', [overwrite: true]) },",
-              "line": 201,
+              "line": 325,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "timerAt : { List a -> runOnce(new Date(a[0] as long), a[1] as String, [data: a[2], overwrite: false]) },",
-              "line": 208,
+              "line": 332,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "gateAt : { Object at -> if (at instanceof Number) runOnce(new Date(Math.max((at as long) + 1000L, now() + 1000L)), 'haiGate', [overwrite: true]) else unschedule('haiGate') },",
+              "line": 333,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unscheduleHandler: { Object h -> unschedule(h as String) },",
-              "line": 209,
+              "line": 334,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "asynchttpPost('haiAppDisableReply', [uri: 'http://127.0.0.1:8080/installedapp/disable', contentType: 'application/json',",
-              "line": 253,
+              "line": 383,
               "type": "HTTP_CALL",
               "value": "asynchttpPost"
             },
             {
               "evidence": "asynchttpPost('haiAppDisableReply', [uri: 'http://127.0.0.1:8080/installedapp/disable', contentType: 'application/json',",
-              "line": 253,
+              "line": 383,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "127.0.0.1",
@@ -71244,19 +71356,19 @@
             },
             {
               "evidence": "if (post) asynchttpPost('haiHttpReply', params, data) else asynchttpGet('haiHttpReply', params, data)",
-              "line": 293,
+              "line": 423,
               "type": "HTTP_CALL",
               "value": "asynchttpGet"
             },
             {
               "evidence": "if (post) asynchttpPost('haiHttpReply', params, data) else asynchttpGet('haiHttpReply', params, data)",
-              "line": 293,
+              "line": 423,
               "type": "HTTP_CALL",
               "value": "asynchttpPost"
             },
             {
               "evidence": "String url = op == 'shutdown' ? 'http://127.0.0.1:8080/hub/shutdown' : op == 'reboot' ? 'http://127.0.0.1:8080/hub/reboot' : null",
-              "line": 296,
+              "line": 426,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "127.0.0.1",
@@ -71266,7 +71378,7 @@
             },
             {
               "evidence": "String url = op == 'shutdown' ? 'http://127.0.0.1:8080/hub/shutdown' : op == 'reboot' ? 'http://127.0.0.1:8080/hub/reboot' : null",
-              "line": 296,
+              "line": 426,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "127.0.0.1",
@@ -71276,157 +71388,169 @@
             },
             {
               "evidence": "asynchttpPost('haiHubPowerReply', [uri: url, requestContentType: 'application/json', body: '{}', timeout: 20], [op: op])",
-              "line": 299,
+              "line": 429,
               "type": "HTTP_CALL",
               "value": "asynchttpPost"
             },
             {
               "evidence": "if (attr == 'mode') subscribe(location, 'mode', 'haiMode')",
-              "line": 324,
+              "line": 454,
               "type": "EVENT_SUBSCRIPTION",
               "value": true
             },
             {
               "evidence": "if (attr == RT_INVOKE_EVENT) subscribe(location, ruleAddressed(RT_INVOKE_EVENT), 'haiInvoked')",
-              "line": 325,
+              "line": 455,
               "type": "EVENT_SUBSCRIPTION",
               "value": true
             },
             {
               "evidence": "if (attr == RT_CONTROL_EVENT) subscribe(location, ruleAddressed(RT_CONTROL_EVENT), 'haiControlled')",
-              "line": 326,
+              "line": 456,
               "type": "EVENT_SUBSCRIPTION",
               "value": true
             },
             {
               "evidence": "if (attr == RT_PAUSED_EVENT) subscribe(location, RT_PAUSED_EVENT, 'haiRulePausedEvent')",
-              "line": 327,
+              "line": 457,
               "type": "EVENT_SUBSCRIPTION",
               "value": true
             },
             {
               "evidence": "if (attr == RT_SWITCHED_EVENT) subscribe(location, RT_SWITCHED_EVENT, 'haiRmSwitched')",
-              "line": 328,
+              "line": 458,
               "type": "EVENT_SUBSCRIPTION",
               "value": true
             },
             {
               "evidence": "if (attr == RT_RETURN_EVENT) subscribe(location, ruleAddressed(RT_RETURN_EVENT), 'haiReturned')",
-              "line": 329,
+              "line": 459,
               "type": "EVENT_SUBSCRIPTION",
               "value": true
             },
             {
               "evidence": "if (attr in ['hsmStatus', 'hsmAlert'] || attr in LOCATION_EVENTS) subscribe(location, attr, 'haiLocation')",
-              "line": 330,
+              "line": 460,
               "type": "EVENT_SUBSCRIPTION",
               "value": true
             },
             {
               "evidence": "subscribe(location, \"variable:${dev.substring(HUB_VARIABLE_PREFIX.length())}\".toString(), 'haiVariable')",
-              "line": 334,
+              "line": 464,
               "type": "EVENT_SUBSCRIPTION",
               "value": true
             },
             {
               "evidence": "subscribe(d, attr, 'haiEvent')",
-              "line": 339,
+              "line": 469,
               "type": "EVENT_SUBSCRIPTION",
               "value": true
             },
             {
               "evidence": "if (sh?.on == true) { unschedule('haiShadowEnd'); unschedule('haiShadowTime'); sh.on = false; ['w', 'next', 'ta', 'mt'].each { sh.remove(it) }; state.shadow = sh }",
-              "line": 536,
+              "line": 670,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule('haiShadowEnd')",
+              "line": 733,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule('haiShadowTime')",
+              "line": 734,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "if (attr == SHADOW_DONE_EVENT) { subscribe(location, \"${SHADOW_DONE_EVENT}.${rid}\".toString(), 'haiShadowDone'); return }",
-              "line": 614,
+              "line": 791,
               "type": "EVENT_SUBSCRIPTION",
               "value": true
             },
             {
               "evidence": "subscribe(location, attr, 'haiShadowTrig')",
-              "line": 615,
+              "line": 792,
               "type": "EVENT_SUBSCRIPTION",
               "value": true
             },
             {
               "evidence": "subscribe(location, \"variable:${dev.substring(HUB_VARIABLE_PREFIX.length())}\".toString(), 'haiShadowTrig')",
-              "line": 620,
+              "line": 797,
               "type": "EVENT_SUBSCRIPTION",
               "value": true
             },
             {
               "evidence": "subscribe(d, attr, 'haiShadowTrig')",
-              "line": 626,
+              "line": 803,
               "type": "EVENT_SUBSCRIPTION",
               "value": true
             },
             {
               "evidence": "unschedule('haiShadowTime')",
-              "line": 751,
+              "line": 928,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runOnce(new Date(Math.min(wake, nx[0] as long)), 'haiShadowTime', [data: [at: nx[0]], overwrite: false])",
-              "line": 754,
+              "line": 931,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "subscribe(d, c[1] as String, 'haiShadowRead')",
-              "line": 858,
+              "line": 1035,
               "type": "EVENT_SUBSCRIPTION",
               "value": true
             },
             {
               "evidence": "if (c[0] == RT_LOCATION) subscribe(location, 'mode', 'haiShadowRead')",
-              "line": 870,
+              "line": 1047,
               "type": "EVENT_SUBSCRIPTION",
               "value": true
             },
             {
               "evidence": "else subscribe(location, \"variable:${(c[0] as String).substring(HUB_VARIABLE_PREFIX.length())}\".toString(), 'haiShadowRead')",
-              "line": 871,
+              "line": 1048,
               "type": "EVENT_SUBSCRIPTION",
               "value": true
             },
             {
               "evidence": "runIn(1, 'haiShadowEnd', [overwrite: true])",
-              "line": 967,
+              "line": 1144,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "if (dev == RT_LOCATION) { subscribe(location, c[1] as String, 'haiShadowSeen'); return true }",
-              "line": 987,
+              "line": 1164,
               "type": "EVENT_SUBSCRIPTION",
               "value": true
             },
             {
               "evidence": "if (dev.startsWith(HUB_VARIABLE_PREFIX)) { subscribe(location, \"variable:${dev.substring(HUB_VARIABLE_PREFIX.length())}\".toString(), 'haiShadowSeen'); return true }",
-              "line": 988,
+              "line": 1165,
               "type": "EVENT_SUBSCRIPTION",
               "value": true
             },
             {
               "evidence": "subscribe(d, c[1] as String, 'haiShadowSeen')",
-              "line": 991,
+              "line": 1168,
               "type": "EVENT_SUBSCRIPTION",
               "value": true
             },
             {
               "evidence": "httpGet([uri: \"http://127.0.0.1:8080/installedapp/statusJson/${rmId}\".toString(), contentType: 'application/json', timeout: 10]) { resp ->",
-              "line": 1023,
+              "line": 1200,
               "type": "HTTP_CALL",
               "value": "httpGet"
             },
             {
               "evidence": "httpGet([uri: \"http://127.0.0.1:8080/installedapp/statusJson/${rmId}\".toString(), contentType: 'application/json', timeout: 10]) { resp ->",
-              "line": 1023,
+              "line": 1200,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "127.0.0.1",
@@ -71436,7 +71560,7 @@
             },
             {
               "evidence": "@Field static final String CORE_DEVICE_DISABLE_URL = 'http://127.0.0.1:8080/device/disable'",
-              "line": 1849,
+              "line": 2041,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "127.0.0.1",
@@ -71446,7 +71570,7 @@
             },
             {
               "evidence": "@Field static final String CORE_DEVICE_JSON_URL = 'http://127.0.0.1:8080/device/fullJson/'",
-              "line": 1850,
+              "line": 2042,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "127.0.0.1",
@@ -71455,9 +71579,9 @@
               }
             }
           ],
-          "sourceBytes": 314654,
+          "sourceBytes": 346035,
           "sourceFetched": true,
-          "sourceSha256": "ef06d910a35d126bf845d0183754b60cd6bf163b299b073291ac69290d425b50",
+          "sourceSha256": "8e983d368ffeab4814c45a0345b1817d135168e06ec6d86a46b9068bcf3e7379",
           "sourceUrl": "https://raw.githubusercontent.com/GordonThelander/HAI-Engine/main/apps/hai_rule_app.groovy"
         },
         {
@@ -71480,13 +71604,13 @@
               "value": true
             },
             {
-              "evidence": "def installed() { migrationInit(); runIn(3, 'migrationAccessSync') }",
+              "evidence": "def installed() { migrationInit(); runIn(3, 'migrationAccessSync'); migDriftSchedule(true) }",
               "line": 40,
               "type": "SCHEDULING",
               "value": true
             },
             {
-              "evidence": "def updated() { migrationInit(); runIn(3, 'migrationAccessSync') }",
+              "evidence": "def updated() { migrationInit(); runIn(3, 'migrationAccessSync'); migDriftSchedule(true) }",
               "line": 41,
               "type": "SCHEDULING",
               "value": true
@@ -71576,32 +71700,44 @@
               "value": true
             },
             {
+              "evidence": "if (((Map) v).pending != true) { state.remove('driftAsk'); runIn(5, 'migDriftPoll', [overwrite: true]) }",
+              "line": 211,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(5, 'migDriftPoll', [overwrite: true])",
+              "line": 223,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
               "evidence": "runIn(1, 'migJobStep', [overwrite: true])",
-              "line": 426,
+              "line": 465,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "if (job?.state == 'running' && now() - ((job.lastStepAt ?: 0) as long) > 180000L) runIn(1, 'migJobStep', [overwrite: true])",
-              "line": 431,
+              "line": 470,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "if (job.state == 'running') runIn(1, 'migJobStep', [overwrite: true])",
-              "line": 530,
+              "line": 571,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "httpGet([uri: 'http://127.0.0.1:8080/hub/fileManager/json', timeout: 10]) { resp ->",
-              "line": 576,
+              "line": 620,
               "type": "HTTP_CALL",
               "value": "httpGet"
             },
             {
               "evidence": "httpGet([uri: 'http://127.0.0.1:8080/hub/fileManager/json', timeout: 10]) { resp ->",
-              "line": 576,
+              "line": 620,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "127.0.0.1",
@@ -71610,14 +71746,32 @@
               }
             },
             {
+              "evidence": "schedule(DRIFT_NIGHTLY_CRON, 'migDriftNightly')",
+              "line": 787,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "if (state.driftPoll == true) { unschedule('migDriftPoll'); state.remove('driftPoll') }",
+              "line": 828,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(2, 'migDriftNow', [overwrite: true])",
+              "line": 1006,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
               "evidence": "httpGet([uri: \"http://127.0.0.1:8080/installedapp/statusJson/${rmId}\".toString(),",
-              "line": 875,
+              "line": 1088,
               "type": "HTTP_CALL",
               "value": "httpGet"
             },
             {
               "evidence": "httpGet([uri: \"http://127.0.0.1:8080/installedapp/statusJson/${rmId}\".toString(),",
-              "line": 875,
+              "line": 1088,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "127.0.0.1",
@@ -71627,13 +71781,13 @@
             },
             {
               "evidence": "httpGet([uri: \"http://127.0.0.1:8080/installedapp/statusJson/${rmBareId(dRule.id)}\".toString(),",
-              "line": 904,
+              "line": 1142,
               "type": "HTTP_CALL",
               "value": "httpGet"
             },
             {
               "evidence": "httpGet([uri: \"http://127.0.0.1:8080/installedapp/statusJson/${rmBareId(dRule.id)}\".toString(),",
-              "line": 904,
+              "line": 1142,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "127.0.0.1",
@@ -71642,9 +71796,9 @@
               }
             }
           ],
-          "sourceBytes": 262858,
+          "sourceBytes": 288597,
           "sourceFetched": true,
-          "sourceSha256": "87281a10a90f6686940366d4f0fafb7d5b2a3c6fb2fcab7beb491be5358d1d71",
+          "sourceSha256": "5f06d7c2e9692cc7ae4a13d13dcf420e5cea730352853d8c365834624a23d74c",
           "sourceUrl": "https://raw.githubusercontent.com/GordonThelander/HAI-Engine/main/apps/hai_migration_app.groovy"
         },
         {
@@ -71676,19 +71830,19 @@
             },
             {
               "evidence": "subscribe(location, SHADOW_RUN_EVENT, 'checkerShadowRun')",
-              "line": 8761,
+              "line": 9324,
               "type": "EVENT_SUBSCRIPTION",
               "value": true
             },
             {
               "evidence": "httpGet([uri: \"http://127.0.0.1:8080/device/eventsJson/${id}\".toString(), contentType: 'application/json', timeout: 15]) { resp ->",
-              "line": 9097,
+              "line": 9677,
               "type": "HTTP_CALL",
               "value": "httpGet"
             },
             {
               "evidence": "httpGet([uri: \"http://127.0.0.1:8080/device/eventsJson/${id}\".toString(), contentType: 'application/json', timeout: 15]) { resp ->",
-              "line": 9097,
+              "line": 9677,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "127.0.0.1",
@@ -71697,16 +71851,16 @@
               }
             }
           ],
-          "sourceBytes": 455612,
+          "sourceBytes": 482477,
           "sourceFetched": true,
-          "sourceSha256": "267e697d53db99f44f2d06505c1411ec80c4224635a92c6089884cc599f193ba",
+          "sourceSha256": "548eb65d53a7bdf40c7e9f602fba1814dc93cc56900de356ce39fa16cf1c55a3",
           "sourceUrl": "https://raw.githubusercontent.com/GordonThelander/HAI-Engine/main/apps/hai_checker_app.groovy"
         }
       ],
       "author": "Gordon Thelander",
       "category": "Automations",
       "communityLink": "https://community.hubitat.com/t/release-hubitat-automation-map/165524",
-      "dateReleased": "2026-12-06",
+      "dateReleased": "2026-12-09",
       "description": "A rule engine for Hubitat with a browser rule editor, an optional AI Rule Assistant and a Rule Machine migration app you turn on when you need it.",
       "documentationLink": "https://github.com/GordonThelander/HAI-Engine/blob/main/docs/user-guide.md",
       "drivers": [],
@@ -71720,7 +71874,7 @@
       "tags": [
         "Tools & Utilities"
       ],
-      "version": "1.0.4"
+      "version": "1.0.5"
     },
     {
       "apps": [
@@ -101615,7 +101769,7 @@
     {
       "apps": [
         {
-          "definitionLine": 86,
+          "definitionLine": 89,
           "definitionName": "Sofabaton Integration",
           "definitionNamespace": "jdthomas24",
           "manifestName": "Sofabaton Integration",
@@ -101623,7 +101777,7 @@
           "observations": [
             {
               "evidence": "@Field static final String COMMUNITY_URL = \"https://community.hubitat.com\" // TODO: release thread",
-              "line": 50,
+              "line": 53,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "community.hubitat.com",
@@ -101633,7 +101787,7 @@
             },
             {
               "evidence": "@Field static final String COFFEE_URL = \"https://www.paypal.com/paypalme/jdthomas24?locale.x=en_US&country.x=US\"",
-              "line": 51,
+              "line": 54,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "www.paypal.com",
@@ -101643,7 +101797,7 @@
             },
             {
               "evidence": "importUrl: \"https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/main/SofaBaton%20Integration/ParentApp.groovy\"",
-              "line": 96,
+              "line": 99,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "raw.githubusercontent.com",
@@ -101653,73 +101807,73 @@
             },
             {
               "evidence": "bridge = addChildDevice(\"jdthomas24\", \"Sofabaton Integration Bridge\", bridgeDni(), [label: \"Sofabaton Integration Bridge\"])",
-              "line": 145,
+              "line": 148,
               "type": "CHILD_DEVICE_CREATE",
               "value": true
             },
             {
               "evidence": "runIn(1800, \"revertLogLevel\")",
-              "line": 178,
+              "line": 181,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "def hubs = bridge?.getChildDevices() ?: []",
-              "line": 216,
+              "line": 219,
               "type": "CHILD_DEVICE_ACCESS",
               "value": true
             },
             {
               "evidence": "List allActivities = hubs.collectMany { it.getChildDevices() ?: [] }",
-              "line": 221,
+              "line": 224,
               "type": "CHILD_DEVICE_ACCESS",
               "value": true
             },
             {
               "evidence": "def activities = hub.getChildDevices() ?: []",
-              "line": 239,
+              "line": 242,
               "type": "CHILD_DEVICE_ACCESS",
               "value": true
             },
             {
               "evidence": "input \"btnDev_${dni}_${k}\", \"capability.switch\", title: \"Devices\", multiple: true, required: false, submitOnChange: true, width: 8",
-              "line": 484,
+              "line": 492,
               "type": "CAPABILITY_REFERENCE",
               "value": "switch"
             },
             {
               "evidence": "(getBridge()?.getChildDevices() ?: []).each { hub ->",
-              "line": 495,
+              "line": 503,
               "type": "CHILD_DEVICE_ACCESS",
               "value": true
             },
             {
               "evidence": "if (settings.keySet().any { it.startsWith(prefix) && settings[it] }) subscribe(hub, \"pushed\", \"hubButtonHandler\")",
-              "line": 497,
+              "line": 505,
               "type": "EVENT_SUBSCRIPTION",
               "value": true
             },
             {
               "evidence": "(editingHub.getChildDevices() ?: []).findAll { it.currentValue(\"onHub\") != \"false\" }.each { act ->",
-              "line": 630,
+              "line": 644,
               "type": "CHILD_DEVICE_ACCESS",
               "value": true
             },
             {
               "evidence": "def x1sHubs = (getBridge()?.getChildDevices() ?: []).findAll { it.currentValue(\"hubModel\") != \"X2\" }",
-              "line": 769,
+              "line": 803,
               "type": "CHILD_DEVICE_ACCESS",
               "value": true
             },
             {
               "evidence": "f.clash = f.selectedHub?.getChildDevices()?.find {",
-              "line": 846,
+              "line": 880,
               "type": "CHILD_DEVICE_ACCESS",
               "value": true
             },
             {
               "evidence": "\"a long <code>https://app1.sofabaton.com/...</code> link. Some versions give separate start and stop URLs, others just one.</p>\" +",
-              "line": 1036,
+              "line": 1072,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "app1.sofabaton.com",
@@ -101729,7 +101883,7 @@
             },
             {
               "evidence": "\"URL <code>http://${location.hub.localIP}:39501/</code>, method <b>PUT</b>, body = the activity's Body Value.</p>\" +",
-              "line": 1046,
+              "line": 1082,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "${location.hub.localip",
@@ -101738,21 +101892,21 @@
               }
             }
           ],
-          "sourceBytes": 92185,
+          "sourceBytes": 95501,
           "sourceFetched": true,
-          "sourceSha256": "a3beb7bd46cdf7f213e46064985b21d43f484d56b425c1374a21e55a5cb339ab",
+          "sourceSha256": "a943175a29eb4b498bbf39fd4272be33bb3291c0d2234f6f5b9bef7991d070ad",
           "sourceUrl": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/main/SofaBaton%20Integration/ParentApp.groovy"
         }
       ],
       "author": "jdthomas24",
       "category": "Integrations",
       "communityLink": "https://github.com/jdthomas24/Hubitat-Apps-Drivers/tree/main/SofaBaton%20Integration",
-      "dateReleased": "2026-11-24",
+      "dateReleased": "2026-12-08",
       "description": "Connects Sofabaton X2 and X1S universal remote hubs to Hubitat. Activities become switches kept in sync with the remote, and spare remote keys can control Hubitat lights and scenes. X2 runs fully local over Hubitat's built-in MQTT broker.",
       "documentationLink": "https://github.com/jdthomas24/Hubitat-Apps-Drivers/tree/main/SofaBaton%20Integration",
       "drivers": [
         {
-          "definitionLine": 75,
+          "definitionLine": 76,
           "definitionName": "Sofabaton Integration Bridge",
           "definitionNamespace": "jdthomas24",
           "manifestName": "Sofabaton Integration Bridge",
@@ -101760,7 +101914,7 @@
           "observations": [
             {
               "evidence": "definition (name: \"Sofabaton Integration Bridge\", namespace: \"jdthomas24\", author: \"Jason Thomas\", importUrl: \"https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/main/SofaBaton%20Integration/BridgeDevice.groovy\") {",
-              "line": 75,
+              "line": 76,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "raw.githubusercontent.com",
@@ -101770,86 +101924,86 @@
             },
             {
               "evidence": "getChildDevices()?.each { child ->",
-              "line": 116,
+              "line": 117,
               "type": "CHILD_DEVICE_ACCESS",
               "value": true
             },
             {
               "evidence": "getChildDevices()?.each { child ->",
-              "line": 145,
+              "line": 146,
               "type": "CHILD_DEVICE_ACCESS",
               "value": true
             },
             {
               "evidence": "def child = addChildDevice(\"jdthomas24\", \"Sofabaton Remote\", dni, [label: label, isComponent: false])",
-              "line": 163,
+              "line": 164,
               "type": "CHILD_DEVICE_CREATE",
               "value": true
             },
             {
               "evidence": "return getChildDevices()?.findAll { it.currentValue(\"hubModel\") == \"X2\" } ?: []",
-              "line": 184,
+              "line": 185,
               "type": "CHILD_DEVICE_ACCESS",
               "value": true
             },
             {
               "evidence": "runIn(3, \"verifyConnected\")",
-              "line": 222,
+              "line": 223,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(RETRY_DELAYS[Math.min(n, RETRY_DELAYS.size() - 1)] as Integer, \"retryConnect\")",
-              "line": 243,
+              "line": 244,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule(\"retryConnect\")",
-              "line": 287,
+              "line": 288,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(1, \"refreshAfterConnect\")",
-              "line": 293,
-              "type": "SCHEDULING",
-              "value": true
-            },
-            {
-              "evidence": "runEvery3Hours(\"refreshAllActivities\") // hub doesn't announce list changes",
               "line": 294,
               "type": "SCHEDULING",
               "value": true
             },
             {
+              "evidence": "runEvery3Hours(\"refreshAllActivities\") // hub doesn't announce list changes",
+              "line": 295,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
               "evidence": "SUBS.each { interfaces.mqtt.subscribe(it) }",
-              "line": 299,
+              "line": 300,
               "type": "EVENT_SUBSCRIPTION",
               "value": true
             },
             {
               "evidence": "unschedule(\"retryConnect\")",
-              "line": 327,
+              "line": 328,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(REQ_TIMEOUT, \"requestTimeout\", [data: [sentAt: r.sentAt]])",
-              "line": 495,
+              "line": 496,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "Set known = (getChildDevices()*.deviceNetworkId ?: []) as Set",
-              "line": 635,
+              "line": 636,
               "type": "CHILD_DEVICE_ACCESS",
               "value": true
             }
           ],
-          "sourceBytes": 26875,
+          "sourceBytes": 27119,
           "sourceFetched": true,
-          "sourceSha256": "b80d21c641fef29ffbdd820e4268e7e49a1a14e6606d1384fa68701315c12375",
+          "sourceSha256": "fb81521992d6f4882e2cb6ce71f75a13eef8a0e3be28e5f12b1c3dfed89090c5",
           "sourceUrl": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/main/SofaBaton%20Integration/BridgeDevice.groovy"
         },
         {
@@ -101910,7 +102064,7 @@
           ],
           "sourceBytes": 32623,
           "sourceFetched": true,
-          "sourceSha256": "b198dd2c9908c609cbc50980a1abeac157aa374f84aa1e7023720715eaa3cca0",
+          "sourceSha256": "936c4422965ab4c5d9f012cd5f646d230082df2f819336d8260fe62a833f3aa4",
           "sourceUrl": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/main/SofaBaton%20Integration/RemoteDriver.groovy"
         },
         {
@@ -101963,7 +102117,7 @@
           ],
           "sourceBytes": 10475,
           "sourceFetched": true,
-          "sourceSha256": "ae93d5c0cbe97d2ac69f5db257a8b2f41dc84a41aa4bcf15ec3dd642227f14ff",
+          "sourceSha256": "84eb58afa5a23abe8d536fb5607e237f34c830855e1a18c3e6b9c22210d586e9",
           "sourceUrl": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/main/SofaBaton%20Integration/ActivityDriver.groovy"
         }
       ],
@@ -101979,7 +102133,7 @@
         "Audio & Video",
         "Entertainment"
       ],
-      "version": "1.1.8"
+      "version": "1.1.9"
     },
     {
       "apps": [
@@ -138161,335 +138315,6 @@
     {
       "apps": [
         {
-          "definitionLine": 33,
-          "definitionName": "BWA Spa Manager",
-          "definitionNamespace": null,
-          "manifestName": "BWA Spa Manager",
-          "manifestNamespace": "kurtsanders",
-          "observations": [
-            {
-              "evidence": "* http://www.apache.org/licenses/LICENSE-2.0",
-              "line": 14,
-              "type": "NETWORK_URL_LITERAL",
-              "value": {
-                "host": "www.apache.org",
-                "scheme": "http",
-                "url": "http://www.apache.org/licenses/LICENSE-2.0"
-              }
-            },
-            {
-              "evidence": "@Field static String BWGAPI_API_URL = \"https://bwgapi.balboawater.com/\"",
-              "line": 29,
-              "type": "NETWORK_URL_LITERAL",
-              "value": {
-                "host": "bwgapi.balboawater.com",
-                "scheme": "https",
-                "url": "https://bwgapi.balboawater.com/"
-              }
-            },
-            {
-              "evidence": "def message = \"<p style=color:red><img style=float:left;width:200px;height:200px; src='https://raw.githubusercontent.com/KurtSanders/HBBWASpaManager/master/images/hottub-offline.jpg'>\"",
-              "line": 261,
-              "type": "NETWORK_URL_LITERAL",
-              "value": {
-                "host": "raw.githubusercontent.com",
-                "scheme": "https",
-                "url": "https://raw.githubusercontent.com/KurtSanders/HBBWASpaManager/master/images/hottub-offline.jpg"
-              }
-            },
-            {
-              "evidence": "\"<ol style=font-family:verdana;'font-size:125%;'><li>Verify your spa is connecting to the BWA cloud by installing/using the <a href='https://www.balboawatergroup.com/bwa'>BWA Spa Control mobile app.</a></li>\" +",
-              "line": 267,
-              "type": "NETWORK_URL_LITERAL",
-              "value": {
-                "host": "www.balboawatergroup.com",
-                "scheme": "https",
-                "url": "https://www.balboawatergroup.com/bwa"
-              }
-            },
-            {
-              "evidence": "\"<li>Here is a weblink to the <a href='https://www.balboawatergroup.com/getdoc.cfm?id=1623' target='_blank'><b>BWA Setting up your Wi-Fi.pdf</b></a></li>\" +",
-              "line": 271,
-              "type": "NETWORK_URL_LITERAL",
-              "value": {
-                "host": "www.balboawatergroup.com",
-                "scheme": "https",
-                "url": "https://www.balboawatergroup.com/getdoc.cfm?id=1623"
-              }
-            },
-            {
-              "evidence": "logTrace \"httpGet(${params.dump()})\"",
-              "line": 453,
-              "type": "HTTP_CALL",
-              "value": "httpGet"
-            },
-            {
-              "evidence": "httpGet(params) { resp ->",
-              "line": 454,
-              "type": "HTTP_CALL",
-              "value": "httpGet"
-            },
-            {
-              "evidence": "logDebug \"httpPost(params → ${params})\"",
-              "line": 462,
-              "type": "HTTP_CALL",
-              "value": "httpPost"
-            },
-            {
-              "evidence": "logDebug \"Sending the commands to httpPost(${params})\"",
-              "line": 463,
-              "type": "HTTP_CALL",
-              "value": "httpPost"
-            },
-            {
-              "evidence": "httpPost(params) { resp ->",
-              "line": 464,
-              "type": "HTTP_CALL",
-              "value": "httpPost"
-            },
-            {
-              "evidence": "asynchttpGet(callbackMethod, params, data)",
-              "line": 534,
-              "type": "HTTP_CALL",
-              "value": "asynchttpGet"
-            },
-            {
-              "evidence": "logDebug \"asynchttpPost(): ${data}\"",
-              "line": 540,
-              "type": "HTTP_CALL",
-              "value": "asynchttpPost"
-            },
-            {
-              "evidence": "asynchttpPost(callbackMethod, params, data)",
-              "line": 541,
-              "type": "HTTP_CALL",
-              "value": "asynchttpPost"
-            },
-            {
-              "evidence": "subscribe(location, 'mode', 'modeEventHandler')",
-              "line": 578,
-              "type": "EVENT_SUBSCRIPTION",
-              "value": true
-            },
-            {
-              "evidence": "if(state.loginDate?.trim()) schedule(parseStDate(state.loginDate), reAuth)",
-              "line": 580,
-              "type": "SCHEDULING",
-              "value": true
-            },
-            {
-              "evidence": "def delete = getChildDevices().findAll { !state.spa[\"deviceNetworkId\"] }",
-              "line": 591,
-              "type": "CHILD_DEVICE_ACCESS",
-              "value": true
-            },
-            {
-              "evidence": "childDevice = addChildDevice(NAMESPACE, PARENT_DEVICE_NAME_PREFIX, state.spa[\"deviceId\"], [label: settings.spaParentDeviceName])",
-              "line": 605,
-              "type": "CHILD_DEVICE_CREATE",
-              "value": true
-            },
-            {
-              "evidence": "unschedule(pollChildren)",
-              "line": 628,
-              "type": "SCHEDULING",
-              "value": true
-            },
-            {
-              "evidence": "unschedule(pollChildren)",
-              "line": 632,
-              "type": "SCHEDULING",
-              "value": true
-            },
-            {
-              "evidence": "runIn(5, pollChildren)",
-              "line": 642,
-              "type": "SCHEDULING",
-              "value": true
-            },
-            {
-              "evidence": "unschedule(pollChildren)",
-              "line": 652,
-              "type": "SCHEDULING",
-              "value": true
-            },
-            {
-              "evidence": "runIn(10, pollChildren, [overwrite: true, data: refreshOverride=true])",
-              "line": 755,
-              "type": "SCHEDULING",
-              "value": true
-            }
-          ],
-          "sourceBytes": 41163,
-          "sourceFetched": true,
-          "sourceSha256": "1258b08476a1bf93b6db100ac91b82ff355e2a58288a3cdc5289bd8f476c77d3",
-          "sourceUrl": "https://raw.githubusercontent.com/KurtSanders/HBBWASpaManager/refs/heads/master/Cloud-Control/HBBWASpaManager_App.groovy"
-        }
-      ],
-      "author": "Kurt Sanders",
-      "category": "Integrations",
-      "communityLink": "https://community.hubitat.com/t/release-hb-bwa-spamanager/128842",
-      "dateReleased": "2025-03-07",
-      "description": "Integrates your internet connected Hot Tub/Spa system with Balboa Cloud Spa Controller into the Hubitat environment.  Use this app/driver version if your SPA can only connect to the cloud based BWA Spa Control app.",
-      "documentationLink": "https://github.com/KurtSanders/HBBWASpaManager/blob/master/README.md",
-      "drivers": [
-        {
-          "definitionLine": 37,
-          "definitionName": "HB BPA SPA Parent",
-          "definitionNamespace": null,
-          "manifestName": "HB BPA SPA Parent",
-          "manifestNamespace": "kurtsanders",
-          "observations": [
-            {
-              "evidence": "* http://www.apache.org/licenses/LICENSE-2.0",
-              "line": 14,
-              "type": "NETWORK_URL_LITERAL",
-              "value": {
-                "host": "www.apache.org",
-                "scheme": "http",
-                "url": "http://www.apache.org/licenses/LICENSE-2.0"
-              }
-            },
-            {
-              "evidence": "runIn(5,sendSpaQueueCommand, [overwrite: true])",
-              "line": 197,
-              "type": "SCHEDULING",
-              "value": true
-            },
-            {
-              "evidence": "// runIn(5, \"refresh\", [overwrite: true])",
-              "line": 237,
-              "type": "SCHEDULING",
-              "value": true
-            },
-            {
-              "evidence": "cd = addChildDevice(NAMESPACE, driverName, childDeviceName, [name: \"${device.displayName} {$name}\", label: \"Spa-${name}\", isComponent: false])",
-              "line": 710,
-              "type": "CHILD_DEVICE_CREATE",
-              "value": true
-            },
-            {
-              "evidence": "getChildDevices().findAll {it.deviceNetworkId.endsWith(suffix)}.each { child ->",
-              "line": 751,
-              "type": "CHILD_DEVICE_ACCESS",
-              "value": true
-            },
-            {
-              "evidence": "def children = getChildDevices()",
-              "line": 774,
-              "type": "CHILD_DEVICE_ACCESS",
-              "value": true
-            },
-            {
-              "evidence": "def localserver = \"http://${location.hub.localIP}/local/\"",
-              "line": 898,
-              "type": "NETWORK_URL_LITERAL",
-              "value": {
-                "host": "${location.hub.localip",
-                "scheme": "http",
-                "url": "http://${location.hub.localIP"
-              }
-            }
-          ],
-          "sourceBytes": 35189,
-          "sourceFetched": true,
-          "sourceSha256": "ddfe257dafef659aa885fe26c9b1ace5b255655fc4bb19642a82a9c4dea1c3cb",
-          "sourceUrl": "https://raw.githubusercontent.com/KurtSanders/HBBWASpaManager/refs/heads/master/Cloud-Control/HBBWASpaManager_Parent_Device.groovy"
-        },
-        {
-          "definitionLine": 32,
-          "definitionName": "HB BWA SPA Pump",
-          "definitionNamespace": null,
-          "manifestName": "HB BWA SPA Pump",
-          "manifestNamespace": "kurtsanders",
-          "observations": [
-            {
-              "evidence": "* http://www.apache.org/licenses/LICENSE-2.0",
-              "line": 13,
-              "type": "NETWORK_URL_LITERAL",
-              "value": {
-                "host": "www.apache.org",
-                "scheme": "http",
-                "url": "http://www.apache.org/licenses/LICENSE-2.0"
-              }
-            }
-          ],
-          "sourceBytes": 6464,
-          "sourceFetched": true,
-          "sourceSha256": "c13333f7cf94185a0f834f1d9eb06bfe0d2feff79ade5a84c63b43dae7635865",
-          "sourceUrl": "https://raw.githubusercontent.com/KurtSanders/HBBWASpaManager/refs/heads/master/Cloud-Control/HBBWASpaManager_Pump_Device.groovy"
-        },
-        {
-          "definitionLine": 32,
-          "definitionName": "HB BWA SPA Switch",
-          "definitionNamespace": null,
-          "manifestName": "HB BWA SPA Switch",
-          "manifestNamespace": "kurtsanders",
-          "observations": [
-            {
-              "evidence": "* http://www.apache.org/licenses/LICENSE-2.0",
-              "line": 13,
-              "type": "NETWORK_URL_LITERAL",
-              "value": {
-                "host": "www.apache.org",
-                "scheme": "http",
-                "url": "http://www.apache.org/licenses/LICENSE-2.0"
-              }
-            }
-          ],
-          "sourceBytes": 3731,
-          "sourceFetched": true,
-          "sourceSha256": "b689d4e956289379c40e7b8026a0d87097e7adfd4f716b888c99ef8e0b2e6326",
-          "sourceUrl": "https://raw.githubusercontent.com/KurtSanders/HBBWASpaManager/refs/heads/master/Cloud-Control/HBBWASpaManager_Switch_Device.groovy"
-        },
-        {
-          "definitionLine": 32,
-          "definitionName": "HB BWA SPA Thermostat",
-          "definitionNamespace": null,
-          "manifestName": "HB BWA SPA Thermostat",
-          "manifestNamespace": "kurtsanders",
-          "observations": [
-            {
-              "evidence": "* http://www.apache.org/licenses/LICENSE-2.0",
-              "line": 13,
-              "type": "NETWORK_URL_LITERAL",
-              "value": {
-                "host": "www.apache.org",
-                "scheme": "http",
-                "url": "http://www.apache.org/licenses/LICENSE-2.0"
-              }
-            },
-            {
-              "evidence": "runIn(5, \"updateThermostatSetpoints\", [overwrite: true, data: setpoint])",
-              "line": 114,
-              "type": "SCHEDULING",
-              "value": true
-            }
-          ],
-          "sourceBytes": 5883,
-          "sourceFetched": true,
-          "sourceSha256": "fa53e1499aa96f8e4069aebe4d95f4474a7435c0244d32afc30e5fe3feae10eb",
-          "sourceUrl": "https://raw.githubusercontent.com/KurtSanders/HBBWASpaManager/refs/heads/master/Cloud-Control/HBBWASpaManager_Thermostat_Device.groovy"
-        }
-      ],
-      "manifestFetched": true,
-      "manifestUrl": "https://raw.githubusercontent.com/KurtSanders/HBBWASpaManager/refs/heads/master/Cloud-Control/packageManifest.json",
-      "packageId": "1c28d98d-56ab-4c54-8346-76cf62844b6e",
-      "packageName": "BWA Spa Manager - Cloud Control",
-      "repoAuthor": "Kurt Sanders",
-      "repoName": "Kurt Sanders (kurtsanders)",
-      "repoUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/master/repository.json",
-      "tags": [
-        "Monitoring",
-        "Pools & Spas",
-        "Temperature & Humidity",
-        "Water"
-      ],
-      "version": "2.0.1"
-    },
-    {
-      "apps": [
-        {
           "definitionLine": 28,
           "definitionName": "BWA Spa Manager App - Local",
           "definitionNamespace": null,
@@ -139047,6 +138872,94 @@
         "Integrations"
       ],
       "version": "1.0.0"
+    },
+    {
+      "apps": [],
+      "author": "Kurt Sanders",
+      "category": "Convenience",
+      "communityLink": null,
+      "dateReleased": "2026-12-06",
+      "description": "Virtual driver providing rich date, time, season, quarter, day/year progress, weekend/weekday, and formatted dashboard tile attributes for Hubitat rules and dashboards.",
+      "documentationLink": "https://github.com/KurtSanders/HubitatPackages/blob/master/resources/apps/Date-Time-Utilities/README.md",
+      "drivers": [
+        {
+          "definitionLine": 37,
+          "definitionName": "Date & Time Utilities",
+          "definitionNamespace": "kurtsanders",
+          "manifestName": "Date & Time Utilities",
+          "manifestNamespace": "kurtsanders",
+          "observations": [
+            {
+              "evidence": "importUrl: 'https://raw.githubusercontent.com/KurtSanders/HubitatPackages/main/resources/apps/Date-Time-Utilities/Date-Time-Utilities.groovy'",
+              "line": 41,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "raw.githubusercontent.com",
+                "scheme": "https",
+                "url": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/main/resources/apps/Date-Time-Utilities/Date-Time-Utilities.groovy"
+              }
+            },
+            {
+              "evidence": "unschedule('mySchedule')",
+              "line": 252,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule('midnightSchedule')",
+              "line": 253,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule('dailySchedule')",
+              "line": 254,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "schedule('0 0 * ? * * *', 'mySchedule')",
+              "line": 259,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "schedule(\"0 0/${interval} * ? * * *\", 'mySchedule')",
+              "line": 262,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "schedule('0 0 0 ? * * *', 'midnightSchedule')",
+              "line": 269,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "schedule('0 15 3 ? * * *', 'dailySchedule')",
+              "line": 270,
+              "type": "SCHEDULING",
+              "value": true
+            }
+          ],
+          "sourceBytes": 21807,
+          "sourceFetched": true,
+          "sourceSha256": "f57f150bfea8d6c07af622b9670f59ebd99bc84799461d1a47987e09464bd3ca",
+          "sourceUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/master/resources/apps/Date-Time-Utilities/Date-Time-Utilities.groovy"
+        }
+      ],
+      "manifestFetched": true,
+      "manifestUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/refs/heads/master/resources/apps/Date-Time-Utilities/packageManifest.json",
+      "packageId": "d4e7f2a1-8c3b-4e9d-a612-3f5b8e9c1d40",
+      "packageName": "Date & Time Utilities",
+      "repoAuthor": "Kurt Sanders",
+      "repoName": "Kurt Sanders (kurtsanders)",
+      "repoUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/master/repository.json",
+      "tags": [
+        "Tools & Utilities",
+        "Dashboards"
+      ],
+      "version": "1.1.0"
     },
     {
       "apps": [
@@ -139725,437 +139638,176 @@
     {
       "apps": [
         {
-          "definitionLine": 25,
-          "definitionName": "Hubitat → XBar Plugin",
+          "definitionLine": 23,
+          "definitionName": "Mailbox Watcher & Notifier",
           "definitionNamespace": "kurtsanders",
-          "manifestName": "Hubitat → Xbar",
+          "manifestName": "Mailbox Watcher & Notifier",
           "manifestNamespace": "kurtsanders",
           "observations": [
             {
-              "evidence": "* http://www.apache.org/licenses/LICENSE-2.0",
-              "line": 9,
-              "type": "NETWORK_URL_LITERAL",
-              "value": {
-                "host": "www.apache.org",
-                "scheme": "http",
-                "url": "http://www.apache.org/licenses/LICENSE-2.0"
-              }
-            },
-            {
-              "evidence": "documentationLink: \"https://github.com/KurtSanders/Hubitat-Xbar#readme\",",
-              "line": 30,
-              "type": "NETWORK_URL_LITERAL",
-              "value": {
-                "host": "github.com",
-                "scheme": "https",
-                "url": "https://github.com/KurtSanders/Hubitat-Xbar#readme"
-              }
-            },
-            {
-              "evidence": "mappings {",
-              "line": 53,
-              "type": "OAUTH_API_MAPPINGS",
-              "value": true
-            },
-            {
-              "evidence": "runIn(1800,infoOff)",
-              "line": 203,
-              "type": "SCHEDULING",
-              "value": true
-            },
-            {
-              "evidence": "if (debugBool) runIn(600,debugOff) {",
-              "line": 205,
-              "type": "SCHEDULING",
-              "value": true
-            },
-            {
-              "evidence": "if (debugDevices) runIn(600,debugDevicesOff){",
-              "line": 208,
-              "type": "SCHEDULING",
-              "value": true
-            },
-            {
-              "evidence": "subscribe(it, \"thermostatOperatingState\", thermostatOperatingStateHandler)",
-              "line": 217,
-              "type": "EVENT_SUBSCRIPTION",
-              "value": true
-            },
-            {
-              "evidence": "donwloadLinkMessage = \"<a href='https://raw.githubusercontent.com/KurtSanders/Hubitat-Xbar/main/Hubitat_XBar.5m.py' target='_blank'>Download Hubitat_XBar.5m.py</a> Then File/Save the file to the Xbar Plugin folder at '${state?.scriptPath}'\\",
-              "line": 882,
+              "evidence": "importUrl : 'https://raw.githubusercontent.com/KurtSanders/HubitatPackages/master/resources/apps/Malbox-Watcher-Notifier/MailboxWatcherNotifier.groovy',",
+              "line": 28,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "raw.githubusercontent.com",
                 "scheme": "https",
-                "url": "https://raw.githubusercontent.com/KurtSanders/Hubitat-Xbar/main/Hubitat_XBar.5m.py"
+                "url": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/master/resources/apps/Malbox-Watcher-Notifier/MailboxWatcherNotifier.groovy"
               }
             },
             {
-              "evidence": "def hubHttpIp = \"http://${location.hub.localIP}:8080\"",
-              "line": 927,
-              "type": "NETWORK_URL_LITERAL",
-              "value": {
-                "host": "${location.hub.localip",
-                "scheme": "http",
-                "url": "http://${location.hub.localIP"
-              }
-            },
-            {
-              "evidence": "// \"http://XXX.XXXX.XXX.XXX:8080/apps/api/NNN/Test/?access_token=xxxxxxxx\"",
-              "line": 936,
-              "type": "NETWORK_URL_LITERAL",
-              "value": {
-                "host": "xxx.xxxx.xxx.xxx",
-                "scheme": "http",
-                "url": "http://XXX.XXXX.XXX.XXX:8080/apps/api/NNN/Test/?access_token=xxxxxxxx"
-              }
-            },
-            {
-              "evidence": "httpGet(params) { resp ->",
-              "line": 937,
-              "type": "HTTP_CALL",
-              "value": "httpGet"
-            },
-            {
-              "evidence": "input(name: \"pushoverDevices\", type: \"capability.notification\", title: \"Select a device below\", required: false, multiple: true,",
-              "line": 959,
-              "type": "CAPABILITY_REFERENCE",
-              "value": "notification"
-            },
-            {
-              "evidence": "image: \"https://github.com/KurtSanders/Hubitat-Xbar/blob/main/Images/Help-Logo.png?raw=true\",",
-              "line": 1013,
-              "type": "NETWORK_URL_LITERAL",
-              "value": {
-                "host": "github.com",
-                "scheme": "https",
-                "url": "https://github.com/KurtSanders/Hubitat-Xbar/blob/main/Images/Help-Logo.png?raw=true"
-              }
-            },
-            {
-              "evidence": "url: \"https://github.com/KurtSanders/Hubitat-Xbar#readme\",",
-              "line": 1015,
-              "type": "NETWORK_URL_LITERAL",
-              "value": {
-                "host": "github.com",
-                "scheme": "https",
-                "url": "https://github.com/KurtSanders/Hubitat-Xbar#readme"
-              }
-            },
-            {
-              "evidence": "input \"contacts\", \"capability.contactSensor\",",
-              "line": 1106,
+              "evidence": "input name: 'mailboxContact', type: 'capability.contactSensor', title: fmtTitle('Mailbox Contact Sensor'),",
+              "line": 110,
               "type": "CAPABILITY_REFERENCE",
               "value": "contactSensor"
             },
             {
-              "evidence": "input \"relativeHumidityMeasurements\", \"capability.relativeHumidityMeasurement\",",
-              "line": 1111,
+              "evidence": "input name: 'pushDevices', type: 'capability.notification', title: fmtTitle('Push Notification Devices'),",
+              "line": 147,
               "type": "CAPABILITY_REFERENCE",
-              "value": "relativeHumidityMeasurement"
+              "value": "notification"
             },
             {
-              "evidence": "input \"locks\", \"capability.lock\",",
-              "line": 1116,
+              "evidence": "input name: 'ttsDevices', type: 'capability.speechSynthesis', title: fmtTitle('Speech / TTS Devices'),",
+              "line": 149,
               "type": "CAPABILITY_REFERENCE",
-              "value": "lock"
+              "value": "speechSynthesis"
             },
             {
-              "evidence": "input \"musicplayersWebSocket\", \"capability.AudioTrackData\",",
-              "line": 1121,
+              "evidence": "input name: 'audioDevices', type: 'capability.audioNotification', title: fmtTitle('Audio Notification Devices (Optional)'),",
+              "line": 176,
               "type": "CAPABILITY_REFERENCE",
-              "value": "AudioTrackData"
+              "value": "audioNotification"
             },
             {
-              "evidence": "input \"motions\", \"capability.motionSensor\",",
-              "line": 1126,
-              "type": "CAPABILITY_REFERENCE",
-              "value": "motionSensor"
-            },
-            {
-              "evidence": "input \"presences\", \"capability.presenceSensor\",",
-              "line": 1131,
+              "evidence": "input name: 'presenceSensors', type: 'capability.presenceSensor', title: fmtTitle('Presence Sensors to Watch'),",
+              "line": 227,
               "type": "CAPABILITY_REFERENCE",
               "value": "presenceSensor"
             },
             {
-              "evidence": "input \"switches\", \"capability.switch\",",
-              "line": 1136,
+              "evidence": "input name: 'pauseSwitch', type: 'capability.switch', title: fmtTitle('Pause Notifications Switch (Optional)'),",
+              "line": 243,
               "type": "CAPABILITY_REFERENCE",
               "value": "switch"
             },
             {
-              "evidence": "input \"temps\", \"capability.temperatureMeasurement\",",
-              "line": 1141,
-              "type": "CAPABILITY_REFERENCE",
-              "value": "temperatureMeasurement"
-            },
-            {
-              "evidence": "input \"thermos\", \"capability.thermostat\",",
-              "line": 1146,
-              "type": "CAPABILITY_REFERENCE",
-              "value": "thermostat"
-            },
-            {
-              "evidence": "input \"waters\", \"capability.waterSensor\",",
-              "line": 1151,
-              "type": "CAPABILITY_REFERENCE",
-              "value": "waterSensor"
-            },
-            {
-              "evidence": "input \"valves\", \"capability.valve\",",
-              "line": 1156,
-              "type": "CAPABILITY_REFERENCE",
-              "value": "valve"
-            },
-            {
-              "evidence": "image: \"http://emojipedia.org/static/img/favicons/mstile-144x144.png\",",
-              "line": 1171,
-              "type": "NETWORK_URL_LITERAL",
-              "value": {
-                "host": "emojipedia.org",
-                "scheme": "http",
-                "url": "http://emojipedia.org/static/img/favicons/mstile-144x144.png"
-              }
-            },
-            {
-              "evidence": "url: \"https://github-emoji-picker.vercel.app/\",",
-              "line": 1173,
-              "type": "NETWORK_URL_LITERAL",
-              "value": {
-                "host": "github-emoji-picker.vercel.app",
-                "scheme": "https",
-                "url": "https://github-emoji-picker.vercel.app/"
-              }
-            },
-            {
-              "evidence": "paragraph image: \"https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Emblem-notice.svg/2000px-Emblem-notice.svg.png\",",
-              "line": 1207,
-              "type": "NETWORK_URL_LITERAL",
-              "value": {
-                "host": "upload.wikimedia.org",
-                "scheme": "https",
-                "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Emblem-notice.svg/2000px-Emblem-notice.svg.png"
-              }
-            },
-            {
-              "evidence": "image: \"http://emojipedia.org/static/img/favicons/mstile-144x144.png\",",
-              "line": 1346,
-              "type": "NETWORK_URL_LITERAL",
-              "value": {
-                "host": "emojipedia.org",
-                "scheme": "http",
-                "url": "http://emojipedia.org/static/img/favicons/mstile-144x144.png"
-              }
-            },
-            {
-              "evidence": "url: \"http://www.webpagefx.com/tools/emoji-cheat-sheet/\",",
-              "line": 1348,
-              "type": "NETWORK_URL_LITERAL",
-              "value": {
-                "host": "www.webpagefx.com",
-                "scheme": "http",
-                "url": "http://www.webpagefx.com/tools/emoji-cheat-sheet/"
-              }
-            },
-            {
-              "evidence": "createAccessToken()",
-              "line": 1465,
-              "type": "OAUTH_ACCESS_TOKEN",
+              "evidence": "unschedule()",
+              "line": 265,
+              "type": "SCHEDULING",
               "value": true
             },
             {
-              "evidence": "def loc = \"<img src=https://raw.githubusercontent.com/KurtSanders/Hubitat-Xbar/main/Images/\"",
-              "line": 1611,
-              "type": "NETWORK_URL_LITERAL",
-              "value": {
-                "host": "raw.githubusercontent.com",
-                "scheme": "https",
-                "url": "https://raw.githubusercontent.com/KurtSanders/Hubitat-Xbar/main/Images/"
-              }
+              "evidence": "subscribe(settings.mailboxContact, \"contact.${triggerEvt}\", 'mailboxOpenedHandler')",
+              "line": 276,
+              "type": "EVENT_SUBSCRIPTION",
+              "value": true
             },
             {
-              "evidence": "paragraph \"<a href='https://github.com/KurtSanders/Hubitat-Xbar#readme' target='_blank'><h4 style='color:DodgerBlue;'>Click this link to view Online Documentation for ${app.name}</h4></a>\"",
-              "line": 1628,
-              "type": "NETWORK_URL_LITERAL",
-              "value": {
-                "host": "github.com",
-                "scheme": "https",
-                "url": "https://github.com/KurtSanders/Hubitat-Xbar#readme"
-              }
+              "evidence": "subscribe(settings.presenceSensors, 'presence.present', 'presenceArrivalHandler')",
+              "line": 281,
+              "type": "EVENT_SUBSCRIPTION",
+              "value": true
             },
             {
-              "evidence": "return \"\\n<a href='https://www.paypal.com/donate/?hosted_button_id=E4WXT86RTPXDC'>Donations to support this application graciously welcomed via PayPal™.</a>\" + QRCode() +",
-              "line": 1641,
-              "type": "NETWORK_URL_LITERAL",
-              "value": {
-                "host": "www.paypal.com",
-                "scheme": "https",
-                "url": "https://www.paypal.com/donate/?hosted_button_id=E4WXT86RTPXDC"
-              }
+              "evidence": "schedule(settings.dailyReminderTime, 'dailyReminderHandler')",
+              "line": 286,
+              "type": "SCHEDULING",
+              "value": true
             },
             {
-              "evidence": "String QRCode() {return \"<img src=https://raw.githubusercontent.com/KurtSanders/Hubitat-Xbar/main/Images/SanderSoftQR%20Code.png style='float: left; padding: 0px 10px 0px 0px;' alt='SanderSoft QRCode' width=90 height=90 align=left /><br>\"}",
-              "line": 1644,
-              "type": "NETWORK_URL_LITERAL",
-              "value": {
-                "host": "raw.githubusercontent.com",
-                "scheme": "https",
-                "url": "https://raw.githubusercontent.com/KurtSanders/Hubitat-Xbar/main/Images/SanderSoftQR%20Code.png"
-              }
+              "evidence": "child = addChildDevice(NAMESPACE, CHILD_DRIVER, dni, [",
+              "line": 337,
+              "type": "CHILD_DEVICE_CREATE",
+              "value": true
             },
             {
-              "evidence": "String getxBarLogo(){ return \"<img src=https://raw.githubusercontent.com/KurtSanders/Hubitat-Xbar/main/Images/Hubitat-Xbar.png width=60 style='float: left; padding: 0px 10px 0px 0px;' alt='Hubitat → Xbar Logo' height=60 align=left /><br>\"}",
-              "line": 1645,
-              "type": "NETWORK_URL_LITERAL",
-              "value": {
-                "host": "raw.githubusercontent.com",
-                "scheme": "https",
-                "url": "https://raw.githubusercontent.com/KurtSanders/Hubitat-Xbar/main/Images/Hubitat-Xbar.png"
-              }
+              "evidence": "unschedule('repeatReminderHandler')",
+              "line": 410,
+              "type": "SCHEDULING",
+              "value": true
             },
             {
-              "evidence": "String getDoneImage(){ return \"<img src=https://raw.githubusercontent.com/KurtSanders/Hubitat-Xbar/main/Images/done.png width=60 style='float: left; padding: 0px 10px 0px 0px;' alt='Done!' height=60 align=left /><br>\"}",
-              "line": 1646,
-              "type": "NETWORK_URL_LITERAL",
-              "value": {
-                "host": "raw.githubusercontent.com",
-                "scheme": "https",
-                "url": "https://raw.githubusercontent.com/KurtSanders/Hubitat-Xbar/main/Images/done.png"
-              }
+              "evidence": "unschedule('sendArrivalAnnouncement')",
+              "line": 411,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule('repeatReminderHandler')",
+              "line": 469,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(intervalMins * 60, 'repeatReminderHandler', [overwrite: true])",
+              "line": 480,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(delaySec, 'sendArrivalAnnouncement', [overwrite: true])",
+              "line": 518,
+              "type": "SCHEDULING",
+              "value": true
             }
           ],
-          "sourceBytes": 75116,
+          "sourceBytes": 33463,
           "sourceFetched": true,
-          "sourceSha256": "4e76a6a0d9008b8b9ea14330dad1e7b3816896693f5a337afc578783ec5dd8ec",
-          "sourceUrl": "https://raw.githubusercontent.com/KurtSanders/Hubitat-Xbar/main/Hubitat%20%E2%86%92%20XBar%20Plugin.groovy"
+          "sourceSha256": "da41564edb6828a154b41f9505a17e412f5b5718b1bba95bae129e52972d4e3d",
+          "sourceUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/master/resources/apps/Malbox-Watcher-Notifier/MailboxWatcherNotifier.groovy"
         }
       ],
       "author": "Kurt Sanders",
-      "category": "Integrations",
+      "category": "Convenience",
       "communityLink": null,
-      "dateReleased": "2023-06-25",
-      "description": "Monitor and control Hubitat devices, sensors, Hubitat Safety Monitor and Modes quickly from the Apple Menu Bar.  Requires freeware Xbar 2.17-Beta, Python3 v3.11+, Apple macOS v13+",
-      "documentationLink": "https://github.com/KurtSanders/Hubitat-Xbar#hubitat--xbar-for-use-with-hubitat-elevation--apple",
-      "drivers": [],
-      "manifestFetched": true,
-      "manifestUrl": "https://raw.githubusercontent.com/KurtSanders/Hubitat-Xbar/main/packageManifest.json",
-      "packageId": "c2e721d7-a207-452c-b7f6-e77634e3d59b",
-      "packageName": "Hubitat on Apple Menubar",
-      "repoAuthor": "Kurt Sanders",
-      "repoName": "Kurt Sanders (kurtsanders)",
-      "repoUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/master/repository.json",
-      "tags": [
-        "Monitoring",
-        "Tools & Utilities"
-      ],
-      "version": "1.0.4"
-    },
-    {
-      "apps": [],
-      "author": "Kurt Sanders",
-      "category": "Integrations",
-      "communityLink": "https://community.hubitat.com/",
-      "dateReleased": "2025-05-29",
-      "description": "Provides a device driver to access to your Weight Guru bathroom scale biometric data.",
-      "documentationLink": "https://github.com/KurtSanders/HubitatPackages/tree/master/resources/apps/Weight-Guru",
+      "dateReleased": "2026-12-07",
+      "description": "Tracks mailbox contact sensors with a child status device and sends configurable Push, TTS, and audio alerts, repeat/uncollected mail reminders, and presence arrival announcements.",
+      "documentationLink": "https://github.com/KurtSanders/HubitatPackages/blob/master/resources/apps/Malbox-Watcher-Notifier/README.md",
       "drivers": [
         {
-          "definitionLine": 30,
-          "definitionName": "Weight Guru Driver",
-          "definitionNamespace": null,
-          "manifestName": "Weight Guru Driver",
+          "definitionLine": 17,
+          "definitionName": "Mailbox Watcher Child",
+          "definitionNamespace": "kurtsanders",
+          "manifestName": "Mailbox Watcher Child",
           "manifestNamespace": "kurtsanders",
           "observations": [
             {
-              "evidence": "* http://www.apache.org/licenses/LICENSE-2.0",
-              "line": 9,
+              "evidence": "importUrl: 'https://raw.githubusercontent.com/KurtSanders/HubitatPackages/master/resources/apps/Malbox-Watcher-Notifier/MailboxWatcherChild.groovy'",
+              "line": 21,
               "type": "NETWORK_URL_LITERAL",
               "value": {
-                "host": "www.apache.org",
-                "scheme": "http",
-                "url": "http://www.apache.org/licenses/LICENSE-2.0"
-              }
-            },
-            {
-              "evidence": "@Field static final String BASE_LOGIN_URL = \"https://api.weightgurus.com\"",
-              "line": 23,
-              "type": "NETWORK_URL_LITERAL",
-              "value": {
-                "host": "api.weightgurus.com",
+                "host": "raw.githubusercontent.com",
                 "scheme": "https",
-                "url": "https://api.weightgurus.com"
+                "url": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/master/resources/apps/Malbox-Watcher-Notifier/MailboxWatcherChild.groovy"
               }
             },
             {
-              "evidence": "unschedule('refresh')",
-              "line": 83,
+              "evidence": "if (logEnable) runIn(1800, 'logsOff')",
+              "line": 49,
               "type": "SCHEDULING",
               "value": true
-            },
-            {
-              "evidence": "schedule(\"0 0 ${poll_hr} * * ?\", \"refresh\")",
-              "line": 85,
-              "type": "SCHEDULING",
-              "value": true
-            },
-            {
-              "evidence": "unschedule('initialze')",
-              "line": 124,
-              "type": "SCHEDULING",
-              "value": true
-            },
-            {
-              "evidence": "schedule(param, \"initialize\")",
-              "line": 127,
-              "type": "SCHEDULING",
-              "value": true
-            },
-            {
-              "evidence": "httpGet(params) { response ->",
-              "line": 147,
-              "type": "HTTP_CALL",
-              "value": "httpGet"
-            },
-            {
-              "evidence": "runIn(5,'refresh')",
-              "line": 154,
-              "type": "SCHEDULING",
-              "value": true
-            },
-            {
-              "evidence": "\"https://api.weightgurus.com/v3/operation/\",",
-              "line": 174,
-              "type": "NETWORK_URL_LITERAL",
-              "value": {
-                "host": "api.weightgurus.com",
-                "scheme": "https",
-                "url": "https://api.weightgurus.com/v3/operation/"
-              }
             }
           ],
-          "sourceBytes": 7389,
+          "sourceBytes": 3990,
           "sourceFetched": true,
-          "sourceSha256": "bf63b970afa81d90da1e203454016389be5646098c1dce2c442702d0a438b31e",
-          "sourceUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/refs/heads/master/resources/apps/Weight-Guru/Weight%20Guru%20Driver.groovy"
+          "sourceSha256": "f4090de0221afac67ab6fc80d0985548fc2b1f0a0911ea74f9ad1b2374a46fea",
+          "sourceUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/master/resources/apps/Malbox-Watcher-Notifier/MailboxWatcherChild.groovy"
         }
       ],
       "manifestFetched": true,
-      "manifestUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/refs/heads/master/resources/apps/Weight-Guru/packageManifest.json",
-      "packageId": "36ae3325-5561-426e-a706-384c151f8a7d",
-      "packageName": "Weight Guru Bathroom Scale Integration",
+      "manifestUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/refs/heads/master/resources/apps/Malbox-Watcher-Notifier/packageManifest.json",
+      "packageId": "a8c3e5f7-2d94-4b1e-9a6c-7e4f2d1b8a39",
+      "packageName": "Mailbox Watcher & Notifier",
       "repoAuthor": "Kurt Sanders",
       "repoName": "Kurt Sanders (kurtsanders)",
       "repoUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/master/repository.json",
       "tags": [
         "Monitoring",
-        "Scales",
-        "Health & Fitness",
-        "Multi Sensors",
-        "Bathroom"
+        "Notifications",
+        "Voice Assistants",
+        "Tools & Utilities"
       ],
-      "version": null
+      "version": "1.1.0"
     },
     {
       "apps": [],
@@ -147040,7 +146692,7 @@
     {
       "apps": [
         {
-          "definitionLine": 326,
+          "definitionLine": 327,
           "definitionName": "OwnTracks",
           "definitionNamespace": "lpakula",
           "manifestName": "OwnTracks",
@@ -147088,7 +146740,7 @@
             },
             {
               "evidence": "@Field static final Map GEOCODE_ADDRESS = [ 1: 'https://maps.googleapis.com/maps/api/geocode/json', 2: 'https://api.geoapify.com/v1/geocode/', 3: 'https://api.opencagedata.com/geocode/v1/json' ]",
-              "line": 209,
+              "line": 210,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "api.geoapify.com",
@@ -147098,7 +146750,7 @@
             },
             {
               "evidence": "@Field static final Map GEOCODE_ADDRESS = [ 1: 'https://maps.googleapis.com/maps/api/geocode/json', 2: 'https://api.geoapify.com/v1/geocode/', 3: 'https://api.opencagedata.com/geocode/v1/json' ]",
-              "line": 209,
+              "line": 210,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "api.opencagedata.com",
@@ -147108,7 +146760,7 @@
             },
             {
               "evidence": "@Field static final Map GEOCODE_ADDRESS = [ 1: 'https://maps.googleapis.com/maps/api/geocode/json', 2: 'https://api.geoapify.com/v1/geocode/', 3: 'https://api.opencagedata.com/geocode/v1/json' ]",
-              "line": 209,
+              "line": 210,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "maps.googleapis.com",
@@ -147118,7 +146770,7 @@
             },
             {
               "evidence": "@Field static final Map GEOCODE_API_KEY_LINK = [ 1: \"<a href='https://developers.google.com/maps/documentation/directions/get-api-key/' target='_blank'>Sign up for a Google API Key</a>\", 2: \"<a href='https://apidocs.geoapify.com/docs/geocod",
-              "line": 218,
+              "line": 219,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "apidocs.geoapify.com",
@@ -147128,7 +146780,7 @@
             },
             {
               "evidence": "@Field static final Map GEOCODE_API_KEY_LINK = [ 1: \"<a href='https://developers.google.com/maps/documentation/directions/get-api-key/' target='_blank'>Sign up for a Google API Key</a>\", 2: \"<a href='https://apidocs.geoapify.com/docs/geocod",
-              "line": 218,
+              "line": 219,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "developers.google.com",
@@ -147138,7 +146790,7 @@
             },
             {
               "evidence": "@Field static final Map GEOCODE_API_KEY_LINK = [ 1: \"<a href='https://developers.google.com/maps/documentation/directions/get-api-key/' target='_blank'>Sign up for a Google API Key</a>\", 2: \"<a href='https://apidocs.geoapify.com/docs/geocod",
-              "line": 218,
+              "line": 219,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "opencagedata.com",
@@ -147148,7 +146800,7 @@
             },
             {
               "evidence": "@Field String GOOGLE_MAP_API_KEY_LINK = \"<a href='https://developers.google.com/maps/documentation/directions/get-api-key/' target='_blank'>Sign up for a Google API Key</a>\"",
-              "line": 263,
+              "line": 264,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "developers.google.com",
@@ -147158,7 +146810,7 @@
             },
             {
               "evidence": "importUrl: 'https://raw.githubusercontent.com/wir3z/hubitat/main/owntracks-hubitat/OwnTracks%20App.groovy',",
-              "line": 331,
+              "line": 332,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "raw.githubusercontent.com",
@@ -147168,7 +146820,7 @@
             },
             {
               "evidence": "oauth: [displayName: 'OwnTracks', displayLink: 'https://owntracks.org/'],",
-              "line": 335,
+              "line": 336,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "owntracks.org",
@@ -147178,13 +146830,13 @@
             },
             {
               "evidence": "createAccessToken()",
-              "line": 376,
+              "line": 377,
               "type": "OAUTH_ACCESS_TOKEN",
               "value": true
             },
             {
               "evidence": "input name: 'externalLinkBaseUrl', type: 'string', title: \"External base URL that your reverse proxy forwards to <b>${getFullLocalApiServerUrl()}</b>, e.g. https://example.com:8443/owntracks\", required: true, submitOnChange: true",
-              "line": 532,
+              "line": 533,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "example.com",
@@ -147194,7 +146846,7 @@
             },
             {
               "evidence": "paragraph(GEOCODE_API_KEY_LINK[geocodeProvider?.toInteger()] + (geocodeProvider?.toInteger() == 1 ? \" -- <i><b>'Geocoding API'</b> must be enabled under <b><a href='https://console.cloud.google.com/apis/dashboard' target='_blank'>API's & Se",
-              "line": 568,
+              "line": 569,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "console.cloud.google.com",
@@ -147204,7 +146856,7 @@
             },
             {
               "evidence": "paragraph(GOOGLE_MAP_API_KEY_LINK + \" -- <i><b>'Maps JavaScript API'</b> must be enabled under <b><a href='https://console.cloud.google.com/apis/dashboard' target='_blank'>API's & Services</a></b>. Use <b>API restrictions</b> and select <b>",
-              "line": 606,
+              "line": 607,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "console.cloud.google.com",
@@ -147214,7 +146866,7 @@
             },
             {
               "evidence": "input name: 'memberPinColor', type: 'string', title: \"<b>Member pin color</b>: Enter a <a href='https://www.w3schools.com/tags/ref_colornames.asp' target='_blank'>HTML color name</a> (MidnightBlue) or a 6-digit <a href='https://www.w3school",
-              "line": 625,
+              "line": 626,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "www.w3schools.com",
@@ -147224,7 +146876,7 @@
             },
             {
               "evidence": "input name: 'memberPinColor', type: 'string', title: \"<b>Member pin color</b>: Enter a <a href='https://www.w3schools.com/tags/ref_colornames.asp' target='_blank'>HTML color name</a> (MidnightBlue) or a 6-digit <a href='https://www.w3school",
-              "line": 625,
+              "line": 626,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "www.w3schools.com",
@@ -147234,7 +146886,7 @@
             },
             {
               "evidence": "input name: 'memberGlyphColor', type: 'string', title: \"<b>${selectMemberGlyph} glyph and history color</b>: Enter a <a href='https://www.w3schools.com/tags/ref_colornames.asp' target='_blank'>HTML color name</a> (Purple) or a 6-digit <a hr",
-              "line": 638,
+              "line": 639,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "www.w3schools.com",
@@ -147244,7 +146896,7 @@
             },
             {
               "evidence": "input name: 'memberGlyphColor', type: 'string', title: \"<b>${selectMemberGlyph} glyph and history color</b>: Enter a <a href='https://www.w3schools.com/tags/ref_colornames.asp' target='_blank'>HTML color name</a> (Purple) or a 6-digit <a hr",
-              "line": 638,
+              "line": 639,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "www.w3schools.com",
@@ -147254,7 +146906,7 @@
             },
             {
               "evidence": "input name: 'regionPinColor', type: 'string', title: \"<b>Region pin color</b>: Enter a <a href='https://www.w3schools.com/tags/ref_colornames.asp' target='_blank'>HTML color name</a> (DarkRed) or a 6-digit <a href='https://www.w3schools.com",
-              "line": 641,
+              "line": 642,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "www.w3schools.com",
@@ -147264,26 +146916,6 @@
             },
             {
               "evidence": "input name: 'regionPinColor', type: 'string', title: \"<b>Region pin color</b>: Enter a <a href='https://www.w3schools.com/tags/ref_colornames.asp' target='_blank'>HTML color name</a> (DarkRed) or a 6-digit <a href='https://www.w3schools.com",
-              "line": 641,
-              "type": "NETWORK_URL_LITERAL",
-              "value": {
-                "host": "www.w3schools.com",
-                "scheme": "https",
-                "url": "https://www.w3schools.com/tags/ref_colornames.asp"
-              }
-            },
-            {
-              "evidence": "input name: 'regionGlyphColor', type: 'string', title: \"<b>Region glyph color</b>: Enter a <a href='https://www.w3schools.com/tags/ref_colornames.asp' target='_blank'>HTML color name</a> (Maroon) or a 6-digit <a href='https://www.w3schools.",
-              "line": 642,
-              "type": "NETWORK_URL_LITERAL",
-              "value": {
-                "host": "www.w3schools.com",
-                "scheme": "https",
-                "url": "https://www.w3schools.com/colors/colors_picker.asp"
-              }
-            },
-            {
-              "evidence": "input name: 'regionGlyphColor', type: 'string', title: \"<b>Region glyph color</b>: Enter a <a href='https://www.w3schools.com/tags/ref_colornames.asp' target='_blank'>HTML color name</a> (Maroon) or a 6-digit <a href='https://www.w3schools.",
               "line": 642,
               "type": "NETWORK_URL_LITERAL",
               "value": {
@@ -147293,7 +146925,7 @@
               }
             },
             {
-              "evidence": "input name: 'regionHomeGlyphColor', type: 'string', title: \"<b>Region home glyph color</b>: Enter a <a href='https://www.w3schools.com/tags/ref_colornames.asp' target='_blank'>HTML color name</a> (WhiteSmoke) or a 6-digit <a href='https://w",
+              "evidence": "input name: 'regionGlyphColor', type: 'string', title: \"<b>Region glyph color</b>: Enter a <a href='https://www.w3schools.com/tags/ref_colornames.asp' target='_blank'>HTML color name</a> (Maroon) or a 6-digit <a href='https://www.w3schools.",
               "line": 643,
               "type": "NETWORK_URL_LITERAL",
               "value": {
@@ -147303,8 +146935,28 @@
               }
             },
             {
-              "evidence": "input name: 'regionHomeGlyphColor', type: 'string', title: \"<b>Region home glyph color</b>: Enter a <a href='https://www.w3schools.com/tags/ref_colornames.asp' target='_blank'>HTML color name</a> (WhiteSmoke) or a 6-digit <a href='https://w",
+              "evidence": "input name: 'regionGlyphColor', type: 'string', title: \"<b>Region glyph color</b>: Enter a <a href='https://www.w3schools.com/tags/ref_colornames.asp' target='_blank'>HTML color name</a> (Maroon) or a 6-digit <a href='https://www.w3schools.",
               "line": 643,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "www.w3schools.com",
+                "scheme": "https",
+                "url": "https://www.w3schools.com/tags/ref_colornames.asp"
+              }
+            },
+            {
+              "evidence": "input name: 'regionHomeGlyphColor', type: 'string', title: \"<b>Region home glyph color</b>: Enter a <a href='https://www.w3schools.com/tags/ref_colornames.asp' target='_blank'>HTML color name</a> (WhiteSmoke) or a 6-digit <a href='https://w",
+              "line": 644,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "www.w3schools.com",
+                "scheme": "https",
+                "url": "https://www.w3schools.com/colors/colors_picker.asp"
+              }
+            },
+            {
+              "evidence": "input name: 'regionHomeGlyphColor', type: 'string', title: \"<b>Region home glyph color</b>: Enter a <a href='https://www.w3schools.com/tags/ref_colornames.asp' target='_blank'>HTML color name</a> (WhiteSmoke) or a 6-digit <a href='https://w",
+              "line": 644,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "www.w3schools.com",
@@ -147314,7 +146966,7 @@
             },
             {
               "evidence": "input name: 'mobileExternalUrl', type: 'string', title: \"Full URL the mobile devices post to, which your reverse proxy forwards to <b>${getFullLocalApiServerUrl()}/webhook</b>, e.g. https://example.com/owntracks\", required: true, submitOnCh",
-              "line": 663,
+              "line": 664,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "example.com",
@@ -147324,7 +146976,7 @@
             },
             {
               "evidence": "paragraph(\"\"\"This integration requires the <a href='https://owntracks.org/' target='_blank'>OwnTracks</a> app to be installed on your mobile device.\\r",
-              "line": 672,
+              "line": 673,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "owntracks.org",
@@ -147334,7 +146986,7 @@
             },
             {
               "evidence": "| a. Navigate to the <a href='http://${location.hubs[0].getDataValue('localIP')}/hub/fileManager' target='_blank'>Hubitat File Manager</a> ('Settings->File Manager').\\r",
-              "line": 713,
+              "line": 714,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "url": "http://${location.hubs[0].getDataValue("
@@ -147342,7 +146994,7 @@
             },
             {
               "evidence": "|For the source code and instructions, navigate to <a href='https://github.com/owntracks/docker-recorder/' target='_blank'>OwnTracks Recorder GitHub</a> \\r\\r",
-              "line": 732,
+              "line": 733,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "github.com",
@@ -147352,7 +147004,7 @@
             },
             {
               "evidence": "|For the source code and instructions, navigate to <a href='https://github.com/owntracks/frontend/' target='_blank'>OwnTracks Frontend GitHub</a> \\r\\r",
-              "line": 762,
+              "line": 763,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "github.com",
@@ -147362,7 +147014,7 @@
             },
             {
               "evidence": "|3. In the <a href='http://${location.hubs[0].getDataValue('localIP')}/logs' target='_blank'>Hubitat log</a>, look for the 'trace' output that looks like this:\\r",
-              "line": 780,
+              "line": 781,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "url": "http://${location.hubs[0].getDataValue("
@@ -147370,7 +147022,7 @@
             },
             {
               "evidence": "paragraph(\"The <a href='https://owntracks.org/booklet/clients/recorder/' target='_blank'>OwnTracks Recorder</a> (optional) can be installed for local tracking. For the Recorder dashboard tiles and links to work outside the home network, the",
-              "line": 798,
+              "line": 799,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "owntracks.org",
@@ -147380,7 +147032,7 @@
             },
             {
               "evidence": "input name: 'recorderURL', type: 'text', title: \"HTTP URL of the OwnTracks Recorder. It will be in the format <b>'http://enter.your.recorder.ip:8083'</b>, assuming using the default port of 8083. The app will automatically add the <b>'$RECO",
-              "line": 799,
+              "line": 800,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "enter.your.recorder.ip",
@@ -147390,61 +147042,61 @@
             },
             {
               "evidence": "input 'notificationStaleList', 'capability.notification', title: 'Select device(s) to get notifications when members stop reporting locations and go stale.', multiple: true, required: false, offerAll: true, submitOnChange: true",
-              "line": 1041,
+              "line": 1042,
               "type": "CAPABILITY_REFERENCE",
               "value": "notification"
             },
             {
               "evidence": "input 'notificationList', 'capability.notification', title: 'Global enable/disable of notification devices. Select per member enter/leave notifications below for these devices.', multiple: true, required: false, offerAll: true, submitOnChan",
-              "line": 1044,
+              "line": 1045,
               "type": "CAPABILITY_REFERENCE",
               "value": "notification"
             },
             {
               "evidence": "asynchttpPost('httpCallbackMethod', postParams)",
-              "line": 1483,
+              "line": 1484,
               "type": "HTTP_CALL",
               "value": "asynchttpPost"
             },
             {
               "evidence": "asynchttpPost('httpCallbackMethod', postParams)",
-              "line": 1490,
+              "line": 1491,
               "type": "HTTP_CALL",
               "value": "asynchttpPost"
             },
             {
               "evidence": "removeChildDevices(getChildDevices())",
-              "line": 1818,
+              "line": 1819,
               "type": "CHILD_DEVICE_ACCESS",
               "value": true
             },
             {
               "evidence": "unschedule()",
-              "line": 2020,
+              "line": 2021,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(debugResetHours * 3600, resetLogging)",
-              "line": 2077,
+              "line": 2078,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "schedule(\"0 ${gmtMidnightMinutes % 60} ${gmtMidnightMinutes.intdiv(60)} * * ? *\", dailyScheduler)",
-              "line": 2093,
+              "line": 2094,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "schedule('0 0 0 * * ? *', nightlyMaintenance)",
-              "line": 2095,
+              "line": 2096,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "return (imageCards ? \"http://${location.hubs[0].getDataValue('localIP')}/local/${memberName}.jpg\" : '')",
-              "line": 2138,
+              "line": 2139,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "url": "http://${location.hubs[0].getDataValue("
@@ -147452,13 +147104,13 @@
             },
             {
               "evidence": "runIn(DEFAULT_staleLocationWatchdogInterval, locationFixWatchdog)",
-              "line": 2225,
+              "line": 2226,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "memberName = \"<a href='http://${location.hubs[0].getDataValue('localIP')}/device/edit/\" + deviceWrapper?.getId() + \"' target='_blank'>\" + member.name + '</a>'",
-              "line": 2295,
+              "line": 2296,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "url": "http://${location.hubs[0].getDataValue("
@@ -147466,19 +147118,19 @@
             },
             {
               "evidence": "asynchttpPost('httpCallbackMethod', postParams)",
-              "line": 2389,
+              "line": 2390,
               "type": "HTTP_CALL",
               "value": "asynchttpPost"
             },
             {
               "evidence": "asynchttpPost('httpCallbackMethod', postParams)",
-              "line": 2449,
+              "line": 2450,
               "type": "HTTP_CALL",
               "value": "asynchttpPost"
             },
             {
               "evidence": "// or use: https://avanc.github.io/owntracks-cards/ to create and save the JSON",
-              "line": 3175,
+              "line": 3176,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "avanc.github.io",
@@ -147488,19 +147140,19 @@
             },
             {
               "evidence": "addChildDevice('lpakula', 'OwnTracks Common Driver', commonChildDNI(), ['name': COMMON_CHILDNAME, isComponent: false])",
-              "line": 3393,
+              "line": 3394,
               "type": "CHILD_DEVICE_CREATE",
               "value": true
             },
             {
               "evidence": "addChildDevice('lpakula', 'OwnTracks Driver', dNI, ['name': \"${deviceName}\", isComponent: false])",
-              "line": 3412,
+              "line": 3413,
               "type": "CHILD_DEVICE_CREATE",
               "value": true
             },
             {
               "evidence": "return(\"https://maps.google.com/?q=${region?.lat},${region?.lon}&z=17&output=embed&\")",
-              "line": 3664,
+              "line": 3665,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "maps.google.com",
@@ -147510,7 +147162,7 @@
             },
             {
               "evidence": "<script src=\"https://maps.googleapis.com/maps/api/js?key=${APIKey}&loading=async&libraries=marker,maps&callback=initMap\"></script>",
-              "line": 3737,
+              "line": 3738,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "maps.googleapis.com",
@@ -147520,7 +147172,7 @@
             },
             {
               "evidence": "<script src=\"https://maps.googleapis.com/maps/api/js?key=${APIKey}&loading=async&libraries=marker,maps&callback=initMap\"></script>",
-              "line": 4250,
+              "line": 4251,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "maps.googleapis.com",
@@ -147530,7 +147182,7 @@
             },
             {
               "evidence": "<script src=\"https://maps.googleapis.com/maps/api/js?key=${APIKey}&loading=async&libraries=marker,maps,geometry&callback=initMap\"></script>",
-              "line": 5575,
+              "line": 5596,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "maps.googleapis.com",
@@ -147540,27 +147192,27 @@
             },
             {
               "evidence": "mappings {",
-              "line": 5744,
+              "line": 5765,
               "type": "OAUTH_API_MAPPINGS",
               "value": true
             },
             {
               "evidence": "httpGet(uri: url, headers: [timeout: 5]) {",
-              "line": 5829,
+              "line": 5850,
               "type": "HTTP_CALL",
               "value": "httpGet"
             }
           ],
-          "sourceBytes": 359278,
+          "sourceBytes": 361426,
           "sourceFetched": true,
-          "sourceSha256": "1f815d2ebddf34feabc702731168c8a72305914064675175cc98ce54b3abb85c",
+          "sourceSha256": "dc4c86ee56283ad46df012694062d2bad3dc6e338595ebe35876242f4d65c844",
           "sourceUrl": "https://raw.githubusercontent.com/wir3z/hubitat/main/owntracks-hubitat/OwnTracks%20App.groovy"
         }
       ],
       "author": "Lyle Pakula",
       "category": "Integrations",
       "communityLink": "https://community.hubitat.com/t/release-owntracks/130821",
-      "dateReleased": "2026-12-03",
+      "dateReleased": "2026-12-07",
       "description": "Connects OwnTracks mobile app to Hubitat",
       "documentationLink": "https://github.com/wir3z/hubitat/blob/main/owntracks-hubitat/README.md",
       "drivers": [
@@ -230884,7 +230536,7 @@
       "documentationLink": null,
       "drivers": [
         {
-          "definitionLine": 311,
+          "definitionLine": 312,
           "definitionName": "UnifiNetworkAPI",
           "definitionNamespace": "Snell",
           "manifestName": "UnifiNetworkAPI",
@@ -230902,7 +230554,7 @@
             },
             {
               "evidence": "* https://github.com/Art-of-WiFi/ & https://ubntwiki.com/products/software/unifi-controller/api for providing something of a basis",
-              "line": 300,
+              "line": 301,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "github.com",
@@ -230912,7 +230564,7 @@
             },
             {
               "evidence": "* https://github.com/Art-of-WiFi/ & https://ubntwiki.com/products/software/unifi-controller/api for providing something of a basis",
-              "line": 300,
+              "line": 301,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "ubntwiki.com",
@@ -230922,7 +230574,7 @@
             },
             {
               "evidence": "definition( name: \"UnifiNetworkAPI\", namespace: \"Snell\", author: \"David Snell\", importUrl: \"https://www.drdsnell.com/projects/hubitat/drivers/UnifiNetworkAPI.groovy\" ) {",
-              "line": 311,
+              "line": 312,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "www.drdsnell.com",
@@ -230931,98 +230583,104 @@
               }
             },
             {
+              "evidence": "asynchttpGet( \"ReceiveData\", Params, [ Method: \"Test\", MAC: \"${ it.toLowerCase() }\", Manual: TempManual, Version: \"v2\" ] )",
+              "line": 460,
+              "type": "HTTP_CALL",
+              "value": "asynchttpGet"
+            },
+            {
               "evidence": "getChildDevices().each{",
-              "line": 494,
+              "line": 507,
               "type": "CHILD_DEVICE_ACCESS",
               "value": true
             },
             {
               "evidence": "getChildDevices().each{",
-              "line": 504,
+              "line": 517,
               "type": "CHILD_DEVICE_ACCESS",
               "value": true
             },
             {
               "evidence": "getChildDevices().each{",
-              "line": 513,
+              "line": 526,
               "type": "CHILD_DEVICE_ACCESS",
               "value": true
             },
             {
               "evidence": "unschedule()",
-              "line": 524,
+              "line": 537,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "schedule( \"${ Second } 0/10 * ? * *\", \"Login\" )",
-              "line": 532,
+              "line": 545,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "schedule( \"${ Second } * * ? * *\", \"refresh\" )",
-              "line": 538,
+              "line": 551,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "schedule( \"${ Second } 0/5 * ? * *\", \"refresh\" )",
-              "line": 541,
+              "line": 554,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "schedule( \"${ Second } 0/10 * ? * *\", \"refresh\" )",
-              "line": 544,
+              "line": 557,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "schedule( \"${ Second } 0/15 * ? * *\", \"refresh\" )",
-              "line": 547,
+              "line": 560,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "schedule( \"${ Second } 0/30 * ? * *\", \"refresh\" )",
-              "line": 550,
+              "line": 563,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "schedule( \"${ Second } ${ Minute } * ? * *\", \"refresh\" )",
-              "line": 553,
+              "line": 566,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "schedule( \"${ Second } ${ Minute } 0/3 ? * *\", \"refresh\" )",
-              "line": 556,
-              "type": "SCHEDULING",
-              "value": true
-            },
-            {
-              "evidence": "schedule( \"${ Second } * * * * ?\", PresenceCheck )",
               "line": 569,
               "type": "SCHEDULING",
               "value": true
             },
             {
+              "evidence": "schedule( \"${ Second } * * * * ?\", PresenceCheck )",
+              "line": 582,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
               "evidence": "schedule( \"${ Second } 0/2 * * * ?\", PresenceCheck )",
-              "line": 572,
+              "line": 585,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "schedule( \"${ Second } ${ Minute } ${ Hour } ? * *\", \"DailyCheck\" )",
-              "line": 590,
+              "line": 603,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "Params = [ uri: \"https://${ UnifiURL }:${ ControllerPort }/api/auth/login\", ignoreSSLIssues: true, requestContentType: \"application/json\", contentType: \"application/json\", body: \"{\\\"username\\\":\\\"${ Username }\\\",\\\"password\\\":\\\"${ Password }\\",
-              "line": 634,
+              "line": 647,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "${",
@@ -231032,7 +230690,7 @@
             },
             {
               "evidence": "Params = [ uri: \"https://${ UnifiURL }:${ ControllerPort }/api/login\", ignoreSSLIssues: true, requestContentType: \"application/json\", contentType: \"application/json\", body: \"{\\\"username\\\":\\\"${ Username }\\\",\\\"password\\\":\\\"${ Password }\\\",\\\"r",
-              "line": 636,
+              "line": 649,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "${",
@@ -231042,133 +230700,133 @@
             },
             {
               "evidence": "httpPost( Params ){ resp ->",
-              "line": 640,
+              "line": 653,
               "type": "HTTP_CALL",
               "value": "httpPost"
             },
             {
               "evidence": "schedule( \"${ Second } * * ? * *\", \"refresh\" )",
-              "line": 678,
+              "line": 691,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "schedule( \"${ Second } * * * * ?\", PresenceCheck )",
-              "line": 684,
+              "line": 697,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "schedule( \"${ Second } 0/2 * * * ?\", PresenceCheck )",
-              "line": 686,
+              "line": 699,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "asynchttpGet( \"ReceiveData\", GenerateNetworkParams( \"api/s/${ state.Site }/self\" ), [ Method: \"CheckAccountStatus\" ] )",
-              "line": 785,
+              "line": 798,
               "type": "HTTP_CALL",
               "value": "asynchttpGet"
             },
             {
               "evidence": "asynchttpGet( \"ReceiveData\", GenerateNetworkParams( \"api/s/${ state.Site }/rest/user\" ), [ Method: \"CheckClients\" ] )",
-              "line": 792,
+              "line": 805,
               "type": "HTTP_CALL",
               "value": "asynchttpGet"
             },
             {
               "evidence": "asynchttpGet( \"ReceiveData\", GenerateNetworkParams( \"api/s/${ state.Site }/stat/device/${ MAC }\" ), [ Method: \"RefreshSpecificUnifiDevice\" ] )",
-              "line": 800,
+              "line": 813,
               "type": "HTTP_CALL",
               "value": "asynchttpGet"
             },
             {
               "evidence": "asynchttpGet( \"ReceiveData\", GenerateNetworkParams( \"api/s/${ state.Site }/stat/device\" ), [ Method: \"RefreshUnifiDevices\" ] )",
-              "line": 808,
+              "line": 821,
               "type": "HTTP_CALL",
               "value": "asynchttpGet"
             },
             {
               "evidence": "asynchttpGet( \"ReceiveData\", GenerateNetworkParams( \"api/s/${ state.Site }/stat/device-basic\" ), [ Method: \"RefreshUnifiDevicesBasic\" ] )",
-              "line": 815,
+              "line": 828,
               "type": "HTTP_CALL",
               "value": "asynchttpGet"
             },
             {
               "evidence": "asynchttpGet( \"ReceiveData\", GenerateNetworkParams( \"api/s/${ state.Site }/stat/sta\" ), [ Method: \"RefreshOnlineClients\" ] )",
-              "line": 822,
+              "line": 835,
               "type": "HTTP_CALL",
               "value": "asynchttpGet"
             },
             {
               "evidence": "asynchttpGet( \"ReceiveData\", GenerateNetworkParams( \"api/s/${ state.Site }/stat/alluser\" ), [ Method: \"RefreshAllClients\" ] )",
-              "line": 829,
+              "line": 842,
               "type": "HTTP_CALL",
               "value": "asynchttpGet"
             },
             {
               "evidence": "asynchttpGet( \"ReceiveData\", GenerateNetworkParams( \"api/stat/sites\" ), [ Method: \"CurrentStats\" ] )",
-              "line": 836,
+              "line": 849,
               "type": "HTTP_CALL",
               "value": "asynchttpGet"
             },
             {
               "evidence": "asynchttpGet( \"ReceiveData\", GenerateNetworkParams( \"api/s/${ state.Site }/stat/health\" ), [ Method: \"CurrentHealth\" ] )",
-              "line": 845,
+              "line": 858,
               "type": "HTTP_CALL",
               "value": "asynchttpGet"
             },
             {
               "evidence": "asynchttpGet( \"ReceiveData\", GenerateNetworkParams( \"api/self/sites\" ), [ Method: \"CurrentSites\" ] )",
-              "line": 852,
+              "line": 865,
               "type": "HTTP_CALL",
               "value": "asynchttpGet"
             },
             {
               "evidence": "asynchttpGet( \"ReceiveData\", GenerateNetworkParams( \"api/s/${ state.Site }/stat/sysinfo\" ), [ Method: \"SysInfo\" ] )",
-              "line": 861,
+              "line": 874,
               "type": "HTTP_CALL",
               "value": "asynchttpGet"
             },
             {
               "evidence": "asynchttpGet( \"ReceiveData\", GenerateNetworkParams( \"api/s/${ state.Site }/stat/rogueap\" ), [ Method: \"RogueAP\" ] )",
-              "line": 868,
+              "line": 881,
               "type": "HTTP_CALL",
               "value": "asynchttpGet"
             },
             {
               "evidence": "asynchttpGet( \"ReceiveData\", GenerateNetworkParams( \"api/s/${ state.Site }/rest/alarm?archived=false\" ), [ Method: \"CheckAlarms\" ] )",
-              "line": 875,
+              "line": 888,
               "type": "HTTP_CALL",
               "value": "asynchttpGet"
             },
             {
               "evidence": "asynchttpGet( \"ReceiveData\", GenerateNetworkParams( \"api/s/${ state.Site }/stat/user/${ it.toLowerCase() }\" ), [ Method: \"MACExists\", MAC: \"${ it.toLowerCase() }\" ] )",
-              "line": 885,
+              "line": 898,
               "type": "HTTP_CALL",
               "value": "asynchttpGet"
             },
             {
               "evidence": "asynchttpGet( \"ReceiveData\", Params, [ Method: \"PresenceCheck\", MAC: \"${ it.toLowerCase() }\", Manual: TempManual, Version: \"v2\" ] )",
-              "line": 911,
+              "line": 924,
               "type": "HTTP_CALL",
               "value": "asynchttpGet"
             },
             {
               "evidence": "asynchttpGet( \"ReceiveData\", Params, [ Method: \"PresenceCheck\", MAC: \"${ it.toLowerCase() }\", Manual: TempManual, Version: \"Legacy\" ] )",
-              "line": 914,
+              "line": 927,
               "type": "HTTP_CALL",
               "value": "asynchttpGet"
             },
             {
               "evidence": "asynchttpGet( \"ReceiveData\", Params, [ Method: \"CheckClient\", ClientMAC: \"${ MAC.toLowerCase() }\", ClientNumber: \"${ Value }\" ] )",
-              "line": 933,
+              "line": 946,
               "type": "HTTP_CALL",
               "value": "asynchttpGet"
             },
             {
               "evidence": "Params = [ uri: \"https://${ UnifiURL }:${ ControllerPort }/proxy/network/api/s/${ state.Site }/cmd/evtmgr\", ignoreSSLIssues: true, headers: [ Host: \"${ UnifiURL }:${ ControllerPort }\", Accept: \"*/*\", Cookie: \"${ state.Cookie }\", \"X-CSRF-Tok",
-              "line": 946,
+              "line": 959,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "${",
@@ -231178,7 +230836,7 @@
             },
             {
               "evidence": "Params = [ uri: \"https://${ UnifiURL }:${ ControllerPort }/api/s/${ state.Site }/cmd/evtmgr\", ignoreSSLIssues: true, headers: [ Host: \"${ UnifiURL }:${ ControllerPort }\", Accept: \"*/*\", Cookie: \"${ state.Cookie }\", \"X-CSRF-Token\": \"${ state",
-              "line": 948,
+              "line": 961,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "${",
@@ -231188,13 +230846,13 @@
             },
             {
               "evidence": "httpPost( Params ){ resp ->",
-              "line": 952,
+              "line": 965,
               "type": "HTTP_CALL",
               "value": "httpPost"
             },
             {
               "evidence": "Params = [ uri: \"https://${ UnifiURL }:${ ControllerPort }/proxy/network/api/s/${ state.Site }/cmd/devmgr\", ignoreSSLIssues: true, headers: [ Host: \"${ UnifiURL }:${ ControllerPort }\", Accept: \"*/*\", Cookie: \"${ state.Cookie }\", \"X-CSRF-Tok",
-              "line": 975,
+              "line": 988,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "${",
@@ -231204,7 +230862,7 @@
             },
             {
               "evidence": "Params = [ uri: \"https://${ UnifiURL }:${ ControllerPort }/api/s/${ state.Site }/cmd/devmgr\", ignoreSSLIssues: true, headers: [ Host: \"${ UnifiURL }:${ ControllerPort }\", Accept: \"*/*\", Cookie: \"${ state.Cookie }\", \"X-CSRF-Token\": \"${ state",
-              "line": 977,
+              "line": 990,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "${",
@@ -231214,13 +230872,13 @@
             },
             {
               "evidence": "httpPost( Params ){ resp ->",
-              "line": 981,
+              "line": 994,
               "type": "HTTP_CALL",
               "value": "httpPost"
             },
             {
               "evidence": "Params = [ uri: \"https://${ UnifiURL }:${ ControllerPort }/proxy/network/api/s/${ state.Site }/stat/spectrumscan\", ignoreSSLIssues: true, headers: [ Host: \"${ UnifiURL }:${ ControllerPort }\", Accept: \"*/*\", Cookie: \"${ state.Cookie }\", \"X-C",
-              "line": 1003,
+              "line": 1016,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "${",
@@ -231230,7 +230888,7 @@
             },
             {
               "evidence": "Params = [ uri: \"https://${ UnifiURL }:${ ControllerPort }/api/s/${ state.Site }/stat/spectrumscan\", ignoreSSLIssues: true, headers: [ Host: \"${ UnifiURL }:${ ControllerPort }\", Accept: \"*/*\", Cookie: \"${ state.Cookie }\", \"X-CSRF-Token\": \"$",
-              "line": 1005,
+              "line": 1018,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "${",
@@ -231240,13 +230898,13 @@
             },
             {
               "evidence": "httpPost( Params ){ resp ->",
-              "line": 1009,
+              "line": 1022,
               "type": "HTTP_CALL",
               "value": "httpPost"
             },
             {
               "evidence": "Params = [ uri: \"https://${ UnifiURL }:${ ControllerPort }/proxy/network/api/s/${ state.Site }/cmd/stamgr\", ignoreSSLIssues: true, headers: [ Host: \"${ UnifiURL }:${ ControllerPort }\", Accept: \"*/*\", Cookie: \"${ state.Cookie }\", \"X-CSRF-Tok",
-              "line": 1031,
+              "line": 1044,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "${",
@@ -231256,7 +230914,7 @@
             },
             {
               "evidence": "Params = [ uri: \"https://${ UnifiURL }:${ ControllerPort }/api/s/${ state.Site }/cmd/stamgr\", ignoreSSLIssues: true, headers: [ Host: \"${ UnifiURL }:${ ControllerPort }\", Accept: \"*/*\", Cookie: \"${ state.Cookie }\", \"X-CSRF-Token\": \"${ state",
-              "line": 1033,
+              "line": 1046,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "${",
@@ -231266,13 +230924,13 @@
             },
             {
               "evidence": "httpPost( Params ){ resp ->",
-              "line": 1037,
+              "line": 1050,
               "type": "HTTP_CALL",
               "value": "httpPost"
             },
             {
               "evidence": "Params = [ uri: \"https://${ UnifiURL }:${ ControllerPort }/proxy/network/api/s/${ state.Site }/cmd/stamgr\", ignoreSSLIssues: true, headers: [ Host: \"${ UnifiURL }:${ ControllerPort }\", Accept: \"*/*\", Cookie: \"${ state.Cookie }\", \"X-CSRF-Tok",
-              "line": 1077,
+              "line": 1090,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "${",
@@ -231282,7 +230940,7 @@
             },
             {
               "evidence": "Params = [ uri: \"https://${ UnifiURL }:${ ControllerPort }/api/s/${ state.Site }/cmd/stamgr\", ignoreSSLIssues: true, headers: [ Host: \"${ UnifiURL }:${ ControllerPort }\", Accept: \"*/*\", Cookie: \"${ state.Cookie }\", \"X-CSRF-Token\": \"${ state",
-              "line": 1079,
+              "line": 1092,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "${",
@@ -231292,13 +230950,13 @@
             },
             {
               "evidence": "httpPost( Params ){ resp ->",
-              "line": 1083,
+              "line": 1096,
               "type": "HTTP_CALL",
               "value": "httpPost"
             },
             {
               "evidence": "Params = [ uri: \"https://${ UnifiURL }:${ ControllerPort }/api/system/reboot\", ignoreSSLIssues: true, headers: [ Referer: \"https://${ UnifiURL }/settings/advanced\", Host: \"${ UnifiURL }:${ ControllerPort }\", Origin: \"https://${ UnifiURL }\",",
-              "line": 1133,
+              "line": 1146,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "${",
@@ -231308,7 +230966,7 @@
             },
             {
               "evidence": "Params = [ uri: \"https://${ UnifiURL }:${ ControllerPort }/api/system/reboot\", ignoreSSLIssues: true, headers: [ Referer: \"https://${ UnifiURL }/settings/advanced\", Host: \"${ UnifiURL }:${ ControllerPort }\", Origin: \"https://${ UnifiURL }\",",
-              "line": 1135,
+              "line": 1148,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "${",
@@ -231318,13 +230976,13 @@
             },
             {
               "evidence": "httpPost( Params ){ resp ->",
-              "line": 1139,
+              "line": 1152,
               "type": "HTTP_CALL",
               "value": "httpPost"
             },
             {
               "evidence": "Params = [ uri: \"https://${ UnifiURL }:${ ControllerPort }/api/system/poweroff\", ignoreSSLIssues: true, headers: [ Referer: \"https://${ UnifiURL }/settings/advanced\", Host: \"${ UnifiURL }:${ ControllerPort }\", Origin: \"https://${ UnifiURL }",
-              "line": 1172,
+              "line": 1185,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "${",
@@ -231334,7 +230992,7 @@
             },
             {
               "evidence": "Params = [ uri: \"https://${ UnifiURL }:${ ControllerPort }/api/system/poweroff\", ignoreSSLIssues: true, headers: [ Referer: \"https://${ UnifiURL }/settings/advanced\", Host: \"${ UnifiURL }:${ ControllerPort }\", Origin: \"https://${ UnifiURL }",
-              "line": 1174,
+              "line": 1187,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "${",
@@ -231344,91 +231002,91 @@
             },
             {
               "evidence": "httpPost( Params ){ resp ->",
-              "line": 1178,
+              "line": 1191,
               "type": "HTTP_CALL",
               "value": "httpPost"
             },
             {
               "evidence": "asynchttpPut( \"ReceiveData\", Params, [ Method: \"SetPortName\", DNI: \"${ DNI }\", MAC: \"${ MAC }\", ChildID: \"${ ChildID }\", Value: \"${ PortNumber } = ${ Name }\" ] )",
-              "line": 1262,
+              "line": 1275,
               "type": "HTTP_CALL",
               "value": "asynchttpPut"
             },
             {
               "evidence": "asynchttpPut( \"ReceiveData\", GenerateNetworkSettingParams( \"${ Attempt }\", \"${ ChildID }\", \"${ MAC }\", \"{\\\"port_overrides\\\":[${ TempOverrides }]}\" ), [ Method: \"SetPortState\", DNI: \"${ DNI }\", MAC: \"${ MAC }\", ChildID: \"${ ChildID }\", Value",
-              "line": 1321,
+              "line": 1334,
               "type": "HTTP_CALL",
               "value": "asynchttpPut"
             },
             {
               "evidence": "asynchttpPut( \"ReceiveData\", Params, [ Method: \"PowerOutlet\", DNI: \"${ DNI }\", ChildID: \"${ ChildID }\", Value: \"Outlet ${ Outlet } = ${ OnOff }\" ] )",
-              "line": 1400,
+              "line": 1413,
               "type": "HTTP_CALL",
               "value": "asynchttpPut"
             },
             {
               "evidence": "asynchttpPut( \"ReceiveData\", GenerateNetworkSettingParams( \"${ Attempt }\", \"${ ChildID }\", \"${ MAC }\", \"{\\\"led_override\\\": \\\"on\\\" }\" ), [ Method: \"SetLEDOnOff\", DNI: \"${ DNI }\", ChildID: \"${ ChildID }\", Value: \"${ OnOff }\" ] )",
-              "line": 1409,
+              "line": 1422,
               "type": "HTTP_CALL",
               "value": "asynchttpPut"
             },
             {
               "evidence": "asynchttpPut( \"ReceiveData\", GenerateNetworkSettingParams( \"${ Attempt }\", \"${ ChildID }\", \"${ MAC }\", \"{\\\"led_override\\\": \\\"off\\\" }\" ), [ Method: \"SetLEDOnOff\", DNI: \"${ DNI }\", ChildID: \"${ ChildID }\", Value: \"${ OnOff }\" ] )",
-              "line": 1411,
+              "line": 1424,
               "type": "HTTP_CALL",
               "value": "asynchttpPut"
             },
             {
               "evidence": "asynchttpPut( \"ReceiveData\", GenerateNetworkSettingParams( \"${ Attempt }\", \"${ ChildID }\", \"${ MAC }\", \"{\\\"led_override_color\\\": \\\"#${ RGB.toLowerCase() }\\\" }\" ), [ Method: \"SetLEDColor\", DNI: \"${ DNI }\", ChildID: \"${ ChildID }\", Value: \"${",
-              "line": 1420,
+              "line": 1433,
               "type": "HTTP_CALL",
               "value": "asynchttpPut"
             },
             {
               "evidence": "asynchttpPut( \"ReceiveData\", GenerateNetworkParams( \"${ Attempt }\", \"{\\\"name\\\":\\\"${ Name }\\\",\\\"lcm_brightness\\\": ${ Brightness }, \\\"lcm_brightness_override\\\":true }\" ), [ Method: \"SetDisplayBrightness\", DNI: \"${ DNI }\", ChildID: \"${ ChildID",
-              "line": 1428,
+              "line": 1441,
               "type": "HTTP_CALL",
               "value": "asynchttpPut"
             },
             {
               "evidence": "asynchttpPut( \"ReceiveData\", GenerateNetworkSettingParams( \"${ Attempt }\", \"${ ChildID }\", \"${ MAC }\", \"{\\\"led_override_color_brightness\\\": ${ Brightness } }\" ), [ Method: \"SetLEDBrightness\", DNI: \"${ DNI }\", ChildID: \"${ ChildID }\" ] )",
-              "line": 1436,
+              "line": 1449,
               "type": "HTTP_CALL",
               "value": "asynchttpPut"
             },
             {
               "evidence": "asynchttpPut( \"ReceiveData\", Params, [ Method: \"SetDeviceEtherlighting\", DNI: \"${ DNI }\", ChildID: \"${ ChildID }\", Map: Etherlighting ] )",
-              "line": 1450,
+              "line": 1463,
               "type": "HTTP_CALL",
               "value": "asynchttpPut"
             },
             {
               "evidence": "asynchttpPut( \"ReceiveData\", GenerateNetworkParams( \"${ Attempt }\", \"{\\\"key\\\":\\\"ether_lighting\\\",\\\"speed_overrides\\\":[{ \\\"raw_color_hex\\\": ${ RGB }, \\\"key\\\":\\\"${ Speed }\\\" }] }\" ), [ Method: \"OverrideEtherSpeed\", RGB: \"${ RGB }\", Key: \"${ K",
-              "line": 1458,
+              "line": 1471,
               "type": "HTTP_CALL",
               "value": "asynchttpPut"
             },
             {
               "evidence": "asynchttpPut( \"ReceiveData\", GenerateNetworkParams( \"${ Attempt }\", \"${ Command }\" ), [ Method: \"SendPutCommand\", DNI: \"${ DNI }\", ChildID: \"${ ChildID }\" ] )",
-              "line": 1466,
+              "line": 1479,
               "type": "HTTP_CALL",
               "value": "asynchttpPut"
             },
             {
               "evidence": "asynchttpPut( \"ReceiveData\", GenerateNetworkCommandParams( \"${ Attempt }\", \"${ ChildID }\", \"{ \\\"rps_override\\\": { \\\"rps_port_table\\\": [ { \\\"port_idx\\\": ${ PortNumber }, \\\"port_mode\\\": \\\"${ PortState }\\\" } ] } }\" ), [ Method: \"SetRPSPortOnOf",
-              "line": 1474,
+              "line": 1487,
               "type": "HTTP_CALL",
               "value": "asynchttpPut"
             },
             {
               "evidence": "asynchttpPut( \"ReceiveData\", GenerateNetworkManageParams( \"${ Attempt }\", \"${ ChildID }\", \"${ Value }\" ), [ Method: \"SendChildSettings\", DNI: \"${ DNI }\", ChildID: \"${ ChildID }\", Value: \"${ Value }\" ] )",
-              "line": 1506,
+              "line": 1519,
               "type": "HTTP_CALL",
               "value": "asynchttpPut"
             },
             {
               "evidence": "Params = [ uri: \"https://${ UnifiURL }:${ ControllerPort }/proxy/network/${ Path }\", ignoreSSLIssues: true, requestContentType: \"application/json\", contentType: \"application/json\", headers: [ Host: \"${ UnifiURL }\", Accept: \"*/*\", Cookie: \"$",
-              "line": 1518,
+              "line": 1531,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "${",
@@ -231438,7 +231096,7 @@
             },
             {
               "evidence": "Params = [ uri: \"https://${ UnifiURL }:${ ControllerPort }/proxy/network/${ Path }\", ignoreSSLIssues: true, requestContentType: \"application/json\", contentType: \"application/json\", headers: [ Host: \"${ UnifiURL }\", Accept: \"*/*\", Cookie: \"$",
-              "line": 1520,
+              "line": 1533,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "${",
@@ -231448,7 +231106,7 @@
             },
             {
               "evidence": "Params = [ uri: \"https://${ UnifiURL }:${ ControllerPort }/${ Path }\", ignoreSSLIssues: true, requestContentType: \"application/json\", contentType: \"application/json\", headers: [ Host: \"${ UnifiURL }\", Accept: \"*/*\", Cookie: \"${ state.Cookie",
-              "line": 1524,
+              "line": 1537,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "${",
@@ -231458,7 +231116,7 @@
             },
             {
               "evidence": "Params = [ uri: \"https://${ UnifiURL }:${ ControllerPort }/${ Path }\", ignoreSSLIssues: true, requestContentType: \"application/json\", contentType: \"application/json\", headers: [ Host: \"${ UnifiURL }\", Accept: \"*/*\", Cookie: \"${ state.Cookie",
-              "line": 1526,
+              "line": 1539,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "${",
@@ -231468,7 +231126,7 @@
             },
             {
               "evidence": "Params = [ uri: \"https://${ UnifiURL }:${ ControllerPort }/proxy/network/${ Path }/${ ChildID }\", ignoreSSLIssues: true, requestContentType: \"application/json\", contentType: \"application/json\", headers: [ Host: \"${ UnifiURL }\", Referer: \"ht",
-              "line": 1541,
+              "line": 1554,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "${",
@@ -231478,7 +231136,7 @@
             },
             {
               "evidence": "Params = [ uri: \"https://${ UnifiURL }:${ ControllerPort }/proxy/network/${ Path }/${ ChildID }\", ignoreSSLIssues: true, requestContentType: \"application/json\", contentType: \"application/json\", headers: [ Host: \"${ UnifiURL }\", Referer: \"ht",
-              "line": 1543,
+              "line": 1556,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "${",
@@ -231488,7 +231146,7 @@
             },
             {
               "evidence": "Params = [ uri: \"https://${ UnifiURL }:${ ControllerPort }/${ Path }/${ ChildID }\", ignoreSSLIssues: true, requestContentType: \"application/json\", contentType: \"application/json\", headers: [ Host: \"${ UnifiURL }\", Referer: \"https://${ Unifi",
-              "line": 1547,
+              "line": 1560,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "${",
@@ -231498,7 +231156,7 @@
             },
             {
               "evidence": "Params = [ uri: \"https://${ UnifiURL }:${ ControllerPort }/${ Path }/${ ChildID }\", ignoreSSLIssues: true, requestContentType: \"application/json\", contentType: \"application/json\", headers: [ Host: \"${ UnifiURL }\", Referer: \"https://${ Unifi",
-              "line": 1549,
+              "line": 1562,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "${",
@@ -231508,7 +231166,7 @@
             },
             {
               "evidence": "Params = [ uri: \"https://${ UnifiURL }:${ ControllerPort }/proxy/network/${ Path }/${ ChildID }\", ignoreSSLIssues: true, requestContentType: \"application/json\", contentType: \"application/json\", headers: [ Host: \"${ UnifiURL }\", Referer: \"ht",
-              "line": 1564,
+              "line": 1577,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "${",
@@ -231518,7 +231176,7 @@
             },
             {
               "evidence": "Params = [ uri: \"https://${ UnifiURL }:${ ControllerPort }/proxy/network/${ Path }/${ ChildID }\", ignoreSSLIssues: true, requestContentType: \"application/json\", contentType: \"application/json\", headers: [ Host: \"${ UnifiURL }\", Referer: \"ht",
-              "line": 1566,
+              "line": 1579,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "${",
@@ -231528,7 +231186,7 @@
             },
             {
               "evidence": "Params = [ uri: \"https://${ UnifiURL }:${ ControllerPort }/proxy/network/${ Path }/${ ChildID }\", ignoreSSLIssues: true, requestContentType: \"application/json\", contentType: \"application/json\", headers: [ Host: \"${ UnifiURL }\", Referer: \"ht",
-              "line": 1581,
+              "line": 1594,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "${",
@@ -231538,7 +231196,7 @@
             },
             {
               "evidence": "Params = [ uri: \"https://${ UnifiURL }:${ ControllerPort }/proxy/network/${ Path }/${ ChildID }\", ignoreSSLIssues: true, requestContentType: \"application/json\", contentType: \"application/json\", headers: [ Host: \"${ UnifiURL }\", Referer: \"ht",
-              "line": 1583,
+              "line": 1596,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "${",
@@ -231548,7 +231206,7 @@
             },
             {
               "evidence": "Params = [ uri: \"https://${ UnifiURL }:${ ControllerPort }/proxy/network/api/s/${ state.Site }/cmd/devmgr\", ignoreSSLIssues: true, headers: [ Host: \"${ UnifiURL }:${ ControllerPort }\", Accept: \"*/*\", Cookie: \"${ state.Cookie }\", \"X-CSRF-Tok",
-              "line": 1599,
+              "line": 1612,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "${",
@@ -231558,7 +231216,7 @@
             },
             {
               "evidence": "Params = [ uri: \"https://${ UnifiURL }:${ ControllerPort }/api/s/${ state.Site }/cmd/devmgr\", ignoreSSLIssues: true, headers: [ Host: \"${ UnifiURL }:${ ControllerPort }\", Accept: \"*/*\", Cookie: \"${ state.Cookie }\", \"X-CSRF-Token\": \"${ state",
-              "line": 1601,
+              "line": 1614,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "${",
@@ -231568,49 +231226,49 @@
             },
             {
               "evidence": "httpPost( Params ){ resp ->",
-              "line": 1605,
+              "line": 1618,
               "type": "HTTP_CALL",
               "value": "httpPost"
             },
             {
               "evidence": "getChildDevices().each{",
-              "line": 1916,
+              "line": 1932,
               "type": "CHILD_DEVICE_ACCESS",
               "value": true
             },
             {
               "evidence": "getChildDevices().each{",
-              "line": 2015,
+              "line": 2059,
               "type": "CHILD_DEVICE_ACCESS",
               "value": true
             },
             {
               "evidence": "getChildDevices().each{",
-              "line": 3574,
+              "line": 3653,
               "type": "CHILD_DEVICE_ACCESS",
               "value": true
             },
             {
               "evidence": "unschedule()",
-              "line": 3577,
+              "line": 3656,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "addChildDevice( ChildType, DNI, [ name: \"${ DNI }\" ] )",
-              "line": 4012,
+              "line": 4091,
               "type": "CHILD_DEVICE_CREATE",
               "value": true
             },
             {
               "evidence": "httpGet( uri: \"https://www.drdsnell.com/projects/hubitat/drivers/versions.json\", contentType: \"application/json\" ){ resp ->",
-              "line": 4064,
+              "line": 4143,
               "type": "HTTP_CALL",
               "value": "httpGet"
             },
             {
               "evidence": "httpGet( uri: \"https://www.drdsnell.com/projects/hubitat/drivers/versions.json\", contentType: \"application/json\" ){ resp ->",
-              "line": 4064,
+              "line": 4143,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "www.drdsnell.com",
@@ -231619,9 +231277,9 @@
               }
             }
           ],
-          "sourceBytes": 222224,
+          "sourceBytes": 228813,
           "sourceFetched": true,
-          "sourceSha256": "b50ed2b075ff025f58252f9a0881ab6e62f4549706e71ef8cd61adb135ee3135",
+          "sourceSha256": "8e913ef949b333ada11fc52bf242761c789c0352d8c07e3ff1842ba7fdf27ccf",
           "sourceUrl": "https://www.drdsnell.com/projects/hubitat/drivers/UnifiNetworkAPI.groovy"
         },
         {
@@ -305386,7 +305044,7 @@
     {
       "apps": [
         {
-          "definitionLine": 57,
+          "definitionLine": 78,
           "definitionName": "Log Monitor",
           "definitionNamespace": "hubitrep",
           "manifestName": "Log Monitor",
@@ -305394,7 +305052,7 @@
           "observations": [
             {
               "evidence": "importUrl: \"https://raw.githubusercontent.com/hubitrep/hubitat/main/LogMonitor/LogMonitor.groovy\",",
-              "line": 65,
+              "line": 86,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "raw.githubusercontent.com",
@@ -305404,7 +305062,7 @@
             },
             {
               "evidence": "documentationLink: \"https://github.com/hubitrep/hubitat/tree/main/LogMonitor\",",
-              "line": 66,
+              "line": 87,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "github.com",
@@ -305414,13 +305072,13 @@
             },
             {
               "evidence": "input name: \"notifyDevices_${settingsIdx}\", type: \"capability.notification\",",
-              "line": 306,
+              "line": 357,
               "type": "CAPABILITY_REFERENCE",
               "value": "notification"
             },
             {
               "evidence": "description: \"e.g., https://example.com/webhook\"",
-              "line": 329,
+              "line": 385,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "example.com",
@@ -305429,68 +305087,68 @@
               }
             },
             {
-              "evidence": "if (enableDebug || traceEnable) runIn(1800, \"logsOff\")",
-              "line": 406,
+              "evidence": "if (settings.debugEnable || settings.traceEnable) runIn(1800, \"logsOff\")",
+              "line": 461,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "addChildDevice(\"hubitrep\", \"Log Monitor Bridge\", dni,",
-              "line": 424,
+              "line": 485,
               "type": "CHILD_DEVICE_CREATE",
               "value": true
             },
             {
               "evidence": "unschedule(\"resetRateLimitCounters\")",
-              "line": 429,
+              "line": 490,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule(\"seedNames\")",
-              "line": 435,
+              "line": 496,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(5, \"seedNames\")",
-              "line": 437,
+              "line": 498,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "schedule(\"0 ${new Random().nextInt(60)} 4 * * ?\", \"seedNames\")",
-              "line": 438,
+              "line": 499,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(1, \"updated\", [misfire: \"ignore\"])",
-              "line": 458,
+              "line": 517,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "addChildDevice(\"hubitrep\", \"Log Monitor Bridge\", dni,",
-              "line": 593,
+              "line": 651,
               "type": "CHILD_DEVICE_CREATE",
               "value": true
             },
             {
               "evidence": "asynchttpPost(\"httpPostCallback\", postParams, [url: filter.httpUrlEnc, shown: filter.httpUrlShown ?: maskUrl(httpUrl)])",
-              "line": 1101,
+              "line": 1653,
               "type": "HTTP_CALL",
               "value": "asynchttpPost"
             },
             {
-              "evidence": "asynchttpGet(\"seedDevicesCallback\", [uri: \"http://127.0.0.1:8080\", path: \"/hub2/devicesList\", timeout: 30])",
-              "line": 1497,
+              "evidence": "asynchttpGet(\"seedDevicesCallback\", [uri: \"http://127.0.0.1:8080\", path: \"/hub2/devicesList\", timeout: 30], [round: round])",
+              "line": 2202,
               "type": "HTTP_CALL",
               "value": "asynchttpGet"
             },
             {
-              "evidence": "asynchttpGet(\"seedDevicesCallback\", [uri: \"http://127.0.0.1:8080\", path: \"/hub2/devicesList\", timeout: 30])",
-              "line": 1497,
+              "evidence": "asynchttpGet(\"seedDevicesCallback\", [uri: \"http://127.0.0.1:8080\", path: \"/hub2/devicesList\", timeout: 30], [round: round])",
+              "line": 2202,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "127.0.0.1",
@@ -305499,14 +305157,14 @@
               }
             },
             {
-              "evidence": "asynchttpGet(\"seedAppsCallback\", [uri: \"http://127.0.0.1:8080\", path: \"/hub2/appsList\", timeout: 30])",
-              "line": 1498,
+              "evidence": "asynchttpGet(\"seedAppsCallback\", [uri: \"http://127.0.0.1:8080\", path: \"/hub2/appsList\", timeout: 30], [round: round])",
+              "line": 2203,
               "type": "HTTP_CALL",
               "value": "asynchttpGet"
             },
             {
-              "evidence": "asynchttpGet(\"seedAppsCallback\", [uri: \"http://127.0.0.1:8080\", path: \"/hub2/appsList\", timeout: 30])",
-              "line": 1498,
+              "evidence": "asynchttpGet(\"seedAppsCallback\", [uri: \"http://127.0.0.1:8080\", path: \"/hub2/appsList\", timeout: 30], [round: round])",
+              "line": 2203,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "127.0.0.1",
@@ -305515,21 +305173,21 @@
               }
             }
           ],
-          "sourceBytes": 74929,
+          "sourceBytes": 118241,
           "sourceFetched": true,
-          "sourceSha256": "1600c6ab3027f328e3e2fe2e2f86079f0b6e7e734f420c1381c0edcff15fd271",
+          "sourceSha256": "19280081e9f15fcc1de0f7163c94299e68a1ab22981c95b551d9193cc2270f09",
           "sourceUrl": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/LogMonitor/LogMonitor.groovy"
         }
       ],
       "author": "hubitrep",
       "category": "Utility",
       "communityLink": null,
-      "dateReleased": "2026-12-05",
+      "dateReleased": "2026-12-08",
       "description": "Watches hub logs, on this hub and others, and sends matching lines to notification devices, a File Manager log file or an HTTP endpoint.",
       "documentationLink": "https://github.com/hubitrep/hubitat/tree/main/LogMonitor",
       "drivers": [
         {
-          "definitionLine": 73,
+          "definitionLine": 77,
           "definitionName": "Log Monitor Bridge",
           "definitionNamespace": "hubitrep",
           "manifestName": "Log Monitor Bridge",
@@ -305537,7 +305195,7 @@
           "observations": [
             {
               "evidence": "importUrl: \"https://raw.githubusercontent.com/hubitrep/hubitat/main/LogMonitor/LogMonitorBridge.groovy\"",
-              "line": 77,
+              "line": 81,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "raw.githubusercontent.com",
@@ -305547,115 +305205,171 @@
             },
             {
               "evidence": "unschedule() // before disconnect(), which schedules its own close check",
-              "line": 129,
+              "line": 133,
               "type": "SCHEDULING",
               "value": true
             },
             {
-              "evidence": "if (enableDebug || enableTrace) runIn(1800, \"logsOff\")",
-              "line": 132,
+              "evidence": "if (settings.debugEnable || settings.traceEnable) runIn(1800, \"logsOff\")",
+              "line": 136,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "try { interfaces.webSocket.close() } catch (Exception ignored) { }",
-              "line": 164,
+              "line": 177,
               "type": "WEBSOCKET_INTERFACE",
               "value": true
             },
             {
               "evidence": "runIn(location.hub.uptime < STARTUP_DELAY_SECS ? STARTUP_DELAY_SECS : 2, \"connect\", [misfire: \"ignore\"])",
-              "line": 177,
+              "line": 191,
               "type": "SCHEDULING",
               "value": true
             },
             {
+              "evidence": "schedule(\"0 ${new Random().nextInt(60)} 5 * * ?\", \"refreshPeers\")",
+              "line": 194,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "httpGet([uri: \"http://${host}\", path: \"/hub2/appsList\", headers: headers, timeout: 15]) { resp -> apps = peerAppIds(resp.data) }",
+              "line": 215,
+              "type": "HTTP_CALL",
+              "value": "httpGet"
+            },
+            {
+              "evidence": "httpGet([uri: \"http://${host}\", path: \"/hub2/appsList\", headers: headers, timeout: 15]) { resp -> apps = peerAppIds(resp.data) }",
+              "line": 215,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "${host",
+                "scheme": "http",
+                "url": "http://${host"
+              }
+            },
+            {
+              "evidence": "httpGet([uri: \"http://${host}\", path: \"/installedapp/statusJson/${id}\", headers: headers, timeout: 15]) { resp ->",
+              "line": 218,
+              "type": "HTTP_CALL",
+              "value": "httpGet"
+            },
+            {
+              "evidence": "httpGet([uri: \"http://${host}\", path: \"/installedapp/statusJson/${id}\", headers: headers, timeout: 15]) { resp ->",
+              "line": 218,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "${host",
+                "scheme": "http",
+                "url": "http://${host"
+              }
+            },
+            {
               "evidence": "runIn(1, \"updated\", [misfire: \"ignore\"])",
-              "line": 196,
+              "line": 240,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule(\"connect\")",
-              "line": 205,
+              "line": 249,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "interfaces.webSocket.connect(opts, uri)",
-              "line": 233,
+              "line": 277,
               "type": "WEBSOCKET_INTERFACE",
               "value": true
             },
             {
               "evidence": "unschedule(\"connect\")",
-              "line": 250,
+              "line": 294,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule(\"drain\")",
-              "line": 252,
+              "line": 296,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "interfaces.webSocket.close()",
-              "line": 258,
+              "line": 303,
               "type": "WEBSOCKET_INTERFACE",
               "value": true
             },
             {
               "evidence": "if (wasConnected) runIn(CLOSE_CONFIRM_SECS, \"closeCheck\")",
-              "line": 264,
+              "line": 309,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(2, \"connect\", [misfire: \"ignore\"])",
-              "line": 279,
+              "line": 324,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(delay, \"connect\", [misfire: \"ignore\"])",
-              "line": 288,
-              "type": "SCHEDULING",
-              "value": true
-            },
-            {
-              "evidence": "unschedule(\"connectionStable\")",
-              "line": 304,
-              "type": "SCHEDULING",
-              "value": true
-            },
-            {
-              "evidence": "unschedule(\"connect\")",
-              "line": 315,
-              "type": "SCHEDULING",
-              "value": true
-            },
-            {
-              "evidence": "runIn(STABLE_SECS, \"connectionStable\")",
-              "line": 321,
-              "type": "SCHEDULING",
-              "value": true
-            },
-            {
-              "evidence": "unschedule(\"connectionStable\")",
               "line": 333,
               "type": "SCHEDULING",
               "value": true
             },
             {
+              "evidence": "unschedule(\"connectionStable\")",
+              "line": 350,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(\"connect\")",
+              "line": 361,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(STABLE_SECS, \"connectionStable\")",
+              "line": 368,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(PEER_DELAY_SECS, \"refreshPeers\", [misfire: \"ignore\"])",
+              "line": 369,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(\"connectionStable\")",
+              "line": 382,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "// capability.notification inputs.",
+              "line": 597,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "notification"
+            },
+            {
+              "evidence": "if (s instanceof Map && (s as Map).type == \"capability.notification\") {",
+              "line": 602,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "notification"
+            },
+            {
               "evidence": "httpPost([",
-              "line": 590,
+              "line": 703,
               "type": "HTTP_CALL",
               "value": "httpPost"
             },
             {
               "evidence": "uri: \"http://${host}\",",
-              "line": 591,
+              "line": 704,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "${host",
@@ -305664,9 +305378,9 @@
               }
             }
           ],
-          "sourceBytes": 29996,
+          "sourceBytes": 35288,
           "sourceFetched": true,
-          "sourceSha256": "f2400f510fcae18aa12bb829d3cd47864494bb4598d09cccea173fced0d250e3",
+          "sourceSha256": "ac00cb9b674c1344d27cd992ae1dfff97b41d51eedc754650aa42e11c9370661",
           "sourceUrl": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/LogMonitor/LogMonitorBridge.groovy"
         }
       ],
@@ -305682,7 +305396,7 @@
         "Monitoring",
         "Notifications"
       ],
-      "version": "1.2.6"
+      "version": "1.2.7"
     },
     {
       "apps": [],
@@ -361216,51 +360930,51 @@
             },
             {
               "evidence": "runIn(secondsUntil(next), 'expirePendingCodeChanges')",
-              "line": 3125,
+              "line": 3154,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule('expirePendingCodeChanges')",
-              "line": 3128,
+              "line": 3157,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "if (due) runIn(secondsUntil(due.min()), 'verifyCodeChanges')",
-              "line": 3131,
+              "line": 3160,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "else unschedule('verifyCodeChanges')",
-              "line": 3132,
+              "line": 3161,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "asynchttpPost('postCallback', params, [name: eventName, deviceId: p.lockId])",
-              "line": 3446,
+              "line": 3483,
               "type": "HTTP_CALL",
               "value": "asynchttpPost"
             },
             {
               "evidence": "asynchttpPost('postCallback', params, [name: 'device_command', deviceId: deviceId])",
-              "line": 3728,
+              "line": 3765,
               "type": "HTTP_CALL",
               "value": "asynchttpPost"
             }
           ],
-          "sourceBytes": 184969,
+          "sourceBytes": 187916,
           "sourceFetched": true,
-          "sourceSha256": "fe541c422c009a26f2b6b27c810ef9908ad2eee85eb8f04d80912f53bd2b53f6",
+          "sourceSha256": "af1c171818173d1699ddce71aa12f1de0b9a8231b40aa514b036131e5a0806e9",
           "sourceUrl": "https://raw.githubusercontent.com/spinrag/hubitat/main/signalbricksTelemetry/app.groovy"
         }
       ],
       "author": "Chris Ogden",
       "category": "Integrations",
       "communityLink": null,
-      "dateReleased": "2026-12-01",
+      "dateReleased": "2026-12-09",
       "description": "Sends lock, contact, temperature, humidity and battery events to SignalBricks; telemetry doesn't send lock PINs unless the off-by-default \"Include door codes\" setting is on (SignalBricks then keeps only a keyed hash). Optional, off-by-default lock code management for admin and managed codes, and lock and device control for the devices you select.",
       "documentationLink": "https://github.com/spinrag/hubitat/blob/main/signalbricksTelemetry/README.md",
       "drivers": [],
@@ -361278,7 +360992,7 @@
         "Temperature & Humidity",
         "Monitoring"
       ],
-      "version": "1.9.6"
+      "version": "1.9.7"
     },
     {
       "apps": [],
@@ -380448,18 +380162,18 @@
   "repositoriesFetched": 231,
   "repositoryCount": 232,
   "schemaVersion": "1",
-  "snapshotGenerated": "2026-12-08T11:03:21Z",
+  "snapshotGenerated": "2026-12-09T11:45:08Z",
   "source": "https://raw.githubusercontent.com/HubitatCommunity/hubitat-packagerepositories/master/repositories.json",
   "sourceAnalysisVersion": "1",
   "sourcePassCompleted": true,
   "sourceStats": {
-    "componentsAttempted": 2472,
+    "componentsAttempted": 2468,
     "componentsFailed": 10,
-    "componentsFetched": 2462,
-    "componentsWithObservations": 2321,
-    "definitionsVerified": 2451,
-    "distinctSourceUrls": 2456,
+    "componentsFetched": 2458,
+    "componentsWithObservations": 2317,
+    "definitionsVerified": 2447,
+    "distinctSourceUrls": 2452,
     "sourceUrlsFailed": 10,
-    "sourceUrlsFetched": 2446
+    "sourceUrlsFetched": 2442
   }
 }

@@ -1,9 +1,19 @@
 # HPM package changes - weekly digest
 
-Latest observation: `2026-12-08T11:03:21Z`.
+Latest observation: `2026-12-09T11:45:08Z`.
 
-**82 package change(s):** added 17, declared definitions changed 6, manifest changed 1, removed 10, source location changed 11, updated 54
+**85 package change(s):** added 16, declared definitions changed 6, manifest changed 1, removed 13, source location changed 11, updated 55
 
+- [Weight Guru Bathroom Scale Integration: removed.](https://raw.githubusercontent.com/KurtSanders/HubitatPackages/refs/heads/master/resources/apps/Weight-Guru/packageManifest.json)
+- [Sofabaton Integration: updated.](https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/SofaBaton%20Integration/packagemanifest.json)
+- [SignalBricks Telemetry: updated.](https://raw.githubusercontent.com/spinrag/hubitat/main/signalbricksTelemetry/packageManifest.json)
+- [OwnTracks: updated.](https://raw.githubusercontent.com/wir3z/hubitat/main/owntracks-hubitat/packageManifest.json)
+- [Mailbox Watcher & Notifier: added.](https://raw.githubusercontent.com/KurtSanders/HubitatPackages/refs/heads/master/resources/apps/Malbox-Watcher-Notifier/packageManifest.json)
+- [Log Monitor: updated.](https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/LogMonitor/packageManifest.json)
+- [Hubitat on Apple Menubar: removed.](https://raw.githubusercontent.com/KurtSanders/Hubitat-Xbar/main/packageManifest.json)
+- [HAI Engine: updated.](https://raw.githubusercontent.com/GordonThelander/HAI-Engine/main/packageManifest.json)
+- [Date & Time Utilities: added.](https://raw.githubusercontent.com/KurtSanders/HubitatPackages/refs/heads/master/resources/apps/Date-Time-Utilities/packageManifest.json)
+- [BWA Spa Manager - Cloud Control: removed.](https://raw.githubusercontent.com/KurtSanders/HBBWASpaManager/refs/heads/master/Cloud-Control/packageManifest.json)
 - [zigbee-graph: added.](https://codeberg.org/dan-danache/hubitat/raw/branch/main/zigbee-graph-app/packageManifest.json)
 - [Zigbee Map: added.](https://codeberg.org/dan-danache/hubitat/raw/branch/main/zigbee-map-app/packageManifest.json)
 - [Watchtower: added.](https://codeberg.org/dan-danache/hubitat/raw/branch/main/watchtower-app/packageManifest.json)
@@ -79,12 +89,5 @@ Latest observation: `2026-12-08T11:03:21Z`.
 - [Hub Metric Graphing: updated.](https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Metric_Graphing/main/packageManifest.json)
 - [Hub Device Graphing: updated, changed manifest location, changed source location, changed declared definitions.](https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Device_Graphing/main/packageManifest.json)
 - [Flair Vents: updated.](https://raw.githubusercontent.com/ljbotero/hubitat-flair-vents/main/packageManifest.json)
-- [Sprinkler Schedule Manager: updated.](https://raw.githubusercontent.com/csteele-PD/Hubitat-public/master/SprinklerSchedule/PackageManifest.json)
-- [SignalBricks Telemetry: updated.](https://raw.githubusercontent.com/spinrag/hubitat/main/signalbricksTelemetry/packageManifest.json)
-- [Rheem EcoNet: updated.](https://raw.githubusercontent.com/brossow/hubitat-drivers/main/rheem-econet/packageManifest.json)
-- [MCP Rule Server: updated.](https://raw.githubusercontent.com/kingpanther13/Hubitat-local-MCP-server/main/packageManifest.json)
-- [Hub Sensor Graphing: added.](https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Sensor_Graphing/main/packageManifest.json)
-- [Hub Metric Graphing: added.](https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Metric_Graphing/main/packageManifest.json)
-- [Alexa Ring Location & Dashboard Sync: added.](https://raw.githubusercontent.com/KurtSanders/Hubitat-Ring-Alarm-Display-Dashboard/main/packageManifest.json)
 
 [Browse the complete changelog](https://github.com/GordonThelander/HPM_Manifest_Crawl/tree/main/site/package-feed)

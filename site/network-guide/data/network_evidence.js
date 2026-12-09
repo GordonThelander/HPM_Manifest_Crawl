@@ -1,8 +1,8 @@
 window.NETWORK_EVIDENCE = {
   "counts": {
     "BOTH": 187,
-    "CLOUD": 283,
-    "INSUFFICIENT": 316,
+    "CLOUD": 280,
+    "INSUFFICIENT": 318,
     "LAN": 212
   },
   "dataset": "network-evidence-guide",
@@ -13,7 +13,7 @@ window.NETWORK_EVIDENCE = {
     "observed": "literal external hosts after a source definition and Hubitat LAN primitives found by bounded static analysis",
     "reviewed": "Automation Map dependency conclusions matched using its reviewed rules"
   },
-  "packageCount": 998,
+  "packageCount": 997,
   "packages": [
     {
       "author": "Jo Rhett",
@@ -3158,36 +3158,6 @@ window.NETWORK_EVIDENCE = {
     {
       "author": "Kurt Sanders",
       "category": "Integrations",
-      "classification": "CLOUD",
-      "communityUrl": "https://community.hubitat.com/t/release-hb-bwa-spamanager/128842",
-      "declared": {
-        "cloudTag": false,
-        "lanTag": false
-      },
-      "description": "Integrates your internet connected Hot Tub/Spa system with Balboa Cloud Spa Controller into the Hubitat environment.  Use this app/driver version if your SPA can only connect to the cloud based BWA Spa Control app.",
-      "documentationUrl": "https://github.com/KurtSanders/HBBWASpaManager/blob/master/README.md",
-      "id": "hpm:1c28d98d-56ab-4c54-8346-76cf62844b6e",
-      "manifestUrl": "https://raw.githubusercontent.com/KurtSanders/HBBWASpaManager/refs/heads/master/Cloud-Control/packageManifest.json",
-      "name": "BWA Spa Manager - Cloud Control",
-      "observed": {
-        "externalHosts": [
-          "www.balboawatergroup.com"
-        ],
-        "lanPrimitives": [],
-        "sourceFilesAnalysed": 5,
-        "urlLiteralCount": 10
-      },
-      "reviewed": [],
-      "tags": [
-        "Monitoring",
-        "Pools & Spas",
-        "Temperature & Humidity",
-        "Water"
-      ]
-    },
-    {
-      "author": "Kurt Sanders",
-      "category": "Integrations",
       "classification": "INSUFFICIENT",
       "communityUrl": "https://community.hubitat.com/t/release-new-bwa-spa-manager-cloud-control-direct-local-tcp/151421",
       "declared": {
@@ -4256,6 +4226,32 @@ window.NETWORK_EVIDENCE = {
         "Misc. Devices",
         "Timers",
         "Virtual"
+      ]
+    },
+    {
+      "author": "Kurt Sanders",
+      "category": "Convenience",
+      "classification": "INSUFFICIENT",
+      "communityUrl": null,
+      "declared": {
+        "cloudTag": false,
+        "lanTag": false
+      },
+      "description": "Virtual driver providing rich date, time, season, quarter, day/year progress, weekend/weekday, and formatted dashboard tile attributes for Hubitat rules and dashboards.",
+      "documentationUrl": "https://github.com/KurtSanders/HubitatPackages/blob/master/resources/apps/Date-Time-Utilities/README.md",
+      "id": "hpm:d4e7f2a1-8c3b-4e9d-a612-3f5b8e9c1d40",
+      "manifestUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/refs/heads/master/resources/apps/Date-Time-Utilities/packageManifest.json",
+      "name": "Date & Time Utilities",
+      "observed": {
+        "externalHosts": [],
+        "lanPrimitives": [],
+        "sourceFilesAnalysed": 1,
+        "urlLiteralCount": 1
+      },
+      "reviewed": [],
+      "tags": [
+        "Dashboards",
+        "Tools & Utilities"
       ]
     },
     {
@@ -8459,7 +8455,7 @@ window.NETWORK_EVIDENCE = {
         ],
         "lanPrimitives": [],
         "sourceFilesAnalysed": 4,
-        "urlLiteralCount": 35
+        "urlLiteralCount": 36
       },
       "reviewed": [],
       "tags": [
@@ -10659,38 +10655,6 @@ window.NETWORK_EVIDENCE = {
       "reviewed": [],
       "tags": [
         "Notifications",
-        "Tools & Utilities"
-      ]
-    },
-    {
-      "author": "Kurt Sanders",
-      "category": "Integrations",
-      "classification": "CLOUD",
-      "communityUrl": null,
-      "declared": {
-        "cloudTag": false,
-        "lanTag": false
-      },
-      "description": "Monitor and control Hubitat devices, sensors, Hubitat Safety Monitor and Modes quickly from the Apple Menu Bar.  Requires freeware Xbar 2.17-Beta, Python3 v3.11+, Apple macOS v13+",
-      "documentationUrl": "https://github.com/KurtSanders/Hubitat-Xbar#hubitat--xbar-for-use-with-hubitat-elevation--apple",
-      "id": "hpm:c2e721d7-a207-452c-b7f6-e77634e3d59b",
-      "manifestUrl": "https://raw.githubusercontent.com/KurtSanders/Hubitat-Xbar/main/packageManifest.json",
-      "name": "Hubitat on Apple Menubar",
-      "observed": {
-        "externalHosts": [
-          "emojipedia.org",
-          "github-emoji-picker.vercel.app",
-          "upload.wikimedia.org",
-          "www.paypal.com",
-          "www.webpagefx.com"
-        ],
-        "lanPrimitives": [],
-        "sourceFilesAnalysed": 1,
-        "urlLiteralCount": 18
-      },
-      "reviewed": [],
-      "tags": [
-        "Monitoring",
         "Tools & Utilities"
       ]
     },
@@ -14568,7 +14532,7 @@ window.NETWORK_EVIDENCE = {
         ],
         "lanPrimitives": [],
         "sourceFilesAnalysed": 2,
-        "urlLiteralCount": 7
+        "urlLiteralCount": 9
       },
       "reviewed": [],
       "tags": [
@@ -14835,6 +14799,34 @@ window.NETWORK_EVIDENCE = {
       },
       "reviewed": [],
       "tags": []
+    },
+    {
+      "author": "Kurt Sanders",
+      "category": "Convenience",
+      "classification": "INSUFFICIENT",
+      "communityUrl": null,
+      "declared": {
+        "cloudTag": false,
+        "lanTag": false
+      },
+      "description": "Tracks mailbox contact sensors with a child status device and sends configurable Push, TTS, and audio alerts, repeat/uncollected mail reminders, and presence arrival announcements.",
+      "documentationUrl": "https://github.com/KurtSanders/HubitatPackages/blob/master/resources/apps/Malbox-Watcher-Notifier/README.md",
+      "id": "hpm:a8c3e5f7-2d94-4b1e-9a6c-7e4f2d1b8a39",
+      "manifestUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/refs/heads/master/resources/apps/Malbox-Watcher-Notifier/packageManifest.json",
+      "name": "Mailbox Watcher & Notifier",
+      "observed": {
+        "externalHosts": [],
+        "lanPrimitives": [],
+        "sourceFilesAnalysed": 2,
+        "urlLiteralCount": 2
+      },
+      "reviewed": [],
+      "tags": [
+        "Monitoring",
+        "Notifications",
+        "Tools & Utilities",
+        "Voice Assistants"
+      ]
     },
     {
       "author": "Krassimir Kossev",
@@ -27636,37 +27628,6 @@ window.NETWORK_EVIDENCE = {
       ]
     },
     {
-      "author": "Kurt Sanders",
-      "category": "Integrations",
-      "classification": "CLOUD",
-      "communityUrl": "https://community.hubitat.com/",
-      "declared": {
-        "cloudTag": false,
-        "lanTag": false
-      },
-      "description": "Provides a device driver to access to your Weight Guru bathroom scale biometric data.",
-      "documentationUrl": "https://github.com/KurtSanders/HubitatPackages/tree/master/resources/apps/Weight-Guru",
-      "id": "hpm:36ae3325-5561-426e-a706-384c151f8a7d",
-      "manifestUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/refs/heads/master/resources/apps/Weight-Guru/packageManifest.json",
-      "name": "Weight Guru Bathroom Scale Integration",
-      "observed": {
-        "externalHosts": [
-          "api.weightgurus.com"
-        ],
-        "lanPrimitives": [],
-        "sourceFilesAnalysed": 1,
-        "urlLiteralCount": 3
-      },
-      "reviewed": [],
-      "tags": [
-        "Bathroom",
-        "Health & Fitness",
-        "Monitoring",
-        "Multi Sensors",
-        "Scales"
-      ]
-    },
-    {
       "author": "Aniva",
       "category": "Integrations",
       "classification": "CLOUD",
@@ -30114,5 +30075,5 @@ window.NETWORK_EVIDENCE = {
     }
   ],
   "schemaVersion": "1.0",
-  "snapshotGenerated": "2026-12-08T11:03:21Z"
+  "snapshotGenerated": "2026-12-09T11:45:08Z"
 };

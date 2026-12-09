@@ -4,7 +4,7 @@
     "browserOnly": true,
     "uploadsHubInventory": false
   },
-  "recordCount": 517,
+  "recordCount": 516,
   "records": [
     {
       "author": null,
@@ -2489,46 +2489,6 @@
       "summary": "App to schedule sprinkler valves on a daily basis."
     },
     {
-      "author": "Kurt Sanders",
-      "authority": "HPM_PACKAGE",
-      "definitionIdentities": [
-        {
-          "basis": "sourceIdentity",
-          "name": "BWA Spa Manager",
-          "namespace": null
-        },
-        {
-          "basis": "manifestIdentity",
-          "name": "BWA Spa Manager",
-          "namespace": "kurtsanders"
-        }
-      ],
-      "displayName": "BWA Spa Manager - Cloud Control",
-      "evidenceChecks": {
-        "communityLink": "PRESENT",
-        "definitionIdentity": "PARTIAL",
-        "documentationLink": "PRESENT",
-        "httpsTransport": "PASS",
-        "manifestFetch": "PASS",
-        "sourceFetch": "PASS"
-      },
-      "id": "hpm:1c28d98d-56ab-4c54-8346-76cf62844b6e",
-      "kind": "APP",
-      "lifecycleFlags": [],
-      "links": {
-        "community": "https://community.hubitat.com/t/release-hb-bwa-spamanager/128842",
-        "documentation": "https://github.com/KurtSanders/HBBWASpaManager/blob/master/README.md",
-        "source": "https://raw.githubusercontent.com/KurtSanders/HBBWASpaManager/refs/heads/master/Cloud-Control/HBBWASpaManager_App.groovy"
-      },
-      "networkEvidence": {
-        "classification": "CLOUD",
-        "reviewed": false
-      },
-      "packageName": "BWA Spa Manager - Cloud Control",
-      "qualityFlags": [],
-      "summary": "Integrates your internet connected Hot Tub/Spa system with Balboa Cloud Spa Controller into the Hubitat environment.  Use this app/driver version if your SPA can only connect to the cloud based BWA Spa Control app."
-    },
-    {
       "author": "Mike Bishop",
       "authority": "HPM_PACKAGE",
       "definitionIdentities": [
@@ -3562,7 +3522,7 @@
         "source": "https://codeberg.org/dan-danache/hubitat/raw/tag/watchtower-app_4.3.0/watchtower-app/watchtower.groovy"
       },
       "networkEvidence": {
-        "classification": "INSUFFICIENT",
+        "classification": "CLOUD",
         "reviewed": false
       },
       "packageName": "Watchtower",
@@ -4032,7 +3992,7 @@
         "source": "https://codeberg.org/dan-danache/hubitat/raw/tag/zigbee-map_3.0.5/zigbee-map-app/zigbee-map.groovy"
       },
       "networkEvidence": {
-        "classification": "INSUFFICIENT",
+        "classification": "CLOUD",
         "reviewed": false
       },
       "packageName": "Zigbee Map",
@@ -4369,7 +4329,7 @@
         "source": "https://codeberg.org/dan-danache/hubitat/raw/tag/zigbee-graph-app_2.3.0/zigbee-graph-app/zigbee-graph.groovy"
       },
       "networkEvidence": {
-        "classification": "INSUFFICIENT",
+        "classification": "CLOUD",
         "reviewed": false
       },
       "packageName": "zigbee-graph",
@@ -7258,6 +7218,40 @@
       "summary": "Integrate your Withings devices with Hubitat."
     },
     {
+      "author": "Kurt Sanders",
+      "authority": "HPM_PACKAGE",
+      "definitionIdentities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "Mailbox Watcher & Notifier",
+          "namespace": "kurtsanders"
+        }
+      ],
+      "displayName": "Mailbox Watcher & Notifier",
+      "evidenceChecks": {
+        "communityLink": "MISSING",
+        "definitionIdentity": "MATCH",
+        "documentationLink": "PRESENT",
+        "httpsTransport": "PASS",
+        "manifestFetch": "PASS",
+        "sourceFetch": "PASS"
+      },
+      "id": "hpm:a8c3e5f7-2d94-4b1e-9a6c-7e4f2d1b8a39",
+      "kind": "APP",
+      "lifecycleFlags": [],
+      "links": {
+        "documentation": "https://github.com/KurtSanders/HubitatPackages/blob/master/resources/apps/Malbox-Watcher-Notifier/README.md",
+        "source": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/master/resources/apps/Malbox-Watcher-Notifier/MailboxWatcherNotifier.groovy"
+      },
+      "networkEvidence": {
+        "classification": "INSUFFICIENT",
+        "reviewed": false
+      },
+      "packageName": "Mailbox Watcher & Notifier",
+      "qualityFlags": [],
+      "summary": "Tracks mailbox contact sensors with a child status device and sends configurable Push, TTS, and audio alerts, repeat/uncollected mail reminders, and presence arrival announcements."
+    },
+    {
       "author": "Rasmus Christiansen",
       "authority": "HPM_PACKAGE",
       "definitionIdentities": [
@@ -8151,47 +8145,6 @@
       "packageName": "Google Photos Cloud",
       "qualityFlags": [],
       "summary": "Google Photos slideshow for Hubitat dashboards (Picker + app-created albums)"
-    },
-    {
-      "author": "Kurt Sanders",
-      "authority": "HPM_PACKAGE",
-      "definitionIdentities": [
-        {
-          "basis": "manifestIdentity",
-          "name": "Hubitat → Xbar",
-          "namespace": "kurtsanders"
-        },
-        {
-          "basis": "sourceIdentity",
-          "name": "Hubitat → XBar Plugin",
-          "namespace": "kurtsanders"
-        }
-      ],
-      "displayName": "Hubitat on Apple Menubar",
-      "evidenceChecks": {
-        "communityLink": "MISSING",
-        "definitionIdentity": "MISMATCH",
-        "documentationLink": "PRESENT",
-        "httpsTransport": "PASS",
-        "manifestFetch": "PASS",
-        "sourceFetch": "PASS"
-      },
-      "id": "hpm:c2e721d7-a207-452c-b7f6-e77634e3d59b",
-      "kind": "APP",
-      "lifecycleFlags": [],
-      "links": {
-        "documentation": "https://github.com/KurtSanders/Hubitat-Xbar#hubitat--xbar-for-use-with-hubitat-elevation--apple",
-        "source": "https://raw.githubusercontent.com/KurtSanders/Hubitat-Xbar/main/Hubitat%20%E2%86%92%20XBar%20Plugin.groovy"
-      },
-      "networkEvidence": {
-        "classification": "CLOUD",
-        "reviewed": false
-      },
-      "packageName": "Hubitat on Apple Menubar",
-      "qualityFlags": [
-        "IDENTITY_MISMATCH"
-      ],
-      "summary": "Monitor and control Hubitat devices, sensors, Hubitat Safety Monitor and Modes quickly from the Apple Menu Bar.  Requires freeware Xbar 2.17-Beta, Python3 v3.11+, Apple macOS v13+"
     },
     {
       "author": "VH",
@@ -17554,5 +17507,5 @@
     }
   ],
   "schemaVersion": "1.0",
-  "snapshotGenerated": "2026-12-08T11:03:21Z"
+  "snapshotGenerated": "2026-12-09T11:45:08Z"
 }
