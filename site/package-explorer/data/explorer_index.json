@@ -2,7 +2,7 @@
   "counts": {
     "COMMUNITY_APP": 80,
     "COMMUNITY_DRIVER": 536,
-    "HPM_PACKAGE": 997,
+    "HPM_PACKAGE": 1000,
     "OFFICIAL_DEVICE": 1089
   },
   "dataset": "package-explorer",
@@ -11,7 +11,7 @@
     "claimBoundaries": "Official, community, HPM, source and network evidence remain separately labelled.",
     "remoteContentRenderedAsText": true
   },
-  "recordCount": 2702,
+  "recordCount": 2705,
   "records": [
     {
       "category": "Button Controller Apps",
@@ -24156,6 +24156,86 @@
     },
     {
       "author": "velkovb",
+      "category": "Control",
+      "classification": "HPM_PACKAGE_AVAILABLE",
+      "dateReleased": "2026-12-09",
+      "definitions": [
+        {
+          "id": "definition:4e93cbf3cb9fcd060eb3",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": "Aqara Power Plug H2 EU (SP-P05E)",
+          "namespace": "velkovb",
+          "sourceUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/drivers/aqara/h2-power-plug/aqara-h2-power-plug.groovy"
+        }
+      ],
+      "description": "Local Zigbee driver for the SP-P05E plug with relay control, status LED settings, power and energy reporting.",
+      "evidence": [
+        {
+          "classification": "HPM_PACKAGE_AVAILABLE",
+          "label": "HPM metadata"
+        },
+        {
+          "classification": "SOURCE_IDENTITY_MATCH",
+          "label": "Source identity"
+        }
+      ],
+      "hasDocumentation": true,
+      "health": {
+        "checks": [
+          {
+            "name": "communityLink",
+            "status": "MISSING"
+          },
+          {
+            "name": "definitionIdentity",
+            "status": "MATCH"
+          },
+          {
+            "name": "documentationLink",
+            "status": "PRESENT"
+          },
+          {
+            "name": "httpsTransport",
+            "status": "PASS"
+          },
+          {
+            "name": "manifestFetch",
+            "status": "PASS"
+          },
+          {
+            "name": "sourceFetch",
+            "status": "PASS"
+          }
+        ],
+        "classification": "PASS"
+      },
+      "id": "manifest:0c2b80c568a0b262814c",
+      "kinds": [
+        "DRIVER"
+      ],
+      "links": {
+        "community": null,
+        "documentation": "https://github.com/velkovb/hubitat-drivers/blob/main/drivers/aqara/h2-power-plug/README.md",
+        "manifest": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/drivers/aqara/h2-power-plug/packageManifest.json",
+        "repository": "https://github.com/velkovb/hubitat-drivers"
+      },
+      "name": "Aqara Power Plug H2 EU (SP-P05E)",
+      "network": {
+        "classification": "INSUFFICIENT",
+        "declared": {
+          "cloudTag": false,
+          "lanTag": false
+        },
+        "externalHosts": [],
+        "reviewed": []
+      },
+      "recordType": "HPM_PACKAGE",
+      "tags": [],
+      "version": "0.1.0"
+    },
+    {
+      "author": "velkovb",
       "category": "Climate Control",
       "classification": "HPM_PACKAGE_AVAILABLE",
       "dateReleased": "2026-11-30",
@@ -39016,6 +39096,86 @@
       "version": null
     },
     {
+      "author": "velkovb",
+      "category": "Safety & Security",
+      "classification": "HPM_PACKAGE_AVAILABLE",
+      "dateReleased": "2026-12-09",
+      "definitions": [
+        {
+          "id": "definition:897851b5a55b493ab9bf",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": "frient SMSZB-120 Smoke Alarm",
+          "namespace": "velkovb",
+          "sourceUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/drivers/frient/smszb-120/frient-smszb-120.groovy"
+        }
+      ],
+      "description": "Zigbee smoke alarm preview with network test events, diagnostics and timed siren commands.",
+      "evidence": [
+        {
+          "classification": "HPM_PACKAGE_AVAILABLE",
+          "label": "HPM metadata"
+        },
+        {
+          "classification": "SOURCE_IDENTITY_MATCH",
+          "label": "Source identity"
+        }
+      ],
+      "hasDocumentation": true,
+      "health": {
+        "checks": [
+          {
+            "name": "communityLink",
+            "status": "MISSING"
+          },
+          {
+            "name": "definitionIdentity",
+            "status": "MATCH"
+          },
+          {
+            "name": "documentationLink",
+            "status": "PRESENT"
+          },
+          {
+            "name": "httpsTransport",
+            "status": "PASS"
+          },
+          {
+            "name": "manifestFetch",
+            "status": "PASS"
+          },
+          {
+            "name": "sourceFetch",
+            "status": "PASS"
+          }
+        ],
+        "classification": "PASS"
+      },
+      "id": "manifest:8aff5d1672823dc0f9c8",
+      "kinds": [
+        "DRIVER"
+      ],
+      "links": {
+        "community": null,
+        "documentation": "https://github.com/velkovb/hubitat-drivers/tree/main/drivers/frient/smszb-120",
+        "manifest": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/drivers/frient/smszb-120/packageManifest.json",
+        "repository": "https://github.com/velkovb/hubitat-drivers"
+      },
+      "name": "frient SMSZB-120 Smoke Alarm",
+      "network": {
+        "classification": "LAN",
+        "declared": {
+          "cloudTag": false,
+          "lanTag": false
+        },
+        "externalHosts": [],
+        "reviewed": []
+      },
+      "recordType": "HPM_PACKAGE",
+      "tags": [],
+      "version": "0.1.0"
+    },
+    {
       "author": "TheMaster",
       "category": "Control",
       "classification": "HPM_PACKAGE_AVAILABLE",
@@ -49366,7 +49526,7 @@
       "author": "Rasmus Christiansen",
       "category": "Utility",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-12-07",
+      "dateReleased": "2026-12-10",
       "definitions": [
         {
           "id": "definition:b8f7e1dbbc7fe4b98ed4",
@@ -49458,7 +49618,7 @@
         "Temperature & Humidity",
         "Tools & Utilities"
       ],
-      "version": "1.2.2"
+      "version": "1.3.0"
     },
     {
       "author": "Jean P. May, Jr.",
@@ -49901,7 +50061,7 @@
       "author": "Rasmus Christiansen",
       "category": "Utility",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-12-07",
+      "dateReleased": "2026-12-10",
       "definitions": [
         {
           "id": "definition:342ed152872907647039",
@@ -49987,7 +50147,7 @@
         "Monitoring",
         "Tools & Utilities"
       ],
-      "version": "1.2.2"
+      "version": "1.3.0"
     },
     {
       "author": "Jean P. May, Jr.",
@@ -65022,7 +65182,7 @@
       "author": "hubitrep",
       "category": "Utility",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-12-08",
+      "dateReleased": "2026-12-09",
       "definitions": [
         {
           "id": "definition:068c42d708666e225b0e",
@@ -65111,7 +65271,7 @@
         "Notifications",
         "Tools & Utilities"
       ],
-      "version": "1.2.7"
+      "version": "1.2.8"
     },
     {
       "author": "Dan Ogorchock",
@@ -66525,7 +66685,7 @@
       "author": "kingpanther13",
       "category": "Integrations",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-12-07",
+      "dateReleased": "2026-12-09",
       "definitions": [
         {
           "id": "definition:d758132dcd74db160242",
@@ -66607,7 +66767,7 @@
       },
       "recordType": "HPM_PACKAGE",
       "tags": [],
-      "version": "5.3.2"
+      "version": "5.3.3"
     },
     {
       "author": "Justin Leonard",
@@ -78051,6 +78211,86 @@
       "version": null
     },
     {
+      "author": "velkovb",
+      "category": "Climate Control",
+      "classification": "HPM_PACKAGE_AVAILABLE",
+      "dateReleased": "2026-12-10",
+      "definitions": [
+        {
+          "id": "definition:d7ca368098b38eaf04c0",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": "POPP Radiator Thermostat",
+          "namespace": "velkovb",
+          "sourceUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/drivers/popp/radiator-thermostat/popp-radiator-thermostat.groovy"
+        }
+      ],
+      "description": "Local Z-Wave driver for POPP 0002:0115:A010 with queued heating targets, room temperature and battery reporting.",
+      "evidence": [
+        {
+          "classification": "HPM_PACKAGE_AVAILABLE",
+          "label": "HPM metadata"
+        },
+        {
+          "classification": "SOURCE_IDENTITY_MATCH",
+          "label": "Source identity"
+        }
+      ],
+      "hasDocumentation": true,
+      "health": {
+        "checks": [
+          {
+            "name": "communityLink",
+            "status": "MISSING"
+          },
+          {
+            "name": "definitionIdentity",
+            "status": "MATCH"
+          },
+          {
+            "name": "documentationLink",
+            "status": "PRESENT"
+          },
+          {
+            "name": "httpsTransport",
+            "status": "PASS"
+          },
+          {
+            "name": "manifestFetch",
+            "status": "PASS"
+          },
+          {
+            "name": "sourceFetch",
+            "status": "PASS"
+          }
+        ],
+        "classification": "PASS"
+      },
+      "id": "manifest:a5805c2d97a495ccae49",
+      "kinds": [
+        "DRIVER"
+      ],
+      "links": {
+        "community": null,
+        "documentation": "https://github.com/velkovb/hubitat-drivers/blob/main/drivers/popp/radiator-thermostat/README.md",
+        "manifest": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/drivers/popp/radiator-thermostat/packageManifest.json",
+        "repository": "https://github.com/velkovb/hubitat-drivers"
+      },
+      "name": "POPP Radiator Thermostat",
+      "network": {
+        "classification": "INSUFFICIENT",
+        "declared": {
+          "cloudTag": false,
+          "lanTag": false
+        },
+        "externalHosts": [],
+        "reviewed": []
+      },
+      "recordType": "HPM_PACKAGE",
+      "tags": [],
+      "version": "0.1.0"
+    },
+    {
       "author": "Sebastian YEPES FERNANDEZ",
       "category": "Utility",
       "classification": "HPM_PACKAGE_AVAILABLE",
@@ -81644,7 +81884,7 @@
       "author": "jdthomas24",
       "category": "Safety & Security",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-12-02",
+      "dateReleased": "2026-12-09",
       "definitions": [
         {
           "id": "definition:eff50c9724d7ddc97d85",
@@ -81786,7 +82026,7 @@
         "Doorbell",
         "Safety & Security"
       ],
-      "version": "1.6.19"
+      "version": "1.6.22"
     },
     {
       "author": "Andrew Nunes",
@@ -83713,7 +83953,7 @@
       "author": "jdthomas24",
       "category": "Integrations",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-12-02",
+      "dateReleased": "2026-12-09",
       "definitions": [
         {
           "id": "definition:4d11cbd8fa19379a2193",
@@ -83809,7 +84049,7 @@
         "Appliances",
         "Cleaning"
       ],
-      "version": "1.1.1"
+      "version": "1.1.2"
     },
     {
       "author": "Bloodtick Jones",
@@ -85600,7 +85840,7 @@
       "author": "Evan Callia",
       "category": "Control",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-09-17",
+      "dateReleased": "2024-11-18",
       "definitions": [
         {
           "id": "definition:2402c38d750ef4d82d7b",
@@ -85688,7 +85928,7 @@
       "tags": [
         "Lights & Switches"
       ],
-      "version": "3.7.0"
+      "version": "3.8.0"
     },
     {
       "author": "Schwark Satyavolu",
@@ -104401,7 +104641,7 @@
       "author": "Jed Brown",
       "category": "Safety & Security",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-03-23",
+      "dateReleased": "2026-12-09",
       "definitions": [
         {
           "id": "definition:c8a2169f5671531f4a5b",
@@ -104493,7 +104733,7 @@
       "tags": [
         "lights"
       ],
-      "version": "0.4.0"
+      "version": "0.4.1"
     },
     {
       "author": "Krassimir Kossev",
@@ -107232,7 +107472,7 @@
       "author": "imnot_bob",
       "category": "Utility",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-10-14",
+      "dateReleased": "2026-12-09",
       "definitions": [
         {
           "id": "definition:0ba0074e0337394064de",
@@ -107403,7 +107643,7 @@
         "Dashboards",
         "Tools & Utilities"
       ],
-      "version": "1.0.103"
+      "version": "1.0.104"
     },
     {
       "author": "Denny Page",
@@ -140584,5 +140824,5 @@
     }
   ],
   "schemaVersion": "1.0",
-  "snapshotGenerated": "2026-12-09T11:45:08Z"
+  "snapshotGenerated": "2026-12-10T14:39:08Z"
 }

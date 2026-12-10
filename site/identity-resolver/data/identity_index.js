@@ -1557,7 +1557,7 @@ window.IDENTITY_INDEX = {
     }
   ],
   "dataset": "identity-resolver",
-  "definitionCount": 2468,
+  "definitionCount": 2471,
   "definitions": [
     {
       "id": "definition:00e3747a40065d2c0645",
@@ -24745,6 +24745,26 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://raw.githubusercontent.com/markus-li/Hubitat/release/drivers/expanded/zigbee-sonoff-button-expanded.groovy"
     },
     {
+      "id": "definition:4e93cbf3cb9fcd060eb3",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "Aqara Power Plug H2 EU (SP-P05E)",
+          "namespace": "velkovb"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "velkovb",
+        "communityUrl": null,
+        "documentationUrl": "https://github.com/velkovb/hubitat-drivers/blob/main/drivers/aqara/h2-power-plug/README.md",
+        "id": "manifest:0c2b80c568a0b262814c",
+        "manifestUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/drivers/aqara/h2-power-plug/packageManifest.json",
+        "name": "Aqara Power Plug H2 EU (SP-P05E)"
+      },
+      "sourceUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/drivers/aqara/h2-power-plug/aqara-h2-power-plug.groovy"
+    },
+    {
       "id": "definition:4eb9b5a625749f9c9582",
       "identities": [
         {
@@ -33618,6 +33638,26 @@ window.IDENTITY_INDEX = {
         "name": "HomeKit Import (Local)"
       },
       "sourceUrl": "https://raw.githubusercontent.com/RamSet/hubitat/refs/heads/main/drivers/homekit-temperature-sensor/homekit-temperature-sensor.groovy"
+    },
+    {
+      "id": "definition:897851b5a55b493ab9bf",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "frient SMSZB-120 Smoke Alarm",
+          "namespace": "velkovb"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "velkovb",
+        "communityUrl": null,
+        "documentationUrl": "https://github.com/velkovb/hubitat-drivers/tree/main/drivers/frient/smszb-120",
+        "id": "manifest:8aff5d1672823dc0f9c8",
+        "manifestUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/drivers/frient/smszb-120/packageManifest.json",
+        "name": "frient SMSZB-120 Smoke Alarm"
+      },
+      "sourceUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/drivers/frient/smszb-120/frient-smszb-120.groovy"
     },
     {
       "id": "definition:8a1fcd14692ef00f14db",
@@ -46540,6 +46580,26 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://www.drdsnell.com/projects/hubitat/drivers/UnifiNetworkChild-USPM16P.groovy"
     },
     {
+      "id": "definition:d7ca368098b38eaf04c0",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "POPP Radiator Thermostat",
+          "namespace": "velkovb"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "velkovb",
+        "communityUrl": null,
+        "documentationUrl": "https://github.com/velkovb/hubitat-drivers/blob/main/drivers/popp/radiator-thermostat/README.md",
+        "id": "manifest:a5805c2d97a495ccae49",
+        "manifestUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/drivers/popp/radiator-thermostat/packageManifest.json",
+        "name": "POPP Radiator Thermostat"
+      },
+      "sourceUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/drivers/popp/radiator-thermostat/popp-radiator-thermostat.groovy"
+    },
+    {
       "id": "definition:d7d5c3199f917782db80",
       "identities": [
         {
@@ -52488,5 +52548,5 @@ window.IDENTITY_INDEX = {
     "uploadsHubInventory": false
   },
   "schemaVersion": "1.0",
-  "snapshotGenerated": "2026-12-09T11:45:08Z"
+  "snapshotGenerated": "2026-12-10T14:39:08Z"
 };

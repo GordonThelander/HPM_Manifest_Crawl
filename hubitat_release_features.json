@@ -1,17 +1,17 @@
 {
   "baselineEstablished": true,
   "changesThisHarvest": {
-    "added": 28,
+    "added": 0,
     "removed": 0,
-    "updated": 0
+    "updated": 1
   },
   "counts": {
     "features": 4255,
-    "linkedDetails": 72,
+    "linkedDetails": 75,
     "newlyPossible": 1163,
     "releaseBuilds": 356,
     "releaseTopics": 34,
-    "unavailableDetails": 4
+    "unavailableDetails": 2
   },
   "dataset": "hubitat-release-features",
   "details": [
@@ -476,6 +476,42 @@
       "updatedAt": "2026-11-11T14:00:37.850Z"
     },
     {
+      "author": "Bryan Copeland",
+      "createdAt": "2026-11-24T13:15:00.180Z",
+      "id": "detail:167673",
+      "qualifications": [],
+      "sourceUrl": "https://community.hubitat.com/t/divoom-pixoo-64-integration/167673/1",
+      "staffAuthored": true,
+      "summary": "Introducing the Divoom Pixoo-64 Integration for Hubitat! Bring pixel art and animations into your smart home with a finished, ready-to-use 64×64 display. The integration includes an artwork Designer with: Pixel painting, fill, and undo. Image and animated GIF uploads. Fit, crop, and stretch options. Animation frames, timing controls, and browser preview. Saved artwork you can play by name from automations. Display on/off and brightness control. Getting started is simple: Connect your Pixoo to Wi-Fi using the Divoom app. Add the Divoom Pixoo Integration in Hubitat. Choose Discover displays , search, and add your display. Manual IP entry is also available. Open the Designer, create or impor...",
+      "title": "Divoom Pixoo-64 Integration",
+      "topicId": 167673,
+      "updatedAt": "2026-12-09T12:14:20.888Z"
+    },
+    {
+      "author": "Bryan Copeland",
+      "createdAt": "2026-11-25T23:58:29.479Z",
+      "id": "detail:167689",
+      "qualifications": [],
+      "sourceUrl": "https://community.hubitat.com/t/new-status-screens-for-wled-and-divoom-pixoo-64/167689/1",
+      "staffAuthored": true,
+      "summary": "New: Status Screens for WLED and Divoom Pixoo-64! Your LED matrix can now display useful information from your Hubitat devices: weather, temperatures, open doors, laundry alerts, and more. Status Screens includes: Weather and icon/message layouts with built-in weather and alert icons. Device attribute bindings for temperature, sensor states, and other readings. Custom text, colors, and brightness , with a live preview before sending. Named templates that appear in the driver’s Show Status Screen dropdown. To get started, select your source devices under Status screen data in the integration’s setup. Open the designer, choose Status screens , create your layout, and save the template. Auto...",
+      "title": "[NEW] Status Screens for WLED and Divoom Pixoo-64",
+      "topicId": 167689,
+      "updatedAt": "2026-12-09T12:14:38.851Z"
+    },
+    {
+      "author": "Bryan Copeland",
+      "createdAt": "2026-12-03T15:11:19.423Z",
+      "id": "detail:167839",
+      "qualifications": [],
+      "sourceUrl": "https://community.hubitat.com/t/zwave-js-update-15-32-4/167839/1",
+      "staffAuthored": true,
+      "summary": "15.32.4 Changes from 15.31.2 This release comes with improvements to OTW firmware upgrades, including better handling of timeouts and retries. This should make it much less likely to end up \"stuck in bootloader\". Bugfixes Fixed an issue on some systems where the bootloader was not correctly detected if the line break arrived in a separate data chunk ( #9507 ) Tolerate slightly malformed SmartStart QR codes (fixes an issue with Heatit Z-TRM6) ( #9449 ) Work around an SDK issue that could lead to an NVM restore erasing the flash page after the NVM ( #9473 ) NVM adapters now return false from has() for deleted objects ( #9488 ) Restart OTW firmware uploads after a timeout ( #9484 ) Resend OT...",
+      "title": "ZWave-JS Update 15.32.4",
+      "topicId": 167839,
+      "updatedAt": "2026-12-09T12:13:30.142Z"
+    },
+    {
       "author": "Bruce",
       "createdAt": "2019-10-01T16:23:09.498Z",
       "id": "detail:23765",
@@ -905,7 +941,9 @@
       "author": "Victor Urvantsev",
       "availability": "DOCUMENTED_IN_RELEASE",
       "classificationConfidence": "REVIEW",
-      "detailIds": [],
+      "detailIds": [
+        "detail:167689"
+      ],
       "evidenceType": "OTHER_CHANGE",
       "explorerLinks": [],
       "fingerprint": "138152ff519fdeef7a5aec53299aa4e215cc7a7be61c266492b1eae9fe6a6e63",
@@ -949,7 +987,9 @@
       "author": "Victor Urvantsev",
       "availability": "DOCUMENTED_IN_RELEASE",
       "classificationConfidence": "RULE_BASED",
-      "detailIds": [],
+      "detailIds": [
+        "detail:167673"
+      ],
       "evidenceType": "NEW_APP",
       "explorerLinks": [],
       "fingerprint": "8ae38cfff0e4e7e9e8863a5364a255a119a3f2dd51fc12f3945db6eb1fac4821",
@@ -993,10 +1033,12 @@
       "author": "Victor Urvantsev",
       "availability": "DOCUMENTED_IN_RELEASE",
       "classificationConfidence": "REVIEW",
-      "detailIds": [],
+      "detailIds": [
+        "detail:167839"
+      ],
       "evidenceType": "OTHER_CHANGE",
       "explorerLinks": [],
-      "fingerprint": "6b8dfe0cd403542804e2b9b8b0a80db434c9f286df3f9f100798bd528f769b13",
+      "fingerprint": "240e2322bfdddba170c36f28f8e8b3ed0866ffdbdb05f42ef464ece3dce6e6b8",
       "id": "release:167413:4:item:5",
       "newlyPossible": false,
       "qualifications": [],
@@ -1008,7 +1050,7 @@
       "sourceUrl": "https://community.hubitat.com/t/release-2-5-3-available/167413/4",
       "staffAuthored": true,
       "subsystem": "Z-Wave",
-      "summary": "Updated Z-Wave JS to 15.32.4 and Z-Wave JS Server to 3.12.0. Improved Z-Wave startup and added clearer messages when the radio fails to start.",
+      "summary": "Updated Z-Wave JS to 15.32.4 and Z-Wave JS Server to 3.12.0. Improved Z-Wave startup and added clearer messages when the radio fails to start. (read more)",
       "topicUrl": "https://community.hubitat.com/t/release-2-5-3-available/167413"
     },
     {
@@ -103357,9 +103399,16 @@
       "observedAt": "2026-12-09T11:49:22Z",
       "releaseVersion": "2.5.3.148",
       "sourceUrl": "https://community.hubitat.com/t/release-2-5-3-available/167413/4"
+    },
+    {
+      "change": "UPDATED",
+      "featureId": "release:167413:4:item:5",
+      "observedAt": "2026-12-10T14:44:34Z",
+      "releaseVersion": "2.5.3.148",
+      "sourceUrl": "https://community.hubitat.com/t/release-2-5-3-available/167413/4"
     }
   ],
-  "lastSuccessfulHarvest": "2026-12-09T11:49:22Z",
+  "lastSuccessfulHarvest": "2026-12-10T14:44:34Z",
   "method": {
     "automationMapIndependent": true,
     "failedHarvestReplacesOutput": false,
@@ -103372,7 +103421,11 @@
     {
       "author": "Victor Urvantsev",
       "bugFixCount": 7,
-      "detailIds": [],
+      "detailIds": [
+        "detail:167673",
+        "detail:167689",
+        "detail:167839"
+      ],
       "featureCount": 28,
       "id": "release:167413:4",
       "newlyPossibleCount": 10,
@@ -103380,13 +103433,13 @@
       "previousVersion": "2.5.3.133",
       "releaseFamily": "2.5.3",
       "releasedAt": "2026-12-08T21:38:09.435Z",
-      "sourceFingerprint": "05c4c40e01bc8f65573d3fed0468d050897be245fe86d20aff346a32516c9ade",
+      "sourceFingerprint": "603539047658ddb3e8bb29ac7ef5c2b4669c566641d4bb300867865f65a948fe",
       "sourceUrl": "https://community.hubitat.com/t/release-2-5-3-available/167413/4",
       "staffAuthored": true,
       "title": "Release 2.5.3.148",
       "topicId": 167413,
       "topicUrl": "https://community.hubitat.com/t/release-2-5-3-available/167413",
-      "updatedAt": "2026-12-09T11:34:55.592Z",
+      "updatedAt": "2026-12-09T12:14:05.712Z",
       "version": "2.5.3.148"
     },
     {
@@ -114170,8 +114223,6 @@
   ],
   "unavailableDetails": [
     "https://community.hubitat.com/t/2-5-0-145-c8pro-js-runtime-exceptions-on-145/164136",
-    "https://community.hubitat.com/t/beta-release-2-4-2-available/153886",
-    "https://community.hubitat.com/t/divoom-pixoo-64-integration/167673",
-    "https://community.hubitat.com/t/new-status-screens-for-wled-and-divoom-pixoo-64/167689"
+    "https://community.hubitat.com/t/beta-release-2-4-2-available/153886"
   ]
 }
