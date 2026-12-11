@@ -2,7 +2,7 @@
   "counts": {
     "COMMUNITY_APP": 80,
     "COMMUNITY_DRIVER": 536,
-    "HPM_PACKAGE": 1000,
+    "HPM_PACKAGE": 1001,
     "OFFICIAL_DEVICE": 1089
   },
   "dataset": "package-explorer",
@@ -11,7 +11,7 @@
     "claimBoundaries": "Official, community, HPM, source and network evidence remain separately labelled.",
     "remoteContentRenderedAsText": true
   },
-  "recordCount": 2705,
+  "recordCount": 2706,
   "records": [
     {
       "category": "Button Controller Apps",
@@ -25932,6 +25932,111 @@
         "Monitoring"
       ],
       "version": null
+    },
+    {
+      "author": "jdthomas24",
+      "category": "Integrations",
+      "classification": "HPM_PACKAGE_AVAILABLE",
+      "dateReleased": "2026-12-10",
+      "definitions": [
+        {
+          "id": "definition:b40057af6f7923a1a0d8",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "APP",
+          "name": "Bambu Lab Integration",
+          "namespace": "jdthomas24",
+          "sourceUrl": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Bambu%20Lab%20Integration/ParentApp.groovy"
+        },
+        {
+          "id": "definition:ae3f4f16c5a99e8bf7fd",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": "Bambu Lab AMS",
+          "namespace": "jdthomas24",
+          "sourceUrl": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Bambu%20Lab%20Integration/AMSDriver.groovy"
+        },
+        {
+          "id": "definition:3e75f99e919aab8a72c1",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": "Bambu Lab Printer",
+          "namespace": "jdthomas24",
+          "sourceUrl": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Bambu%20Lab%20Integration/PrinterDriver.groovy"
+        }
+      ],
+      "description": "Local monitoring of Bambu Lab 3D printers over your network, with optional control: print status, temperatures, errors in plain English, AMS filament left with empty and low alerts, and a dashboard tile. Finds printers on the network and reconnects when their IP changes. Bambu Cloud and Handy keep working.",
+      "evidence": [
+        {
+          "classification": "HPM_PACKAGE_AVAILABLE",
+          "label": "HPM metadata"
+        },
+        {
+          "classification": "SOURCE_IDENTITY_MATCH",
+          "label": "Source identity"
+        }
+      ],
+      "hasDocumentation": true,
+      "health": {
+        "checks": [
+          {
+            "name": "communityLink",
+            "status": "MISSING"
+          },
+          {
+            "name": "definitionIdentity",
+            "status": "MATCH"
+          },
+          {
+            "name": "documentationLink",
+            "status": "PRESENT"
+          },
+          {
+            "name": "httpsTransport",
+            "status": "PASS"
+          },
+          {
+            "name": "manifestFetch",
+            "status": "PASS"
+          },
+          {
+            "name": "sourceFetch",
+            "status": "PASS"
+          }
+        ],
+        "classification": "PASS"
+      },
+      "id": "manifest:41c3b69efbd540726777",
+      "kinds": [
+        "APP",
+        "DRIVER"
+      ],
+      "links": {
+        "community": null,
+        "documentation": "https://github.com/jdthomas24/Hubitat-Apps-Drivers/tree/main/Bambu%20Lab%20Integration",
+        "manifest": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Bambu%20Lab%20Integration/packagemanifest.json",
+        "repository": "https://github.com/jdthomas24/Hubitat-Apps-Drivers"
+      },
+      "name": "Bambu Lab Integration",
+      "network": {
+        "classification": "BOTH",
+        "declared": {
+          "cloudTag": false,
+          "lanTag": false
+        },
+        "externalHosts": [
+          "api.bambulab.com",
+          "bambulab.com",
+          "paypal.me",
+          "wiki.bambulab.com"
+        ],
+        "reviewed": []
+      },
+      "recordType": "HPM_PACKAGE",
+      "tags": [
+        "3D Printing",
+        "Monitoring"
+      ],
+      "version": "1.0.0"
     },
     {
       "author": "Ryan Elliott",
@@ -66685,7 +66790,7 @@
       "author": "kingpanther13",
       "category": "Integrations",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-12-09",
+      "dateReleased": "2026-12-11",
       "definitions": [
         {
           "id": "definition:d758132dcd74db160242",
@@ -66767,7 +66872,7 @@
       },
       "recordType": "HPM_PACKAGE",
       "tags": [],
-      "version": "5.3.3"
+      "version": "5.3.4"
     },
     {
       "author": "Justin Leonard",
@@ -114437,7 +114542,7 @@
       "author": "Jeff Page (@jtp10181)",
       "category": "Control",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-12-04",
+      "dateReleased": "2026-12-10",
       "definitions": [
         {
           "id": "definition:3e510b3ba2c1889f7944",
@@ -140824,5 +140929,5 @@
     }
   ],
   "schemaVersion": "1.0",
-  "snapshotGenerated": "2026-12-10T14:39:08Z"
+  "snapshotGenerated": "2026-12-11T15:27:22Z"
 }

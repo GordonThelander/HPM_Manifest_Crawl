@@ -1,9 +1,12 @@
 # HPM package changes - weekly digest
 
-Latest observation: `2026-12-10T14:39:08Z`.
+Latest observation: `2026-12-11T15:27:22Z`.
 
-**87 package change(s):** added 19, declared definitions changed 4, removed 13, source location changed 8, updated 55
+**82 package change(s):** added 19, declared definitions changed 3, removed 13, source location changed 6, updated 50
 
+- [Zooz Switches Advanced Drivers: updated.](https://raw.githubusercontent.com/jtp10181/Hubitat/main/packageManifest/zooz-zen-switch-dimmer.json)
+- [MCP Rule Server: updated.](https://raw.githubusercontent.com/kingpanther13/Hubitat-local-MCP-server/main/packageManifest.json)
+- [Bambu Lab Integration: added.](https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Bambu%20Lab%20Integration/packagemanifest.json)
 - [webCoRE: updated.](https://raw.githubusercontent.com/imnotbob/webCoRE/hubitat-patches/HE/packageManager.json)
 - [frient SMSZB-120 Smoke Alarm: added.](https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/drivers/frient/smszb-120/packageManifest.json)
 - [Vacation Lighting Simulator: updated.](https://raw.githubusercontent.com/jedbro/Hubitat-Projects/refs/heads/main/Vacation%20Lighting%20Simulator/packageManifest.json)
@@ -83,13 +86,5 @@ Latest observation: `2026-12-10T14:39:08Z`.
 - [Automation Map: updated.](https://raw.githubusercontent.com/GordonThelander/hubitat-automation-map/main/packageManifest.json)
 - [Ambient Weather Station: updated.](https://raw.githubusercontent.com/KurtSanders/STAmbientWeather/master/hubitat/packageManifest.json)
 - [Abode Alarm 2024: updated.](https://raw.githubusercontent.com/x86cpu/hubitat-abode/master/packageManifest.json)
-- [YoLink™ Local Hub Connector: updated.](https://raw.githubusercontent.com/almulder/Hubitat-Drivers/main/hpm/yolink-local-hub.json)
-- [Sonos Advanced Controller: updated, changed source location.](https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json)
-- [Presence Manager: updated.](https://raw.githubusercontent.com/GordonThelander/hubitat-Presence-Manager/main/packageManifest.json)
-- [OwnTracks: updated.](https://raw.githubusercontent.com/wir3z/hubitat/main/owntracks-hubitat/packageManifest.json)
-- [Netatmo Weather Station: updated.](https://raw.githubusercontent.com/brossow/hubitat-drivers/main/netatmo-weather-station/packageManifest.json)
-- [Local Ecobee Helpers: updated.](https://raw.githubusercontent.com/RamSet/hubitat/refs/heads/main/manifest-ecobee-helpers.json)
-- [Home Assistant Device Bridge: updated, changed source location, changed declared definitions.](https://raw.githubusercontent.com/ymerj/HE-HA-control/main/packageManifest.json)
-- [Eight Sleep Pod (Unofficial): added.](https://raw.githubusercontent.com/mateomanzari/hubitat-eight-sleep/main/packageManifest.json)
 
 [Browse the complete changelog](https://github.com/GordonThelander/HPM_Manifest_Crawl/tree/main/site/package-feed)

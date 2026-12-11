@@ -1,6 +1,6 @@
 {
   "dataset": "definitions",
-  "definitionCount": 2471,
+  "definitionCount": 2474,
   "definitions": [
     {
       "id": "definition:706834b0d3ee09dcb183",
@@ -42560,6 +42560,90 @@
       }
     },
     {
+      "id": "definition:b40057af6f7923a1a0d8",
+      "kind": "APP",
+      "manifestIdentity": {
+        "name": "Bambu Lab Integration",
+        "namespace": "jdthomas24"
+      },
+      "observationCounts": {
+        "CHILD_DEVICE_ACCESS": 2,
+        "CHILD_DEVICE_CREATE": 1,
+        "EVENT_SUBSCRIPTION": 1,
+        "HTTP_CALL": 4,
+        "HUB_ACTION": 2,
+        "LAN_PROTOCOL": 2,
+        "NETWORK_URL_LITERAL": 7,
+        "PARSE_LAN_MESSAGE": 1,
+        "SCHEDULING": 8,
+        "SEND_HUB_COMMAND": 2,
+        "UDP_PROTOCOL": 1
+      },
+      "packageId": "manifest:41c3b69efbd540726777",
+      "source": {
+        "bytes": 104804,
+        "definitionLine": 31,
+        "fetched": true,
+        "sha256": "194e404d7ec15a4d805e3bec2c4f4dd549f90b05ea146897652b33c85e61ee1c",
+        "url": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Bambu%20Lab%20Integration/ParentApp.groovy"
+      },
+      "sourceIdentity": {
+        "name": "Bambu Lab Integration",
+        "namespace": "jdthomas24"
+      }
+    },
+    {
+      "id": "definition:3e75f99e919aab8a72c1",
+      "kind": "DRIVER",
+      "manifestIdentity": {
+        "name": "Bambu Lab Printer",
+        "namespace": "jdthomas24"
+      },
+      "observationCounts": {
+        "CHILD_DEVICE_ACCESS": 2,
+        "CHILD_DEVICE_CREATE": 1,
+        "EVENT_SUBSCRIPTION": 2,
+        "HTTP_CALL": 1,
+        "NETWORK_URL_LITERAL": 5,
+        "SCHEDULING": 28
+      },
+      "packageId": "manifest:41c3b69efbd540726777",
+      "source": {
+        "bytes": 74057,
+        "definitionLine": 59,
+        "fetched": true,
+        "sha256": "b9bb12edbe0059377b8f71e39e3de316e414e2b598bdc9b0bf1156b146435014",
+        "url": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Bambu%20Lab%20Integration/PrinterDriver.groovy"
+      },
+      "sourceIdentity": {
+        "name": "Bambu Lab Printer",
+        "namespace": "jdthomas24"
+      }
+    },
+    {
+      "id": "definition:ae3f4f16c5a99e8bf7fd",
+      "kind": "DRIVER",
+      "manifestIdentity": {
+        "name": "Bambu Lab AMS",
+        "namespace": "jdthomas24"
+      },
+      "observationCounts": {
+        "NETWORK_URL_LITERAL": 2
+      },
+      "packageId": "manifest:41c3b69efbd540726777",
+      "source": {
+        "bytes": 3752,
+        "definitionLine": 15,
+        "fetched": true,
+        "sha256": "7ef43f752cb4048c31bcec09ceabf9b64df426e0c20f3d02adda417fa84c1611",
+        "url": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Bambu%20Lab%20Integration/AMSDriver.groovy"
+      },
+      "sourceIdentity": {
+        "name": "Bambu Lab AMS",
+        "namespace": "jdthomas24"
+      }
+    },
+    {
       "id": "definition:87f7cffd04acde18290e",
       "kind": "DRIVER",
       "manifestIdentity": {
@@ -62202,7 +62286,7 @@
     }
   ],
   "schemaVersion": "1.0",
-  "snapshotGenerated": "2026-12-10T14:39:08Z",
+  "snapshotGenerated": "2026-12-11T15:27:22Z",
   "source": {
     "file": "hpm_package_index.json",
     "schemaVersion": "1",

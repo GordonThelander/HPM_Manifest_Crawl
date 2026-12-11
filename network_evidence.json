@@ -1,6 +1,6 @@
 {
   "counts": {
-    "BOTH": 187,
+    "BOTH": 188,
     "CLOUD": 280,
     "INSUFFICIENT": 320,
     "LAN": 213
@@ -13,7 +13,7 @@
     "observed": "literal external hosts after a source definition and Hubitat LAN primitives found by bounded static analysis",
     "reviewed": "Automation Map dependency conclusions matched using its reviewed rules"
   },
-  "packageCount": 1000,
+  "packageCount": 1001,
   "packages": [
     {
       "author": "Jo Rhett",
@@ -2616,6 +2616,43 @@
       "tags": [
         "Appliances",
         "Energy Monitoring",
+        "Monitoring"
+      ]
+    },
+    {
+      "author": "jdthomas24",
+      "category": "Integrations",
+      "classification": "BOTH",
+      "communityUrl": null,
+      "declared": {
+        "cloudTag": false,
+        "lanTag": false
+      },
+      "description": "Local monitoring of Bambu Lab 3D printers over your network, with optional control: print status, temperatures, errors in plain English, AMS filament left with empty and low alerts, and a dashboard tile. Finds printers on the network and reconnects when their IP changes. Bambu Cloud and Handy keep working.",
+      "documentationUrl": "https://github.com/jdthomas24/Hubitat-Apps-Drivers/tree/main/Bambu%20Lab%20Integration",
+      "id": "manifest:41c3b69efbd540726777",
+      "manifestUrl": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Bambu%20Lab%20Integration/packagemanifest.json",
+      "name": "Bambu Lab Integration",
+      "observed": {
+        "externalHosts": [
+          "api.bambulab.com",
+          "bambulab.com",
+          "paypal.me",
+          "wiki.bambulab.com"
+        ],
+        "lanPrimitives": [
+          "HUB_ACTION",
+          "LAN_PROTOCOL",
+          "PARSE_LAN_MESSAGE",
+          "SEND_HUB_COMMAND",
+          "UDP_PROTOCOL"
+        ],
+        "sourceFilesAnalysed": 3,
+        "urlLiteralCount": 14
+      },
+      "reviewed": [],
+      "tags": [
+        "3D Printing",
         "Monitoring"
       ]
     },
@@ -30146,5 +30183,5 @@
     }
   ],
   "schemaVersion": "1.0",
-  "snapshotGenerated": "2026-12-10T14:39:08Z"
+  "snapshotGenerated": "2026-12-11T15:27:22Z"
 }

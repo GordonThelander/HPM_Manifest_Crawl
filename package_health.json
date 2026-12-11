@@ -1,6 +1,6 @@
 {
   "dataset": "package-health",
-  "packageCount": 1000,
+  "packageCount": 1001,
   "packages": [
     {
       "checks": {
@@ -21787,6 +21787,39 @@
     {
       "checks": {
         "communityLink": {
+          "status": "MISSING",
+          "url": null
+        },
+        "definitionIdentity": {
+          "components": {
+            "MATCH": 3
+          },
+          "status": "MATCH"
+        },
+        "documentationLink": {
+          "status": "PRESENT",
+          "url": "https://github.com/jdthomas24/Hubitat-Apps-Drivers/tree/main/Bambu%20Lab%20Integration"
+        },
+        "httpsTransport": {
+          "nonHttpsUrls": [],
+          "status": "PASS"
+        },
+        "manifestFetch": {
+          "status": "PASS",
+          "url": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Bambu%20Lab%20Integration/packagemanifest.json"
+        },
+        "sourceFetch": {
+          "components": 3,
+          "fetched": 3,
+          "status": "PASS"
+        }
+      },
+      "crawlErrors": [],
+      "packageId": "manifest:41c3b69efbd540726777"
+    },
+    {
+      "checks": {
+        "communityLink": {
           "status": "PRESENT",
           "url": "https://community.hubitat.com/t/release-sony-audio-control-driver/55740"
         },
@@ -33111,7 +33144,7 @@
     }
   ],
   "schemaVersion": "1.0",
-  "snapshotGenerated": "2026-12-10T14:39:08Z",
+  "snapshotGenerated": "2026-12-11T15:27:22Z",
   "source": {
     "file": "hpm_package_index.json",
     "schemaVersion": "1",

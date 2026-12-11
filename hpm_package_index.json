@@ -66,7 +66,7 @@
       "url": "https://raw.githubusercontent.com/lgkahn/hubitat/master/stg814v4.groovey"
     }
   ],
-  "packageCount": 1000,
+  "packageCount": 1001,
   "packages": [
     {
       "apps": [],
@@ -98895,6 +98895,557 @@
     {
       "apps": [
         {
+          "definitionLine": 31,
+          "definitionName": "Bambu Lab Integration",
+          "definitionNamespace": "jdthomas24",
+          "manifestName": "Bambu Lab Integration",
+          "manifestNamespace": "jdthomas24",
+          "observations": [
+            {
+              "evidence": "@Field static final String COMMUNITY_URL = \"https://community.hubitat.com/\"",
+              "line": 47,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "community.hubitat.com",
+                "scheme": "https",
+                "url": "https://community.hubitat.com/"
+              }
+            },
+            {
+              "evidence": "@Field static final String COFFEE_URL = \"https://paypal.me/jdthomas24?locale.x=en_US&country.x=US\"",
+              "line": 48,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "paypal.me",
+                "scheme": "https",
+                "url": "https://paypal.me/jdthomas24?locale.x=en_US&country.x=US"
+              }
+            },
+            {
+              "evidence": "@Field static final String BBL_LOGIN = \"https://api.bambulab.com/v1/user-service/user/login\"",
+              "line": 54,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "api.bambulab.com",
+                "scheme": "https",
+                "url": "https://api.bambulab.com/v1/user-service/user/login"
+              }
+            },
+            {
+              "evidence": "@Field static final String BBL_EMAIL = \"https://api.bambulab.com/v1/user-service/user/sendemail/code\"",
+              "line": 55,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "api.bambulab.com",
+                "scheme": "https",
+                "url": "https://api.bambulab.com/v1/user-service/user/sendemail/code"
+              }
+            },
+            {
+              "evidence": "@Field static final String BBL_BIND = \"https://api.bambulab.com/v1/iot-service/api/user/bind\"",
+              "line": 56,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "api.bambulab.com",
+                "scheme": "https",
+                "url": "https://api.bambulab.com/v1/iot-service/api/user/bind"
+              }
+            },
+            {
+              "evidence": "@Field static final String BBL_CSRF = \"https://bambulab.com/api/csrf\"",
+              "line": 57,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "bambulab.com",
+                "scheme": "https",
+                "url": "https://bambulab.com/api/csrf"
+              }
+            },
+            {
+              "evidence": "@Field static final String BBL_TFA = \"https://bambulab.com/api/sign-in/tfa\"",
+              "line": 58,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "bambulab.com",
+                "scheme": "https",
+                "url": "https://bambulab.com/api/sign-in/tfa"
+              }
+            },
+            {
+              "evidence": "private List printerDevices() { getChildDevices().findAll { it.deviceNetworkId.startsWith(\"bambu-\") } }",
+              "line": 75,
+              "type": "CHILD_DEVICE_ACCESS",
+              "value": true
+            },
+            {
+              "evidence": "try { kids = dev.getChildDevices() ?: [] } catch (e) { }",
+              "line": 283,
+              "type": "CHILD_DEVICE_ACCESS",
+              "value": true
+            },
+            {
+              "evidence": "if (secs >= 7) runIn(3, \"searchBurst\", [data: [n: 2]])",
+              "line": 422,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(secs, \"searchDone\")",
+              "line": 423,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "if (n < 3 && now() + 3500L < (state.search.until as long)) runIn(3, \"searchBurst\", [data: [n: n + 1]])",
+              "line": 430,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "sendHubCommand(new hubitat.device.HubAction(msg, hubitat.device.Protocol.LAN,",
+              "line": 439,
+              "type": "HUB_ACTION",
+              "value": true
+            },
+            {
+              "evidence": "sendHubCommand(new hubitat.device.HubAction(msg, hubitat.device.Protocol.LAN,",
+              "line": 439,
+              "type": "LAN_PROTOCOL",
+              "value": "Protocol.LAN"
+            },
+            {
+              "evidence": "sendHubCommand(new hubitat.device.HubAction(msg, hubitat.device.Protocol.LAN,",
+              "line": 439,
+              "type": "SEND_HUB_COMMAND",
+              "value": true
+            },
+            {
+              "evidence": "[type: hubitat.device.HubAction.Type.LAN_TYPE_UDPCLIENT, destinationAddress: d[0], callback: d[1], timeout: findSecs()]))",
+              "line": 440,
+              "type": "UDP_PROTOCOL",
+              "value": "LAN_TYPE_UDPCLIENT"
+            },
+            {
+              "evidence": "try { sendHubCommand(new hubitat.device.HubAction(\"lan discovery ${SSDP_ST}\", hubitat.device.Protocol.LAN)) }",
+              "line": 443,
+              "type": "HUB_ACTION",
+              "value": true
+            },
+            {
+              "evidence": "try { sendHubCommand(new hubitat.device.HubAction(\"lan discovery ${SSDP_ST}\", hubitat.device.Protocol.LAN)) }",
+              "line": 443,
+              "type": "LAN_PROTOCOL",
+              "value": "Protocol.LAN"
+            },
+            {
+              "evidence": "try { sendHubCommand(new hubitat.device.HubAction(\"lan discovery ${SSDP_ST}\", hubitat.device.Protocol.LAN)) }",
+              "line": 443,
+              "type": "SEND_HUB_COMMAND",
+              "value": true
+            },
+            {
+              "evidence": "try { lan = parseLanMessage(desc) ?: [:] } catch (e) { }",
+              "line": 459,
+              "type": "PARSE_LAN_MESSAGE",
+              "value": true
+            },
+            {
+              "evidence": "try { httpGet([uri: BBL_CSRF, headers: STUDIO_HEADERS, timeout: 20]) { resp -> csrf = cookieOf(resp, \"bbl_csrf_token\") } }",
+              "line": 750,
+              "type": "HTTP_CALL",
+              "value": "httpGet"
+            },
+            {
+              "evidence": "httpPost([uri: BBL_TFA, requestContentType: \"application/json\", contentType: \"text/plain\", timeout: 20,",
+              "line": 754,
+              "type": "HTTP_CALL",
+              "value": "httpPost"
+            },
+            {
+              "evidence": "runIn(2, \"cloudRefreshCode\", [data: [dni: dni]])",
+              "line": 816,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "if (method == \"post\") httpPost(p, c) else httpGet(p, c)",
+              "line": 858,
+              "type": "HTTP_CALL",
+              "value": "httpGet"
+            },
+            {
+              "evidence": "if (method == \"post\") httpPost(p, c) else httpGet(p, c)",
+              "line": 858,
+              "type": "HTTP_CALL",
+              "value": "httpPost"
+            },
+            {
+              "evidence": "unschedule()",
+              "line": 991,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "subscribe(location, \"ssdpTerm.${SSDP_ST}\", \"ssdpEvent\")",
+              "line": 993,
+              "type": "EVENT_SUBSCRIPTION",
+              "value": true
+            },
+            {
+              "evidence": "state.remove(\"fullLogArmed\") // unschedule() cleared its timer",
+              "line": 995,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(2, \"startPrinters\")",
+              "line": 1009,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "dev = addChildDevice(\"jdthomas24\", \"Bambu Lab Printer\", dni, [label: p.name, isComponent: false])",
+              "line": 1017,
+              "type": "CHILD_DEVICE_CREATE",
+              "value": true
+            },
+            {
+              "evidence": "runIn(1800, \"revertLogLevel\")",
+              "line": 1363,
+              "type": "SCHEDULING",
+              "value": true
+            }
+          ],
+          "sourceBytes": 104804,
+          "sourceFetched": true,
+          "sourceSha256": "194e404d7ec15a4d805e3bec2c4f4dd549f90b05ea146897652b33c85e61ee1c",
+          "sourceUrl": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Bambu%20Lab%20Integration/ParentApp.groovy"
+        }
+      ],
+      "author": "jdthomas24",
+      "category": "Integrations",
+      "communityLink": null,
+      "dateReleased": "2026-12-10",
+      "description": "Local monitoring of Bambu Lab 3D printers over your network, with optional control: print status, temperatures, errors in plain English, AMS filament left with empty and low alerts, and a dashboard tile. Finds printers on the network and reconnects when their IP changes. Bambu Cloud and Handy keep working.",
+      "documentationLink": "https://github.com/jdthomas24/Hubitat-Apps-Drivers/tree/main/Bambu%20Lab%20Integration",
+      "drivers": [
+        {
+          "definitionLine": 59,
+          "definitionName": "Bambu Lab Printer",
+          "definitionNamespace": "jdthomas24",
+          "manifestName": "Bambu Lab Printer",
+          "manifestNamespace": "jdthomas24",
+          "observations": [
+            {
+              "evidence": "@Field static final String COMM_LINK = \"https://community.hubitat.com/\"",
+              "line": 132,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "community.hubitat.com",
+                "scheme": "https",
+                "url": "https://community.hubitat.com/"
+              }
+            },
+            {
+              "evidence": "@Field static final String DONATE_LINK = \"https://paypal.me/jdthomas24?locale.x=en_US&country.x=US\"",
+              "line": 133,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "paypal.me",
+                "scheme": "https",
+                "url": "https://paypal.me/jdthomas24?locale.x=en_US&country.x=US"
+              }
+            },
+            {
+              "evidence": "@Field static final String HMS_URL = \"https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Bambu%20Lab%20Integration/HMS/\"",
+              "line": 162,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "raw.githubusercontent.com",
+                "scheme": "https",
+                "url": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Bambu%20Lab%20Integration/HMS/"
+              }
+            },
+            {
+              "evidence": "@Field static final String WIKI = \"https://wiki.bambulab.com\"",
+              "line": 163,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "wiki.bambulab.com",
+                "scheme": "https",
+                "url": "https://wiki.bambulab.com"
+              }
+            },
+            {
+              "evidence": "@Field static final String WIKI_HOME = \"https://wiki.bambulab.com/en/hms/home\"",
+              "line": 164,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "wiki.bambulab.com",
+                "scheme": "https",
+                "url": "https://wiki.bambulab.com/en/hms/home"
+              }
+            },
+            {
+              "evidence": "unschedule()",
+              "line": 207,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "schedule(\"20 0/5 * * * ?\", \"watchdog\")",
+              "line": 228,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(boot ? 15 : 1, \"connect\")",
+              "line": 229,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(\"startSample\")",
+              "line": 245,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(10, \"diagReport\")",
+              "line": 263,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(\"downCheck\")",
+              "line": 399,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(\"searchGiveUp\")",
+              "line": 400,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "try { interfaces.mqtt.subscribe(t) } catch (e) {",
+              "line": 436,
+              "type": "EVENT_SUBSCRIPTION",
+              "value": true
+            },
+            {
+              "evidence": "runIn(SAMPLE_WAIT, \"sampleTimeout\")",
+              "line": 452,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(QUICK_WAIT, \"quickEnd\")",
+              "line": 455,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "if (wait > 0) { runIn(Math.max(1, Math.ceil(wait / 1000.0) as int), \"quickEnd\"); return }",
+              "line": 464,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(\"sampleTimeout\")",
+              "line": 478,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(\"quickEnd\")",
+              "line": 479,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(secs, \"startSample\")",
+              "line": 484,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(secs, \"startSample\")",
+              "line": 507,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "if (!m.sampling) { unschedule(\"startSample\"); runIn(1, \"startSample\") }",
+              "line": 519,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(Math.max(10, (recovery().afterMs / 1000L) as int), \"downCheck\")",
+              "line": 536,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "if (d < r.afterMs) { runIn(Math.max(10, ((r.afterMs - d) / 1000L) as int), \"downCheck\"); return }",
+              "line": 583,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "else runIn(Math.max(10, ((Math.max(next, now() + 60000L) - now()) / 1000L) as int), \"downCheck\")",
+              "line": 586,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(90, \"searchGiveUp\") // the app answers within its search time",
+              "line": 599,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(gap * 60, \"downCheck\")",
+              "line": 600,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(\"searchGiveUp\")",
+              "line": 612,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(\"searchGiveUp\")",
+              "line": 628,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(\"connect\")",
+              "line": 629,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(\"connect\")",
+              "line": 639,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(secs, \"connect\")",
+              "line": 663,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "else runIn(Math.max(1, Math.ceil(wait / 1000.0) as int), \"holdEnd\") // an idle printer may not send another",
+              "line": 715,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "try { interfaces.mqtt.unsubscribe(m.subTopic as String); interfaces.mqtt.subscribe(t); m.subTopic = t } catch (e) { }",
+              "line": 735,
+              "type": "EVENT_SUBSCRIPTION",
+              "value": true
+            },
+            {
+              "evidence": "asynchttpGet(\"hmsFetched\", [uri: HMS_URL + hmsFile(hexOf(code)) + \".json\", contentType: \"text/plain\", timeout: 20], [code: code, quiet: quiet])",
+              "line": 1023,
+              "type": "HTTP_CALL",
+              "value": "asynchttpGet"
+            },
+            {
+              "evidence": "child = addChildDevice(ns, drv, dni, [label: label, isComponent: false])",
+              "line": 1394,
+              "type": "CHILD_DEVICE_CREATE",
+              "value": true
+            },
+            {
+              "evidence": "if (old - want) runIn(1, \"rerender\")",
+              "line": 1430,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "getChildDevices().each { try { deleteChildDevice(it.deviceNetworkId) } catch (e) { logE \"could not remove ${it.displayName}: ${e.message}\" } }",
+              "line": 1436,
+              "type": "CHILD_DEVICE_ACCESS",
+              "value": true
+            },
+            {
+              "evidence": "if (state.searches || state.searchStopped) { resetSearch(); unschedule(\"downCheck\") }",
+              "line": 1508,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "getChildDevices().findAll { it.deviceNetworkId.contains(\"-ams\") }.each { try { it.setLogLevel(state.logLevel) } catch (e) { } }",
+              "line": 1527,
+              "type": "CHILD_DEVICE_ACCESS",
+              "value": true
+            }
+          ],
+          "sourceBytes": 74057,
+          "sourceFetched": true,
+          "sourceSha256": "b9bb12edbe0059377b8f71e39e3de316e414e2b598bdc9b0bf1156b146435014",
+          "sourceUrl": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Bambu%20Lab%20Integration/PrinterDriver.groovy"
+        },
+        {
+          "definitionLine": 15,
+          "definitionName": "Bambu Lab AMS",
+          "definitionNamespace": "jdthomas24",
+          "manifestName": "Bambu Lab AMS",
+          "manifestNamespace": "jdthomas24",
+          "observations": [
+            {
+              "evidence": "@Field static final String COMM_LINK = \"https://community.hubitat.com/\"",
+              "line": 42,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "community.hubitat.com",
+                "scheme": "https",
+                "url": "https://community.hubitat.com/"
+              }
+            },
+            {
+              "evidence": "@Field static final String DONATE_LINK = \"https://paypal.me/jdthomas24?locale.x=en_US&country.x=US\"",
+              "line": 43,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "paypal.me",
+                "scheme": "https",
+                "url": "https://paypal.me/jdthomas24?locale.x=en_US&country.x=US"
+              }
+            }
+          ],
+          "sourceBytes": 3752,
+          "sourceFetched": true,
+          "sourceSha256": "7ef43f752cb4048c31bcec09ceabf9b64df426e0c20f3d02adda417fa84c1611",
+          "sourceUrl": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Bambu%20Lab%20Integration/AMSDriver.groovy"
+        }
+      ],
+      "manifestFetched": true,
+      "manifestUrl": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Bambu%20Lab%20Integration/packagemanifest.json",
+      "packageId": null,
+      "packageName": "Bambu Lab Integration",
+      "repoAuthor": "Jdthomas24",
+      "repoName": "Jdthomas24",
+      "repoUrl": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps/refs/heads/main/repo.json",
+      "tags": [
+        "3D Printing",
+        "Monitoring"
+      ],
+      "version": "1.0.0"
+    },
+    {
+      "apps": [
+        {
           "definitionLine": 44,
           "definitionName": "Battery Monitor 2.0",
           "definitionNamespace": "jdthomas24",
@@ -121036,7 +121587,7 @@
       "author": "Jeff Page (@jtp10181)",
       "category": "Control",
       "communityLink": "https://community.hubitat.com/t/zooz-zen-switches-dimmers-advanced/58649",
-      "dateReleased": "2026-12-04",
+      "dateReleased": "2026-12-10",
       "description": "Zooz Switch & Dimmer drivers with advanced features and settings: <br>ZEN21, ZEN22, ZEN23, ZEN24, ZEN26, ZEN27, ZEN71, ZEN72, ZEN73, ZEN74, ZEN76, ZEN77, ZEN30",
       "documentationLink": "https://github.com/jtp10181/Hubitat/tree/main/Drivers/zooz",
       "drivers": [
@@ -316855,7 +317406,7 @@
       "author": "kingpanther13",
       "category": "Integrations",
       "communityLink": "",
-      "dateReleased": "2026-12-09",
+      "dateReleased": "2026-12-11",
       "description": "Native MCP server for Hubitat with built-in rule engine. Control devices and create automations via Claude AI or other MCP clients.",
       "documentationLink": "https://github.com/kingpanther13/Hubitat-local-MCP-server/blob/main/README.md",
       "drivers": [],
@@ -316867,7 +317418,7 @@
       "repoName": "kingpanther13",
       "repoUrl": "https://raw.githubusercontent.com/kingpanther13/Hubitat-local-MCP-server/main/repository.json",
       "tags": [],
-      "version": "5.3.3"
+      "version": "5.3.4"
     },
     {
       "apps": [],
@@ -380489,18 +381040,18 @@
   "repositoriesFetched": 231,
   "repositoryCount": 232,
   "schemaVersion": "1",
-  "snapshotGenerated": "2026-12-10T14:39:08Z",
+  "snapshotGenerated": "2026-12-11T15:27:22Z",
   "source": "https://raw.githubusercontent.com/HubitatCommunity/hubitat-packagerepositories/master/repositories.json",
   "sourceAnalysisVersion": "1",
   "sourcePassCompleted": true,
   "sourceStats": {
-    "componentsAttempted": 2471,
+    "componentsAttempted": 2474,
     "componentsFailed": 10,
-    "componentsFetched": 2461,
-    "componentsWithObservations": 2320,
-    "definitionsVerified": 2450,
-    "distinctSourceUrls": 2455,
+    "componentsFetched": 2464,
+    "componentsWithObservations": 2323,
+    "definitionsVerified": 2453,
+    "distinctSourceUrls": 2458,
     "sourceUrlsFailed": 10,
-    "sourceUrlsFetched": 2445
+    "sourceUrlsFetched": 2448
   }
 }

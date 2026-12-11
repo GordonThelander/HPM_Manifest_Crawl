@@ -1,9 +1,9 @@
 # Registry validation report
 
-- Snapshot: `2026-12-10T14:39:08Z`
+- Snapshot: `2026-12-11T15:27:22Z`
 - HPM repositories in master list: **232**
 - Repositories fetched successfully: **231**
-- Packages indexed: **1000**
+- Packages indexed: **1001**
 - Source-definition pass completed: **true**
 - Cache used: No - first/network run; 0 network fetches and zero cache hits.
 - Recorded fetch/parse errors: **13**
@@ -197,7 +197,7 @@ Maker API three-entry false-collision canary: **PASS** if neither `home-assistan
 
 ## G. Unrepresented packages
 
-Total packages not matched by any registry entry: **895**
+Total packages not matched by any registry entry: **896**
 
 Candidate subset below is limited to category `Integrations` or tags containing `LAN` or `Cloud`, as specified.
 
@@ -267,6 +267,7 @@ Candidate subset below is limited to category `Integrations` or tags containing 
 | Hugo Haas | T-Mobile Home Internet Gateway Driver | Integrations | Misc. Devices, LAN | https://raw.githubusercontent.com/hugoh/hubitat-tmo-gateway/master/packageManifest.json |
 | Jaime Botero | Flair Vents | Integrations |  | https://raw.githubusercontent.com/ljbotero/hubitat-flair-vents/main/packageManifest.json |
 | Jdthomas24 | Apple TV Integration | Integrations | Audio & Video, Entertainment, Remotes & Buttons | https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Apple%20TV%20Integration/packagemanifest.json |
+| Jdthomas24 | Bambu Lab Integration | Integrations | 3D Printing, Monitoring | https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Bambu%20Lab%20Integration/packagemanifest.json |
 | Jdthomas24 | Device Health Monitor | Utility | ZWave, Zigbee, Matter, LAN | https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Device%20Health%20Monitor/packageManifest.json |
 | Jdthomas24 | Leviton Smart Load Center | Integrations | Energy Monitoring, Monitoring | https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Leviton%20Smart%20Load%20Center/packagemanifest.json |
 | Jdthomas24 | Pentair IntelliCenter Controller | Integrations | Pool & Spa | https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Pentair%20Intellicenter%20Control/packagemanifest.json |
@@ -630,8 +631,8 @@ Candidate subset below is limited to category `Integrations` or tags containing 
 | E. Schema defects | 0 |
 | F1. Duplicate identifiers | 0 |
 | F2. Genuine overlap pairs | 6 |
-| G. Unrepresented packages | 895 |
-| G candidate subset | 397 |
+| G. Unrepresented packages | 896 |
+| G candidate subset | 398 |
 
 ## H. Enrichment summary
 
@@ -641,13 +642,13 @@ The source pass is static and non-executing. Observations are implementation fac
 
 | Measure | Count |
 | --- | --- |
-| Distinct source URLs | 2455 |
-| Source URLs fetched | 2445 |
+| Distinct source URLs | 2458 |
+| Source URLs fetched | 2448 |
 | Source URLs failed | 10 |
-| Components attempted | 2471 |
-| Components fetched | 2461 |
-| Literal definitions verified | 2450 |
-| Components with observations | 2320 |
+| Components attempted | 2474 |
+| Components fetched | 2464 |
+| Literal definitions verified | 2453 |
+| Components with observations | 2323 |
 
 ### Official Hubitat documentation pass
 
