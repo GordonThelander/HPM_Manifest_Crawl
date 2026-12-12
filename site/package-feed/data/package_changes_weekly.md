@@ -1,9 +1,17 @@
 # HPM package changes - weekly digest
 
-Latest observation: `2026-12-11T15:27:22Z`.
+Latest observation: `2026-12-12T14:57:19Z`.
 
-**82 package change(s):** added 19, declared definitions changed 3, removed 13, source location changed 6, updated 50
+**78 package change(s):** added 19, removed 13, source location changed 4, updated 46
 
+- [Stelpro Allia ZigBee Thermostat: updated.](https://raw.githubusercontent.com/mboisson/Hubitat-Stelpro-Allia-Thermostat/main/packageManifest.json)
+- [Schedule Manager: updated, changed source location.](https://raw.githubusercontent.com/evcallia/hubitat/refs/heads/main/apps/schedule-manager/hpm-packageManifest.json)
+- [Pushover: updated.](https://raw.githubusercontent.com/ogiewon/Hubitat/refs/heads/master/Drivers/pushover-notifications.src/pushover-notifications.json)
+- [MCP Rule Server: updated.](https://raw.githubusercontent.com/kingpanther13/Hubitat-local-MCP-server/main/packageManifest.json)
+- [Hub Inspector: updated.](https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/HubInspector/packageManifest.json)
+- [Bambu Lab Integration: updated.](https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Bambu%20Lab%20Integration/packagemanifest.json)
+- [Automatic Timer: updated, changed source location.](https://raw.githubusercontent.com/evcallia/hubitat/refs/heads/main/apps/automatic-timer/hpm-packageManifest.json)
+- [Aqara Radiator Thermostat E1: updated.](https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/drivers/aqara/radiator-thermostat-e1/packageManifest.json)
 - [Zooz Switches Advanced Drivers: updated.](https://raw.githubusercontent.com/jtp10181/Hubitat/main/packageManifest/zooz-zen-switch-dimmer.json)
 - [MCP Rule Server: updated.](https://raw.githubusercontent.com/kingpanther13/Hubitat-local-MCP-server/main/packageManifest.json)
 - [Bambu Lab Integration: added.](https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Bambu%20Lab%20Integration/packagemanifest.json)
@@ -74,17 +82,5 @@ Latest observation: `2026-12-11T15:27:22Z`.
 - [Automation Map: updated.](https://raw.githubusercontent.com/GordonThelander/hubitat-automation-map/main/packageManifest.json)
 - [Aqara Drivers: updated.](https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/aqara/packageManifest.json)
 - [Android TV Remote: updated.](https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/androidtv/packageManifest.json)
-- [Zooz Switches Advanced Drivers: updated.](https://raw.githubusercontent.com/jtp10181/Hubitat/main/packageManifest/zooz-zen-switch-dimmer.json)
-- [YoLink™ Local Hub Connector: updated, changed source location, changed declared definitions.](https://raw.githubusercontent.com/almulder/Hubitat-Drivers/main/hpm/yolink-local-hub.json)
-- [Sonos Advanced Controller: updated, changed source location.](https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json)
-- [Mysa Thermostat Integration: updated.](https://raw.githubusercontent.com/craigde/hubitat-mysa/main/packageManifest.json)
-- [MCP Rule Server: updated.](https://raw.githubusercontent.com/kingpanther13/Hubitat-local-MCP-server/main/packageManifest.json)
-- [Hub Metric Graphing: updated, changed source location, changed declared definitions.](https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Metric_Graphing/main/packageManifest.json)
-- [Hub Device Graphing: updated, changed source location, changed declared definitions.](https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Device_Graphing/main/packageManifest.json)
-- [Home Connect Integration V3: updated.](https://raw.githubusercontent.com/craigde/hubitat-homeconnect-v3/main/packageManifest.json)
-- [HAI Engine: updated.](https://raw.githubusercontent.com/GordonThelander/HAI-Engine/main/packageManifest.json)
-- [Automation Map: updated.](https://raw.githubusercontent.com/GordonThelander/hubitat-automation-map/main/packageManifest.json)
-- [Ambient Weather Station: updated.](https://raw.githubusercontent.com/KurtSanders/STAmbientWeather/master/hubitat/packageManifest.json)
-- [Abode Alarm 2024: updated.](https://raw.githubusercontent.com/x86cpu/hubitat-abode/master/packageManifest.json)
 
 [Browse the complete changelog](https://github.com/GordonThelander/HPM_Manifest_Crawl/tree/main/site/package-feed)
