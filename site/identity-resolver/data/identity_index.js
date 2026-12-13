@@ -1557,7 +1557,7 @@ window.IDENTITY_INDEX = {
     }
   ],
   "dataset": "identity-resolver",
-  "definitionCount": 2474,
+  "definitionCount": 2475,
   "definitions": [
     {
       "id": "definition:00e3747a40065d2c0645",
@@ -28960,6 +28960,26 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://raw.githubusercontent.com/dcmeglio/hubitat-thinq/master/drivers/ThinQ_Oven.groovy"
     },
     {
+      "id": "definition:68b94c3980f53dfa54e5",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "Aqara MCCGQ11LM Door and Window Sensor",
+          "namespace": "velkovb"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "velkovb",
+        "communityUrl": null,
+        "documentationUrl": null,
+        "id": "manifest:68b00eca105ee9be0f20",
+        "manifestUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/drivers/aqara/mccgq11lm/packageManifest.json",
+        "name": "Aqara MCCGQ11LM Door and Window Sensor"
+      },
+      "sourceUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/drivers/aqara/mccgq11lm/aqara-mccgq11lm.groovy"
+    },
+    {
       "id": "definition:68dbd254f3e37fc76d11",
       "identities": [
         {
@@ -52608,5 +52628,5 @@ window.IDENTITY_INDEX = {
     "uploadsHubInventory": false
   },
   "schemaVersion": "1.0",
-  "snapshotGenerated": "2026-12-12T14:57:19Z"
+  "snapshotGenerated": "2026-12-13T13:40:35Z"
 };

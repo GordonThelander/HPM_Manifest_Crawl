@@ -7497,6 +7497,403 @@ window.CONTRIBUTOR_ACTIVITY = {
         {
           "category": "Control",
           "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:189c3c26b3cfcb4fecd6db8c",
+          "observedAt": "2026-10-20T10:03:43Z",
+          "observedCommit": null,
+          "packageId": "manifest:0bda14ae2df86991c999",
+          "packageName": "Aqara H2 EU Wall Outlet (Local Zigbee)",
+          "summary": "Aqara H2 EU Wall Outlet (Local Zigbee): added."
+        },
+        {
+          "category": "Control",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:756e02909f41c5fe7e084ded",
+          "observedAt": "2026-10-20T10:03:43Z",
+          "observedCommit": null,
+          "packageId": "manifest:1c420aaaf57544a0408d",
+          "packageName": "Aqara Smart Curtain Motor (Check-in Fix)",
+          "summary": "Aqara Smart Curtain Motor (Check-in Fix): added."
+        },
+        {
+          "category": "Control",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:7be1f44101cb9dba11add88f",
+          "observedAt": "2026-10-21T05:02:56Z",
+          "observedCommit": null,
+          "packageId": "manifest:c68b9433f62ec9343cc1",
+          "packageName": "Aqara H2 EU Wall Switch (WS-K08E)",
+          "summary": "Aqara H2 EU Wall Switch (WS-K08E): added."
+        },
+        {
+          "category": "Climate Control",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:7fa7d56950b6b66bd1282d7b",
+          "observedAt": "2026-10-22T05:05:54Z",
+          "observedCommit": null,
+          "packageId": "manifest:d7ab8807dc8b0326f418",
+          "packageName": "Aqara Floor Heating Thermostat W500",
+          "summary": "Aqara Floor Heating Thermostat W500: added."
+        },
+        {
+          "category": "Control",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:72b4a34986c39d57f2850926",
+          "observedAt": "2026-10-23T05:06:22Z",
+          "observedCommit": null,
+          "packageId": "manifest:0bda14ae2df86991c999",
+          "packageName": "Aqara H2 EU Wall Outlet (Local Zigbee)",
+          "summary": "Aqara H2 EU Wall Outlet (Local Zigbee): updated."
+        },
+        {
+          "category": "Control",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:8939872364faea4b577e41e4",
+          "observedAt": "2026-10-23T05:06:22Z",
+          "observedCommit": null,
+          "packageId": "manifest:c68b9433f62ec9343cc1",
+          "packageName": "Aqara H2 EU Wall Switch (WS-K08E)",
+          "summary": "Aqara H2 EU Wall Switch (WS-K08E): updated."
+        },
+        {
+          "category": "Control",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:b9f8a7cdcbb004577077c26c",
+          "observedAt": "2026-11-09T06:55:28Z",
+          "observedCommit": null,
+          "packageId": "manifest:faf7d90a85d43ede70f0",
+          "packageName": "Zemismart ZMS-206EU-2 Screen Switch",
+          "summary": "Zemismart ZMS-206EU-2 Screen Switch: added."
+        },
+        {
+          "category": "Security",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:c04ecaa0fb995d6e81cb1876",
+          "observedAt": "2026-11-17T08:11:21Z",
+          "observedCommit": null,
+          "packageId": "manifest:3557fc9e07b4ee9c743e",
+          "packageName": "Aqara SJCGQ11LM Water Leak Sensor",
+          "summary": "Aqara SJCGQ11LM Water Leak Sensor: added."
+        },
+        {
+          "category": "Control",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:e823d7faa0c0ab1d136eb514",
+          "observedAt": "2026-11-17T08:11:21Z",
+          "observedCommit": null,
+          "packageId": "manifest:776109b98e263878b79e",
+          "packageName": "MOES Star Feather Zigbee Switch",
+          "summary": "MOES Star Feather Zigbee Switch: added."
+        },
+        {
+          "category": "Climate Control",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:9e0ff03c0149c88a405d4667",
+          "observedAt": "2026-11-30T08:45:52Z",
+          "observedCommit": null,
+          "packageId": "manifest:36be57ef94bb2b633324",
+          "packageName": "Aqara Radiator Thermostat E1",
+          "summary": "Aqara Radiator Thermostat E1: added."
+        },
+        {
+          "category": "Control",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:935ebf2367df6c9514511997",
+          "observedAt": "2026-12-10T14:39:08Z",
+          "observedCommit": null,
+          "packageId": "manifest:0c2b80c568a0b262814c",
+          "packageName": "Aqara Power Plug H2 EU (SP-P05E)",
+          "summary": "Aqara Power Plug H2 EU (SP-P05E): added."
+        },
+        {
+          "category": "Safety & Security",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:ea4abd7371665499d20ef294",
+          "observedAt": "2026-12-10T14:39:08Z",
+          "observedCommit": null,
+          "packageId": "manifest:8aff5d1672823dc0f9c8",
+          "packageName": "frient SMSZB-120 Smoke Alarm",
+          "summary": "frient SMSZB-120 Smoke Alarm: added."
+        },
+        {
+          "category": "Climate Control",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:ef6ce3bfc4ca14a654a754ad",
+          "observedAt": "2026-12-10T14:39:08Z",
+          "observedCommit": null,
+          "packageId": "manifest:a5805c2d97a495ccae49",
+          "packageName": "POPP Radiator Thermostat",
+          "summary": "POPP Radiator Thermostat: added."
+        },
+        {
+          "category": "Climate Control",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:cea3fc0a62b7e4fe9c05b3c3",
+          "observedAt": "2026-12-12T14:57:19Z",
+          "observedCommit": null,
+          "packageId": "manifest:36be57ef94bb2b633324",
+          "packageName": "Aqara Radiator Thermostat E1",
+          "summary": "Aqara Radiator Thermostat E1: updated."
+        },
+        {
+          "category": "Security",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:a9b9c8f973c42873b0e8d2a7",
+          "observedAt": "2026-12-13T13:40:35Z",
+          "observedCommit": null,
+          "packageId": "manifest:68b00eca105ee9be0f20",
+          "packageName": "Aqara MCCGQ11LM Door and Window Sensor",
+          "summary": "Aqara MCCGQ11LM Door and Window Sensor: added."
+        }
+      ],
+      "appCount": 0,
+      "categories": [
+        {
+          "name": "Climate Control",
+          "packageCount": 3
+        },
+        {
+          "name": "Control",
+          "packageCount": 6
+        },
+        {
+          "name": "Safety & Security",
+          "packageCount": 1
+        },
+        {
+          "name": "Security",
+          "packageCount": 2
+        }
+      ],
+      "currentPackageCount": 12,
+      "currentRank": 16,
+      "driverCount": 12,
+      "id": "contributor:d8a27bb7f77d82f1c24b",
+      "name": "velkovb",
+      "observedActivityCount": 15,
+      "packages": [
+        {
+          "appCount": 0,
+          "category": "Climate Control",
+          "communityUrl": null,
+          "documentationUrl": "https://github.com/velkovb/hubitat-drivers/tree/main/drivers/aqara/floor-heating-thermostat-w500",
+          "driverCount": 1,
+          "id": "manifest:d7ab8807dc8b0326f418",
+          "manifestUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/drivers/aqara/floor-heating-thermostat-w500/packageManifest.json",
+          "name": "Aqara Floor Heating Thermostat W500",
+          "publisherDate": "2026-10-21",
+          "repositoryUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/repository.json",
+          "version": "0.1.1"
+        },
+        {
+          "appCount": 0,
+          "category": "Control",
+          "communityUrl": null,
+          "documentationUrl": "https://github.com/velkovb/hubitat-drivers/blob/main/drivers/aqara/h2-wall-outlet/README.md",
+          "driverCount": 1,
+          "id": "manifest:0bda14ae2df86991c999",
+          "manifestUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/drivers/aqara/h2-wall-outlet/packageManifest.json",
+          "name": "Aqara H2 EU Wall Outlet (Local Zigbee)",
+          "publisherDate": "2026-10-22",
+          "repositoryUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/repository.json",
+          "version": "0.7.0"
+        },
+        {
+          "appCount": 0,
+          "category": "Control",
+          "communityUrl": null,
+          "documentationUrl": "https://github.com/velkovb/hubitat-drivers/tree/main/drivers/aqara/h2-eu-wall-switch",
+          "driverCount": 1,
+          "id": "manifest:c68b9433f62ec9343cc1",
+          "manifestUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/drivers/aqara/h2-eu-wall-switch/packageManifest.json",
+          "name": "Aqara H2 EU Wall Switch (WS-K08E)",
+          "publisherDate": "2026-10-22",
+          "repositoryUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/repository.json",
+          "version": "0.2.0"
+        },
+        {
+          "appCount": 0,
+          "category": "Security",
+          "communityUrl": null,
+          "documentationUrl": null,
+          "driverCount": 1,
+          "id": "manifest:68b00eca105ee9be0f20",
+          "manifestUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/drivers/aqara/mccgq11lm/packageManifest.json",
+          "name": "Aqara MCCGQ11LM Door and Window Sensor",
+          "publisherDate": "2026-12-12",
+          "repositoryUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/repository.json",
+          "version": "1.0.0"
+        },
+        {
+          "appCount": 0,
+          "category": "Control",
+          "communityUrl": null,
+          "documentationUrl": "https://github.com/velkovb/hubitat-drivers/blob/main/drivers/aqara/h2-power-plug/README.md",
+          "driverCount": 1,
+          "id": "manifest:0c2b80c568a0b262814c",
+          "manifestUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/drivers/aqara/h2-power-plug/packageManifest.json",
+          "name": "Aqara Power Plug H2 EU (SP-P05E)",
+          "publisherDate": "2026-12-09",
+          "repositoryUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/repository.json",
+          "version": "0.1.0"
+        },
+        {
+          "appCount": 0,
+          "category": "Climate Control",
+          "communityUrl": null,
+          "documentationUrl": "https://github.com/velkovb/hubitat-drivers/tree/main/drivers/aqara/radiator-thermostat-e1",
+          "driverCount": 1,
+          "id": "manifest:36be57ef94bb2b633324",
+          "manifestUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/drivers/aqara/radiator-thermostat-e1/packageManifest.json",
+          "name": "Aqara Radiator Thermostat E1",
+          "publisherDate": "2026-12-11",
+          "repositoryUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/repository.json",
+          "version": "0.2.1"
+        },
+        {
+          "appCount": 0,
+          "category": "Security",
+          "communityUrl": null,
+          "documentationUrl": "https://github.com/velkovb/hubitat-drivers/tree/main/drivers/aqara/sjcgq11lm",
+          "driverCount": 1,
+          "id": "manifest:3557fc9e07b4ee9c743e",
+          "manifestUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/drivers/aqara/sjcgq11lm/packageManifest.json",
+          "name": "Aqara SJCGQ11LM Water Leak Sensor",
+          "publisherDate": "2026-11-16",
+          "repositoryUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/repository.json",
+          "version": "1.0.0"
+        },
+        {
+          "appCount": 0,
+          "category": "Control",
+          "communityUrl": null,
+          "documentationUrl": "https://github.com/velkovb/hubitat-drivers/tree/main/drivers/aqara/smart-curtain-motor",
+          "driverCount": 1,
+          "id": "manifest:1c420aaaf57544a0408d",
+          "manifestUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/drivers/aqara/smart-curtain-motor/packageManifest.json",
+          "name": "Aqara Smart Curtain Motor (Check-in Fix)",
+          "publisherDate": "2026-10-19",
+          "repositoryUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/repository.json",
+          "version": "1.0.3"
+        },
+        {
+          "appCount": 0,
+          "category": "Safety & Security",
+          "communityUrl": null,
+          "documentationUrl": "https://github.com/velkovb/hubitat-drivers/tree/main/drivers/frient/smszb-120",
+          "driverCount": 1,
+          "id": "manifest:8aff5d1672823dc0f9c8",
+          "manifestUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/drivers/frient/smszb-120/packageManifest.json",
+          "name": "frient SMSZB-120 Smoke Alarm",
+          "publisherDate": "2026-12-09",
+          "repositoryUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/repository.json",
+          "version": "0.1.0"
+        },
+        {
+          "appCount": 0,
+          "category": "Control",
+          "communityUrl": null,
+          "documentationUrl": "https://github.com/velkovb/hubitat-drivers/tree/main/drivers/moes/star-feather",
+          "driverCount": 1,
+          "id": "manifest:776109b98e263878b79e",
+          "manifestUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/drivers/moes/star-feather/packageManifest.json",
+          "name": "MOES Star Feather Zigbee Switch",
+          "publisherDate": "2026-11-16",
+          "repositoryUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/repository.json",
+          "version": "0.1.0"
+        },
+        {
+          "appCount": 0,
+          "category": "Climate Control",
+          "communityUrl": null,
+          "documentationUrl": "https://github.com/velkovb/hubitat-drivers/blob/main/drivers/popp/radiator-thermostat/README.md",
+          "driverCount": 1,
+          "id": "manifest:a5805c2d97a495ccae49",
+          "manifestUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/drivers/popp/radiator-thermostat/packageManifest.json",
+          "name": "POPP Radiator Thermostat",
+          "publisherDate": "2026-12-10",
+          "repositoryUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/repository.json",
+          "version": "0.1.0"
+        },
+        {
+          "appCount": 0,
+          "category": "Control",
+          "communityUrl": null,
+          "documentationUrl": "https://github.com/velkovb/hubitat-drivers/tree/main/drivers/zemismart/zms-206eu-2",
+          "driverCount": 1,
+          "id": "manifest:faf7d90a85d43ede70f0",
+          "manifestUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/drivers/zemismart/zms-206eu-2/packageManifest.json",
+          "name": "Zemismart ZMS-206EU-2 Screen Switch",
+          "publisherDate": "2026-11-08",
+          "repositoryUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/repository.json",
+          "version": "0.2.0"
+        }
+      ]
+    },
+    {
+      "activity": [
+        {
+          "category": "Control",
+          "changeTypes": [
             "UPDATED"
           ],
           "declarationRole": "CURRENT_DECLARATION",
@@ -8459,6 +8856,20 @@ window.CONTRIBUTOR_ACTIVITY = {
           "packageId": "hpm:c9f26998-9303-409e-987c-72b43c6d9d0c",
           "packageName": "Hub Inspector",
           "summary": "Hub Inspector: updated."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:1d962fc137148e8c5ea048ff",
+          "observedAt": "2026-12-13T13:40:35Z",
+          "observedCommit": null,
+          "packageId": "hpm:118e71c2-286f-418d-8966-45934dbd0584",
+          "packageName": "Android TV Remote",
+          "summary": "Android TV Remote: updated."
         }
       ],
       "appCount": 6,
@@ -8477,11 +8888,11 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 11,
-      "currentRank": 16,
+      "currentRank": 17,
       "driverCount": 16,
       "id": "contributor:7875859b9cf29ece5325",
       "name": "hubitrep",
-      "observedActivityCount": 69,
+      "observedActivityCount": 70,
       "packages": [
         {
           "appCount": 1,
@@ -8492,9 +8903,9 @@ window.CONTRIBUTOR_ACTIVITY = {
           "id": "hpm:118e71c2-286f-418d-8966-45934dbd0584",
           "manifestUrl": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/androidtv/packageManifest.json",
           "name": "Android TV Remote",
-          "publisherDate": "2026-12-05",
+          "publisherDate": "2026-12-13",
           "repositoryUrl": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/repository.json",
-          "version": "0.1.20"
+          "version": "0.1.21"
         },
         {
           "appCount": 0,
@@ -9040,7 +9451,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 11,
-      "currentRank": 17,
+      "currentRank": 18,
       "driverCount": 16,
       "id": "contributor:580a29544b06f5abedef",
       "name": "James Shimota",
@@ -10499,7 +10910,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 11,
-      "currentRank": 18,
+      "currentRank": 19,
       "driverCount": 22,
       "id": "contributor:7eb31971c1852a991d3b",
       "name": "jdthomas24",
@@ -10723,7 +11134,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 11,
-      "currentRank": 19,
+      "currentRank": 20,
       "driverCount": 28,
       "id": "contributor:f660df350c7b06eed270",
       "name": "Jeff Page (@jtp10181)",
@@ -10888,7 +11299,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 11,
-      "currentRank": 20,
+      "currentRank": 21,
       "driverCount": 7,
       "id": "contributor:bb8dd3e723046510f0bc",
       "name": "Joel Wetzel",
@@ -11354,7 +11765,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 11,
-      "currentRank": 21,
+      "currentRank": 22,
       "driverCount": 13,
       "id": "contributor:076e5477ab8ec37a09b7",
       "name": "Kurt Sanders",
@@ -11782,7 +12193,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 11,
-      "currentRank": 22,
+      "currentRank": 23,
       "driverCount": 13,
       "id": "contributor:94fb509243bfb3186ae7",
       "name": "Ricardo Nogueira Garcia",
@@ -11930,376 +12341,6 @@ window.CONTRIBUTOR_ACTIVITY = {
           "publisherDate": "2026-10-21",
           "repositoryUrl": "https://raw.githubusercontent.com/rngarcia/hubitat/main/repository.json",
           "version": "1.4.2"
-        }
-      ]
-    },
-    {
-      "activity": [
-        {
-          "category": "Control",
-          "changeTypes": [
-            "ADDED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:189c3c26b3cfcb4fecd6db8c",
-          "observedAt": "2026-10-20T10:03:43Z",
-          "observedCommit": null,
-          "packageId": "manifest:0bda14ae2df86991c999",
-          "packageName": "Aqara H2 EU Wall Outlet (Local Zigbee)",
-          "summary": "Aqara H2 EU Wall Outlet (Local Zigbee): added."
-        },
-        {
-          "category": "Control",
-          "changeTypes": [
-            "ADDED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:756e02909f41c5fe7e084ded",
-          "observedAt": "2026-10-20T10:03:43Z",
-          "observedCommit": null,
-          "packageId": "manifest:1c420aaaf57544a0408d",
-          "packageName": "Aqara Smart Curtain Motor (Check-in Fix)",
-          "summary": "Aqara Smart Curtain Motor (Check-in Fix): added."
-        },
-        {
-          "category": "Control",
-          "changeTypes": [
-            "ADDED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:7be1f44101cb9dba11add88f",
-          "observedAt": "2026-10-21T05:02:56Z",
-          "observedCommit": null,
-          "packageId": "manifest:c68b9433f62ec9343cc1",
-          "packageName": "Aqara H2 EU Wall Switch (WS-K08E)",
-          "summary": "Aqara H2 EU Wall Switch (WS-K08E): added."
-        },
-        {
-          "category": "Climate Control",
-          "changeTypes": [
-            "ADDED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:7fa7d56950b6b66bd1282d7b",
-          "observedAt": "2026-10-22T05:05:54Z",
-          "observedCommit": null,
-          "packageId": "manifest:d7ab8807dc8b0326f418",
-          "packageName": "Aqara Floor Heating Thermostat W500",
-          "summary": "Aqara Floor Heating Thermostat W500: added."
-        },
-        {
-          "category": "Control",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:72b4a34986c39d57f2850926",
-          "observedAt": "2026-10-23T05:06:22Z",
-          "observedCommit": null,
-          "packageId": "manifest:0bda14ae2df86991c999",
-          "packageName": "Aqara H2 EU Wall Outlet (Local Zigbee)",
-          "summary": "Aqara H2 EU Wall Outlet (Local Zigbee): updated."
-        },
-        {
-          "category": "Control",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:8939872364faea4b577e41e4",
-          "observedAt": "2026-10-23T05:06:22Z",
-          "observedCommit": null,
-          "packageId": "manifest:c68b9433f62ec9343cc1",
-          "packageName": "Aqara H2 EU Wall Switch (WS-K08E)",
-          "summary": "Aqara H2 EU Wall Switch (WS-K08E): updated."
-        },
-        {
-          "category": "Control",
-          "changeTypes": [
-            "ADDED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:b9f8a7cdcbb004577077c26c",
-          "observedAt": "2026-11-09T06:55:28Z",
-          "observedCommit": null,
-          "packageId": "manifest:faf7d90a85d43ede70f0",
-          "packageName": "Zemismart ZMS-206EU-2 Screen Switch",
-          "summary": "Zemismart ZMS-206EU-2 Screen Switch: added."
-        },
-        {
-          "category": "Security",
-          "changeTypes": [
-            "ADDED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:c04ecaa0fb995d6e81cb1876",
-          "observedAt": "2026-11-17T08:11:21Z",
-          "observedCommit": null,
-          "packageId": "manifest:3557fc9e07b4ee9c743e",
-          "packageName": "Aqara SJCGQ11LM Water Leak Sensor",
-          "summary": "Aqara SJCGQ11LM Water Leak Sensor: added."
-        },
-        {
-          "category": "Control",
-          "changeTypes": [
-            "ADDED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:e823d7faa0c0ab1d136eb514",
-          "observedAt": "2026-11-17T08:11:21Z",
-          "observedCommit": null,
-          "packageId": "manifest:776109b98e263878b79e",
-          "packageName": "MOES Star Feather Zigbee Switch",
-          "summary": "MOES Star Feather Zigbee Switch: added."
-        },
-        {
-          "category": "Climate Control",
-          "changeTypes": [
-            "ADDED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:9e0ff03c0149c88a405d4667",
-          "observedAt": "2026-11-30T08:45:52Z",
-          "observedCommit": null,
-          "packageId": "manifest:36be57ef94bb2b633324",
-          "packageName": "Aqara Radiator Thermostat E1",
-          "summary": "Aqara Radiator Thermostat E1: added."
-        },
-        {
-          "category": "Control",
-          "changeTypes": [
-            "ADDED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:935ebf2367df6c9514511997",
-          "observedAt": "2026-12-10T14:39:08Z",
-          "observedCommit": null,
-          "packageId": "manifest:0c2b80c568a0b262814c",
-          "packageName": "Aqara Power Plug H2 EU (SP-P05E)",
-          "summary": "Aqara Power Plug H2 EU (SP-P05E): added."
-        },
-        {
-          "category": "Safety & Security",
-          "changeTypes": [
-            "ADDED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:ea4abd7371665499d20ef294",
-          "observedAt": "2026-12-10T14:39:08Z",
-          "observedCommit": null,
-          "packageId": "manifest:8aff5d1672823dc0f9c8",
-          "packageName": "frient SMSZB-120 Smoke Alarm",
-          "summary": "frient SMSZB-120 Smoke Alarm: added."
-        },
-        {
-          "category": "Climate Control",
-          "changeTypes": [
-            "ADDED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:ef6ce3bfc4ca14a654a754ad",
-          "observedAt": "2026-12-10T14:39:08Z",
-          "observedCommit": null,
-          "packageId": "manifest:a5805c2d97a495ccae49",
-          "packageName": "POPP Radiator Thermostat",
-          "summary": "POPP Radiator Thermostat: added."
-        },
-        {
-          "category": "Climate Control",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:cea3fc0a62b7e4fe9c05b3c3",
-          "observedAt": "2026-12-12T14:57:19Z",
-          "observedCommit": null,
-          "packageId": "manifest:36be57ef94bb2b633324",
-          "packageName": "Aqara Radiator Thermostat E1",
-          "summary": "Aqara Radiator Thermostat E1: updated."
-        }
-      ],
-      "appCount": 0,
-      "categories": [
-        {
-          "name": "Climate Control",
-          "packageCount": 3
-        },
-        {
-          "name": "Control",
-          "packageCount": 6
-        },
-        {
-          "name": "Safety & Security",
-          "packageCount": 1
-        },
-        {
-          "name": "Security",
-          "packageCount": 1
-        }
-      ],
-      "currentPackageCount": 11,
-      "currentRank": 23,
-      "driverCount": 11,
-      "id": "contributor:d8a27bb7f77d82f1c24b",
-      "name": "velkovb",
-      "observedActivityCount": 14,
-      "packages": [
-        {
-          "appCount": 0,
-          "category": "Climate Control",
-          "communityUrl": null,
-          "documentationUrl": "https://github.com/velkovb/hubitat-drivers/tree/main/drivers/aqara/floor-heating-thermostat-w500",
-          "driverCount": 1,
-          "id": "manifest:d7ab8807dc8b0326f418",
-          "manifestUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/drivers/aqara/floor-heating-thermostat-w500/packageManifest.json",
-          "name": "Aqara Floor Heating Thermostat W500",
-          "publisherDate": "2026-10-21",
-          "repositoryUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/repository.json",
-          "version": "0.1.1"
-        },
-        {
-          "appCount": 0,
-          "category": "Control",
-          "communityUrl": null,
-          "documentationUrl": "https://github.com/velkovb/hubitat-drivers/blob/main/drivers/aqara/h2-wall-outlet/README.md",
-          "driverCount": 1,
-          "id": "manifest:0bda14ae2df86991c999",
-          "manifestUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/drivers/aqara/h2-wall-outlet/packageManifest.json",
-          "name": "Aqara H2 EU Wall Outlet (Local Zigbee)",
-          "publisherDate": "2026-10-22",
-          "repositoryUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/repository.json",
-          "version": "0.7.0"
-        },
-        {
-          "appCount": 0,
-          "category": "Control",
-          "communityUrl": null,
-          "documentationUrl": "https://github.com/velkovb/hubitat-drivers/tree/main/drivers/aqara/h2-eu-wall-switch",
-          "driverCount": 1,
-          "id": "manifest:c68b9433f62ec9343cc1",
-          "manifestUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/drivers/aqara/h2-eu-wall-switch/packageManifest.json",
-          "name": "Aqara H2 EU Wall Switch (WS-K08E)",
-          "publisherDate": "2026-10-22",
-          "repositoryUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/repository.json",
-          "version": "0.2.0"
-        },
-        {
-          "appCount": 0,
-          "category": "Control",
-          "communityUrl": null,
-          "documentationUrl": "https://github.com/velkovb/hubitat-drivers/blob/main/drivers/aqara/h2-power-plug/README.md",
-          "driverCount": 1,
-          "id": "manifest:0c2b80c568a0b262814c",
-          "manifestUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/drivers/aqara/h2-power-plug/packageManifest.json",
-          "name": "Aqara Power Plug H2 EU (SP-P05E)",
-          "publisherDate": "2026-12-09",
-          "repositoryUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/repository.json",
-          "version": "0.1.0"
-        },
-        {
-          "appCount": 0,
-          "category": "Climate Control",
-          "communityUrl": null,
-          "documentationUrl": "https://github.com/velkovb/hubitat-drivers/tree/main/drivers/aqara/radiator-thermostat-e1",
-          "driverCount": 1,
-          "id": "manifest:36be57ef94bb2b633324",
-          "manifestUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/drivers/aqara/radiator-thermostat-e1/packageManifest.json",
-          "name": "Aqara Radiator Thermostat E1",
-          "publisherDate": "2026-12-11",
-          "repositoryUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/repository.json",
-          "version": "0.2.1"
-        },
-        {
-          "appCount": 0,
-          "category": "Security",
-          "communityUrl": null,
-          "documentationUrl": "https://github.com/velkovb/hubitat-drivers/tree/main/drivers/aqara/sjcgq11lm",
-          "driverCount": 1,
-          "id": "manifest:3557fc9e07b4ee9c743e",
-          "manifestUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/drivers/aqara/sjcgq11lm/packageManifest.json",
-          "name": "Aqara SJCGQ11LM Water Leak Sensor",
-          "publisherDate": "2026-11-16",
-          "repositoryUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/repository.json",
-          "version": "1.0.0"
-        },
-        {
-          "appCount": 0,
-          "category": "Control",
-          "communityUrl": null,
-          "documentationUrl": "https://github.com/velkovb/hubitat-drivers/tree/main/drivers/aqara/smart-curtain-motor",
-          "driverCount": 1,
-          "id": "manifest:1c420aaaf57544a0408d",
-          "manifestUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/drivers/aqara/smart-curtain-motor/packageManifest.json",
-          "name": "Aqara Smart Curtain Motor (Check-in Fix)",
-          "publisherDate": "2026-10-19",
-          "repositoryUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/repository.json",
-          "version": "1.0.3"
-        },
-        {
-          "appCount": 0,
-          "category": "Safety & Security",
-          "communityUrl": null,
-          "documentationUrl": "https://github.com/velkovb/hubitat-drivers/tree/main/drivers/frient/smszb-120",
-          "driverCount": 1,
-          "id": "manifest:8aff5d1672823dc0f9c8",
-          "manifestUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/drivers/frient/smszb-120/packageManifest.json",
-          "name": "frient SMSZB-120 Smoke Alarm",
-          "publisherDate": "2026-12-09",
-          "repositoryUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/repository.json",
-          "version": "0.1.0"
-        },
-        {
-          "appCount": 0,
-          "category": "Control",
-          "communityUrl": null,
-          "documentationUrl": "https://github.com/velkovb/hubitat-drivers/tree/main/drivers/moes/star-feather",
-          "driverCount": 1,
-          "id": "manifest:776109b98e263878b79e",
-          "manifestUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/drivers/moes/star-feather/packageManifest.json",
-          "name": "MOES Star Feather Zigbee Switch",
-          "publisherDate": "2026-11-16",
-          "repositoryUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/repository.json",
-          "version": "0.1.0"
-        },
-        {
-          "appCount": 0,
-          "category": "Climate Control",
-          "communityUrl": null,
-          "documentationUrl": "https://github.com/velkovb/hubitat-drivers/blob/main/drivers/popp/radiator-thermostat/README.md",
-          "driverCount": 1,
-          "id": "manifest:a5805c2d97a495ccae49",
-          "manifestUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/drivers/popp/radiator-thermostat/packageManifest.json",
-          "name": "POPP Radiator Thermostat",
-          "publisherDate": "2026-12-10",
-          "repositoryUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/repository.json",
-          "version": "0.1.0"
-        },
-        {
-          "appCount": 0,
-          "category": "Control",
-          "communityUrl": null,
-          "documentationUrl": "https://github.com/velkovb/hubitat-drivers/tree/main/drivers/zemismart/zms-206eu-2",
-          "driverCount": 1,
-          "id": "manifest:faf7d90a85d43ede70f0",
-          "manifestUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/drivers/zemismart/zms-206eu-2/packageManifest.json",
-          "name": "Zemismart ZMS-206EU-2 Screen Switch",
-          "publisherDate": "2026-11-08",
-          "repositoryUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/repository.json",
-          "version": "0.2.0"
         }
       ]
     },
@@ -19757,6 +19798,20 @@ window.CONTRIBUTOR_ACTIVITY = {
           "packageId": "hpm:4d7a2e91-0c35-4b8f-a6e2-9f1c3b5d7e80",
           "packageName": "HAI Engine",
           "summary": "HAI Engine: updated."
+        },
+        {
+          "category": "Automations",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:b253c847354a29f25ed9fe13",
+          "observedAt": "2026-12-13T13:40:35Z",
+          "observedCommit": null,
+          "packageId": "hpm:4d7a2e91-0c35-4b8f-a6e2-9f1c3b5d7e80",
+          "packageName": "HAI Engine",
+          "summary": "HAI Engine: updated."
         }
       ],
       "appCount": 7,
@@ -19787,7 +19842,7 @@ window.CONTRIBUTOR_ACTIVITY = {
       "driverCount": 8,
       "id": "contributor:eeb2e858a103a96d7ff9",
       "name": "Gordon Thelander",
-      "observedActivityCount": 30,
+      "observedActivityCount": 31,
       "packages": [
         {
           "appCount": 1,
@@ -19824,9 +19879,9 @@ window.CONTRIBUTOR_ACTIVITY = {
           "id": "hpm:4d7a2e91-0c35-4b8f-a6e2-9f1c3b5d7e80",
           "manifestUrl": "https://raw.githubusercontent.com/GordonThelander/HAI-Engine/main/packageManifest.json",
           "name": "HAI Engine",
-          "publisherDate": "2026-12-09",
+          "publisherDate": "2026-12-13",
           "repositoryUrl": "https://raw.githubusercontent.com/GordonThelander/hubitat-LIFX-Light-Manager/main/repository.json",
-          "version": "1.0.5"
+          "version": "1.0.6"
         },
         {
           "appCount": 1,
@@ -31134,6 +31189,20 @@ window.CONTRIBUTOR_ACTIVITY = {
           "packageId": "manifest:7afca99889f23291349b",
           "packageName": "MCP Rule Server",
           "summary": "MCP Rule Server: updated."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:008979a258dc71fc4f6cda8f",
+          "observedAt": "2026-12-13T13:40:35Z",
+          "observedCommit": null,
+          "packageId": "manifest:7afca99889f23291349b",
+          "packageName": "MCP Rule Server",
+          "summary": "MCP Rule Server: updated."
         }
       ],
       "appCount": 2,
@@ -31148,7 +31217,7 @@ window.CONTRIBUTOR_ACTIVITY = {
       "driverCount": 0,
       "id": "contributor:d39995a25b561fdfb85a",
       "name": "kingpanther13",
-      "observedActivityCount": 63,
+      "observedActivityCount": 64,
       "packages": [
         {
           "appCount": 2,
@@ -31161,7 +31230,7 @@ window.CONTRIBUTOR_ACTIVITY = {
           "name": "MCP Rule Server",
           "publisherDate": "2026-12-12",
           "repositoryUrl": "https://raw.githubusercontent.com/kingpanther13/Hubitat-local-MCP-server/main/repository.json",
-          "version": "5.3.5"
+          "version": "5.3.6"
         }
       ]
     },
@@ -33091,7 +33160,22 @@ window.CONTRIBUTOR_ACTIVITY = {
       ]
     },
     {
-      "activity": [],
+      "activity": [
+        {
+          "category": "Climate Control",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:4dd2c6885d64abde634c1eac",
+          "observedAt": "2026-12-13T13:40:35Z",
+          "observedCommit": null,
+          "packageId": "manifest:bb3685eeb0a01c8f6c29",
+          "packageName": "Pioneer Mini-Split Local",
+          "summary": "Pioneer Mini-Split Local: updated."
+        }
+      ],
       "appCount": 0,
       "categories": [
         {
@@ -33104,7 +33188,7 @@ window.CONTRIBUTOR_ACTIVITY = {
       "driverCount": 1,
       "id": "contributor:84a41b081d41fa54529d",
       "name": "signal15",
-      "observedActivityCount": 0,
+      "observedActivityCount": 1,
       "packages": [
         {
           "appCount": 0,
@@ -33115,9 +33199,9 @@ window.CONTRIBUTOR_ACTIVITY = {
           "id": "manifest:bb3685eeb0a01c8f6c29",
           "manifestUrl": "https://raw.githubusercontent.com/signal15/tuya-minisplit-hubitat/main/hubitat/packageManifest.json",
           "name": "Pioneer Mini-Split Local",
-          "publisherDate": "2025-01-08",
+          "publisherDate": "2026-12-12",
           "repositoryUrl": "https://raw.githubusercontent.com/signal15/tuya-minisplit-hubitat/main/repository.json",
-          "version": "1.0.0"
+          "version": "1.0.1"
         }
       ]
     },
@@ -34552,13 +34636,13 @@ window.CONTRIBUTOR_ACTIVITY = {
     }
   ],
   "currentContributorCount": 273,
-  "currentPackageCount": 1001,
+  "currentPackageCount": 1002,
   "dataset": "contributor-activity",
   "history": {
-    "attributedEventCount": 1121,
-    "eventCount": 1119,
+    "attributedEventCount": 1126,
+    "eventCount": 1124,
     "firstObservedAt": "2026-08-13T08:50:24Z",
-    "lastObservedAt": "2026-12-12T14:57:19Z"
+    "lastObservedAt": "2026-12-13T13:40:35Z"
   },
   "method": {
     "aliases": "not merged without explicit reviewed evidence",
@@ -34570,9 +34654,9 @@ window.CONTRIBUTOR_ACTIVITY = {
     "ranking": "unique packages in the current successful community package snapshot"
   },
   "observedContributorCount": 278,
-  "rankedPackageCount": 999,
+  "rankedPackageCount": 1000,
   "schemaVersion": "1.0",
-  "snapshotGenerated": "2026-12-12T14:57:19Z",
+  "snapshotGenerated": "2026-12-13T13:40:35Z",
   "sources": {
     "changes": "package_changes.json",
     "definitions": "definitions.json",

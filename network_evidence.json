@@ -2,7 +2,7 @@
   "counts": {
     "BOTH": 188,
     "CLOUD": 280,
-    "INSUFFICIENT": 320,
+    "INSUFFICIENT": 321,
     "LAN": 213
   },
   "dataset": "network-evidence-guide",
@@ -13,7 +13,7 @@
     "observed": "literal external hosts after a source definition and Hubitat LAN primitives found by bounded static analysis",
     "reviewed": "Automation Map dependency conclusions matched using its reviewed rules"
   },
-  "packageCount": 1001,
+  "packageCount": 1002,
   "packages": [
     {
       "author": "Jo Rhett",
@@ -1996,6 +1996,29 @@
       "tags": [
         "Zigbee"
       ]
+    },
+    {
+      "author": "velkovb",
+      "category": "Security",
+      "classification": "INSUFFICIENT",
+      "communityUrl": null,
+      "declared": {
+        "cloudTag": false,
+        "lanTag": false
+      },
+      "description": "Local Zigbee contact driver for MCCGQ11LM with battery percentage, voltage and device diagnostics.",
+      "documentationUrl": null,
+      "id": "manifest:68b00eca105ee9be0f20",
+      "manifestUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/drivers/aqara/mccgq11lm/packageManifest.json",
+      "name": "Aqara MCCGQ11LM Door and Window Sensor",
+      "observed": {
+        "externalHosts": [],
+        "lanPrimitives": [],
+        "sourceFilesAnalysed": 1,
+        "urlLiteralCount": 0
+      },
+      "reviewed": [],
+      "tags": []
     },
     {
       "author": "Krassimir Kossev",
@@ -8528,7 +8551,7 @@
         "cloudTag": false,
         "lanTag": false
       },
-      "description": "A rule engine for Hubitat with a browser rule editor, an optional AI Rule Assistant and a Rule Machine migration app you turn on when you need it.",
+      "description": "A rule engine for Hubitat with a browser rule editor, an optional AI Rule Assistant and a migration app for the rules you already have, which you turn on when you need it.",
       "documentationUrl": "https://github.com/GordonThelander/HAI-Engine/blob/main/docs/user-guide.md",
       "id": "hpm:4d7a2e91-0c35-4b8f-a6e2-9f1c3b5d7e80",
       "manifestUrl": "https://raw.githubusercontent.com/GordonThelander/HAI-Engine/main/packageManifest.json",
@@ -30183,5 +30206,5 @@
     }
   ],
   "schemaVersion": "1.0",
-  "snapshotGenerated": "2026-12-12T14:57:19Z"
+  "snapshotGenerated": "2026-12-13T13:40:35Z"
 }

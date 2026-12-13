@@ -66,7 +66,7 @@
       "url": "https://raw.githubusercontent.com/lgkahn/hubitat/master/stg814v4.groovey"
     }
   ],
-  "packageCount": 1001,
+  "packageCount": 1002,
   "packages": [
     {
       "apps": [],
@@ -70517,7 +70517,7 @@
             },
             {
               "evidence": "@Field static final String AM_REPO_URL = 'https://github.com/GordonThelander/hubitat-automation-map'",
-              "line": 71,
+              "line": 72,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "github.com",
@@ -70527,7 +70527,7 @@
             },
             {
               "evidence": "@Field static final String HAI_DOCS_URL = 'https://github.com/GordonThelander/HAI-Engine/blob/main/docs'",
-              "line": 72,
+              "line": 73,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "github.com",
@@ -70537,7 +70537,7 @@
             },
             {
               "evidence": "@Field static final String HAI_ISSUES_URL = 'https://github.com/GordonThelander/HAI-Engine/issues/new/choose'",
-              "line": 73,
+              "line": 74,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "github.com",
@@ -70547,7 +70547,7 @@
             },
             {
               "evidence": "@Field static final String CLAUDE_KEYS_URL = 'https://platform.claude.com/settings/keys'",
-              "line": 74,
+              "line": 75,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "platform.claude.com",
@@ -70557,13 +70557,13 @@
             },
             {
               "evidence": "httpGet([uri: 'http://127.0.0.1:8080/hub2/devicesList', timeout: 30]) { resp -> ids = haiDeviceListIds(resp.data) }",
-              "line": 111,
+              "line": 113,
               "type": "HTTP_CALL",
               "value": "httpGet"
             },
             {
               "evidence": "httpGet([uri: 'http://127.0.0.1:8080/hub2/devicesList', timeout: 30]) { resp -> ids = haiDeviceListIds(resp.data) }",
-              "line": 111,
+              "line": 113,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "127.0.0.1",
@@ -70573,13 +70573,13 @@
             },
             {
               "evidence": "httpGet([uri: 'http://127.0.0.1:8080/hub2/devicesList', timeout: 30]) { resp -> all = haiDeviceListIds(resp.data) }",
-              "line": 126,
+              "line": 128,
               "type": "HTTP_CALL",
               "value": "httpGet"
             },
             {
               "evidence": "httpGet([uri: 'http://127.0.0.1:8080/hub2/devicesList', timeout: 30]) { resp -> all = haiDeviceListIds(resp.data) }",
-              "line": 126,
+              "line": 128,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "127.0.0.1",
@@ -70589,13 +70589,13 @@
             },
             {
               "evidence": "httpGet([uri: 'http://127.0.0.1:8080/hub2/appsList', timeout: 15]) { resp ->",
-              "line": 145,
+              "line": 147,
               "type": "HTTP_CALL",
               "value": "httpGet"
             },
             {
               "evidence": "httpGet([uri: 'http://127.0.0.1:8080/hub2/appsList', timeout: 15]) { resp ->",
-              "line": 145,
+              "line": 147,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "127.0.0.1",
@@ -70605,13 +70605,13 @@
             },
             {
               "evidence": "httpGet([uri: \"http://127.0.0.1:8080/device/fullJson/${id}\".toString(), contentType: 'application/json', timeout: 8]) { resp ->",
-              "line": 204,
+              "line": 206,
               "type": "HTTP_CALL",
               "value": "httpGet"
             },
             {
               "evidence": "httpGet([uri: \"http://127.0.0.1:8080/device/fullJson/${id}\".toString(), contentType: 'application/json', timeout: 8]) { resp ->",
-              "line": 204,
+              "line": 206,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "127.0.0.1",
@@ -70621,13 +70621,13 @@
             },
             {
               "evidence": "httpGet([uri: \"http://127.0.0.1:8080/device/fullJson/${id}\".toString(), contentType: 'application/json', timeout: 8]) { resp ->",
-              "line": 222,
+              "line": 224,
               "type": "HTTP_CALL",
               "value": "httpGet"
             },
             {
               "evidence": "httpGet([uri: \"http://127.0.0.1:8080/device/fullJson/${id}\".toString(), contentType: 'application/json', timeout: 8]) { resp ->",
-              "line": 222,
+              "line": 224,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "127.0.0.1",
@@ -70637,67 +70637,67 @@
             },
             {
               "evidence": "if (queue) runIn(2, 'haiEverydayStep', [overwrite: true])",
-              "line": 270,
+              "line": 272,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "if (queue) runIn(3, 'haiEverydayStep', [overwrite: true])",
-              "line": 302,
+              "line": 304,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "if (RT_COLD_KEYS.any { state[it as String] != null }) runIn(2, 'haiColdFlush', [overwrite: true])",
-              "line": 327,
+              "line": 329,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "if (!state.accessToken) { try { createAccessToken() } catch (Exception e) { } }",
-              "line": 500,
+              "line": 502,
               "type": "OAUTH_ACCESS_TOKEN",
               "value": true
             },
             {
               "evidence": "input 'everydayWeatherDevice', 'capability.temperatureMeasurement', title: 'Weather device', required: false, multiple: false",
-              "line": 735,
+              "line": 739,
               "type": "CAPABILITY_REFERENCE",
               "value": "temperatureMeasurement"
             },
             {
               "evidence": "unschedule('logsOff')",
-              "line": 774,
+              "line": 778,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "if (settings.debugEnable == true) runIn(1800, 'logsOff')",
-              "line": 775,
-              "type": "SCHEDULING",
-              "value": true
-            },
-            {
-              "evidence": "runIn(3600, 'haiDiagnosticsExpire')",
               "line": 779,
               "type": "SCHEDULING",
               "value": true
             },
             {
+              "evidence": "runIn(3600, 'haiDiagnosticsExpire')",
+              "line": 783,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
               "evidence": "try { createAccessToken() } catch (Exception e) { haiOAuthSelf('HAI Engine') }",
-              "line": 845,
+              "line": 849,
               "type": "OAUTH_ACCESS_TOKEN",
               "value": true
             },
             {
               "evidence": "httpGet([uri: \"http://127.0.0.1:8080/installedapp/json/${app.id}\".toString(), contentType: 'application/json', timeout: 10]) { resp ->",
-              "line": 853,
+              "line": 857,
               "type": "HTTP_CALL",
               "value": "httpGet"
             },
             {
               "evidence": "httpGet([uri: \"http://127.0.0.1:8080/installedapp/json/${app.id}\".toString(), contentType: 'application/json', timeout: 10]) { resp ->",
-              "line": 853,
+              "line": 857,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "127.0.0.1",
@@ -70707,13 +70707,13 @@
             },
             {
               "evidence": "httpGet([uri: \"http://127.0.0.1:8080/app/ajax/code?id=${typeId}\".toString(), contentType: 'application/json', timeout: 10]) { resp ->",
-              "line": 860,
+              "line": 864,
               "type": "HTTP_CALL",
               "value": "httpGet"
             },
             {
               "evidence": "httpGet([uri: \"http://127.0.0.1:8080/app/ajax/code?id=${typeId}\".toString(), contentType: 'application/json', timeout: 10]) { resp ->",
-              "line": 860,
+              "line": 864,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "127.0.0.1",
@@ -70723,13 +70723,13 @@
             },
             {
               "evidence": "httpPost([uri: 'http://127.0.0.1:8080/app/edit/update', requestContentType: 'application/x-www-form-urlencoded', timeout: 20,",
-              "line": 864,
+              "line": 868,
               "type": "HTTP_CALL",
               "value": "httpPost"
             },
             {
               "evidence": "httpPost([uri: 'http://127.0.0.1:8080/app/edit/update', requestContentType: 'application/x-www-form-urlencoded', timeout: 20,",
-              "line": 864,
+              "line": 868,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "127.0.0.1",
@@ -70739,73 +70739,73 @@
             },
             {
               "evidence": "createAccessToken()",
-              "line": 867,
+              "line": 871,
               "type": "OAUTH_ACCESS_TOKEN",
               "value": true
             },
             {
               "evidence": "unschedule('engineResend')",
-              "line": 1168,
+              "line": 1172,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "asynchttpPost('engineReply', params, prep.tag)",
-              "line": 1221,
+              "line": 1225,
               "type": "HTTP_CALL",
               "value": "asynchttpPost"
             },
             {
               "evidence": "runIn(wait, 'engineResend', [data: [generation: session.generation]])",
-              "line": 1281,
+              "line": 1285,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "httpPost([",
-              "line": 1312,
+              "line": 1316,
               "type": "HTTP_CALL",
               "value": "httpPost"
             },
             {
               "evidence": "runIn(30, 'haiFiledRetry', [overwrite: true])",
-              "line": 1411,
+              "line": 1415,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "if (old != null) runIn(2, 'haiFiledMove', [overwrite: true])",
-              "line": 1431,
+              "line": 1435,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "if (state[name] != null) runIn(2, 'haiFiledMove', [overwrite: true])",
-              "line": 1434,
+              "line": 1438,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(30, 'haiFiledRetry', [overwrite: true])",
-              "line": 1471,
+              "line": 1475,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "if (state[name] != null) runIn(2, 'haiFiledMove', [overwrite: true])",
-              "line": 1474,
+              "line": 1478,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "httpGet([uri: 'http://127.0.0.1:8080/hub/fileManager/json', timeout: 10]) { resp ->",
-              "line": 1479,
+              "line": 1483,
               "type": "HTTP_CALL",
               "value": "httpGet"
             },
             {
               "evidence": "httpGet([uri: 'http://127.0.0.1:8080/hub/fileManager/json', timeout: 10]) { resp ->",
-              "line": 1479,
+              "line": 1483,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "127.0.0.1",
@@ -70815,19 +70815,19 @@
             },
             {
               "evidence": "if (left) { log.warn \"HAI Engine: ${left.keySet().join(', ')} still not written; trying again in 5 minutes\"; runIn(300, 'haiFiledRetry', [overwrite: true]) }",
-              "line": 1505,
+              "line": 1509,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "createAccessToken()",
-              "line": 2035,
+              "line": 2039,
               "type": "OAUTH_ACCESS_TOKEN",
               "value": true
             },
             {
               "evidence": "@Field static final String HAI_REPORT_URL = 'https://github.com/GordonThelander/HAI-Engine/issues/new/choose'",
-              "line": 2102,
+              "line": 2106,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "github.com",
@@ -70837,31 +70837,31 @@
             },
             {
               "evidence": "def haiShadowRelight() { runIn(15, 'haiShadowRelightNow', [overwrite: true]) }",
-              "line": 2135,
+              "line": 2139,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "if (!pairsOnly && state.haiCodeVersion != ENGINE_APP_VERSION) runIn(1, 'haiCodeCheckSoon', [overwrite: true])",
-              "line": 2220,
-              "type": "SCHEDULING",
-              "value": true
-            },
-            {
-              "evidence": "runIn(1, 'haiApproveNewDevicesSoon', [overwrite: true])",
               "line": 2224,
               "type": "SCHEDULING",
               "value": true
             },
             {
+              "evidence": "runIn(1, 'haiApproveNewDevicesSoon', [overwrite: true])",
+              "line": 2228,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
               "evidence": "httpGet([uri: 'http://127.0.0.1:8080/hub2/appsList', contentType: 'application/json', timeout: 20]) { resp ->",
-              "line": 2312,
+              "line": 2316,
               "type": "HTTP_CALL",
               "value": "httpGet"
             },
             {
               "evidence": "httpGet([uri: 'http://127.0.0.1:8080/hub2/appsList', contentType: 'application/json', timeout: 20]) { resp ->",
-              "line": 2312,
+              "line": 2316,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "127.0.0.1",
@@ -70871,25 +70871,25 @@
             },
             {
               "evidence": "if (out.ok) runIn(1, 'haiReconcileSoon', [overwrite: false, data: [ids: [c.ruleId as String]]])",
-              "line": 2537,
+              "line": 2541,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "if ((out.ok || unconfirmed) && rid) runIn(1, 'haiReconcileSoon', [overwrite: false, data: [ids: [rid]]])",
-              "line": 2579,
+              "line": 2583,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "httpGet([uri: \"http://127.0.0.1:8080/installedapp/statusJson/${rmId}\".toString(),",
-              "line": 2589,
+              "line": 2593,
               "type": "HTTP_CALL",
               "value": "httpGet"
             },
             {
               "evidence": "httpGet([uri: \"http://127.0.0.1:8080/installedapp/statusJson/${rmId}\".toString(),",
-              "line": 2589,
+              "line": 2593,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "127.0.0.1",
@@ -70899,13 +70899,13 @@
             },
             {
               "evidence": "if (now() - ((job.lastStepAt ?: 0L) as long) > 180000L) runIn(1, 'editorDeleteManyStep', [overwrite: true])",
-              "line": 2633,
+              "line": 2637,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "@Field static final String HAI_VERSION_URL = 'https://raw.githubusercontent.com/GordonThelander/HAI-Engine/main/VERSION'",
-              "line": 2833,
+              "line": 2837,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "raw.githubusercontent.com",
@@ -70915,19 +70915,19 @@
             },
             {
               "evidence": "try { asynchttpGet('haiUpdateAnswer', [uri: HAI_VERSION_URL, contentType: 'text/plain', timeout: 20]) }",
-              "line": 2836,
+              "line": 2840,
               "type": "HTTP_CALL",
               "value": "asynchttpGet"
             },
             {
               "evidence": "httpGet([uri: 'http://127.0.0.1:8080/hub/fileManager/json', timeout: 15]) { resp ->",
-              "line": 2964,
+              "line": 2968,
               "type": "HTTP_CALL",
               "value": "httpGet"
             },
             {
               "evidence": "httpGet([uri: 'http://127.0.0.1:8080/hub/fileManager/json', timeout: 15]) { resp ->",
-              "line": 2964,
+              "line": 2968,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "127.0.0.1",
@@ -70936,188 +70936,194 @@
               }
             },
             {
+              "evidence": "'w\\');\\n run.type = \\'button\\';\\n run.title = \\'Runs the actions once, without checking the conditions\\';\\n run.disabled = !!busy[r.id] || word === \\'paused\\';\\n run.onclick = function () { runTap(r); };\\n var pr = el(\\'button\\', \\'\\', word",
+              "line": 3075,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
               "evidence": "runIn(1, 'editorDeleteManyStep', [overwrite: true])",
-              "line": 3162,
+              "line": 3186,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "if (job?.state == 'running' && now() - ((job.lastStepAt ?: 0L) as long) > 180000L) runIn(1, 'editorDeleteManyStep', [overwrite: true])",
-              "line": 3168,
+              "line": 3192,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "if (from + these.size() < rules.size() || job.drafts) { runIn(1, 'editorDeleteManyStep', [overwrite: true]); return }",
-              "line": 3218,
+              "line": 3242,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule()",
-              "line": 3448,
+              "line": 3472,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule('haiWatchdog')",
-              "line": 3487,
+              "line": 3511,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "schedule(RT_WATCHDOG_CRON, 'haiWatchdog')",
-              "line": 3489,
+              "line": 3513,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule('haiReconcileSoon')",
-              "line": 3490,
+              "line": 3514,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule('haiAutoActivateQueued')",
-              "line": 3491,
+              "line": 3515,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule('haiWatchdogMore')",
-              "line": 3492,
+              "line": 3516,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "if (staging) runIn(5, 'haiReconcileSoon', [overwrite: true, data: [ids: staging]])",
-              "line": 3495,
+              "line": 3519,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "if (state.runtimeAutoQueue) runIn(5, 'haiAutoActivateQueued', [overwrite: true])",
-              "line": 3497,
+              "line": 3521,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(8, 'haiWriteAmStateNow')",
-              "line": 3499,
+              "line": 3523,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(30, 'haiSpareFill', [overwrite: true])",
-              "line": 3500,
+              "line": 3524,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "subscribe(location, 'systemStart', 'haiSystemStart')",
-              "line": 3502,
+              "line": 3526,
               "type": "EVENT_SUBSCRIPTION",
               "value": true
             },
             {
               "evidence": "subscribe(location, 'haiRuleSubmit', 'haiRuleSubmit')",
-              "line": 3504,
+              "line": 3528,
               "type": "EVENT_SUBSCRIPTION",
               "value": true
             },
             {
               "evidence": "subscribe(location, RT_API_EVENT, 'haiRuleApi')",
-              "line": 3505,
+              "line": 3529,
               "type": "EVENT_SUBSCRIPTION",
               "value": true
             },
             {
               "evidence": "subscribe(location, RT_COMMITTED_EVENT, 'haiRuleCommitted')",
-              "line": 3506,
+              "line": 3530,
               "type": "EVENT_SUBSCRIPTION",
               "value": true
             },
             {
               "evidence": "unschedule('haiBackupDaily')",
-              "line": 3507,
+              "line": 3531,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "schedule(HAI_BACKUP_CRON, 'haiBackupDaily')",
-              "line": 3508,
+              "line": 3532,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule('haiUpdateCheck')",
-              "line": 3509,
+              "line": 3533,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "if (HAI_ENVIRONMENT == 'PREVIEW') { schedule(HAI_UPDATE_CRON, 'haiUpdateCheck'); if (state.haiLatest == null) runIn(30, 'haiUpdateCheck') }",
-              "line": 3510,
+              "line": 3534,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "if (settings.haiAutoApproveNew != false) subscribe(location, 'deviceJoin', 'haiDeviceJoined')",
-              "line": 3511,
+              "line": 3535,
               "type": "EVENT_SUBSCRIPTION",
               "value": true
             },
             {
               "evidence": "try { createAccessToken() } catch (Exception e) { haiOAuthSelf('HAI Engine') }",
-              "line": 3513,
+              "line": 3537,
               "type": "OAUTH_ACCESS_TOKEN",
               "value": true
             },
             {
               "evidence": "runIn(1, 'haiReconcileSoon', [overwrite: false, data: [ids: [rid]]])",
-              "line": 3548,
+              "line": 3572,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "claimed.each { Object r -> runIn(1, 'haiReconcileSoon', [overwrite: false, data: [ids: [r as String]]]) }",
-              "line": 3627,
+              "line": 3651,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(1, 'haiRemoveLater', [overwrite: false, data: [ruleId: chk.ruleId as String, stopFirst: stopFirst, sig: chk.sig, sentAt: chk.sentAt]])",
-              "line": 3679,
+              "line": 3703,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "if (out.ok && out.op != 'list') runIn(2, 'haiReconcileSoon', out.rule ? [overwrite: false, data: [ids: [out.rule as String]]] : [overwrite: false])",
-              "line": 3774,
+              "line": 3798,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(1, 'haiReconcileSoon', soon)",
-              "line": 3801,
+              "line": 3825,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "if (out.code == 'STAGE_UNCONFIRMED') runIn(15, 'haiReconcileSoon', soon)",
-              "line": 3802,
+              "line": 3826,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "httpGet([uri: \"http://127.0.0.1:8080/device/fullJson/${devId}\".toString(),",
-              "line": 3828,
+              "line": 3852,
               "type": "HTTP_CALL",
               "value": "httpGet"
             },
             {
               "evidence": "httpGet([uri: \"http://127.0.0.1:8080/device/fullJson/${devId}\".toString(),",
-              "line": 3828,
+              "line": 3852,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "127.0.0.1",
@@ -71127,31 +71133,31 @@
             },
             {
               "evidence": "runIn(15, 'haiReconcileSoon', [overwrite: false, data: [ids: [ruleId]]])",
-              "line": 3855,
+              "line": 3879,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(((RT_INLINE_AWAIT_MS / 1000L) as int) + 2, 'haiSettleAwait', [overwrite: true])",
-              "line": 3856,
+              "line": 3880,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(3, 'haiWatchdogMore', [overwrite: true, data: [round: round + 1]])",
-              "line": 3928,
+              "line": 3952,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "try { asynchttpGet('haiRmAppsList', [uri: 'http://127.0.0.1:8080/hub2/appsList', contentType: 'application/json', timeout: 20], [ids: ids]) }",
-              "line": 4006,
+              "line": 4030,
               "type": "HTTP_CALL",
               "value": "asynchttpGet"
             },
             {
               "evidence": "try { asynchttpGet('haiRmAppsList', [uri: 'http://127.0.0.1:8080/hub2/appsList', contentType: 'application/json', timeout: 20], [ids: ids]) }",
-              "line": 4006,
+              "line": 4030,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "127.0.0.1",
@@ -71161,91 +71167,91 @@
             },
             {
               "evidence": "runIn(1, 'haiRemoveLater', [overwrite: false, data: [ruleId: ruleId, stopFirst: false, orphanOf: rmId]])",
-              "line": 4050,
+              "line": 4074,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(delaySeconds, 'haiSummaryRebuild', [overwrite: true, data: [round: 1]])",
-              "line": 4174,
+              "line": 4198,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(1, 'haiSummaryRebuild', [overwrite: true, data: [round: round + 1]])",
-              "line": 4186,
+              "line": 4210,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(15, 'haiRefreshEditorLinksNow', [overwrite: true])",
-              "line": 4280,
+              "line": 4304,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(30, 'haiWriteAmStateNow', [overwrite: true])",
-              "line": 4374,
+              "line": 4398,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "if (runtimeAmStateKey(pp) != state.runtimeAmStateKey) runIn(2, 'haiWriteAmStateNow', [overwrite: true])",
-              "line": 4388,
+              "line": 4412,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule('haiWatchdog')",
-              "line": 4420,
+              "line": 4444,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "schedule(RT_WATCHDOG_CRON, 'haiWatchdog')",
-              "line": 4421,
+              "line": 4445,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "if (state.everydayQueue) runIn(5, 'haiEverydayStep', [overwrite: true])",
-              "line": 4422,
+              "line": 4446,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "if (state.runtimeAutoQueue) runIn(5, 'haiAutoActivateQueued', [overwrite: true])",
-              "line": 4423,
+              "line": 4447,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(2, 'haiColdFlush', [overwrite: true])",
-              "line": 4472,
+              "line": 4496,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(2, 'haiColdFlush', [overwrite: true])",
-              "line": 4476,
+              "line": 4500,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(2, 'haiColdFlush', [overwrite: true])",
-              "line": 4486,
+              "line": 4510,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "if (q == null || q.isEmpty()) runIn(1, 'haiRuntimeAfter', [overwrite: true])",
-              "line": 4785,
+              "line": 4809,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "@Field static final String AUTHOR_API_URL = 'https://api.anthropic.com/v1/messages'",
-              "line": 6378,
+              "line": 6716,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "api.anthropic.com",
@@ -71254,9 +71260,9 @@
               }
             }
           ],
-          "sourceBytes": 511787,
+          "sourceBytes": 550052,
           "sourceFetched": true,
-          "sourceSha256": "dd49034ece2b2956dd46f8f8a8f2e8837ad138347ac5fd5b3aba883e2c9b429d",
+          "sourceSha256": "7a541ca3f892c66c33bd1096349de2a590f9772b6f1aa69c8671641ac1d6c09a",
           "sourceUrl": "https://raw.githubusercontent.com/GordonThelander/HAI-Engine/main/apps/hai_engine_app.groovy"
         },
         {
@@ -71298,37 +71304,37 @@
             },
             {
               "evidence": "selfCheck : { Object at -> unschedule('haiSelfCheck'); if (at instanceof Number) runOnce(new Date(Math.max((at as long), now() + 1000L)), 'haiSelfCheck', [overwrite: true]) },",
-              "line": 325,
+              "line": 328,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "timerAt : { List a -> runOnce(new Date(a[0] as long), a[1] as String, [data: a[2], overwrite: false]) },",
-              "line": 332,
+              "line": 335,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "gateAt : { Object at -> if (at instanceof Number) runOnce(new Date(Math.max((at as long) + 1000L, now() + 1000L)), 'haiGate', [overwrite: true]) else unschedule('haiGate') },",
-              "line": 333,
+              "line": 336,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unscheduleHandler: { Object h -> unschedule(h as String) },",
-              "line": 334,
+              "line": 337,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "asynchttpPost('haiAppDisableReply', [uri: 'http://127.0.0.1:8080/installedapp/disable', contentType: 'application/json',",
-              "line": 383,
+              "line": 387,
               "type": "HTTP_CALL",
               "value": "asynchttpPost"
             },
             {
               "evidence": "asynchttpPost('haiAppDisableReply', [uri: 'http://127.0.0.1:8080/installedapp/disable', contentType: 'application/json',",
-              "line": 383,
+              "line": 387,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "127.0.0.1",
@@ -71338,19 +71344,19 @@
             },
             {
               "evidence": "if (post) asynchttpPost('haiHttpReply', params, data) else asynchttpGet('haiHttpReply', params, data)",
-              "line": 423,
+              "line": 427,
               "type": "HTTP_CALL",
               "value": "asynchttpGet"
             },
             {
               "evidence": "if (post) asynchttpPost('haiHttpReply', params, data) else asynchttpGet('haiHttpReply', params, data)",
-              "line": 423,
+              "line": 427,
               "type": "HTTP_CALL",
               "value": "asynchttpPost"
             },
             {
               "evidence": "String url = op == 'shutdown' ? 'http://127.0.0.1:8080/hub/shutdown' : op == 'reboot' ? 'http://127.0.0.1:8080/hub/reboot' : null",
-              "line": 426,
+              "line": 430,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "127.0.0.1",
@@ -71360,7 +71366,7 @@
             },
             {
               "evidence": "String url = op == 'shutdown' ? 'http://127.0.0.1:8080/hub/shutdown' : op == 'reboot' ? 'http://127.0.0.1:8080/hub/reboot' : null",
-              "line": 426,
+              "line": 430,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "127.0.0.1",
@@ -71370,169 +71376,169 @@
             },
             {
               "evidence": "asynchttpPost('haiHubPowerReply', [uri: url, requestContentType: 'application/json', body: '{}', timeout: 20], [op: op])",
-              "line": 429,
+              "line": 433,
               "type": "HTTP_CALL",
               "value": "asynchttpPost"
             },
             {
               "evidence": "if (attr == 'mode') subscribe(location, 'mode', 'haiMode')",
-              "line": 454,
-              "type": "EVENT_SUBSCRIPTION",
-              "value": true
-            },
-            {
-              "evidence": "if (attr == RT_INVOKE_EVENT) subscribe(location, ruleAddressed(RT_INVOKE_EVENT), 'haiInvoked')",
-              "line": 455,
-              "type": "EVENT_SUBSCRIPTION",
-              "value": true
-            },
-            {
-              "evidence": "if (attr == RT_CONTROL_EVENT) subscribe(location, ruleAddressed(RT_CONTROL_EVENT), 'haiControlled')",
-              "line": 456,
-              "type": "EVENT_SUBSCRIPTION",
-              "value": true
-            },
-            {
-              "evidence": "if (attr == RT_PAUSED_EVENT) subscribe(location, RT_PAUSED_EVENT, 'haiRulePausedEvent')",
-              "line": 457,
-              "type": "EVENT_SUBSCRIPTION",
-              "value": true
-            },
-            {
-              "evidence": "if (attr == RT_SWITCHED_EVENT) subscribe(location, RT_SWITCHED_EVENT, 'haiRmSwitched')",
               "line": 458,
               "type": "EVENT_SUBSCRIPTION",
               "value": true
             },
             {
-              "evidence": "if (attr == RT_RETURN_EVENT) subscribe(location, ruleAddressed(RT_RETURN_EVENT), 'haiReturned')",
+              "evidence": "if (attr == RT_INVOKE_EVENT) subscribe(location, ruleAddressed(RT_INVOKE_EVENT), 'haiInvoked')",
               "line": 459,
               "type": "EVENT_SUBSCRIPTION",
               "value": true
             },
             {
-              "evidence": "if (attr in ['hsmStatus', 'hsmAlert'] || attr in LOCATION_EVENTS) subscribe(location, attr, 'haiLocation')",
+              "evidence": "if (attr == RT_CONTROL_EVENT) subscribe(location, ruleAddressed(RT_CONTROL_EVENT), 'haiControlled')",
               "line": 460,
               "type": "EVENT_SUBSCRIPTION",
               "value": true
             },
             {
-              "evidence": "subscribe(location, \"variable:${dev.substring(HUB_VARIABLE_PREFIX.length())}\".toString(), 'haiVariable')",
+              "evidence": "if (attr == RT_PAUSED_EVENT) subscribe(location, RT_PAUSED_EVENT, 'haiRulePausedEvent')",
+              "line": 461,
+              "type": "EVENT_SUBSCRIPTION",
+              "value": true
+            },
+            {
+              "evidence": "if (attr == RT_SWITCHED_EVENT) subscribe(location, RT_SWITCHED_EVENT, 'haiRmSwitched')",
+              "line": 462,
+              "type": "EVENT_SUBSCRIPTION",
+              "value": true
+            },
+            {
+              "evidence": "if (attr == RT_RETURN_EVENT) subscribe(location, ruleAddressed(RT_RETURN_EVENT), 'haiReturned')",
+              "line": 463,
+              "type": "EVENT_SUBSCRIPTION",
+              "value": true
+            },
+            {
+              "evidence": "if (attr in ['hsmStatus', 'hsmAlert'] || attr in LOCATION_EVENTS) subscribe(location, attr, 'haiLocation')",
               "line": 464,
               "type": "EVENT_SUBSCRIPTION",
               "value": true
             },
             {
+              "evidence": "subscribe(location, \"variable:${dev.substring(HUB_VARIABLE_PREFIX.length())}\".toString(), 'haiVariable')",
+              "line": 468,
+              "type": "EVENT_SUBSCRIPTION",
+              "value": true
+            },
+            {
               "evidence": "subscribe(d, attr, 'haiEvent')",
-              "line": 469,
+              "line": 473,
               "type": "EVENT_SUBSCRIPTION",
               "value": true
             },
             {
               "evidence": "if (sh?.on == true) { unschedule('haiShadowEnd'); unschedule('haiShadowTime'); sh.on = false; ['w', 'next', 'ta', 'mt'].each { sh.remove(it) }; state.shadow = sh }",
-              "line": 670,
+              "line": 674,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule('haiShadowEnd')",
-              "line": 733,
+              "line": 737,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule('haiShadowTime')",
-              "line": 734,
+              "line": 738,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "if (attr == SHADOW_DONE_EVENT) { subscribe(location, \"${SHADOW_DONE_EVENT}.${rid}\".toString(), 'haiShadowDone'); return }",
-              "line": 791,
+              "line": 795,
               "type": "EVENT_SUBSCRIPTION",
               "value": true
             },
             {
               "evidence": "subscribe(location, attr, 'haiShadowTrig')",
-              "line": 792,
+              "line": 796,
               "type": "EVENT_SUBSCRIPTION",
               "value": true
             },
             {
               "evidence": "subscribe(location, \"variable:${dev.substring(HUB_VARIABLE_PREFIX.length())}\".toString(), 'haiShadowTrig')",
-              "line": 797,
+              "line": 801,
               "type": "EVENT_SUBSCRIPTION",
               "value": true
             },
             {
               "evidence": "subscribe(d, attr, 'haiShadowTrig')",
-              "line": 803,
+              "line": 807,
               "type": "EVENT_SUBSCRIPTION",
               "value": true
             },
             {
               "evidence": "unschedule('haiShadowTime')",
-              "line": 928,
+              "line": 932,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runOnce(new Date(Math.min(wake, nx[0] as long)), 'haiShadowTime', [data: [at: nx[0]], overwrite: false])",
-              "line": 931,
+              "line": 935,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "subscribe(d, c[1] as String, 'haiShadowRead')",
-              "line": 1035,
+              "line": 1039,
               "type": "EVENT_SUBSCRIPTION",
               "value": true
             },
             {
               "evidence": "if (c[0] == RT_LOCATION) subscribe(location, 'mode', 'haiShadowRead')",
-              "line": 1047,
+              "line": 1051,
               "type": "EVENT_SUBSCRIPTION",
               "value": true
             },
             {
               "evidence": "else subscribe(location, \"variable:${(c[0] as String).substring(HUB_VARIABLE_PREFIX.length())}\".toString(), 'haiShadowRead')",
-              "line": 1048,
+              "line": 1052,
               "type": "EVENT_SUBSCRIPTION",
               "value": true
             },
             {
               "evidence": "runIn(1, 'haiShadowEnd', [overwrite: true])",
-              "line": 1144,
+              "line": 1148,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "if (dev == RT_LOCATION) { subscribe(location, c[1] as String, 'haiShadowSeen'); return true }",
-              "line": 1164,
-              "type": "EVENT_SUBSCRIPTION",
-              "value": true
-            },
-            {
-              "evidence": "if (dev.startsWith(HUB_VARIABLE_PREFIX)) { subscribe(location, \"variable:${dev.substring(HUB_VARIABLE_PREFIX.length())}\".toString(), 'haiShadowSeen'); return true }",
-              "line": 1165,
-              "type": "EVENT_SUBSCRIPTION",
-              "value": true
-            },
-            {
-              "evidence": "subscribe(d, c[1] as String, 'haiShadowSeen')",
               "line": 1168,
               "type": "EVENT_SUBSCRIPTION",
               "value": true
             },
             {
+              "evidence": "if (dev.startsWith(HUB_VARIABLE_PREFIX)) { subscribe(location, \"variable:${dev.substring(HUB_VARIABLE_PREFIX.length())}\".toString(), 'haiShadowSeen'); return true }",
+              "line": 1169,
+              "type": "EVENT_SUBSCRIPTION",
+              "value": true
+            },
+            {
+              "evidence": "subscribe(d, c[1] as String, 'haiShadowSeen')",
+              "line": 1172,
+              "type": "EVENT_SUBSCRIPTION",
+              "value": true
+            },
+            {
               "evidence": "httpGet([uri: \"http://127.0.0.1:8080/installedapp/statusJson/${rmId}\".toString(), contentType: 'application/json', timeout: 10]) { resp ->",
-              "line": 1200,
+              "line": 1204,
               "type": "HTTP_CALL",
               "value": "httpGet"
             },
             {
               "evidence": "httpGet([uri: \"http://127.0.0.1:8080/installedapp/statusJson/${rmId}\".toString(), contentType: 'application/json', timeout: 10]) { resp ->",
-              "line": 1200,
+              "line": 1204,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "127.0.0.1",
@@ -71542,7 +71548,7 @@
             },
             {
               "evidence": "@Field static final String CORE_DEVICE_DISABLE_URL = 'http://127.0.0.1:8080/device/disable'",
-              "line": 2041,
+              "line": 2046,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "127.0.0.1",
@@ -71552,7 +71558,7 @@
             },
             {
               "evidence": "@Field static final String CORE_DEVICE_JSON_URL = 'http://127.0.0.1:8080/device/fullJson/'",
-              "line": 2042,
+              "line": 2047,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "127.0.0.1",
@@ -71561,9 +71567,9 @@
               }
             }
           ],
-          "sourceBytes": 346035,
+          "sourceBytes": 350755,
           "sourceFetched": true,
-          "sourceSha256": "8e983d368ffeab4814c45a0345b1817d135168e06ec6d86a46b9068bcf3e7379",
+          "sourceSha256": "2f4751bf31b3a568488ffb12814f4d52b47b468d2de0dd7d82f344665e305898",
           "sourceUrl": "https://raw.githubusercontent.com/GordonThelander/HAI-Engine/main/apps/hai_rule_app.groovy"
         },
         {
@@ -71778,9 +71784,9 @@
               }
             }
           ],
-          "sourceBytes": 288597,
+          "sourceBytes": 299425,
           "sourceFetched": true,
-          "sourceSha256": "5f06d7c2e9692cc7ae4a13d13dcf420e5cea730352853d8c365834624a23d74c",
+          "sourceSha256": "131bc21c5de2ba883d9686a5649b3ab5d917903d9ef50b064bfdb096525ce794",
           "sourceUrl": "https://raw.githubusercontent.com/GordonThelander/HAI-Engine/main/apps/hai_migration_app.groovy"
         },
         {
@@ -71792,7 +71798,7 @@
           "observations": [
             {
               "evidence": "@Field static final String CORE_DEVICE_DISABLE_URL = 'http://127.0.0.1:8080/device/disable'",
-              "line": 3155,
+              "line": 3191,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "127.0.0.1",
@@ -71802,7 +71808,7 @@
             },
             {
               "evidence": "@Field static final String CORE_DEVICE_JSON_URL = 'http://127.0.0.1:8080/device/fullJson/'",
-              "line": 3156,
+              "line": 3192,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "127.0.0.1",
@@ -71812,19 +71818,19 @@
             },
             {
               "evidence": "subscribe(location, SHADOW_RUN_EVENT, 'checkerShadowRun')",
-              "line": 9324,
+              "line": 9591,
               "type": "EVENT_SUBSCRIPTION",
               "value": true
             },
             {
               "evidence": "httpGet([uri: \"http://127.0.0.1:8080/device/eventsJson/${id}\".toString(), contentType: 'application/json', timeout: 15]) { resp ->",
-              "line": 9677,
+              "line": 9944,
               "type": "HTTP_CALL",
               "value": "httpGet"
             },
             {
               "evidence": "httpGet([uri: \"http://127.0.0.1:8080/device/eventsJson/${id}\".toString(), contentType: 'application/json', timeout: 15]) { resp ->",
-              "line": 9677,
+              "line": 9944,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "127.0.0.1",
@@ -71833,17 +71839,17 @@
               }
             }
           ],
-          "sourceBytes": 482477,
+          "sourceBytes": 501852,
           "sourceFetched": true,
-          "sourceSha256": "548eb65d53a7bdf40c7e9f602fba1814dc93cc56900de356ce39fa16cf1c55a3",
+          "sourceSha256": "a3ad10c05cf9e33886a91f553054fd0933f90ba4ad2c250fae8cdac4f3ba01fc",
           "sourceUrl": "https://raw.githubusercontent.com/GordonThelander/HAI-Engine/main/apps/hai_checker_app.groovy"
         }
       ],
       "author": "Gordon Thelander",
       "category": "Automations",
       "communityLink": "https://community.hubitat.com/t/release-hubitat-automation-map/165524",
-      "dateReleased": "2026-12-09",
-      "description": "A rule engine for Hubitat with a browser rule editor, an optional AI Rule Assistant and a Rule Machine migration app you turn on when you need it.",
+      "dateReleased": "2026-12-13",
+      "description": "A rule engine for Hubitat with a browser rule editor, an optional AI Rule Assistant and a migration app for the rules you already have, which you turn on when you need it.",
       "documentationLink": "https://github.com/GordonThelander/HAI-Engine/blob/main/docs/user-guide.md",
       "drivers": [],
       "manifestFetched": true,
@@ -71856,7 +71862,7 @@
       "tags": [
         "Tools & Utilities"
       ],
-      "version": "1.0.5"
+      "version": "1.0.6"
     },
     {
       "apps": [
@@ -303618,7 +303624,7 @@
       "author": "hubitrep",
       "category": "Integrations",
       "communityLink": "https://community.hubitat.com/t/release-android-tv-remote-google-tv-and-android-tv-local-control/166822",
-      "dateReleased": "2026-12-05",
+      "dateReleased": "2026-12-13",
       "description": "Google TV / Android TV control over the LAN with no bridge, with an optional tester app.",
       "documentationLink": "https://github.com/hubitrep/hubitat/tree/main/androidtv",
       "drivers": [
@@ -303661,205 +303667,205 @@
             },
             {
               "evidence": "if (debugEnable || traceEnable) runIn(DEBUG_LOG_TIMEOUT, \"logsOff\")",
-              "line": 186,
+              "line": 187,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(1, \"runSetupSearch\", [data: [pair: false]])",
-              "line": 215,
+              "line": 217,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "if (state.paired) runIn(2, \"connect\", [misfire: \"ignore\"])",
-              "line": 229,
+              "line": 231,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "else if (pair) runIn(1, \"startPairing\")",
-              "line": 230,
+              "line": 232,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "if (state.paired && tvIP) runIn(2, \"connect\", [misfire: \"ignore\"])",
-              "line": 236,
+              "line": 238,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(1, \"runSetupSearch\", [data: [pair: false]])",
-              "line": 357,
+              "line": 359,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "if (!tvIP) { runIn(1, \"runSetupSearch\", [data: [pair: true]]); return }",
-              "line": 386,
+              "line": 388,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "interfaces.rawSocket.sendMessage(clientHelloHex())",
-              "line": 409,
+              "line": 411,
               "type": "RAW_SOCKET_INTERFACE",
               "value": true
             },
             {
               "evidence": "runIn(10, \"pairingTimeout\")",
-              "line": 410,
+              "line": 412,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "interfaces.rawSocket.connect(opts, tvIP, PAIRING_PORT)",
-              "line": 418,
+              "line": 420,
               "type": "RAW_SOCKET_INTERFACE",
               "value": true
             },
             {
               "evidence": "unschedule(\"pairingTimeout\")",
-              "line": 443,
+              "line": 445,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule(\"codeTimeout\")",
-              "line": 444,
+              "line": 446,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "if (state.paired) runIn(2, \"connect\", [misfire: \"ignore\"])",
-              "line": 448,
+              "line": 450,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(10, \"pairingTimeout\")",
-              "line": 473,
+              "line": 475,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "String cert = interfaces.rawSocket.getPeerCertificate()",
-              "line": 479,
+              "line": 481,
               "type": "RAW_SOCKET_INTERFACE",
               "value": true
             },
             {
               "evidence": "unschedule(\"pairingTimeout\")",
-              "line": 552,
-              "type": "SCHEDULING",
-              "value": true
-            },
-            {
-              "evidence": "runIn(CODE_TIMEOUT_SECONDS, \"codeTimeout\")",
               "line": 554,
               "type": "SCHEDULING",
               "value": true
             },
             {
+              "evidence": "runIn(CODE_TIMEOUT_SECONDS, \"codeTimeout\")",
+              "line": 556,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
               "evidence": "unschedule(\"codeTimeout\")",
-              "line": 558,
+              "line": 560,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(2, \"connect\", [misfire: \"ignore\"])",
-              "line": 562,
+              "line": 564,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "interfaces.rawSocket.connect(opts, tvIP, REMOTE_PORT)",
-              "line": 595,
+              "line": 597,
               "type": "RAW_SOCKET_INTERFACE",
               "value": true
             },
             {
               "evidence": "runIn(WATCHDOG_SECONDS, \"watchdog\", [misfire: \"ignore\"])",
-              "line": 608,
+              "line": 610,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule(\"watchdog\")",
-              "line": 617,
-              "type": "SCHEDULING",
-              "value": true
-            },
-            {
-              "evidence": "unschedule(\"connect\")",
-              "line": 618,
-              "type": "SCHEDULING",
-              "value": true
-            },
-            {
-              "evidence": "unschedule(\"repairSearch\")",
               "line": 619,
               "type": "SCHEDULING",
               "value": true
             },
             {
+              "evidence": "unschedule(\"connect\")",
+              "line": 620,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(\"repairSearch\")",
+              "line": 621,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
               "evidence": "unschedule(\"pairingTimeout\")",
-              "line": 622,
+              "line": 624,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule(\"codeTimeout\")",
-              "line": 623,
+              "line": 625,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(1, \"connect\", [misfire: \"ignore\"])",
-              "line": 638,
+              "line": 640,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(WATCHDOG_SECONDS, \"watchdog\", [misfire: \"ignore\"])",
-              "line": 649,
+              "line": 651,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(1, \"repairSearch\", [data: [delay: delay], misfire: \"ignore\"])",
-              "line": 660,
-              "type": "SCHEDULING",
-              "value": true
-            },
-            {
-              "evidence": "runIn(delay, \"connect\", [misfire: \"ignore\"])",
               "line": 662,
               "type": "SCHEDULING",
               "value": true
             },
             {
+              "evidence": "runIn(delay, \"connect\", [misfire: \"ignore\"])",
+              "line": 664,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
               "evidence": "runIn((data?.delay ?: 5) as int, \"connect\", [misfire: \"ignore\"])",
-              "line": 671,
+              "line": 673,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(1, \"connect\", [misfire: \"ignore\"])",
-              "line": 677,
+              "line": 679,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "if (!state.tvId && searchDue(state.lastIdSearch as Long, now(), ID_SEARCH_MS)) runIn(5, \"learnTvId\")",
-              "line": 698,
+              "line": 700,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "\"in August 2026; use a link the app handles, such as https://www.youtube.com\"",
-              "line": 737,
+              "line": 739,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "www.youtube.com",
@@ -303869,44 +303875,44 @@
             },
             {
               "evidence": "runIn(1, \"connect\", [misfire: \"ignore\"])",
-              "line": 742,
+              "line": 744,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule(\"pairingTimeout\")",
-              "line": 931,
+              "line": 933,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "try { interfaces.rawSocket.close() } catch (ignored) { }",
-              "line": 968,
+              "line": 970,
               "type": "RAW_SOCKET_INTERFACE",
               "value": true
             },
             {
               "evidence": "try { interfaces.rawSocket.close() } catch (ignored) { }",
-              "line": 983,
+              "line": 985,
               "type": "RAW_SOCKET_INTERFACE",
               "value": true
             },
             {
               "evidence": "try { interfaces.rawSocket.close() } catch (ignored) { }",
-              "line": 995,
+              "line": 997,
               "type": "RAW_SOCKET_INTERFACE",
               "value": true
             },
             {
               "evidence": "interfaces.rawSocket.sendMessage(pvarint(msgHex.length() / 2 as long) + msgHex)",
-              "line": 1000,
+              "line": 1002,
               "type": "RAW_SOCKET_INTERFACE",
               "value": true
             }
           ],
-          "sourceBytes": 59971,
+          "sourceBytes": 64018,
           "sourceFetched": true,
-          "sourceSha256": "56f31cd07cc2d1ad89b2c145fd0c3c7a44254ff16c8633c9399c73577e7a1fa9",
+          "sourceSha256": "71487cc36c67f3032f4cb4f139a48f1bb1785841830f2974be50af3db23353dd",
           "sourceUrl": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/androidtv/AndroidTVRemote.groovy"
         }
       ],
@@ -303921,7 +303927,7 @@
         "LAN",
         "Multimedia"
       ],
-      "version": "0.1.20"
+      "version": "0.1.21"
     },
     {
       "apps": [],
@@ -317448,7 +317454,7 @@
       "repoName": "kingpanther13",
       "repoUrl": "https://raw.githubusercontent.com/kingpanther13/Hubitat-local-MCP-server/main/repository.json",
       "tags": [],
-      "version": "5.3.5"
+      "version": "5.3.6"
     },
     {
       "apps": [],
@@ -360157,7 +360163,7 @@
       "author": "signal15",
       "category": "Climate Control",
       "communityLink": "https://github.com/signal15/tuya-minisplit-hubitat/issues",
-      "dateReleased": "2025-01-08",
+      "dateReleased": "2026-12-12",
       "description": "Native local control of Pioneer WYT (Diamante) mini-splits via Tuya protocol. No bridge required.",
       "documentationLink": "https://github.com/signal15/tuya-minisplit-hubitat#readme",
       "drivers": [
@@ -360201,117 +360207,117 @@
               "value": true
             },
             {
-              "evidence": "schedule(\"0/${poll_interval} * * ? * *\", status)",
-              "line": 124,
+              "evidence": "schedule(secs < 60 ? \"0/${secs} * * ? * *\" : \"0 0/${secs.intdiv(60)} * ? * *\", status)",
+              "line": 126,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(2, status)",
-              "line": 128,
+              "line": 130,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule(heartbeat)",
-              "line": 344,
+              "line": 346,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule(heartbeat)",
-              "line": 349,
+              "line": 351,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "interfaces.rawSocket.connect(settings.ipaddress, 6668, byteInterface: true, readDelay: 150)",
-              "line": 365,
+              "line": 367,
               "type": "RAW_SOCKET_INTERFACE",
               "value": true
             },
             {
               "evidence": "interfaces.rawSocket.sendMessage(msg)",
-              "line": 378,
+              "line": 380,
               "type": "RAW_SOCKET_INTERFACE",
               "value": true
             },
             {
               "evidence": "unschedule(sendTimeout)",
-              "line": 387,
+              "line": 389,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "interfaces.rawSocket.close()",
-              "line": 398,
+              "line": 400,
               "type": "RAW_SOCKET_INTERFACE",
               "value": true
             },
             {
               "evidence": "unschedule(heartbeat)",
-              "line": 494,
+              "line": 496,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(30, socketStatus, [data: \"disconnect: pipe closed\"])",
-              "line": 500,
+              "line": 502,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule(sendTimeout)",
-              "line": 518,
+              "line": 520,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule(get_session_timeout)",
-              "line": 578,
+              "line": 580,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(20, heartbeat)",
-              "line": 638,
-              "type": "SCHEDULING",
-              "value": true
-            },
-            {
-              "evidence": "runIn(30, socketStatus, [data: \"disconnect: pipe closed\"])",
               "line": 640,
               "type": "SCHEDULING",
               "value": true
             },
             {
+              "evidence": "runIn(30, socketStatus, [data: \"disconnect: pipe closed\"])",
+              "line": 642,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
               "evidence": "unschedule(socketStatus)",
-              "line": 650,
+              "line": 652,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(18, heartbeat)",
-              "line": 651,
+              "line": 653,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(20, heartbeat)",
-              "line": 695,
+              "line": 697,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(30, socketStatus, [data: \"disconnect: pipe closed\"])",
-              "line": 697,
+              "line": 699,
               "type": "SCHEDULING",
               "value": true
             }
           ],
-          "sourceBytes": 29591,
+          "sourceBytes": 29786,
           "sourceFetched": true,
-          "sourceSha256": "5762d79985f790783b6874284c2f074a419873c22952db75741bb949078962f4",
+          "sourceSha256": "7d637ca0dc81b785b1c860ba3e7d00b8519e36af8f8a5435241407f5ad7298ef",
           "sourceUrl": "https://raw.githubusercontent.com/signal15/tuya-minisplit-hubitat/main/hubitat/pioneer-minisplit-local.groovy"
         }
       ],
@@ -360323,7 +360329,7 @@
       "repoName": "signal15",
       "repoUrl": "https://raw.githubusercontent.com/signal15/tuya-minisplit-hubitat/main/repository.json",
       "tags": [],
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
       "apps": [],
@@ -376174,6 +376180,45 @@
     {
       "apps": [],
       "author": "velkovb",
+      "category": "Security",
+      "communityLink": null,
+      "dateReleased": "2026-12-12",
+      "description": "Local Zigbee contact driver for MCCGQ11LM with battery percentage, voltage and device diagnostics.",
+      "documentationLink": null,
+      "drivers": [
+        {
+          "definitionLine": 8,
+          "definitionName": "Aqara MCCGQ11LM Door and Window Sensor",
+          "definitionNamespace": "velkovb",
+          "manifestName": "Aqara MCCGQ11LM Door and Window Sensor",
+          "manifestNamespace": "velkovb",
+          "observations": [
+            {
+              "evidence": "return zigbee.command(0x0003, 0x00, '0300')",
+              "line": 31,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            }
+          ],
+          "sourceBytes": 4918,
+          "sourceFetched": true,
+          "sourceSha256": "bf87c23b42cf8bc2b33ce507291ed4b90adc7b3606852d6845d49c785fb540d3",
+          "sourceUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/drivers/aqara/mccgq11lm/aqara-mccgq11lm.groovy"
+        }
+      ],
+      "manifestFetched": true,
+      "manifestUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/drivers/aqara/mccgq11lm/packageManifest.json",
+      "packageId": null,
+      "packageName": "Aqara MCCGQ11LM Door and Window Sensor",
+      "repoAuthor": "velkovb",
+      "repoName": "velkovb Hubitat Drivers",
+      "repoUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/repository.json",
+      "tags": [],
+      "version": "1.0.0"
+    },
+    {
+      "apps": [],
+      "author": "velkovb",
       "category": "Control",
       "communityLink": null,
       "dateReleased": "2026-12-09",
@@ -381070,18 +381115,18 @@
   "repositoriesFetched": 231,
   "repositoryCount": 232,
   "schemaVersion": "1",
-  "snapshotGenerated": "2026-12-12T14:57:19Z",
+  "snapshotGenerated": "2026-12-13T13:40:35Z",
   "source": "https://raw.githubusercontent.com/HubitatCommunity/hubitat-packagerepositories/master/repositories.json",
   "sourceAnalysisVersion": "1",
   "sourcePassCompleted": true,
   "sourceStats": {
-    "componentsAttempted": 2474,
+    "componentsAttempted": 2475,
     "componentsFailed": 10,
-    "componentsFetched": 2464,
-    "componentsWithObservations": 2323,
-    "definitionsVerified": 2453,
-    "distinctSourceUrls": 2458,
+    "componentsFetched": 2465,
+    "componentsWithObservations": 2324,
+    "definitionsVerified": 2454,
+    "distinctSourceUrls": 2459,
     "sourceUrlsFailed": 10,
-    "sourceUrlsFetched": 2448
+    "sourceUrlsFetched": 2449
   }
 }

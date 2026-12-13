@@ -1,6 +1,6 @@
 {
   "dataset": "package-health",
-  "packageCount": 1001,
+  "packageCount": 1002,
   "packages": [
     {
       "checks": {
@@ -23656,6 +23656,39 @@
         },
         "manifestFetch": {
           "status": "PASS",
+          "url": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/drivers/aqara/mccgq11lm/packageManifest.json"
+        },
+        "sourceFetch": {
+          "components": 1,
+          "fetched": 1,
+          "status": "PASS"
+        }
+      },
+      "crawlErrors": [],
+      "packageId": "manifest:68b00eca105ee9be0f20"
+    },
+    {
+      "checks": {
+        "communityLink": {
+          "status": "MISSING",
+          "url": null
+        },
+        "definitionIdentity": {
+          "components": {
+            "MATCH": 1
+          },
+          "status": "MATCH"
+        },
+        "documentationLink": {
+          "status": "MISSING",
+          "url": null
+        },
+        "httpsTransport": {
+          "nonHttpsUrls": [],
+          "status": "PASS"
+        },
+        "manifestFetch": {
+          "status": "PASS",
           "url": "https://raw.githubusercontent.com/syepes/Hubitat/master/Drivers/Loki/LokiLogLogger.json"
         },
         "sourceFetch": {
@@ -33144,7 +33177,7 @@
     }
   ],
   "schemaVersion": "1.0",
-  "snapshotGenerated": "2026-12-12T14:57:19Z",
+  "snapshotGenerated": "2026-12-13T13:40:35Z",
   "source": {
     "file": "hpm_package_index.json",
     "schemaVersion": "1",
