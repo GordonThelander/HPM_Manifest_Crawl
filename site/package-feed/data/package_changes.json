@@ -1,8 +1,707 @@
 {
   "baselineEstablished": true,
   "dataset": "package-changes",
-  "eventCount": 1124,
+  "eventCount": 1132,
   "events": [
+    {
+      "changeTypes": [
+        "ADDED"
+      ],
+      "currentPackage": {
+        "author": "velkovb",
+        "category": "Control",
+        "components": {
+          "apps": [],
+          "drivers": [
+            "definition:b32b4fae1604f625cc94"
+          ]
+        },
+        "dateReleased": "2026-12-13",
+        "description": "Local Zigbee relay for the full-size Shelly 1PM Gen4 with electrical metering and cumulative energy readback.",
+        "hpmPackageId": null,
+        "id": "manifest:659a5a8e1854f7666199",
+        "links": {
+          "community": null,
+          "documentation": "https://github.com/velkovb/hubitat-drivers/tree/main/drivers/shelly/1pm-gen4"
+        },
+        "manifest": {
+          "fetched": true,
+          "url": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/drivers/shelly/1pm-gen4/packageManifest.json"
+        },
+        "name": "Shelly 1PM Gen4 (Local Zigbee)",
+        "repository": {
+          "author": "velkovb",
+          "name": "velkovb Hubitat Drivers",
+          "url": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/repository.json"
+        },
+        "tags": [],
+        "version": "0.1.0"
+      },
+      "detail": "Entered the catalogue at version 0.1.0.",
+      "evidence": [
+        {
+          "label": "Manifest",
+          "url": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/drivers/shelly/1pm-gen4/packageManifest.json"
+        },
+        {
+          "label": "Repository",
+          "url": "https://github.com/velkovb/hubitat-drivers"
+        }
+      ],
+      "health": {
+        "broken": false,
+        "reasons": []
+      },
+      "id": "change:616c173647b759d980486d62",
+      "observedAt": "2026-12-14T14:35:07Z",
+      "packageId": "manifest:659a5a8e1854f7666199",
+      "packageName": "Shelly 1PM Gen4 (Local Zigbee)",
+      "previousPackage": null,
+      "summary": "Shelly 1PM Gen4 (Local Zigbee): added."
+    },
+    {
+      "changeTypes": [
+        "UPDATED"
+      ],
+      "currentPackage": {
+        "author": "jdthomas24",
+        "category": "Safety & Security",
+        "components": {
+          "apps": [
+            "definition:eff50c9724d7ddc97d85"
+          ],
+          "drivers": [
+            "definition:1acfe4d1b84d5e7801ea",
+            "definition:bb90466fe3b63472368a",
+            "definition:c382898b86c20d4d3627",
+            "definition:d53b20a80f788b1437c5"
+          ]
+        },
+        "dateReleased": "2026-12-13",
+        "description": "Discovers and manages Reolink cameras, doorbells, NVRs, and Home Hubs over the local HTTP API. Motion/AI detection, doorbell button press, snapshots, PTZ with preset recall, spotlight, night vision, siren, and battery %. No cloud account required.",
+        "hpmPackageId": null,
+        "id": "manifest:1fb36d6ab3dd1abe2238",
+        "links": {
+          "community": "https://community.hubitat.com/t/165352",
+          "documentation": "https://github.com/jdthomas24/Hubitat-Apps-Drivers/tree/main/Reolink%20Integration"
+        },
+        "manifest": {
+          "fetched": true,
+          "url": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Reolink%20Integration/packagemanifest.json"
+        },
+        "name": "Reolink Integration",
+        "repository": {
+          "author": "Jdthomas24",
+          "name": "Jdthomas24",
+          "url": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps/refs/heads/main/repo.json"
+        },
+        "tags": [
+          "Cameras & Video",
+          "Doorbell",
+          "Safety & Security"
+        ],
+        "version": "1.6.24"
+      },
+      "detail": "Version 1.6.22 to 1.6.24.",
+      "evidence": [
+        {
+          "label": "Manifest",
+          "url": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Reolink%20Integration/packagemanifest.json"
+        },
+        {
+          "label": "Repository",
+          "url": "https://github.com/jdthomas24/Hubitat-Apps-Drivers"
+        }
+      ],
+      "health": {
+        "broken": false,
+        "reasons": []
+      },
+      "id": "change:8b75f414edaf23d3735c6238",
+      "observedAt": "2026-12-14T14:35:07Z",
+      "packageId": "manifest:1fb36d6ab3dd1abe2238",
+      "packageName": "Reolink Integration",
+      "previousPackage": {
+        "author": "jdthomas24",
+        "category": "Safety & Security",
+        "components": {
+          "apps": [
+            "definition:eff50c9724d7ddc97d85"
+          ],
+          "drivers": [
+            "definition:1acfe4d1b84d5e7801ea",
+            "definition:bb90466fe3b63472368a",
+            "definition:c382898b86c20d4d3627",
+            "definition:d53b20a80f788b1437c5"
+          ]
+        },
+        "dateReleased": "2026-12-09",
+        "description": "Discovers and manages Reolink cameras, doorbells, NVRs, and Home Hubs over the local HTTP API. Motion/AI detection, doorbell button press, snapshots, PTZ with preset recall, spotlight, night vision, siren, and battery %. No cloud account required.",
+        "hpmPackageId": null,
+        "id": "manifest:1fb36d6ab3dd1abe2238",
+        "links": {
+          "community": "https://community.hubitat.com/t/165352",
+          "documentation": "https://github.com/jdthomas24/Hubitat-Apps-Drivers/tree/main/Reolink%20Integration"
+        },
+        "manifest": {
+          "fetched": true,
+          "url": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Reolink%20Integration/packagemanifest.json"
+        },
+        "name": "Reolink Integration",
+        "repository": {
+          "author": "Jdthomas24",
+          "name": "Jdthomas24",
+          "url": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps/refs/heads/main/repo.json"
+        },
+        "tags": [
+          "Cameras & Video",
+          "Doorbell",
+          "Safety & Security"
+        ],
+        "version": "1.6.22"
+      },
+      "summary": "Reolink Integration: updated."
+    },
+    {
+      "changeTypes": [
+        "ADDED"
+      ],
+      "currentPackage": {
+        "author": "Gordon Thelander",
+        "category": "Integrations",
+        "components": {
+          "apps": [],
+          "drivers": [
+            "definition:09ae911f61a68729daa9",
+            "definition:d77d2109087728c88fa1"
+          ]
+        },
+        "dateReleased": "2026-12-13",
+        "description": "Controls Orbit b-hyve irrigation timers through the b-hyve cloud, with one Valve and Switch device per zone and live state over a websocket. Drivers only, no app. Reports battery voltage, signal and rain delay, and corrects missed state every 15 minutes.",
+        "hpmPackageId": "19396af4-e594-4a02-a644-78d1281b8b39",
+        "id": "hpm:19396af4-e594-4a02-a644-78d1281b8b39",
+        "links": {
+          "community": "https://community.hubitat.com/t/release-orbit-b-hyve/168100",
+          "documentation": "https://github.com/GordonThelander/hubitat-bhyve/blob/main/README.md"
+        },
+        "manifest": {
+          "fetched": true,
+          "url": "https://raw.githubusercontent.com/GordonThelander/hubitat-bhyve/main/packageManifest.json"
+        },
+        "name": "Orbit B-hyve",
+        "repository": {
+          "author": "Gordon Thelander",
+          "name": "Gordon Thelander",
+          "url": "https://raw.githubusercontent.com/GordonThelander/hubitat-LIFX-Light-Manager/main/repository.json"
+        },
+        "tags": [
+          "Cloud",
+          "Irrigation",
+          "Valves"
+        ],
+        "version": "1.0.3"
+      },
+      "detail": "Entered the catalogue at version 1.0.3.",
+      "evidence": [
+        {
+          "label": "Manifest",
+          "url": "https://raw.githubusercontent.com/GordonThelander/hubitat-bhyve/main/packageManifest.json"
+        },
+        {
+          "label": "Repository",
+          "url": "https://github.com/GordonThelander/hubitat-bhyve"
+        }
+      ],
+      "health": {
+        "broken": false,
+        "reasons": []
+      },
+      "id": "change:19f6b3996a03f496e988aba6",
+      "observedAt": "2026-12-14T14:35:07Z",
+      "packageId": "hpm:19396af4-e594-4a02-a644-78d1281b8b39",
+      "packageName": "Orbit B-hyve",
+      "previousPackage": null,
+      "summary": "Orbit B-hyve: added."
+    },
+    {
+      "changeTypes": [
+        "ADDED"
+      ],
+      "currentPackage": {
+        "author": "Jamie Curnow",
+        "category": "Utility",
+        "components": {
+          "apps": [
+            "definition:90f9b5d648e82aabca55"
+          ],
+          "drivers": []
+        },
+        "dateReleased": "2026-12-14",
+        "description": "Periodically creates a full hub backup and pushes it to a GitHub repo and/or an HTTP endpoint.",
+        "hpmPackageId": "e6a9ef88-1002-44db-a8ef-2f60baaa3a65",
+        "id": "hpm:e6a9ef88-1002-44db-a8ef-2f60baaa3a65",
+        "links": {
+          "community": null,
+          "documentation": "https://github.com/jc21/hubitat-offsite-backup"
+        },
+        "manifest": {
+          "fetched": true,
+          "url": "https://github.com/jc21/hubitat-offsite-backup/releases/latest/download/packageManifest.json"
+        },
+        "name": "Offsite Backup",
+        "repository": {
+          "author": "Jamie Curnow",
+          "name": "Jamie Curnow (jc21)",
+          "url": "https://raw.githubusercontent.com/jc21/hubitat-packages/refs/heads/main/repository.json"
+        },
+        "tags": [
+          "Tools & Utilities"
+        ],
+        "version": "1.0.0"
+      },
+      "detail": "Entered the catalogue at version 1.0.0.",
+      "evidence": [
+        {
+          "label": "Manifest",
+          "url": "https://github.com/jc21/hubitat-offsite-backup/releases/latest/download/packageManifest.json"
+        },
+        {
+          "label": "Repository",
+          "url": "https://github.com/jc21/hubitat-offsite-backup"
+        }
+      ],
+      "health": {
+        "broken": false,
+        "reasons": []
+      },
+      "id": "change:81ef59c31c4d172d21791a20",
+      "observedAt": "2026-12-14T14:35:07Z",
+      "packageId": "hpm:e6a9ef88-1002-44db-a8ef-2f60baaa3a65",
+      "packageName": "Offsite Backup",
+      "previousPackage": null,
+      "summary": "Offsite Backup: added."
+    },
+    {
+      "changeTypes": [
+        "UPDATED"
+      ],
+      "currentPackage": {
+        "author": "kingpanther13",
+        "category": "Integrations",
+        "components": {
+          "apps": [
+            "definition:22a957c4597a12f41429",
+            "definition:d758132dcd74db160242"
+          ],
+          "drivers": []
+        },
+        "dateReleased": "2026-12-13",
+        "description": "Native MCP server for Hubitat with built-in rule engine. Control devices and create automations via Claude AI or other MCP clients.",
+        "hpmPackageId": null,
+        "id": "manifest:7afca99889f23291349b",
+        "links": {
+          "community": null,
+          "documentation": "https://github.com/kingpanther13/Hubitat-local-MCP-server/blob/main/README.md"
+        },
+        "manifest": {
+          "fetched": true,
+          "url": "https://raw.githubusercontent.com/kingpanther13/Hubitat-local-MCP-server/main/packageManifest.json"
+        },
+        "name": "MCP Rule Server",
+        "repository": {
+          "author": "kingpanther13",
+          "name": "kingpanther13",
+          "url": "https://raw.githubusercontent.com/kingpanther13/Hubitat-local-MCP-server/main/repository.json"
+        },
+        "tags": [],
+        "version": "5.4.2"
+      },
+      "detail": "Version 5.3.6 to 5.4.2.",
+      "evidence": [
+        {
+          "label": "Manifest",
+          "url": "https://raw.githubusercontent.com/kingpanther13/Hubitat-local-MCP-server/main/packageManifest.json"
+        },
+        {
+          "label": "Repository",
+          "url": "https://github.com/kingpanther13/Hubitat-local-MCP-server"
+        }
+      ],
+      "health": {
+        "broken": false,
+        "reasons": []
+      },
+      "id": "change:a3f5aa880af222502c44a525",
+      "observedAt": "2026-12-14T14:35:07Z",
+      "packageId": "manifest:7afca99889f23291349b",
+      "packageName": "MCP Rule Server",
+      "previousPackage": {
+        "author": "kingpanther13",
+        "category": "Integrations",
+        "components": {
+          "apps": [
+            "definition:22a957c4597a12f41429",
+            "definition:d758132dcd74db160242"
+          ],
+          "drivers": []
+        },
+        "dateReleased": "2026-12-12",
+        "description": "Native MCP server for Hubitat with built-in rule engine. Control devices and create automations via Claude AI or other MCP clients.",
+        "hpmPackageId": null,
+        "id": "manifest:7afca99889f23291349b",
+        "links": {
+          "community": null,
+          "documentation": "https://github.com/kingpanther13/Hubitat-local-MCP-server/blob/main/README.md"
+        },
+        "manifest": {
+          "fetched": true,
+          "url": "https://raw.githubusercontent.com/kingpanther13/Hubitat-local-MCP-server/main/packageManifest.json"
+        },
+        "name": "MCP Rule Server",
+        "repository": {
+          "author": "kingpanther13",
+          "name": "kingpanther13",
+          "url": "https://raw.githubusercontent.com/kingpanther13/Hubitat-local-MCP-server/main/repository.json"
+        },
+        "tags": [],
+        "version": "5.3.6"
+      },
+      "summary": "MCP Rule Server: updated."
+    },
+    {
+      "changeTypes": [
+        "UPDATED",
+        "SOURCE_LOCATION_CHANGED",
+        "DECLARED_DEFINITIONS_CHANGED"
+      ],
+      "currentPackage": {
+        "author": "ymerj",
+        "category": "Integrations",
+        "components": {
+          "apps": [
+            "definition:6a65b5d7303887be4278"
+          ],
+          "drivers": [
+            "definition:1a2cbd3babffd03b4d7c",
+            "definition:284a283efe1b16d9d93d",
+            "definition:2d7058713658e2072fac",
+            "definition:33237a9973f40f1cebcb",
+            "definition:46e6427e0e3dbf14020b",
+            "definition:4b886feb839369cde511",
+            "definition:56ce0b5d1f4bd1bff6e9",
+            "definition:590ecbec929ae2faa461",
+            "definition:59912ef322409a0dc87c",
+            "definition:63dbb5726a6e23d3eb52",
+            "definition:6568ccdb1f0b4bae50e6",
+            "definition:6e740647b40da58c8d87",
+            "definition:712c781e724406d65e31",
+            "definition:7662648d6b6552ba0c3b",
+            "definition:7fa63002bdab89a5f0f6",
+            "definition:88ef3f2c220c1488fa42",
+            "definition:8e122bdd056a3c23bc7c",
+            "definition:90dfcd282d2851f9f778",
+            "definition:929a846d239c4c68f338",
+            "definition:94f8fa0cd6c281664df8",
+            "definition:96be0ded38c39266bae6",
+            "definition:985f2889d374ea84f536",
+            "definition:9e559058548ed417965a",
+            "definition:9e705b5b20d03d0a5945",
+            "definition:a0dd99a10f843beb841d",
+            "definition:a11e3f75972279aabaec",
+            "definition:a660ca1500680f4e12f4",
+            "definition:aff803de0d678b2d7628",
+            "definition:b2ddf399c390a625696e",
+            "definition:b711054b4dd5de2c24fa",
+            "definition:bd4f4a5b15f524dd275d",
+            "definition:c756251dc734588a95d8",
+            "definition:c75f1f1ccfb765eaab12",
+            "definition:c776d6ce92e45addbf9b",
+            "definition:ce7d1435e2dceb89d254",
+            "definition:cfb53f38c472d4a7301f",
+            "definition:dd02dc30e62b01129277",
+            "definition:e799b6f0c57c5ad56630",
+            "definition:ee58a7cf55cd6e0c047d",
+            "definition:f2359b76a5e7425b6300",
+            "definition:f6181b4aa1ea6121ecca"
+          ]
+        },
+        "dateReleased": "2021-03-19",
+        "description": "Utilize your existing Home Assistant devices in Hubitat Elevation automations.",
+        "hpmPackageId": null,
+        "id": "manifest:65dc5b60d9fd11e8b97b",
+        "links": {
+          "community": "https://community.hubitat.com/t/beta-home-assistant-device-bridge/67109",
+          "documentation": "https://community.hubitat.com/t/beta-home-assistant-device-bridge/67109"
+        },
+        "manifest": {
+          "fetched": true,
+          "url": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/packageManifest.json"
+        },
+        "name": "Home Assistant Device Bridge",
+        "repository": {
+          "author": "Yves Mercier",
+          "name": "ymerj",
+          "url": "https://raw.githubusercontent.com/ymerj/hpm/main/repository.json"
+        },
+        "tags": [
+          "Doors & Windows",
+          "Garage Doors",
+          "Lights & Switches",
+          "Misc. Devices",
+          "Temperature & Humidity",
+          "Tools & Utilities",
+          "Water"
+        ],
+        "version": "2.34"
+      },
+      "detail": "Version 2.33 to 2.34. One or more source locations changed. The declared app or driver set changed.",
+      "evidence": [
+        {
+          "label": "Manifest",
+          "url": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/packageManifest.json"
+        },
+        {
+          "label": "Repository",
+          "url": "https://github.com/ymerj/HE-HA-control"
+        }
+      ],
+      "health": {
+        "broken": false,
+        "reasons": []
+      },
+      "id": "change:87fd9a4f25b6b277a1ca1625",
+      "observedAt": "2026-12-14T14:35:07Z",
+      "packageId": "manifest:65dc5b60d9fd11e8b97b",
+      "packageName": "Home Assistant Device Bridge",
+      "previousPackage": {
+        "author": "ymerj",
+        "category": "Integrations",
+        "components": {
+          "apps": [
+            "definition:6a65b5d7303887be4278"
+          ],
+          "drivers": [
+            "definition:1a2cbd3babffd03b4d7c",
+            "definition:284a283efe1b16d9d93d",
+            "definition:33237a9973f40f1cebcb",
+            "definition:46e6427e0e3dbf14020b",
+            "definition:56ce0b5d1f4bd1bff6e9",
+            "definition:590ecbec929ae2faa461",
+            "definition:59912ef322409a0dc87c",
+            "definition:63dbb5726a6e23d3eb52",
+            "definition:6568ccdb1f0b4bae50e6",
+            "definition:6e740647b40da58c8d87",
+            "definition:712c781e724406d65e31",
+            "definition:7fa63002bdab89a5f0f6",
+            "definition:88ef3f2c220c1488fa42",
+            "definition:8e122bdd056a3c23bc7c",
+            "definition:90dfcd282d2851f9f778",
+            "definition:929a846d239c4c68f338",
+            "definition:94f8fa0cd6c281664df8",
+            "definition:985f2889d374ea84f536",
+            "definition:9e705b5b20d03d0a5945",
+            "definition:a0dd99a10f843beb841d",
+            "definition:a11e3f75972279aabaec",
+            "definition:a660ca1500680f4e12f4",
+            "definition:aff803de0d678b2d7628",
+            "definition:b2ddf399c390a625696e",
+            "definition:b711054b4dd5de2c24fa",
+            "definition:bd4f4a5b15f524dd275d",
+            "definition:c756251dc734588a95d8",
+            "definition:c75f1f1ccfb765eaab12",
+            "definition:c776d6ce92e45addbf9b",
+            "definition:ce7d1435e2dceb89d254",
+            "definition:cfb53f38c472d4a7301f",
+            "definition:dd02dc30e62b01129277",
+            "definition:e799b6f0c57c5ad56630",
+            "definition:ee58a7cf55cd6e0c047d",
+            "definition:f2359b76a5e7425b6300",
+            "definition:f6181b4aa1ea6121ecca"
+          ]
+        },
+        "dateReleased": "2021-03-19",
+        "description": "Utilize your existing Home Assistant devices in Hubitat Elevation automations.",
+        "hpmPackageId": null,
+        "id": "manifest:65dc5b60d9fd11e8b97b",
+        "links": {
+          "community": "https://community.hubitat.com/t/beta-home-assistant-device-bridge/67109",
+          "documentation": "https://community.hubitat.com/t/beta-home-assistant-device-bridge/67109"
+        },
+        "manifest": {
+          "fetched": true,
+          "url": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/packageManifest.json"
+        },
+        "name": "Home Assistant Device Bridge",
+        "repository": {
+          "author": "Yves Mercier",
+          "name": "ymerj",
+          "url": "https://raw.githubusercontent.com/ymerj/hpm/main/repository.json"
+        },
+        "tags": [
+          "Doors & Windows",
+          "Garage Doors",
+          "Lights & Switches",
+          "Misc. Devices",
+          "Temperature & Humidity",
+          "Tools & Utilities",
+          "Water"
+        ],
+        "version": "2.33"
+      },
+      "summary": "Home Assistant Device Bridge: updated, changed source location, changed declared definitions."
+    },
+    {
+      "changeTypes": [
+        "UPDATED"
+      ],
+      "currentPackage": {
+        "author": "Gordon Thelander",
+        "category": "Automations",
+        "components": {
+          "apps": [
+            "definition:0fbfe257d850382d7c51",
+            "definition:5e664b68813da50b435c",
+            "definition:79ff9e17c8d87b2d5985",
+            "definition:bf9eee43f621fb8512e0"
+          ],
+          "drivers": []
+        },
+        "dateReleased": "2026-12-13",
+        "description": "A rule engine for Hubitat with a browser rule editor, an optional AI Rule Assistant and a migration app for the rules you already have, which you turn on when you need it.",
+        "hpmPackageId": "4d7a2e91-0c35-4b8f-a6e2-9f1c3b5d7e80",
+        "id": "hpm:4d7a2e91-0c35-4b8f-a6e2-9f1c3b5d7e80",
+        "links": {
+          "community": "https://community.hubitat.com/t/release-hai-engine-automation-rules-in-plain-words-with-a-browser-editor/167631",
+          "documentation": "https://github.com/GordonThelander/HAI-Engine/blob/main/docs/user-guide.md"
+        },
+        "manifest": {
+          "fetched": true,
+          "url": "https://raw.githubusercontent.com/GordonThelander/HAI-Engine/main/packageManifest.json"
+        },
+        "name": "HAI Engine",
+        "repository": {
+          "author": "Gordon Thelander",
+          "name": "Gordon Thelander",
+          "url": "https://raw.githubusercontent.com/GordonThelander/hubitat-LIFX-Light-Manager/main/repository.json"
+        },
+        "tags": [
+          "Tools & Utilities"
+        ],
+        "version": "1.0.6"
+      },
+      "detail": "Declared package metadata changed.",
+      "evidence": [
+        {
+          "label": "Manifest",
+          "url": "https://raw.githubusercontent.com/GordonThelander/HAI-Engine/main/packageManifest.json"
+        },
+        {
+          "label": "Repository",
+          "url": "https://github.com/GordonThelander/HAI-Engine"
+        }
+      ],
+      "health": {
+        "broken": false,
+        "reasons": []
+      },
+      "id": "change:ba28db20b1882863e99f3680",
+      "observedAt": "2026-12-14T14:35:07Z",
+      "packageId": "hpm:4d7a2e91-0c35-4b8f-a6e2-9f1c3b5d7e80",
+      "packageName": "HAI Engine",
+      "previousPackage": {
+        "author": "Gordon Thelander",
+        "category": "Automations",
+        "components": {
+          "apps": [
+            "definition:0fbfe257d850382d7c51",
+            "definition:5e664b68813da50b435c",
+            "definition:79ff9e17c8d87b2d5985",
+            "definition:bf9eee43f621fb8512e0"
+          ],
+          "drivers": []
+        },
+        "dateReleased": "2026-12-13",
+        "description": "A rule engine for Hubitat with a browser rule editor, an optional AI Rule Assistant and a migration app for the rules you already have, which you turn on when you need it.",
+        "hpmPackageId": "4d7a2e91-0c35-4b8f-a6e2-9f1c3b5d7e80",
+        "id": "hpm:4d7a2e91-0c35-4b8f-a6e2-9f1c3b5d7e80",
+        "links": {
+          "community": "https://community.hubitat.com/t/release-hubitat-automation-map/165524",
+          "documentation": "https://github.com/GordonThelander/HAI-Engine/blob/main/docs/user-guide.md"
+        },
+        "manifest": {
+          "fetched": true,
+          "url": "https://raw.githubusercontent.com/GordonThelander/HAI-Engine/main/packageManifest.json"
+        },
+        "name": "HAI Engine",
+        "repository": {
+          "author": "Gordon Thelander",
+          "name": "Gordon Thelander",
+          "url": "https://raw.githubusercontent.com/GordonThelander/hubitat-LIFX-Light-Manager/main/repository.json"
+        },
+        "tags": [
+          "Tools & Utilities"
+        ],
+        "version": "1.0.6"
+      },
+      "summary": "HAI Engine: updated."
+    },
+    {
+      "changeTypes": [
+        "ADDED"
+      ],
+      "currentPackage": {
+        "author": "Rayzurbock",
+        "category": "Notifications",
+        "components": {
+          "apps": [
+            "definition:179a5896fbd1955b9af4",
+            "definition:aacf12ceb72c91423b01"
+          ],
+          "drivers": []
+        },
+        "dateReleased": "2026-12-13",
+        "description": "Development builds of BigTalker3 for beta testing. Installs alongside the stable release.",
+        "hpmPackageId": null,
+        "id": "manifest:2e5221d79cf04cf726c4",
+        "links": {
+          "community": null,
+          "documentation": null
+        },
+        "manifest": {
+          "fetched": true,
+          "url": "https://raw.githubusercontent.com/rayzurbock/BigTalker3/main/packageManifest-DEV.json"
+        },
+        "name": "BigTalker3-DEV",
+        "repository": {
+          "author": "Rayzurbock",
+          "name": "Rayzurbock",
+          "url": "https://raw.githubusercontent.com/rayzurbock/hubitat-muse-bridge/main/repository.json"
+        },
+        "tags": [],
+        "version": "3.0.1.5"
+      },
+      "detail": "Entered the catalogue at version 3.0.1.5.",
+      "evidence": [
+        {
+          "label": "Manifest",
+          "url": "https://raw.githubusercontent.com/rayzurbock/BigTalker3/main/packageManifest-DEV.json"
+        },
+        {
+          "label": "Repository",
+          "url": "https://github.com/rayzurbock/BigTalker3"
+        }
+      ],
+      "health": {
+        "broken": false,
+        "reasons": []
+      },
+      "id": "change:7f13b2484428c3ad12a3d489",
+      "observedAt": "2026-12-14T14:35:07Z",
+      "packageId": "manifest:2e5221d79cf04cf726c4",
+      "packageName": "BigTalker3-DEV",
+      "previousPackage": null,
+      "summary": "BigTalker3-DEV: added."
+    },
     {
       "changeTypes": [
         "UPDATED"
@@ -98769,6 +99468,6 @@
   "historicalSnapshotsCompared": 10,
   "historySource": "completed Git crawl snapshots",
   "schemaVersion": "1.0",
-  "snapshotGenerated": "2026-12-13T13:40:35Z",
-  "updatedAt": "2026-12-13T13:40:35Z"
+  "snapshotGenerated": "2026-12-14T14:35:07Z",
+  "updatedAt": "2026-12-14T14:35:07Z"
 }

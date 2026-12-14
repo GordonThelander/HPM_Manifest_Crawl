@@ -66,7 +66,7 @@
       "url": "https://raw.githubusercontent.com/lgkahn/hubitat/master/stg814v4.groovey"
     }
   ],
-  "packageCount": 1002,
+  "packageCount": 1006,
   "packages": [
     {
       "apps": [],
@@ -70516,6 +70516,16 @@
               "value": true
             },
             {
+              "evidence": "@Field static final String HAI_COMMUNITY_URL = 'https://community.hubitat.com/t/release-hai-engine-automation-rules-in-plain-words-with-a-browser-editor/167631'",
+              "line": 71,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "community.hubitat.com",
+                "scheme": "https",
+                "url": "https://community.hubitat.com/t/release-hai-engine-automation-rules-in-plain-words-with-a-browser-editor/167631"
+              }
+            },
+            {
               "evidence": "@Field static final String AM_REPO_URL = 'https://github.com/GordonThelander/hubitat-automation-map'",
               "line": 72,
               "type": "NETWORK_URL_LITERAL",
@@ -71260,9 +71270,9 @@
               }
             }
           ],
-          "sourceBytes": 550052,
+          "sourceBytes": 550163,
           "sourceFetched": true,
-          "sourceSha256": "7a541ca3f892c66c33bd1096349de2a590f9772b6f1aa69c8671641ac1d6c09a",
+          "sourceSha256": "1b6d6cb0e599e4384346e05e0ccc4d0204bf755fdef1571b1c8b5e34f77d92e9",
           "sourceUrl": "https://raw.githubusercontent.com/GordonThelander/HAI-Engine/main/apps/hai_engine_app.groovy"
         },
         {
@@ -71847,7 +71857,7 @@
       ],
       "author": "Gordon Thelander",
       "category": "Automations",
-      "communityLink": "https://community.hubitat.com/t/release-hubitat-automation-map/165524",
+      "communityLink": "https://community.hubitat.com/t/release-hai-engine-automation-rules-in-plain-words-with-a-browser-editor/167631",
       "dateReleased": "2026-12-13",
       "description": "A rule engine for Hubitat with a browser rule editor, an optional AI Rule Assistant and a migration app for the rules you already have, which you turn on when you need it.",
       "documentationLink": "https://github.com/GordonThelander/HAI-Engine/blob/main/docs/user-guide.md",
@@ -72386,6 +72396,206 @@
         "LAN"
       ],
       "version": "1.6.11"
+    },
+    {
+      "apps": [],
+      "author": "Gordon Thelander",
+      "category": "Integrations",
+      "communityLink": "https://community.hubitat.com/t/release-orbit-b-hyve/168100",
+      "dateReleased": "2026-12-13",
+      "description": "Controls Orbit b-hyve irrigation timers through the b-hyve cloud, with one Valve and Switch device per zone and live state over a websocket. Drivers only, no app. Reports battery voltage, signal and rain delay, and corrects missed state every 15 minutes.",
+      "documentationLink": "https://github.com/GordonThelander/hubitat-bhyve/blob/main/README.md",
+      "drivers": [
+        {
+          "definitionLine": 19,
+          "definitionName": "B-hyve Connector",
+          "definitionNamespace": "gordonthelander",
+          "manifestName": "B-hyve Connector",
+          "manifestNamespace": "gordonthelander",
+          "observations": [
+            {
+              "evidence": "* https://www.apache.org/licenses/LICENSE-2.0 (see LICENSE in the repository).",
+              "line": 12,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "www.apache.org",
+                "scheme": "https",
+                "url": "https://www.apache.org/licenses/LICENSE-2.0"
+              }
+            },
+            {
+              "evidence": "private String apiHost() { \"https://api.orbitbhyve.com\" }",
+              "line": 44,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "api.orbitbhyve.com",
+                "scheme": "https",
+                "url": "https://api.orbitbhyve.com"
+              }
+            },
+            {
+              "evidence": "if (logEnable) runIn(1800, \"logsOff\")",
+              "line": 54,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule()",
+              "line": 64,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runEvery15Minutes(\"watchdog\")",
+              "line": 75,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "try { interfaces.webSocket.close() } catch (e) { }",
+              "line": 93,
+              "type": "WEBSOCKET_INTERFACE",
+              "value": true
+            },
+            {
+              "evidence": "httpPost([",
+              "line": 102,
+              "type": "HTTP_CALL",
+              "value": "httpPost"
+            },
+            {
+              "evidence": "httpGet([",
+              "line": 133,
+              "type": "HTTP_CALL",
+              "value": "httpGet"
+            },
+            {
+              "evidence": "def child = addChildDevice(\"gordonthelander\", \"B-hyve Zone\", dni,",
+              "line": 317,
+              "type": "CHILD_DEVICE_CREATE",
+              "value": true
+            },
+            {
+              "evidence": "getChildDevices().each { deleteChildDevice(it.deviceNetworkId) }",
+              "line": 329,
+              "type": "CHILD_DEVICE_ACCESS",
+              "value": true
+            },
+            {
+              "evidence": "interfaces.webSocket.connect(wsHost(),",
+              "line": 342,
+              "type": "WEBSOCKET_INTERFACE",
+              "value": true
+            },
+            {
+              "evidence": "interfaces.webSocket.sendMessage(JsonOutput.toJson([event: \"app_connection\", orbit_session_token: state.token]))",
+              "line": 359,
+              "type": "WEBSOCKET_INTERFACE",
+              "value": true
+            },
+            {
+              "evidence": "runIn(25, \"wsPing\")",
+              "line": 361,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(3, \"flushPending\")",
+              "line": 362,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(6, \"refresh\")",
+              "line": 365,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "interfaces.webSocket.sendMessage(JsonOutput.toJson([event: \"ping\"]))",
+              "line": 382,
+              "type": "WEBSOCKET_INTERFACE",
+              "value": true
+            },
+            {
+              "evidence": "runIn(25, \"wsPing\")",
+              "line": 383,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(\"wsPing\")",
+              "line": 391,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(\"wsReconnect\")",
+              "line": 392,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(wait, \"wsReconnect\")",
+              "line": 398,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "getChildDevices().each { c ->",
+              "line": 492,
+              "type": "CHILD_DEVICE_ACCESS",
+              "value": true
+            },
+            {
+              "evidence": "interfaces.webSocket.sendMessage(JsonOutput.toJson(payload))",
+              "line": 607,
+              "type": "WEBSOCKET_INTERFACE",
+              "value": true
+            }
+          ],
+          "sourceBytes": 24462,
+          "sourceFetched": true,
+          "sourceSha256": "78b67bca482edd0c4d2fe73b25fc663712ab6598f8e3ecb8644c3a19b095fe7d",
+          "sourceUrl": "https://raw.githubusercontent.com/GordonThelander/hubitat-bhyve/main/drivers/B_hyve_Connector_Driver.groovy"
+        },
+        {
+          "definitionLine": 14,
+          "definitionName": "B-hyve Zone",
+          "definitionNamespace": "gordonthelander",
+          "manifestName": "B-hyve Zone",
+          "manifestNamespace": "gordonthelander",
+          "observations": [
+            {
+              "evidence": "* https://www.apache.org/licenses/LICENSE-2.0 (see LICENSE in the repository).",
+              "line": 10,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "www.apache.org",
+                "scheme": "https",
+                "url": "https://www.apache.org/licenses/LICENSE-2.0"
+              }
+            }
+          ],
+          "sourceBytes": 1667,
+          "sourceFetched": true,
+          "sourceSha256": "f7cdea74d77a5caedce766ca000caba625cbba3482fbd88907c351b202e6d9c5",
+          "sourceUrl": "https://raw.githubusercontent.com/GordonThelander/hubitat-bhyve/main/drivers/B_hyve_Zone_Driver.groovy"
+        }
+      ],
+      "manifestFetched": true,
+      "manifestUrl": "https://raw.githubusercontent.com/GordonThelander/hubitat-bhyve/main/packageManifest.json",
+      "packageId": "19396af4-e594-4a02-a644-78d1281b8b39",
+      "packageName": "Orbit B-hyve",
+      "repoAuthor": "Gordon Thelander",
+      "repoName": "Gordon Thelander",
+      "repoUrl": "https://raw.githubusercontent.com/GordonThelander/hubitat-LIFX-Light-Manager/main/repository.json",
+      "tags": [
+        "Irrigation",
+        "Valves",
+        "Cloud"
+      ],
+      "version": "1.0.3"
     },
     {
       "apps": [
@@ -98083,6 +98293,155 @@
     {
       "apps": [
         {
+          "definitionLine": 13,
+          "definitionName": "Offsite Backup",
+          "definitionNamespace": "offsitebackup",
+          "manifestName": "Offsite Backup",
+          "manifestNamespace": "Jamie Curnow",
+          "observations": [
+            {
+              "evidence": "* https://raw.githubusercontent.com/jc21/hubitat-git-backup/master/packageManifest.json",
+              "line": 10,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "raw.githubusercontent.com",
+                "scheme": "https",
+                "url": "https://raw.githubusercontent.com/jc21/hubitat-git-backup/master/packageManifest.json"
+              }
+            },
+            {
+              "evidence": "importUrl: \"https://raw.githubusercontent.com/jc21/hubitat-git-backup/master/offsite-backup.groovy\"",
+              "line": 21,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "raw.githubusercontent.com",
+                "scheme": "https",
+                "url": "https://raw.githubusercontent.com/jc21/hubitat-git-backup/master/offsite-backup.groovy"
+              }
+            },
+            {
+              "evidence": "input \"gitApi\", \"text\", title: \"API base URL\", defaultValue: \"https://api.github.com\"",
+              "line": 43,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "api.github.com",
+                "scheme": "https",
+                "url": "https://api.github.com"
+              }
+            },
+            {
+              "evidence": "input \"notifier\", \"capability.notification\", title: \"Notification device\", required: false",
+              "line": 58,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "notification"
+            },
+            {
+              "evidence": "void updated() { unschedule(); initialize() }",
+              "line": 64,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "void initialize() { if (backupTime) schedule(backupTime, runBackup) }",
+              "line": 65,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "httpGet(hubReq(\"/hub/backup\") + [textParser: true]) { }",
+              "line": 73,
+              "type": "HTTP_CALL",
+              "value": "httpGet"
+            },
+            {
+              "evidence": "runIn(60, deliver)",
+              "line": 75,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "httpGet(hubReq(\"/hub/backupDB?fileName=latest\") + [contentType: \"application/octet-stream\"]) { bytes = it.data.getBytes() }",
+              "line": 83,
+              "type": "HTTP_CALL",
+              "value": "httpGet"
+            },
+            {
+              "evidence": "httpPut([",
+              "line": 99,
+              "type": "HTTP_CALL",
+              "value": "httpPut"
+            },
+            {
+              "evidence": "uri: \"${gitApi ?: 'https://api.github.com'}/repos/${gitRepo}/contents/${dir}${name}\",",
+              "line": 100,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "api.github.com",
+                "scheme": "https",
+                "url": "https://api.github.com"
+              }
+            },
+            {
+              "evidence": "httpPost([uri: postUrl, headers: headers, requestContentType: \"application/octet-stream\", body: bytes, timeout: 180]) { }",
+              "line": 111,
+              "type": "HTTP_CALL",
+              "value": "httpPost"
+            },
+            {
+              "evidence": "Map p = [uri: \"http://127.0.0.1:8080${path}\", timeout: 180, headers: [:]]",
+              "line": 116,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "127.0.0.1",
+                "scheme": "http",
+                "url": "http://127.0.0.1:8080${path"
+              }
+            },
+            {
+              "evidence": "httpPost([uri: \"http://127.0.0.1:8080/login\", body: [username: hubUser, password: hubPass], textParser: true]) { r ->",
+              "line": 118,
+              "type": "HTTP_CALL",
+              "value": "httpPost"
+            },
+            {
+              "evidence": "httpPost([uri: \"http://127.0.0.1:8080/login\", body: [username: hubUser, password: hubPass], textParser: true]) { r ->",
+              "line": 118,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "127.0.0.1",
+                "scheme": "http",
+                "url": "http://127.0.0.1:8080/login"
+              }
+            }
+          ],
+          "sourceBytes": 6054,
+          "sourceFetched": true,
+          "sourceSha256": "8717376f5fd64fa4ecf53da2065e73a82fa4cb6b013f6de3d2ba66cd89478154",
+          "sourceUrl": "https://raw.githubusercontent.com/jc21/hubitat-offsite-backup/main/offsite-backup.groovy"
+        }
+      ],
+      "author": "Jamie Curnow",
+      "category": "Utility",
+      "communityLink": null,
+      "dateReleased": "2026-12-14",
+      "description": "Periodically creates a full hub backup and pushes it to a GitHub repo and/or an HTTP endpoint.",
+      "documentationLink": "https://github.com/jc21/hubitat-offsite-backup",
+      "drivers": [],
+      "manifestFetched": true,
+      "manifestUrl": "https://github.com/jc21/hubitat-offsite-backup/releases/latest/download/packageManifest.json",
+      "packageId": "e6a9ef88-1002-44db-a8ef-2f60baaa3a65",
+      "packageName": "Offsite Backup",
+      "repoAuthor": "Jamie Curnow",
+      "repoName": "Jamie Curnow (jc21)",
+      "repoUrl": "https://raw.githubusercontent.com/jc21/hubitat-packages/refs/heads/main/repository.json",
+      "tags": [
+        "Tools & Utilities"
+      ],
+      "version": "1.0.0"
+    },
+    {
+      "apps": [
+        {
           "definitionLine": 79,
           "definitionName": "iStore Heat Pump Connect",
           "definitionNamespace": "jc21",
@@ -100967,7 +101326,7 @@
     {
       "apps": [
         {
-          "definitionLine": 100,
+          "definitionLine": 104,
           "definitionName": "Reolink Integration",
           "definitionNamespace": "jdthomas24",
           "manifestName": "Reolink Integration",
@@ -100975,31 +101334,31 @@
           "observations": [
             {
               "evidence": "* reschedules, plus an independent 15-min audit (auditEventConnections, via schedule()).",
-              "line": 72,
+              "line": 76,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "oauth: true // required for createAccessToken()/local endpoint access used by the snapshot relay",
-              "line": 112,
+              "line": 116,
               "type": "OAUTH_ACCESS_TOKEN",
               "value": true
             },
             {
               "evidence": "oauth: true // required for createAccessToken()/local endpoint access used by the snapshot relay",
-              "line": 112,
+              "line": 116,
               "type": "OAUTH_ENABLED",
               "value": true
             },
             {
               "evidence": "mappings {",
-              "line": 244,
+              "line": 248,
               "type": "OAUTH_API_MAPPINGS",
               "value": true
             },
             {
               "evidence": "\"https://community.hubitat.com/t/release-reolink-integration-cameras-doorbells-nvrs-home-hubs/165352\",",
-              "line": 347,
+              "line": 351,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "community.hubitat.com",
@@ -101009,7 +101368,7 @@
             },
             {
               "evidence": "\"https://www.paypal.com/paypalme/jdthomas24?locale.x=en_US&country.x=US\",",
-              "line": 350,
+              "line": 354,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "www.paypal.com",
@@ -101019,31 +101378,31 @@
             },
             {
               "evidence": "runIn(4, \"completeSourceDiscovery\", [data: [nonce: scan.nonce, scanId: scan.scanId]])",
-              "line": 1042,
+              "line": 1054,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(2, \"completeSourceDiscovery\", [data: data])",
-              "line": 1060,
+              "line": 1072,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(4, \"completeIpRecovery\", [data: [nonce: recovery.nonce, scanId: recovery.scanId]])",
-              "line": 1605,
+              "line": 1617,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(2, \"completeIpRecovery\", [data: data])",
-              "line": 1628,
+              "line": 1640,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "String uri = \"https://${src.host}:${src.port}/cgi-bin/api.cgi?cmd=${cmd}\"",
-              "line": 1713,
+              "line": 1725,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "${src.host",
@@ -101053,49 +101412,49 @@
             },
             {
               "evidence": "httpPost([uri: uri, ignoreSSLIssues: true, requestContentType: \"application/json\", timeout: 5,",
-              "line": 1717,
+              "line": 1729,
               "type": "HTTP_CALL",
               "value": "httpPost"
             },
             {
               "evidence": "if (bridge) runIn(3, \"reconnectEditedSource\", [overwrite: false,",
-              "line": 1777,
+              "line": 1789,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "// A DEVICE's getChildDevices() (unlike an app's) can return null instead",
-              "line": 2318,
+              "line": 2330,
               "type": "CHILD_DEVICE_ACCESS",
               "value": true
             },
             {
               "evidence": "return bridge ? (bridge.getChildDevices() ?: []) : []",
-              "line": 2320,
+              "line": 2332,
               "type": "CHILD_DEVICE_ACCESS",
               "value": true
             },
             {
               "evidence": "group = addChildDevice(\"jdthomas24\", \"Reolink Standalone Devices\", STANDALONE_GROUP_DNI, [",
-              "line": 2346,
+              "line": 2358,
               "type": "CHILD_DEVICE_CREATE",
               "value": true
             },
             {
               "evidence": "* anywhere only a dni string is available (e.g. runIn(...) callback data).",
-              "line": 2372,
+              "line": 2384,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "bridge.getChildDevices()?.each {",
-              "line": 2417,
+              "line": 2429,
               "type": "CHILD_DEVICE_ACCESS",
               "value": true
             },
             {
               "evidence": "def uri = \"https://${src.host}:${src.port}/cgi-bin/api.cgi?cmd=${cmd}\"",
-              "line": 2738,
+              "line": 2750,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "${src.host",
@@ -101105,19 +101464,19 @@
             },
             {
               "evidence": "httpPost(params) { resp -> result = parseReolinkResponse(resp) }",
-              "line": 2743,
+              "line": 2755,
               "type": "HTTP_CALL",
               "value": "httpPost"
             },
             {
               "evidence": "runIn(5, \"retryStuckEventConnection\", [overwrite: false, data: [sourceId: sourceId as Integer]])",
-              "line": 2784,
+              "line": 2796,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "def uri = \"https://${src.host}:${src.port}/cgi-bin/api.cgi?cmd=${cmd}&token=${token}\"",
-              "line": 2841,
+              "line": 2853,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "${src.host",
@@ -101127,151 +101486,151 @@
             },
             {
               "evidence": "httpPost([uri: uri, ignoreSSLIssues: true, requestContentType: \"application/json\",",
-              "line": 2845,
+              "line": 2857,
               "type": "HTTP_CALL",
               "value": "httpPost"
             },
             {
               "evidence": "bridge = addChildDevice(\"jdthomas24\", \"Reolink Device Bridge\", dni, [",
-              "line": 3135,
+              "line": 3147,
               "type": "CHILD_DEVICE_CREATE",
               "value": true
             },
             {
               "evidence": "runIn(1, \"schedulerTick\", [overwrite: true])",
-              "line": 3208,
+              "line": 3220,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "if (q) runIn(BRIDGE_START_GAP_SEC, \"startNextBridge\", [overwrite: true])",
-              "line": 3238,
+              "line": 3250,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule()",
-              "line": 3489,
+              "line": 3501,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "subscribe(location, \"systemStart\", \"systemStartHandler\")",
-              "line": 3491,
+              "line": 3503,
               "type": "EVENT_SUBSCRIPTION",
               "value": true
             },
             {
               "evidence": "schedule(\"0 */15 * * * ?\", \"auditEventConnections\")",
-              "line": 3496,
-              "type": "SCHEDULING",
-              "value": true
-            },
-            {
-              "evidence": "createAccessToken()",
-              "line": 3499,
-              "type": "OAUTH_ACCESS_TOKEN",
-              "value": true
-            },
-            {
-              "evidence": "if (state.powerMigrationKey != POWER_MIGRATION_KEY) runIn(15, \"migrateBatteryModes\")",
               "line": 3508,
               "type": "SCHEDULING",
               "value": true
             },
             {
+              "evidence": "createAccessToken()",
+              "line": 3511,
+              "type": "OAUTH_ACCESS_TOKEN",
+              "value": true
+            },
+            {
+              "evidence": "if (state.powerMigrationKey != POWER_MIGRATION_KEY) runIn(15, \"migrateBatteryModes\")",
+              "line": 3520,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
               "evidence": "// v1.6.6: the queued flag never survives a Done (unschedule() above cancels the job).",
-              "line": 3509,
+              "line": 3521,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(3600, \"revertToNormalLogging\")",
-              "line": 3525,
+              "line": 3537,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "(bridge?.getChildDevices() ?: []).each { child ->",
-              "line": 3562,
+              "line": 3574,
               "type": "CHILD_DEVICE_ACCESS",
               "value": true
             },
             {
               "evidence": "logNormal \"Reolink Integration: cleared ${clearedRec} leftover cached recording schedule(s) from the \" +",
-              "line": 3592,
+              "line": 3604,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "(bridge.getChildDevices() ?: []).each { child ->",
-              "line": 3616,
+              "line": 3628,
               "type": "CHILD_DEVICE_ACCESS",
               "value": true
             },
             {
               "evidence": "bridge.getChildDevices()?.each { child ->",
-              "line": 3685,
+              "line": 3697,
               "type": "CHILD_DEVICE_ACCESS",
               "value": true
             },
             {
               "evidence": "if (startQueue) runIn(1, \"startNextBridge\", [overwrite: true])",
-              "line": 3696,
+              "line": 3708,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(POLL_TICK_SEC, \"schedulerTick\", [overwrite: true])",
-              "line": 3697,
+              "line": 3709,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "* own schedule() cron mechanism (see initialize()) rather than this app's",
-              "line": 3704,
+              "line": 3716,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(2, \"migrateBatteryModes\", [overwrite: true])",
-              "line": 3825,
+              "line": 3837,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(3, \"migrateCredentials\", [overwrite: true])",
-              "line": 3830,
+              "line": 3842,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "(bridge.getChildDevices() ?: []).each { child ->",
-              "line": 3842,
+              "line": 3854,
               "type": "CHILD_DEVICE_ACCESS",
               "value": true
             },
             {
               "evidence": "runIn(next, \"schedulerTick\", [overwrite: true])",
-              "line": 3931,
+              "line": 3943,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "* Snapshot caching runs on its OWN schedule (nextSnapshotDue, see",
-              "line": 3997,
+              "line": 4009,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "createAccessToken()",
-              "line": 4106,
+              "line": 4118,
               "type": "OAUTH_ACCESS_TOKEN",
               "value": true
             },
             {
               "evidence": "def uri = \"https://${src.host}:${src.port}/cgi-bin/api.cgi?cmd=Snap&channel=${channel}&token=${token}\"",
-              "line": 4199,
+              "line": 4211,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "${src.host",
@@ -101281,106 +101640,112 @@
             },
             {
               "evidence": "httpGet([uri: uri, ignoreSSLIssues: true, timeout: 10]) { resp ->",
-              "line": 4202,
+              "line": 4214,
               "type": "HTTP_CALL",
               "value": "httpGet"
             },
             {
               "evidence": "runIn(SPOTLIGHT_RECHECK_SEC, \"recheckSpotlight\", [data: [dni: c.deviceNetworkId], overwrite: false])",
-              "line": 4328,
+              "line": 4340,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(SPOTLIGHT_RESEND_SEC, \"spotlightKeepAwake\", [data: [dni: dni, gen: gen], overwrite: false])",
-              "line": 4336,
+              "line": 4348,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(next, \"spotlightKeepAwake\", [data: [dni: dni, gen: hold.gen], overwrite: false])",
-              "line": 4363,
+              "line": 4375,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "if (on) runIn(secs, \"manualRecordAutoOff\", [overwrite: false, data: [dni: c.deviceNetworkId]])",
-              "line": 4531,
+              "line": 4606,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(1, \"processRtspQueue\", [overwrite: true])",
-              "line": 4946,
+              "line": 5021,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(RTSP_WATCHDOG_SEC, \"rtspValidationWatchdog\", [data: [dni: d], overwrite: true])",
-              "line": 4959,
+              "line": 5034,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule(\"rtspValidationWatchdog\")",
-              "line": 4965,
+              "line": 5040,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(RTSP_GAP_SEC, \"processRtspQueue\", [overwrite: true])",
-              "line": 4966,
+              "line": 5041,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule(\"rtspValidationWatchdog\")",
-              "line": 4983,
+              "line": 5058,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(delay, \"requeueRtspValidation\", [data: [dni: d], overwrite: false])",
-              "line": 4993,
+              "line": 5068,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(RTSP_GAP_SEC, \"processRtspQueue\", [overwrite: true])",
-              "line": 5004,
+              "line": 5079,
               "type": "SCHEDULING",
               "value": true
             }
           ],
-          "sourceBytes": 284118,
+          "sourceBytes": 288622,
           "sourceFetched": true,
-          "sourceSha256": "9ff4969d59acd0821ced82fec52b13ea0fca486ea2457d53e2acb7031a0d2f15",
+          "sourceSha256": "020d03a6d231e13a3382a7d1a1b7f4f6cae9af9778db1020de83c70f8151877b",
           "sourceUrl": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/main/Reolink%20Integration/ParentApp.groovy"
         }
       ],
       "author": "jdthomas24",
       "category": "Safety & Security",
       "communityLink": "https://community.hubitat.com/t/165352",
-      "dateReleased": "2026-12-09",
+      "dateReleased": "2026-12-13",
       "description": "Discovers and manages Reolink cameras, doorbells, NVRs, and Home Hubs over the local HTTP API. Motion/AI detection, doorbell button press, snapshots, PTZ with preset recall, spotlight, night vision, siren, and battery %. No cloud account required.",
       "documentationLink": "https://github.com/jdthomas24/Hubitat-Apps-Drivers/tree/main/Reolink%20Integration",
       "drivers": [
         {
-          "definitionLine": 36,
+          "definitionLine": 39,
           "definitionName": "Reolink Camera",
           "definitionNamespace": "jdthomas24",
           "manifestName": "Reolink Camera",
           "manifestNamespace": "jdthomas24",
           "observations": [
             {
+              "evidence": "* v1.6.24 -- Set Spotlight adds night smart, on at night, schedule (from/to) and brightness; new",
+              "line": 8,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
               "evidence": "asynchttpPost(\"rtspValidationHandler\", [",
-              "line": 203,
+              "line": 212,
               "type": "HTTP_CALL",
               "value": "asynchttpPost"
             },
             {
               "evidence": "uri: \"http://127.0.0.1:8080/hub2/videoStream/${device.id}/validate\",",
-              "line": 204,
+              "line": 213,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "127.0.0.1",
@@ -101390,30 +101755,36 @@
             },
             {
               "evidence": "/** Diagnostic only: logs this channel's NVR recording schedule (Full logging). */",
-              "line": 378,
+              "line": 427,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(60, \"ptzCalibrationFollowUp\", [data: [n: 1]])",
-              "line": 386,
+              "line": 435,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(60, \"ptzCalibrationFollowUp\", [data: [n: n + 1]])",
-              "line": 393,
+              "line": 442,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "/** The camera's confirmed light schedule (\"18:00-06:00\"), as read or as accepted. */",
+              "line": 486,
               "type": "SCHEDULING",
               "value": true
             }
           ],
-          "sourceBytes": 26570,
+          "sourceBytes": 30079,
           "sourceFetched": true,
-          "sourceSha256": "b95a700f104e0be7064c559b64c7def23df03c6002a59419e4b3f3bcac34be39",
+          "sourceSha256": "be43087942286e804876d5fd82122e84932627cc567498ae19a382e50640458f",
           "sourceUrl": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/main/Reolink%20Integration/CameraDriver.groovy"
         },
         {
-          "definitionLine": 34,
+          "definitionLine": 36,
           "definitionName": "Reolink Doorbell",
           "definitionNamespace": "jdthomas24",
           "manifestName": "Reolink Doorbell",
@@ -101421,13 +101792,13 @@
           "observations": [
             {
               "evidence": "asynchttpPost(\"rtspValidationHandler\", [",
-              "line": 193,
+              "line": 195,
               "type": "HTTP_CALL",
               "value": "asynchttpPost"
             },
             {
               "evidence": "uri: \"http://127.0.0.1:8080/hub2/videoStream/${device.id}/validate\",",
-              "line": 194,
+              "line": 196,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "127.0.0.1",
@@ -101437,18 +101808,18 @@
             },
             {
               "evidence": "/** Diagnostic only: reads and logs this channel's current NVR recording schedule (Full logging). */",
-              "line": 294,
+              "line": 296,
               "type": "SCHEDULING",
               "value": true
             }
           ],
-          "sourceBytes": 22132,
+          "sourceBytes": 22289,
           "sourceFetched": true,
-          "sourceSha256": "40b8e3bf3d63ab79d833929a720bb7d2cc047ba46b4bba04c0dce16c193d4b93",
+          "sourceSha256": "f9f56c296aa9bdc312828ff3ac468ec84ccf730f7ff3a8912226c9fa5487e756",
           "sourceUrl": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/main/Reolink%20Integration/DoorbellDriver.groovy"
         },
         {
-          "definitionLine": 56,
+          "definitionLine": 58,
           "definitionName": "Reolink Device Bridge",
           "definitionNamespace": "jdthomas24",
           "manifestName": "Reolink Device Bridge",
@@ -101456,168 +101827,168 @@
           "observations": [
             {
               "evidence": "child = addChildDevice(\"jdthomas24\", driverName, dni, [",
-              "line": 99,
+              "line": 101,
               "type": "CHILD_DEVICE_CREATE",
               "value": true
             },
             {
               "evidence": "runIn(3, \"startEventSubscription\")",
-              "line": 240,
+              "line": 244,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(1, \"reconnectAfterMemoryLoss\")",
-              "line": 402,
+              "line": 406,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule(\"closeSocket\")",
-              "line": 543,
+              "line": 547,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule(\"reconnectEventSubscription\")",
-              "line": 550,
+              "line": 554,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "interfaces.rawSocket.connect(state.host, state.port as int, byteInterface: true)",
-              "line": 567,
+              "line": 571,
               "type": "RAW_SOCKET_INTERFACE",
               "value": true
             },
             {
               "evidence": "runIn(1, \"sendNonceRequest\")",
-              "line": 577,
+              "line": 581,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(15, \"flowTimeoutCheck\")",
-              "line": 578,
+              "line": 582,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule(\"sendNonceRequest\")",
-              "line": 584,
-              "type": "SCHEDULING",
-              "value": true
-            },
-            {
-              "evidence": "unschedule(\"closeSocket\")",
-              "line": 585,
-              "type": "SCHEDULING",
-              "value": true
-            },
-            {
-              "evidence": "unschedule(\"sendKeepalive\")",
               "line": 588,
               "type": "SCHEDULING",
               "value": true
             },
             {
-              "evidence": "unschedule(\"flowTimeoutCheck\")",
+              "evidence": "unschedule(\"closeSocket\")",
               "line": 589,
               "type": "SCHEDULING",
               "value": true
             },
             {
-              "evidence": "unschedule(\"reconnectEventSubscription\")",
-              "line": 590,
-              "type": "SCHEDULING",
-              "value": true
-            },
-            {
               "evidence": "unschedule(\"sendKeepalive\")",
-              "line": 608,
+              "line": 592,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule(\"flowTimeoutCheck\")",
-              "line": 624,
+              "line": 593,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(\"reconnectEventSubscription\")",
+              "line": 594,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(\"sendKeepalive\")",
+              "line": 612,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(\"flowTimeoutCheck\")",
+              "line": 628,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(delaySec, \"reconnectEventSubscription\")",
-              "line": 662,
+              "line": 666,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule(\"reconnectEventSubscription\")",
-              "line": 667,
+              "line": 671,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "try { interfaces.rawSocket.close() } catch (e) { }",
-              "line": 690,
+              "line": 694,
               "type": "RAW_SOCKET_INTERFACE",
               "value": true
             },
             {
               "evidence": "unschedule(\"sendKeepalive\")",
-              "line": 750,
+              "line": 754,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "try { interfaces.rawSocket.close() } catch (e) { }",
-              "line": 751,
+              "line": 755,
               "type": "RAW_SOCKET_INTERFACE",
               "value": true
             },
             {
               "evidence": "runIn(25, \"sendKeepalive\")",
-              "line": 775,
+              "line": 779,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule(\"flowTimeoutCheck\")",
-              "line": 1047,
+              "line": 1051,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule(\"flowTimeoutCheck\")",
-              "line": 1068,
+              "line": 1072,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(25, \"sendKeepalive\")",
-              "line": 1069,
+              "line": 1073,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "interfaces.rawSocket.sendMessage(bytesToHex(data))",
-              "line": 1091,
+              "line": 1095,
               "type": "RAW_SOCKET_INTERFACE",
               "value": true
             },
             {
               "evidence": "try { interfaces.rawSocket.close() } catch (e) { }",
-              "line": 1232,
+              "line": 1236,
               "type": "RAW_SOCKET_INTERFACE",
               "value": true
             }
           ],
-          "sourceBytes": 58113,
+          "sourceBytes": 58562,
           "sourceFetched": true,
-          "sourceSha256": "80db13d92831f7b16aeec64aa2d6ddc86ef0fb22440db72f5133f9364f0785cc",
+          "sourceSha256": "6d0911ec47c251215ec5ea7660a65b2f98a727e7b6cce8d660c318d5a84e787c",
           "sourceUrl": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/main/Reolink%20Integration/ReolinkDeviceBridge.groovy"
         },
         {
-          "definitionLine": 36,
+          "definitionLine": 38,
           "definitionName": "Reolink Standalone Devices",
           "definitionNamespace": "jdthomas24",
           "manifestName": "Reolink Standalone Devices",
@@ -101625,26 +101996,26 @@
           "observations": [
             {
               "evidence": "* -- addChildDevice() must run in the owning device's own execution",
-              "line": 46,
-              "type": "CHILD_DEVICE_CREATE",
-              "value": true
-            },
-            {
-              "evidence": "* addChildDevice() on a held reference from outside.",
               "line": 48,
               "type": "CHILD_DEVICE_CREATE",
               "value": true
             },
             {
+              "evidence": "* addChildDevice() on a held reference from outside.",
+              "line": 50,
+              "type": "CHILD_DEVICE_CREATE",
+              "value": true
+            },
+            {
               "evidence": "def bridge = addChildDevice(\"jdthomas24\", \"Reolink Device Bridge\", dni, [",
-              "line": 51,
+              "line": 53,
               "type": "CHILD_DEVICE_CREATE",
               "value": true
             }
           ],
-          "sourceBytes": 8996,
+          "sourceBytes": 9445,
           "sourceFetched": true,
-          "sourceSha256": "5cb75d002bfcbff39c7883ca6bebfb5a83280738bff6dd34f93edd0189ff02f4",
+          "sourceSha256": "d790621cb84e1618767332a4a90d7151fcbde64d9d5010af1f0e53baae05ba5f",
           "sourceUrl": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/main/Reolink%20Integration/StandaloneDevices.groovy"
         }
       ],
@@ -101660,7 +102031,7 @@
         "Safety & Security",
         "Doorbell"
       ],
-      "version": "1.6.22"
+      "version": "1.6.24"
     },
     {
       "apps": [
@@ -194543,6 +194914,1266 @@
       "repoUrl": "https://raw.githubusercontent.com/rayzurbock/hubitat-muse-bridge/main/repository.json",
       "tags": [],
       "version": "3.0.1"
+    },
+    {
+      "apps": [
+        {
+          "definitionLine": 1,
+          "definitionName": "BigTalker3-Parent-DEV",
+          "definitionNamespace": "rayzurbock",
+          "manifestName": "BigTalker3-Parent-DEV",
+          "manifestNamespace": "rayzurbock",
+          "observations": [
+            {
+              "evidence": "iconUrl: \"https://lowrance.cc/ST/icons/BigTalker.png\",",
+              "line": 8,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "lowrance.cc",
+                "scheme": "https",
+                "url": "https://lowrance.cc/ST/icons/BigTalker.png"
+              }
+            },
+            {
+              "evidence": "iconX2Url: \"https://lowrance.cc/ST/icons/BigTalker@2x.png\",",
+              "line": 9,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "lowrance.cc",
+                "scheme": "https",
+                "url": "https://lowrance.cc/ST/icons/BigTalker@2x.png"
+              }
+            },
+            {
+              "evidence": "iconX3Url: \"https://lowrance.cc/ST/icons/BigTalker@2x.png\")",
+              "line": 10,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "lowrance.cc",
+                "scheme": "https",
+                "url": "https://lowrance.cc/ST/icons/BigTalker@2x.png"
+              }
+            },
+            {
+              "evidence": "DonateOptions += \"${formatLiStart}${formatStrongStart}Cash App${formatStrongEnd} = <a target='_blank' href='https://cash.app/\\$Lowrance'>https://cash.app/\\$Lowrance</a> (use a debit card, it\\'s free for both of us)${formatLiEnd}\"",
+              "line": 97,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "cash.app",
+                "scheme": "https",
+                "url": "https://cash.app/\\$Lowrance"
+              }
+            },
+            {
+              "evidence": "DonateOptions += \"${formatLiStart}${formatStrongStart}Venmo${formatStrongEnd} = <a target='_blank' href='https://venmo.com/code?user_id=2603208862072832399'>@BrianLowrance</a>${formatLiEnd}\"",
+              "line": 98,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "venmo.com",
+                "scheme": "https",
+                "url": "https://venmo.com/code?user_id=2603208862072832399"
+              }
+            },
+            {
+              "evidence": "DonateOptions += \"${formatLiStart}${formatStrongStart}Paypal.me${formatStrongEnd} = <a target='_blank' href='https://paypal.me/brianlowrance'>https://paypal.me/brianlowrance</a> (They take a little since I setup my account as a business acc",
+              "line": 99,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "paypal.me",
+                "scheme": "https",
+                "url": "https://paypal.me/brianlowrance"
+              }
+            },
+            {
+              "evidence": "input name: \"talkNowSpeechDeviceMusicPlayer\", type: \"capability.musicPlayer\", title: \"Music players (e.g. Sonos, VLCThing)\", multiple: true, required: false, submitOnChange: true",
+              "line": 117,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "musicPlayer"
+            },
+            {
+              "evidence": "input name: \"talkNowSpeechDeviceSpeechSynthesis\", type: \"capability.speechSynthesis\", title: \"Speech speakers (e.g. Echo, Google Home, LANnouncer)\", multiple: true, required: false, submitOnChange: true",
+              "line": 118,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "speechSynthesis"
+            },
+            {
+              "evidence": "input name: \"talkNowSpeechDeviceAudioNotification\", type: \"capability.audioNotification\", title: \"Audio notification devices\", multiple: true, required: false, submitOnChange: true",
+              "line": 119,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "audioNotification"
+            },
+            {
+              "evidence": "input name: \"talkNowTextDevice\", type: \"capability.notification\", title: \"Text Only devices (e.g. Hubitat mobile app, Telegram, Pushover)\", multiple: true, required: false, submitOnChange: true",
+              "line": 120,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "notification"
+            },
+            {
+              "evidence": "AvailTokens += \"${formatLiStart}${formatStrongStart}%mp3(url)%${formatStrongEnd} = Play hosted MP3 file; URL should be http://www.domain.com/path/file.mp3\"",
+              "line": 194,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "www.domain.com",
+                "scheme": "http",
+                "url": "http://www.domain.com/path/file.mp3"
+              }
+            },
+            {
+              "evidence": "input \"speechDeviceDefaultMusicPlayer\", \"capability.musicPlayer\", title: \"Music players (default, e.g. Sonos, VLCThing)\", multiple: true, required: false, submitOnChange: false",
+              "line": 237,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "musicPlayer"
+            },
+            {
+              "evidence": "input \"speechDeviceDefaultSpeechSynthesis\", \"capability.speechSynthesis\", title: \"Speech speakers (default, e.g. Echo, Google Home, LANnouncer)\", multiple: true, required: false, submitOnChange: false",
+              "line": 238,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "speechSynthesis"
+            },
+            {
+              "evidence": "input \"speechDeviceDefaultAudioNotification\", \"capability.audioNotification\", title: \"Audio notification devices (default)\", multiple: true, required: false, submitOnChange: false",
+              "line": 239,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "audioNotification"
+            },
+            {
+              "evidence": "input \"textDeviceDefault\", \"capability.notification\", title: \"Text Only devices (default)\", multiple: true, required: false, submitOnChange: false",
+              "line": 243,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "notification"
+            },
+            {
+              "evidence": "unschedule(\"disableDebug\")",
+              "line": 272,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule()",
+              "line": 304,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "subscribe(location, \"mode\", onModeChangeEvent) //Keep track of mode changes",
+              "line": 361,
+              "type": "EVENT_SUBSCRIPTION",
+              "value": true
+            },
+            {
+              "evidence": "if (mode == \"capability.speechSynthesis\" || mode == \"capability.audioNotification\"){",
+              "line": 429,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "audioNotification"
+            },
+            {
+              "evidence": "if (mode == \"capability.speechSynthesis\" || mode == \"capability.audioNotification\"){",
+              "line": 429,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "speechSynthesis"
+            },
+            {
+              "evidence": "if (sSDevs) { Talk(appname, autoPhrase, sSDevs, volume, resume, personality, voice, evt, \"capability.speechSynthesis\") }",
+              "line": 655,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "speechSynthesis"
+            },
+            {
+              "evidence": "if (aNDevs) { Talk(appname, autoPhrase, aNDevs, volume, resume, personality, voice, evt, \"capability.audioNotification\") }",
+              "line": 656,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "audioNotification"
+            },
+            {
+              "evidence": "if (mPDevs) { Talk(appname, autoPhrase, mPDevs, volume, resume, personality, voice, evt, \"capability.musicPlayer\") }",
+              "line": 657,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "musicPlayer"
+            },
+            {
+              "evidence": "if (mode == \"capability.musicPlayer\") {",
+              "line": 669,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "musicPlayer"
+            },
+            {
+              "evidence": "if ((mode == \"capability.musicPlayer\") && (!( phrase==null ) && !(phrase==\"\"))){",
+              "line": 687,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "musicPlayer"
+            },
+            {
+              "evidence": "unschedule(\"poll\")",
+              "line": 721,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "}// if (state.speechDeviceType==\"capability.musicPlayer\")",
+              "line": 940,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "musicPlayer"
+            },
+            {
+              "evidence": "if ((mode == \"capability.speechSynthesis\") && (!( phrase==null ) && !(phrase==\"\"))){",
+              "line": 941,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "speechSynthesis"
+            },
+            {
+              "evidence": "//capability.speechSynthesis is in use",
+              "line": 942,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "speechSynthesis"
+            },
+            {
+              "evidence": "} //if (mode == \"capability.speechSynthesis\")",
+              "line": 986,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "speechSynthesis"
+            },
+            {
+              "evidence": "if ((mode == \"capability.audioNotification\") && (!( phrase==null ) && !(phrase==\"\"))){",
+              "line": 988,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "audioNotification"
+            },
+            {
+              "evidence": "//capability.audioNotification is in use",
+              "line": 989,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "audioNotification"
+            },
+            {
+              "evidence": "} //if (mode == \"capability.audioNotification\")",
+              "line": 1042,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "audioNotification"
+            },
+            {
+              "evidence": "//myRunIn from ST:Geko / Statusbits SmartAlarm app http://statusbits.github.io/smartalarm/",
+              "line": 1092,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "statusbits.github.io",
+                "scheme": "http",
+                "url": "http://statusbits.github.io/smartalarm/"
+              }
+            },
+            {
+              "evidence": "runOnce(date, func)",
+              "line": 1099,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "def wxUri = \"https://api.open-meteo.com/v1/forecast?latitude=${state.latitude}&longitude=${state.longitude}&current_weather=true&daily=weathercode,temperature_2m_max,temperature_2m_min&timezone=auto&forecast_days=2&temperature_unit=${tempUn",
+              "line": 1183,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "api.open-meteo.com",
+                "scheme": "https",
+                "url": "https://api.open-meteo.com/v1/forecast?latitude=${state.latitude"
+              }
+            },
+            {
+              "evidence": "httpGet(requestParams) { response ->",
+              "line": 1191,
+              "type": "HTTP_CALL",
+              "value": "httpGet"
+            },
+            {
+              "evidence": "unschedule(\"poll\")",
+              "line": 1316,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(\"disableDebug\")",
+              "line": 1482,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "//schedule(\"0 0 9 ? * FRI *\", updateCheck) // Check for updates at 9am every Friday",
+              "line": 1686,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "//Hubitat httpGet(closure) is synchronous; brief pause only for page re-render",
+              "line": 1706,
+              "type": "HTTP_CALL",
+              "value": "httpGet"
+            },
+            {
+              "evidence": "runIn(2, resetBtnName)",
+              "line": 1710,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "//httpGet(\"https://github.com/CobraVmax/Hubitat/tree/master/Apps' target='_blank\")",
+              "line": 1714,
+              "type": "HTTP_CALL",
+              "value": "httpGet"
+            },
+            {
+              "evidence": "//httpGet(\"https://github.com/CobraVmax/Hubitat/tree/master/Apps' target='_blank\")",
+              "line": 1714,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "github.com",
+                "scheme": "https",
+                "url": "https://github.com/CobraVmax/Hubitat/tree/master/Apps"
+              }
+            },
+            {
+              "evidence": "versionInfo += \"<img src='https://lowrance.cc/ST/icons/BigTalker-CurrentVersion.png'</img><BR>${state.ExternalName} - Version: ${state.version} <BR><font face='Lucida Handwriting'>${state.Copyright ?: \"\"} </font>\"",
+              "line": 1751,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "lowrance.cc",
+                "scheme": "https",
+                "url": "https://lowrance.cc/ST/icons/BigTalker-CurrentVersion.png"
+              }
+            },
+            {
+              "evidence": "// if(updateNotification == true){ input \"speaker\", \"capability.speechSynthesis\", title: \"PushOver Device\", required: true, multiple: true}",
+              "line": 1775,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "speechSynthesis"
+            },
+            {
+              "evidence": "def paramsUD = [uri: \"https://lowrance.cc/ST/manifests/RayzurCodeHE.json\"]",
+              "line": 1787,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "lowrance.cc",
+                "scheme": "https",
+                "url": "https://lowrance.cc/ST/manifests/RayzurCodeHE.json"
+              }
+            },
+            {
+              "evidence": "//Hubitat httpGet(params) { closure } executes synchronously (asynchttpGet is the async form),",
+              "line": 1798,
+              "type": "HTTP_CALL",
+              "value": "httpGet"
+            },
+            {
+              "evidence": "httpGet(paramsUD) { respUD ->",
+              "line": 1801,
+              "type": "HTTP_CALL",
+              "value": "httpGet"
+            }
+          ],
+          "sourceBytes": 108391,
+          "sourceFetched": true,
+          "sourceSha256": "f241533551ee6cd18424e41a28586895a7db8ab01072478cca74d367ca869e6d",
+          "sourceUrl": "https://raw.githubusercontent.com/rayzurbock/BigTalker3/development/smartapps/rayzurbock/BigTalker3-Parent-DEV.groovy"
+        },
+        {
+          "definitionLine": 1,
+          "definitionName": "BigTalker3-Child-DEV",
+          "definitionNamespace": "rayzurbock",
+          "manifestName": "BigTalker3-Child-DEV",
+          "manifestNamespace": "rayzurbock",
+          "observations": [
+            {
+              "evidence": "iconUrl: \"https://lowrance.cc/ST/icons/BigTalker.png\",",
+              "line": 8,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "lowrance.cc",
+                "scheme": "https",
+                "url": "https://lowrance.cc/ST/icons/BigTalker.png"
+              }
+            },
+            {
+              "evidence": "iconX2Url: \"https://lowrance.cc/ST/icons/BigTalker@2x.png\",",
+              "line": 9,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "lowrance.cc",
+                "scheme": "https",
+                "url": "https://lowrance.cc/ST/icons/BigTalker@2x.png"
+              }
+            },
+            {
+              "evidence": "iconX3Url: \"https://lowrance.cc/ST/icons/BigTalker@2x.png\")",
+              "line": 10,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "lowrance.cc",
+                "scheme": "https",
+                "url": "https://lowrance.cc/ST/icons/BigTalker@2x.png"
+              }
+            },
+            {
+              "evidence": "input name: \"groupTextDevice\", type: \"capability.notification\", title: \"Text Only devices for this group (overrides app default; e.g. Hubitat mobile app, Telegram, Pushover)\", multiple: true, required: false, submitOnChange: true",
+              "line": 44,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "notification"
+            },
+            {
+              "evidence": "input name: \"motionDeviceGroup1\", type: \"capability.motionSensor\", title: \"${state.formatSettingRootStart}Motion Sensor(s)${state.formatSettingRootEnd}\", required: false, multiple: true",
+              "line": 172,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "motionSensor"
+            },
+            {
+              "evidence": "input name: \"motionMusicPlayerDevice1\", type: \"capability.musicPlayer\", title: \"${state.formatSettingOptionalStart}Talk with these text-to-speech devices (overrides default)${state.formatSettingOptionalEnd} - Music players (e.g. Sonos, VLCT",
+              "line": 178,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "musicPlayer"
+            },
+            {
+              "evidence": "input name: \"motionSpeechSynthesisDevice1\", type: \"capability.speechSynthesis\", title: \"${state.formatSettingOptionalStart}Talk with these text-to-speech devices (overrides default)${state.formatSettingOptionalEnd} - Speech speakers (e.g. E",
+              "line": 179,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "speechSynthesis"
+            },
+            {
+              "evidence": "input name: \"motionAudioNotificationDevice1\", type: \"capability.audioNotification\", title: \"${state.formatSettingOptionalStart}Talk with these text-to-speech devices (overrides default)${state.formatSettingOptionalEnd} - Devices that play n",
+              "line": 180,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "audioNotification"
+            },
+            {
+              "evidence": "input name: \"motionTextDevice1\", type: \"capability.notification\", title: \"${state.formatSettingOptionalStart}Text Only devices (overrides group/app default) - notification devices (e.g. Hubitat mobile app, Telegram, Pushover)${state.formatS",
+              "line": 181,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "notification"
+            },
+            {
+              "evidence": "input name: \"motionDisableSwitch1\", type: \"capability.switch\", title: \"${state.formatSettingOptionalStart}Disable when this switch is off${state.formatSettingOptionalEnd}\", required: false, multiple: false",
+              "line": 196,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "switch"
+            },
+            {
+              "evidence": "input name: \"switchDeviceGroup1\", type: \"capability.switch\", title: \"${state.formatSettingRootStart}Switch(es)${state.formatSettingRootEnd}\", required: false, multiple: true",
+              "line": 255,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "switch"
+            },
+            {
+              "evidence": "input name: \"switchMusicPlayerDevice1\", type: \"capability.musicPlayer\", title: \"${state.formatSettingOptionalStart}Talk with these text-to-speech devices (overrides default)${state.formatSettingOptionalEnd} - Music players (e.g. Sonos, VLCT",
+              "line": 261,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "musicPlayer"
+            },
+            {
+              "evidence": "input name: \"switchSpeechSynthesisDevice1\", type: \"capability.speechSynthesis\", title: \"${state.formatSettingOptionalStart}Talk with these text-to-speech devices (overrides default)${state.formatSettingOptionalEnd} - Speech speakers (e.g. E",
+              "line": 262,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "speechSynthesis"
+            },
+            {
+              "evidence": "input name: \"switchAudioNotificationDevice1\", type: \"capability.audioNotification\", title: \"${state.formatSettingOptionalStart}Talk with these text-to-speech devices (overrides default)${state.formatSettingOptionalEnd} - Devices that play n",
+              "line": 263,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "audioNotification"
+            },
+            {
+              "evidence": "input name: \"switchTextDevice1\", type: \"capability.notification\", title: \"${state.formatSettingOptionalStart}Text Only devices (overrides group/app default) - notification devices (e.g. Hubitat mobile app, Telegram, Pushover)${state.formatS",
+              "line": 264,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "notification"
+            },
+            {
+              "evidence": "input name: \"switchDisableSwitch1\", type: \"capability.switch\", title: \"${state.formatSettingOptionalStart}Disable when this switch is off${state.formatSettingOptionalEnd}\", required: false, multiple: false",
+              "line": 278,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "switch"
+            },
+            {
+              "evidence": "input name: \"presenceDeviceGroup1\", type: \"capability.presenceSensor\", title: \"${state.formatSettingRootStart}Presence Sensor(s)${state.formatSettingRootEnd}\", required: false, multiple: true",
+              "line": 339,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "presenceSensor"
+            },
+            {
+              "evidence": "input name: \"presenceMusicPlayerDevice1\", type: \"capability.musicPlayer\", title: \"${state.formatSettingOptionalEnd}Talk with these text-to-speech devices (overrides default)${state.formatSettingOptionalEnd} - Music players (e.g. Sonos, VLCT",
+              "line": 345,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "musicPlayer"
+            },
+            {
+              "evidence": "input name: \"presenceSpeechSynthesisDevice1\", type: \"capability.speechSynthesis\", title: \"${state.formatSettingOptionalEnd}Talk with these text-to-speech devices (overrides default)${state.formatSettingOptionalEnd} - Speech speakers (e.g. E",
+              "line": 346,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "speechSynthesis"
+            },
+            {
+              "evidence": "input name: \"presenceAudioNotificationDevice1\", type: \"capability.audioNotification\", title: \"${state.formatSettingOptionalEnd}Talk with these text-to-speech devices (overrides default)${state.formatSettingOptionalEnd} - Devices that play n",
+              "line": 347,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "audioNotification"
+            },
+            {
+              "evidence": "input name: \"presenceTextDevice1\", type: \"capability.notification\", title: \"${state.formatSettingOptionalStart}Text Only devices (overrides group/app default) - notification devices (e.g. Hubitat mobile app, Telegram, Pushover)${state.forma",
+              "line": 348,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "notification"
+            },
+            {
+              "evidence": "input name: \"presenceDisableSwitch1\", type: \"capability.switch\", title: \"${state.formatSettingOptionalStart}Disable when this switch is off${state.formatSettingOptionalEnd}\", required: false, multiple: false",
+              "line": 361,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "switch"
+            },
+            {
+              "evidence": "input name: \"lockDeviceGroup1\", type: \"capability.lock\", title: \"${state.formatSettingRootStart}Lock(s)${state.formatSettingRootEnd}\", required: false, multiple: true",
+              "line": 417,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "lock"
+            },
+            {
+              "evidence": "input name: \"lockMusicPlayerDevice1\", type: \"capability.musicPlayer\", title: \"${state.formatSettingOptionalStart}Talk with these text-to-speech devices (overrides default)${state.formatSettingOptionalEnd} - Music players (e.g. Sonos, VLCThi",
+              "line": 427,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "musicPlayer"
+            },
+            {
+              "evidence": "input name: \"lockSpeechSynthesisDevice1\", type: \"capability.speechSynthesis\", title: \"${state.formatSettingOptionalStart}Talk with these text-to-speech devices (overrides default)${state.formatSettingOptionalEnd} - Speech speakers (e.g. Ech",
+              "line": 428,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "speechSynthesis"
+            },
+            {
+              "evidence": "input name: \"lockAudioNotificationDevice1\", type: \"capability.audioNotification\", title: \"${state.formatSettingOptionalStart}Talk with these text-to-speech devices (overrides default)${state.formatSettingOptionalEnd} - Devices that play not",
+              "line": 429,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "audioNotification"
+            },
+            {
+              "evidence": "input name: \"lockTextDevice1\", type: \"capability.notification\", title: \"${state.formatSettingOptionalStart}Text Only devices (overrides group/app default) - notification devices (e.g. Hubitat mobile app, Telegram, Pushover)${state.formatSet",
+              "line": 430,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "notification"
+            },
+            {
+              "evidence": "input name: \"lockDisableSwitch1\", type: \"capability.switch\", title: \"${state.formatSettingOptionalStart}Disable when this switch is off${state.formatSettingOptionalEnd}\", required: false, multiple: false",
+              "line": 443,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "switch"
+            },
+            {
+              "evidence": "input name: \"contactDeviceGroup1\", type: \"capability.contactSensor\", title: \"${state.formatSettingRootStart}Contact sensor(s)${state.formatSettingRootEnd}\", required: false, multiple: true",
+              "line": 499,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "contactSensor"
+            },
+            {
+              "evidence": "input name: \"contactMusicPlayerDevice1\", type: \"capability.musicPlayer\", title: \"${state.formatSettingOptionalStart}Talk with these text-to-speech devices (overrides default)${state.formatSettingOptionalEnd} - Music players (e.g. Sonos, VLC",
+              "line": 505,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "musicPlayer"
+            },
+            {
+              "evidence": "input name: \"contactSpeechSynthesisDevice1\", type: \"capability.speechSynthesis\", title: \"${state.formatSettingOptionalStart}Talk with these text-to-speech devices (overrides default)${state.formatSettingOptionalEnd} - Speech speakers (e.g. ",
+              "line": 506,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "speechSynthesis"
+            },
+            {
+              "evidence": "input name: \"contactAudioNotificationDevice1\", type: \"capability.audioNotification\", title: \"${state.formatSettingOptionalStart}Talk with these text-to-speech devices (overrides default)${state.formatSettingOptionalEnd} - Devices that play ",
+              "line": 511,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "audioNotification"
+            },
+            {
+              "evidence": "input name: \"contactTextDevice1\", type: \"capability.notification\", title: \"${state.formatSettingOptionalStart}Text Only devices (overrides group/app default) - notification devices (e.g. Hubitat mobile app, Telegram, Pushover)${state.format",
+              "line": 512,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "notification"
+            },
+            {
+              "evidence": "input name: \"contactDisableSwitch1\", type: \"capability.switch\", title: \"${state.formatSettingOptionalStart}Disable when this switch is off${state.formatSettingOptionalEnd}\", required: false, multiple: false",
+              "line": 526,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "switch"
+            },
+            {
+              "evidence": "input name: \"modePhraseMusicPlayerDevice1\", type: \"capability.musicPlayer\", title: \"${state.formatSettingOptionalStart}Talk with these text-to-speech devices (overrides default)${state.formatSettingOptionalEnd} - Music players (e.g. Sonos, ",
+              "line": 591,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "musicPlayer"
+            },
+            {
+              "evidence": "input name: \"modePhraseSpeechSynthesisDevice1\", type: \"capability.speechSynthesis\", title: \"${state.formatSettingOptionalStart}Talk with these text-to-speech devices (overrides default)${state.formatSettingOptionalEnd} - Speech speakers (e.",
+              "line": 592,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "speechSynthesis"
+            },
+            {
+              "evidence": "input name: \"modePhraseAudioNotificationDevice1\", type: \"capability.audioNotification\", title: \"${state.formatSettingOptionalStart}Talk with these text-to-speech devices (overrides default)${state.formatSettingOptionalEnd} - Devices that pl",
+              "line": 593,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "audioNotification"
+            },
+            {
+              "evidence": "input name: \"modePhraseTextDevice1\", type: \"capability.notification\", title: \"${state.formatSettingOptionalStart}Text Only devices (overrides group/app default) - notification devices (e.g. Hubitat mobile app, Telegram, Pushover)${state.for",
+              "line": 594,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "notification"
+            },
+            {
+              "evidence": "input name: \"modeDisableSwitch1\", type: \"capability.switch\", title: \"${state.formatSettingOptionalStart}Disable when this switch is off${state.formatSettingOptionalEnd}\", required: false, multiple: false",
+              "line": 610,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "switch"
+            },
+            {
+              "evidence": "input name: \"thermostatDeviceGroup1\", type: \"capability.thermostat\", title: \"${state.formatSettingRootStart}Thermostat(s)${state.formatSettingRootEnd}\", required: false, multiple: true",
+              "line": 649,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "thermostat"
+            },
+            {
+              "evidence": "input name: \"thermostatMusicPlayerDevice1\", type: \"capability.musicPlayer\", title: \"${state.formatSettingOptionalStart}Talk with these text-to-speech devices (overrides default)${state.formatSettingOptionalEnd} - Music players (e.g. Sonos, ",
+              "line": 659,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "musicPlayer"
+            },
+            {
+              "evidence": "input name: \"thermostatSpeechSynthesisDevice1\", type: \"capability.speechSynthesis\", title: \"${state.formatSettingOptionalStart}Talk with these text-to-speech devices (overrides default)${state.formatSettingOptionalEnd} - Speech speakers (e.",
+              "line": 660,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "speechSynthesis"
+            },
+            {
+              "evidence": "input name: \"thermostatAudioNotificationDevice1\", type: \"capability.audioNotification\", title: \"${state.formatSettingOptionalStart}Talk with these text-to-speech devices (overrides default)${state.formatSettingOptionalEnd} - Devices that pl",
+              "line": 661,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "audioNotification"
+            },
+            {
+              "evidence": "input name: \"thermostatTextDevice1\", type: \"capability.notification\", title: \"${state.formatSettingOptionalStart}Text Only devices (overrides group/app default) - notification devices (e.g. Hubitat mobile app, Telegram, Pushover)${state.for",
+              "line": 662,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "notification"
+            },
+            {
+              "evidence": "input name: \"thermostatDisableSwitch1\", type: \"capability.switch\", title: \"${state.formatSettingOptionalStart}Disable when this switch is off${state.formatSettingOptionalEnd}\", required: false, multiple: false",
+              "line": 674,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "switch"
+            },
+            {
+              "evidence": "input name: \"accelerationDeviceGroup1\", type: \"capability.accelerationSensor\", title: \"${state.formatSettingRootStart}Acceleration sensor(s)${state.formatSettingRootEnd}\", required: false, multiple: true",
+              "line": 766,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "accelerationSensor"
+            },
+            {
+              "evidence": "input name: \"accelerationMusicPlayerDevice1\", type: \"capability.musicPlayer\", title: \"${state.formatSettingOptionalStart}Talk with these text-to-speech devices (overrides default)${state.formatSettingOptionalEnd} - Music players (e.g. Sonos",
+              "line": 772,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "musicPlayer"
+            },
+            {
+              "evidence": "input name: \"accelerationSpeechSynthesisDevice1\", type: \"capability.speechSynthesis\", title: \"${state.formatSettingOptionalStart}Talk with these text-to-speech devices (overrides default)${state.formatSettingOptionalEnd} - Speech speakers (",
+              "line": 773,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "speechSynthesis"
+            },
+            {
+              "evidence": "input name: \"accelerationAudioNotificationDevice1\", type: \"capability.audioNotification\", title: \"${state.formatSettingOptionalStart}Talk with these text-to-speech devices (overrides default)${state.formatSettingOptionalEnd} - Devices that ",
+              "line": 774,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "audioNotification"
+            },
+            {
+              "evidence": "input name: \"accelerationTextDevice1\", type: \"capability.notification\", title: \"${state.formatSettingOptionalStart}Text Only devices (overrides group/app default) - notification devices (e.g. Hubitat mobile app, Telegram, Pushover)${state.f",
+              "line": 775,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "notification"
+            },
+            {
+              "evidence": "input name: \"accelerationDisableSwitch1\", type: \"capability.switch\", title: \"${state.formatSettingOptionalStart}Disable when this switch is off${state.formatSettingOptionalEnd}\", required: false, multiple: false",
+              "line": 787,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "switch"
+            },
+            {
+              "evidence": "input name: \"waterDeviceGroup1\", type: \"capability.waterSensor\", title: \"${state.formatSettingRootStart}Water sensor(s)${state.formatSettingRootEnd}\", required: false, multiple: true",
+              "line": 849,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "waterSensor"
+            },
+            {
+              "evidence": "input name: \"waterMusicPlayerDevice1\", type: \"capability.musicPlayer\", title: \"${state.formatSettingOptionalStart}Talk with these text-to-speech devices (overrides default)${state.formatSettingOptionalEnd} - Music players (e.g. Sonos, VLCTh",
+              "line": 855,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "musicPlayer"
+            },
+            {
+              "evidence": "input name: \"waterSpeechSynthesisDevice1\", type: \"capability.speechSynthesis\", title: \"${state.formatSettingOptionalStart}Talk with these text-to-speech devices (overrides default)${state.formatSettingOptionalEnd} - Speech speakers (e.g. Ec",
+              "line": 856,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "speechSynthesis"
+            },
+            {
+              "evidence": "input name: \"waterAudioNotificationDevice1\", type: \"capability.audioNotification\", title: \"${state.formatSettingOptionalStart}Talk with these text-to-speech devices (overrides default)${state.formatSettingOptionalEnd} - Devices that play no",
+              "line": 857,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "audioNotification"
+            },
+            {
+              "evidence": "input name: \"waterTextDevice1\", type: \"capability.notification\", title: \"${state.formatSettingOptionalStart}Text Only devices (overrides group/app default) - notification devices (e.g. Hubitat mobile app, Telegram, Pushover)${state.formatSe",
+              "line": 858,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "notification"
+            },
+            {
+              "evidence": "input name: \"waterDisableSwitch1\", type: \"capability.switch\", title: \"${state.formatSettingOptionalStart}Disable when this switch is off${state.formatSettingOptionalEnd}\", required: false, multiple: false",
+              "line": 870,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "switch"
+            },
+            {
+              "evidence": "input name: \"smokeDeviceGroup1\", type: \"capability.smokeDetector\", title: \"${state.formatSettingRootStart}Smoke detector(s)${state.formatSettingRootEnd}\", required: false, multiple: true",
+              "line": 934,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "smokeDetector"
+            },
+            {
+              "evidence": "input name: \"smokeMusicPlayerDevice1\", type: \"capability.musicPlayer\", title: \"${state.formatSettingOptionalStart}Talk with these text-to-speech devices (overrides default)${state.formatSettingOptionalEnd} - Music players (e.g. Sonos, VLCTh",
+              "line": 942,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "musicPlayer"
+            },
+            {
+              "evidence": "input name: \"smokeSpeechSynthesisDevice1\", type: \"capability.speechSynthesis\", title: \"${state.formatSettingOptionalStart}Talk with these text-to-speech devices (overrides default)${state.formatSettingOptionalEnd} - Speech speakers (e.g. Ec",
+              "line": 943,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "speechSynthesis"
+            },
+            {
+              "evidence": "input name: \"smokeAudioNotificationDevice1\", type: \"capability.audioNotification\", title: \"${state.formatSettingOptionalStart}Talk with these text-to-speech devices (overrides default)${state.formatSettingOptionalEnd} - Devices that play no",
+              "line": 944,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "audioNotification"
+            },
+            {
+              "evidence": "input name: \"smokeTextDevice1\", type: \"capability.notification\", title: \"${state.formatSettingOptionalStart}Text Only devices (overrides group/app default) - notification devices (e.g. Hubitat mobile app, Telegram, Pushover)${state.formatSe",
+              "line": 945,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "notification"
+            },
+            {
+              "evidence": "input name: \"smokeDisableSwitch1\", type: \"capability.switch\", title: \"${state.formatSettingOptionalStart}Disable when this switch is off${state.formatSettingOptionalEnd}\", required: false, multiple: false",
+              "line": 957,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "switch"
+            },
+            {
+              "evidence": "input name: \"buttonDeviceGroup1\", type: \"capability.button\", title: \"${state.formatSettingRootStart}Button(s)${state.formatSettingRootEnd}\", required: false, multiple: true",
+              "line": 1034,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "button"
+            },
+            {
+              "evidence": "input name: \"buttonMusicPlayerDevice1\", type: \"capability.musicPlayer\", title: \"${state.formatSettingOptionalStart}Talk with these text-to-speech devices (overrides default)${state.formatSettingOptionalEnd} - Music players (e.g. Sonos, VLCT",
+              "line": 1040,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "musicPlayer"
+            },
+            {
+              "evidence": "input name: \"buttonSpeechSynthesisDevice1\", type: \"capability.speechSynthesis\", title: \"${state.formatSettingOptionalStart}Talk with these text-to-speech devices (overrides default)${state.formatSettingOptionalEnd} - Speech speakers (e.g. E",
+              "line": 1041,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "speechSynthesis"
+            },
+            {
+              "evidence": "input name: \"buttonAudioNotificationDevice1\", type: \"capability.audioNotification\", title: \"${state.formatSettingOptionalStart}Talk with these text-to-speech devices (overrides default)${state.formatSettingOptionalEnd} - Devices that play n",
+              "line": 1042,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "audioNotification"
+            },
+            {
+              "evidence": "input name: \"buttonTextDevice1\", type: \"capability.notification\", title: \"${state.formatSettingOptionalStart}Text Only devices (overrides group/app default) - notification devices (e.g. Hubitat mobile app, Telegram, Pushover)${state.formatS",
+              "line": 1043,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "notification"
+            },
+            {
+              "evidence": "input name: \"buttonDisableSwitch1\", type: \"capability.switch\", title: \"${state.formatSettingOptionalStart}Disable when this switch is off${state.formatSettingOptionalEnd}\", required: false, multiple: false",
+              "line": 1055,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "switch"
+            },
+            {
+              "evidence": "input name: \"alarmDeviceGroup1\", type: \"capability.alarm\", title: \"${state.formatSettingRootStart}Alarm(s)${state.formatSettingRootEnd}\", required: false, multiple: true",
+              "line": 1122,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "alarm"
+            },
+            {
+              "evidence": "input name: \"alarmMusicPlayerDevice1\", type: \"capability.musicPlayer\", title: \"${state.formatSettingOptionalStart}Talk with these text-to-speech devices (overrides default)${state.formatSettingOptionalEnd} - Music players (e.g. Sonos, VLCTh",
+              "line": 1132,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "musicPlayer"
+            },
+            {
+              "evidence": "input name: \"alarmSpeechSynthesisDevice1\", type: \"capability.speechSynthesis\", title: \"${state.formatSettingOptionalStart}Talk with these text-to-speech devices (overrides default)${state.formatSettingOptionalEnd} - Speech speakers (e.g. Ec",
+              "line": 1133,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "speechSynthesis"
+            },
+            {
+              "evidence": "input name: \"alarmAudioNotificationDevice1\", type: \"capability.audioNotification\", title: \"${state.formatSettingOptionalStart}Talk with these text-to-speech devices (overrides default)${state.formatSettingOptionalEnd} - Devices that play no",
+              "line": 1134,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "audioNotification"
+            },
+            {
+              "evidence": "input name: \"alarmTextDevice1\", type: \"capability.notification\", title: \"${state.formatSettingOptionalStart}Text Only devices (overrides group/app default) - notification devices (e.g. Hubitat mobile app, Telegram, Pushover)${state.formatSe",
+              "line": 1135,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "notification"
+            },
+            {
+              "evidence": "input name: \"alarmDisableSwitch1\", type: \"capability.switch\", title: \"${state.formatSettingOptionalStart}Disable when this switch is off${state.formatSettingOptionalEnd}\", required: false, multiple: false",
+              "line": 1147,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "switch"
+            },
+            {
+              "evidence": "input name: \"filterStatusGroup1\", type: \"capability.filterStatus\", title: \"${state.formatSettingRootStart}Filter(s)${state.formatSettingRootEnd}\", required: false, multiple: true",
+              "line": 1239,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "filterStatus"
+            },
+            {
+              "evidence": "input name: \"filterStatusMusicPlayerDevice1\", type: \"capability.musicPlayer\", title: \"${state.formatSettingOptionalStart}Talk with these text-to-speech devices (overrides default)${state.formatSettingOptionalEnd} - Music players (e.g. Sonos",
+              "line": 1245,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "musicPlayer"
+            },
+            {
+              "evidence": "input name: \"filterStatusSpeechSynthesisDevice1\", type: \"capability.speechSynthesis\", title: \"${state.formatSettingOptionalStart}Talk with these text-to-speech devices (overrides default)${state.formatSettingOptionalEnd} - Speech speakers (",
+              "line": 1246,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "speechSynthesis"
+            },
+            {
+              "evidence": "input name: \"filterStatusAudioNotificationDevice1\", type: \"capability.audioNotification\", title: \"${state.formatSettingOptionalStart}Talk with these text-to-speech devices (overrides default)${state.formatSettingOptionalEnd} - Devices that ",
+              "line": 1247,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "audioNotification"
+            },
+            {
+              "evidence": "input name: \"filterStatusTextDevice1\", type: \"capability.notification\", title: \"${state.formatSettingOptionalStart}Text Only devices (overrides group/app default) - notification devices (e.g. Hubitat mobile app, Telegram, Pushover)${state.f",
+              "line": 1248,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "notification"
+            },
+            {
+              "evidence": "input name: \"filterStatusDisableSwitch1\", type: \"capability.switch\", title: \"${state.formatSettingOptionalStart}Disable when this switch is off${state.formatSettingOptionalEnd}\", required: false, multiple: false",
+              "line": 1260,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "switch"
+            },
+            {
+              "evidence": "input name: \"timeSlotMusicPlayerDevice1\", type: \"capability.musicPlayer\", title: \"${state.formatSettingOptionalStart}Talk with these text-to-speech devices (overrides default)${state.formatSettingOptionalEnd} - Music players (e.g. Sonos, VL",
+              "line": 1322,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "musicPlayer"
+            },
+            {
+              "evidence": "input name: \"timeSlotSpeechSynthesisDevice1\", type: \"capability.speechSynthesis\", title: \"${state.formatSettingOptionalStart}Talk with these text-to-speech devices (overrides default)${state.formatSettingOptionalEnd} - Speech speakers (e.g.",
+              "line": 1323,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "speechSynthesis"
+            },
+            {
+              "evidence": "input name: \"timeSlotAudioNotificationDevice1\", type: \"capability.audioNotification\", title: \"${state.formatSettingOptionalStart}Talk with these text-to-speech devices (overrides default)${state.formatSettingOptionalEnd} - Devices that play",
+              "line": 1324,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "audioNotification"
+            },
+            {
+              "evidence": "input name: \"timeSlotTextDevice1\", type: \"capability.notification\", title: \"${state.formatSettingOptionalStart}Text Only devices (overrides group/app default) - notification devices (e.g. Hubitat mobile app, Telegram, Pushover)${state.forma",
+              "line": 1325,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "notification"
+            },
+            {
+              "evidence": "input name: \"timeSlotDisableSwitch1\", type: \"capability.switch\", title: \"${state.formatSettingOptionalStart}Disable when this switch is off${state.formatSettingOptionalEnd}\", required: false, multiple: false",
+              "line": 1334,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "switch"
+            },
+            {
+              "evidence": "input name: \"timeSlotMusicPlayerDevice2\", type: \"capability.musicPlayer\", title: \"${state.formatSettingOptionalStart}Talk with these text-to-speech devices (overrides default)${state.formatSettingOptionalEnd} - Music players (e.g. Sonos, VL",
+              "line": 1342,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "musicPlayer"
+            },
+            {
+              "evidence": "input name: \"timeSlotSpeechSynthesisDevice2\", type: \"capability.speechSynthesis\", title: \"${state.formatSettingOptionalStart}Talk with these text-to-speech devices (overrides default)${state.formatSettingOptionalEnd} - Speech speakers (e.g.",
+              "line": 1343,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "speechSynthesis"
+            },
+            {
+              "evidence": "input name: \"timeSlotAudioNotificationDevice2\", type: \"capability.audioNotification\", title: \"${state.formatSettingOptionalStart}Talk with these text-to-speech devices (overrides default)${state.formatSettingOptionalEnd} - Devices that play",
+              "line": 1344,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "audioNotification"
+            },
+            {
+              "evidence": "input name: \"timeSlotTextDevice2\", type: \"capability.notification\", title: \"${state.formatSettingOptionalStart}Text Only devices (overrides group/app default) - notification devices (e.g. Hubitat mobile app, Telegram, Pushover)${state.forma",
+              "line": 1345,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "notification"
+            },
+            {
+              "evidence": "input name: \"timeSlotDisableSwitch2\", type: \"capability.switch\", title: \"${state.formatSettingOptionalStart}Disable when this switch is off${state.formatSettingOptionalEnd}\", required: false, multiple: false",
+              "line": 1354,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "switch"
+            },
+            {
+              "evidence": "input name: \"timeSlotMusicPlayerDevice3\", type: \"capability.musicPlayer\", title: \"${state.formatSettingOptionalStart}Talk with these text-to-speech devices (overrides default)${state.formatSettingOptionalEnd} - Music players (e.g. Sonos, VL",
+              "line": 1362,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "musicPlayer"
+            },
+            {
+              "evidence": "input name: \"timeSlotSpeechSynthesisDevice3\", type: \"capability.speechSynthesis\", title: \"${state.formatSettingOptionalStart}Talk with these text-to-speech devices (overrides default)${state.formatSettingOptionalEnd} - Speech speakers (e.g.",
+              "line": 1363,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "speechSynthesis"
+            },
+            {
+              "evidence": "input name: \"timeSlotAudioNotificationDevice3\", type: \"capability.audioNotification\", title: \"${state.formatSettingOptionalStart}Talk with these text-to-speech devices (overrides default)${state.formatSettingOptionalEnd} - Devices that play",
+              "line": 1364,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "audioNotification"
+            },
+            {
+              "evidence": "input name: \"timeSlotTextDevice3\", type: \"capability.notification\", title: \"${state.formatSettingOptionalStart}Text Only devices (overrides group/app default) - notification devices (e.g. Hubitat mobile app, Telegram, Pushover)${state.forma",
+              "line": 1365,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "notification"
+            },
+            {
+              "evidence": "input name: \"timeSlotDisableSwitch3\", type: \"capability.switch\", title: \"${state.formatSettingOptionalStart}Disable when this switch is off${state.formatSettingOptionalEnd}\", required: false, multiple: false",
+              "line": 1374,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "switch"
+            },
+            {
+              "evidence": "input name: \"powerMeterDeviceGroup1\", type: \"capability.powerMeter\", title: \"${state.formatSettingRootStart}Power Meter(s)${state.formatSettingRootEnd}\", required: false, multiple: true",
+              "line": 1434,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "powerMeter"
+            },
+            {
+              "evidence": "input name: \"powerMeterMusicPlayerDevice1\", type: \"capability.musicPlayer\", title: \"${state.formatSettingOptionalStart}Talk with these text-to-speech devices (overrides default)${state.formatSettingOptionalEnd} - Music players (e.g. Sonos, ",
+              "line": 1444,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "musicPlayer"
+            },
+            {
+              "evidence": "input name: \"powerMeterSpeechSynthesisDevice1\", type: \"capability.speechSynthesis\", title: \"${state.formatSettingOptionalStart}Talk with these text-to-speech devices (overrides default)${state.formatSettingOptionalEnd} - Speech speakers (e.",
+              "line": 1445,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "speechSynthesis"
+            },
+            {
+              "evidence": "input name: \"powerMeterAudioNotificationDevice1\", type: \"capability.audioNotification\", title: \"${state.formatSettingOptionalStart}Talk with these text-to-speech devices (overrides default)${state.formatSettingOptionalEnd} - Devices that pl",
+              "line": 1446,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "audioNotification"
+            },
+            {
+              "evidence": "input name: \"powerMeterTextDevice1\", type: \"capability.notification\", title: \"${state.formatSettingOptionalStart}Text Only devices (overrides group/app default) - notification devices (e.g. Hubitat mobile app, Telegram, Pushover)${state.for",
+              "line": 1447,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "notification"
+            },
+            {
+              "evidence": "input name: \"powerMeterDisableSwitch1\", type: \"capability.switch\", title: \"${state.formatSettingOptionalStart}Disable when this switch is off${state.formatSettingOptionalEnd}\", required: false, multiple: false",
+              "line": 1459,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "switch"
+            },
+            {
+              "evidence": "input name: \"valveDeviceGroup1\", type: \"capability.valve\", title: \"${state.formatSettingRootStart}Valve(s)${state.formatSettingRootEnd}\", required: false, multiple: true",
+              "line": 1516,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "valve"
+            },
+            {
+              "evidence": "input name: \"valveMusicPlayerDevice1\", type: \"capability.musicPlayer\", title: \"${state.formatSettingOptionalStart}Talk with these text-to-speech devices (overrides default)${state.formatSettingOptionalEnd} - Music players (e.g. Sonos, VLCTh",
+              "line": 1522,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "musicPlayer"
+            },
+            {
+              "evidence": "input name: \"valveSpeechSynthesisDevice1\", type: \"capability.speechSynthesis\", title: \"${state.formatSettingOptionalStart}Talk with these text-to-speech devices (overrides default)${state.formatSettingOptionalEnd} - Speech speakers (e.g. Ec",
+              "line": 1523,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "speechSynthesis"
+            },
+            {
+              "evidence": "input name: \"valveAudioNotificationDevice1\", type: \"capability.audioNotification\", title: \"${state.formatSettingOptionalStart}Talk with these text-to-speech devices (overrides default)${state.formatSettingOptionalEnd} - Devices that play no",
+              "line": 1524,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "audioNotification"
+            },
+            {
+              "evidence": "input name: \"valveTextDevice1\", type: \"capability.notification\", title: \"${state.formatSettingOptionalStart}Text Only devices (overrides group/app default) - notification devices (e.g. Hubitat mobile app, Telegram, Pushover)${state.formatSe",
+              "line": 1525,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "notification"
+            },
+            {
+              "evidence": "input name: \"valveDisableSwitch1\", type: \"capability.switch\", title: \"${state.formatSettingOptionalStart}Disable when this switch is off${state.formatSettingOptionalEnd}\", required: false, multiple: false",
+              "line": 1542,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "switch"
+            },
+            {
+              "evidence": "AvailTokens += \"${state.formatLiStart}${state.formatStrongStart}%mp3(url)%${state.formatStrongEnd} = Play hosted MP3 file; URL should be http://www.domain.com/path/file.mp3\"",
+              "line": 1606,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "www.domain.com",
+                "scheme": "http",
+                "url": "http://www.domain.com/path/file.mp3"
+              }
+            },
+            {
+              "evidence": "unschedule()",
+              "line": 1640,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "if (motionDeviceGroup1) { subscribe(motionDeviceGroup1, \"motion\", onMotion1Event) }",
+              "line": 1665,
+              "type": "EVENT_SUBSCRIPTION",
+              "value": true
+            },
+            {
+              "evidence": "if (switchDeviceGroup1) { subscribe(switchDeviceGroup1, \"switch\", onSwitch1Event) }",
+              "line": 1667,
+              "type": "EVENT_SUBSCRIPTION",
+              "value": true
+            },
+            {
+              "evidence": "if (presenceDeviceGroup1) { subscribe(presenceDeviceGroup1, \"presence\", onPresence1Event); LOGDEBUG(\"Subscribed to presence: ${presenceDeviceGroup1}\",false) }",
+              "line": 1669,
+              "type": "EVENT_SUBSCRIPTION",
+              "value": true
+            },
+            {
+              "evidence": "if (lockDeviceGroup1) { subscribe(lockDeviceGroup1, \"lock\", onLock1Event) }",
+              "line": 1671,
+              "type": "EVENT_SUBSCRIPTION",
+              "value": true
+            },
+            {
+              "evidence": "if (contactDeviceGroup1) { subscribe(contactDeviceGroup1, \"contact\", onContact1Event) }",
+              "line": 1673,
+              "type": "EVENT_SUBSCRIPTION",
+              "value": true
+            },
+            {
+              "evidence": "if (thermostatDeviceGroup1) { subscribe(thermostatDeviceGroup1, \"thermostatOperatingState\", onThermostat1Event) }",
+              "line": 1675,
+              "type": "EVENT_SUBSCRIPTION",
+              "value": true
+            },
+            {
+              "evidence": "if (accelerationDeviceGroup1) { subscribe(accelerationDeviceGroup1, \"acceleration\", onAcceleration1Event) }",
+              "line": 1677,
+              "type": "EVENT_SUBSCRIPTION",
+              "value": true
+            },
+            {
+              "evidence": "if (waterDeviceGroup1) { subscribe(waterDeviceGroup1, \"water\", onWater1Event) }",
+              "line": 1679,
+              "type": "EVENT_SUBSCRIPTION",
+              "value": true
+            },
+            {
+              "evidence": "if (smokeDeviceGroup1) { subscribe(smokeDeviceGroup1, \"smoke\", onSmoke1Event) }",
+              "line": 1681,
+              "type": "EVENT_SUBSCRIPTION",
+              "value": true
+            },
+            {
+              "evidence": "try { subscribe(d, a, onButton1Event) } catch(ex) { LOGDEBUG(\"Button subscription to '${a}' failed for ${d?.displayName}: ${ex}\", false) }",
+              "line": 1690,
+              "type": "EVENT_SUBSCRIPTION",
+              "value": true
+            },
+            {
+              "evidence": "if (alarmDeviceGroup1) { subscribe(alarmDeviceGroup1, \"alarm\", onAlarm1Event) }",
+              "line": 1695,
+              "type": "EVENT_SUBSCRIPTION",
+              "value": true
+            },
+            {
+              "evidence": "if (filterStatusGroup1) { subscribe(filterStatusGroup1, \"filterStatus\", onFilterStatus1Event) }",
+              "line": 1697,
+              "type": "EVENT_SUBSCRIPTION",
+              "value": true
+            },
+            {
+              "evidence": "if (powerMeterDeviceGroup1) { subscribe(powerMeterDeviceGroup1, \"power\", onPowerMeter1Event) }",
+              "line": 1699,
+              "type": "EVENT_SUBSCRIPTION",
+              "value": true
+            },
+            {
+              "evidence": "if (modePhraseGroup1) { subscribe(location, \"mode\", onModeChangeEvent) }",
+              "line": 1701,
+              "type": "EVENT_SUBSCRIPTION",
+              "value": true
+            },
+            {
+              "evidence": "if (valveDeviceGroup1) { subscribe(valveDeviceGroup1, \"valve\", onValve1Event) }",
+              "line": 1703,
+              "type": "EVENT_SUBSCRIPTION",
+              "value": true
+            },
+            {
+              "evidence": "if (timeSlotTime1) { schedule(timeSlotTime1, onSchedule1Event) }",
+              "line": 1711,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "if (timeSlotTime2) { schedule(timeSlotTime2, onSchedule2Event) }",
+              "line": 1712,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "if (timeSlotTime3) { schedule(timeSlotTime3, onSchedule3Event) }",
+              "line": 1713,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "//myRunIn from ST:Geko / Statusbits SmartAlarm app http://statusbits.github.io/smartalarm/",
+              "line": 1870,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "statusbits.github.io",
+                "scheme": "http",
+                "url": "http://statusbits.github.io/smartalarm/"
+              }
+            },
+            {
+              "evidence": "runOnce(date, func)",
+              "line": 1877,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(nextSecs, \"processDelayQueue\", [overwrite: true])",
+              "line": 2157,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(secs, \"processDelayQueue\", [overwrite: true])",
+              "line": 2176,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "//schedule(\"0 0 9 ? * FRI *\", updateCheck) // Check for updates at 9am every Friday",
+              "line": 2571,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(2, resetBtnName)",
+              "line": 2591,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "//httpGet(\"https://github.com/CobraVmax/Hubitat/tree/master/Apps' target='_blank\")",
+              "line": 2595,
+              "type": "HTTP_CALL",
+              "value": "httpGet"
+            },
+            {
+              "evidence": "//httpGet(\"https://github.com/CobraVmax/Hubitat/tree/master/Apps' target='_blank\")",
+              "line": 2595,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "github.com",
+                "scheme": "https",
+                "url": "https://github.com/CobraVmax/Hubitat/tree/master/Apps"
+              }
+            },
+            {
+              "evidence": "versionInfo += \"<img src='https://lowrance.cc/ST/icons/BigTalker-CurrentVersion.png'</img>${state.formatBr}${state.ExternalName} - Version: ${state.version} ${state.formatBr}<font face='Lucida Handwriting'>${state.Copyright ?: \"\"} </font>\"",
+              "line": 2615,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "lowrance.cc",
+                "scheme": "https",
+                "url": "https://lowrance.cc/ST/icons/BigTalker-CurrentVersion.png"
+              }
+            },
+            {
+              "evidence": "// if(updateNotification == true){ input \"speaker\", \"capability.speechSynthesis\", title: \"PushOver Device\", required: true, multiple: true}",
+              "line": 2631,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "speechSynthesis"
+            },
+            {
+              "evidence": "def paramsUD = [uri: \"https://lowrance.cc/ST/manifests/RayzurCodeHE.json\"]",
+              "line": 2643,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "lowrance.cc",
+                "scheme": "https",
+                "url": "https://lowrance.cc/ST/manifests/RayzurCodeHE.json"
+              }
+            },
+            {
+              "evidence": "httpGet(paramsUD) { respUD ->",
+              "line": 2654,
+              "type": "HTTP_CALL",
+              "value": "httpGet"
+            }
+          ],
+          "sourceBytes": 282766,
+          "sourceFetched": true,
+          "sourceSha256": "ae249b1e7a244e00f24d22f54beb98feff2b506ab331dfd12fce1177b85a15a0",
+          "sourceUrl": "https://raw.githubusercontent.com/rayzurbock/BigTalker3/development/smartapps/rayzurbock/BigTalker3-Child-DEV.groovy"
+        }
+      ],
+      "author": "Rayzurbock",
+      "category": "Notifications",
+      "communityLink": null,
+      "dateReleased": "2026-12-13",
+      "description": "Development builds of BigTalker3 for beta testing. Installs alongside the stable release.",
+      "documentationLink": null,
+      "drivers": [],
+      "manifestFetched": true,
+      "manifestUrl": "https://raw.githubusercontent.com/rayzurbock/BigTalker3/main/packageManifest-DEV.json",
+      "packageId": null,
+      "packageName": "BigTalker3-DEV",
+      "repoAuthor": "Rayzurbock",
+      "repoName": "Rayzurbock",
+      "repoUrl": "https://raw.githubusercontent.com/rayzurbock/hubitat-muse-bridge/main/repository.json",
+      "tags": [],
+      "version": "3.0.1.5"
     },
     {
       "apps": [
@@ -317442,7 +319073,7 @@
       "author": "kingpanther13",
       "category": "Integrations",
       "communityLink": "",
-      "dateReleased": "2026-12-12",
+      "dateReleased": "2026-12-13",
       "description": "Native MCP server for Hubitat with built-in rule engine. Control devices and create automations via Claude AI or other MCP clients.",
       "documentationLink": "https://github.com/kingpanther13/Hubitat-local-MCP-server/blob/main/README.md",
       "drivers": [],
@@ -317454,7 +319085,7 @@
       "repoName": "kingpanther13",
       "repoUrl": "https://raw.githubusercontent.com/kingpanther13/Hubitat-local-MCP-server/main/repository.json",
       "tags": [],
-      "version": "5.3.6"
+      "version": "5.4.2"
     },
     {
       "apps": [],
@@ -377085,6 +378716,141 @@
       "author": "velkovb",
       "category": "Control",
       "communityLink": null,
+      "dateReleased": "2026-12-13",
+      "description": "Local Zigbee relay for the full-size Shelly 1PM Gen4 with electrical metering and cumulative energy readback.",
+      "documentationLink": "https://github.com/velkovb/hubitat-drivers/tree/main/drivers/shelly/1pm-gen4",
+      "drivers": [
+        {
+          "definitionLine": 21,
+          "definitionName": "Shelly 1PM Gen4 (Local Zigbee)",
+          "definitionNamespace": "velkovb",
+          "manifestName": "Shelly 1PM Gen4 (Local Zigbee)",
+          "manifestNamespace": "velkovb",
+          "observations": [
+            {
+              "evidence": "zigbee.on() + zigbee.readAttribute(RELAY, 0, [destEndpoint: 1], 200)",
+              "line": 47,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "zigbee.off() + zigbee.readAttribute(RELAY, 0, [destEndpoint: 1], 200)",
+              "line": 51,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "def identify() { zigbee.command(0x0003, 0x00, [destEndpoint: 1], 200, '0500') }",
+              "line": 53,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "zigbee.writeAttribute(INPUT_CONFIG, 0, 0x30, type == 'toggle' ? 0 : 1, [destEndpoint: 2], 200) +",
+              "line": 57,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "zigbee.readAttribute(INPUT_CONFIG, 0, [destEndpoint: 2], 200)",
+              "line": 58,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "unschedule('pollEnergyIfStale')",
+              "line": 62,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "List commands = zigbee.configureReporting(RELAY, 0, 0x10, 0, 300, null, [destEndpoint: 1], 200)",
+              "line": 64,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "commands += zigbee.configureReporting(cluster, attribute, metric.type, 10, 300, 1, [destEndpoint: 1], 200)",
+              "line": 67,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "commands += zigbee.readAttribute(INPUT_CONFIG, 0x0000, [destEndpoint: 2], 200)",
+              "line": 72,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "List commands = zigbee.readAttribute(RELAY, 0, [destEndpoint: 1], 200)",
+              "line": 78,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "commands += zigbee.readAttribute(cluster, scaling, [destEndpoint: 1], 200)",
+              "line": 82,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "commands += zigbee.readAttribute(cluster, attributes.keySet().toList(), [destEndpoint: 1], 200)",
+              "line": 83,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "List commands = zigbee.readAttribute(METERING, 0x0000, [destEndpoint: 1], 200)",
+              "line": 92,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "sendHubCommand(new hubitat.device.HubMultiAction(commands, hubitat.device.Protocol.ZIGBEE))",
+              "line": 93,
+              "type": "SEND_HUB_COMMAND",
+              "value": true
+            },
+            {
+              "evidence": "Map message = zigbee.parseDescriptionAsMap(description)",
+              "line": 97,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "runIn(1, 'bindSwitchInput')",
+              "line": 150,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "sendHubCommand(new hubitat.device.HubMultiAction(commands, hubitat.device.Protocol.ZIGBEE))",
+              "line": 171,
+              "type": "SEND_HUB_COMMAND",
+              "value": true
+            }
+          ],
+          "sourceBytes": 8647,
+          "sourceFetched": true,
+          "sourceSha256": "d901cbf8351c7dfd1ab3f3c02f44ff2d32803faad8278b64a6d4e02d787c99ba",
+          "sourceUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/drivers/shelly/1pm-gen4/shelly-1pm-gen4.groovy"
+        }
+      ],
+      "manifestFetched": true,
+      "manifestUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/drivers/shelly/1pm-gen4/packageManifest.json",
+      "packageId": null,
+      "packageName": "Shelly 1PM Gen4 (Local Zigbee)",
+      "repoAuthor": "velkovb",
+      "repoName": "velkovb Hubitat Drivers",
+      "repoUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/repository.json",
+      "tags": [],
+      "version": "0.1.0"
+    },
+    {
+      "apps": [],
+      "author": "velkovb",
+      "category": "Control",
+      "communityLink": null,
       "dateReleased": "2026-11-08",
       "description": "ZMS-206EU-2 local Zigbee preview: two relay children and configurable screen names, colors, backlight and wake timeout.",
       "documentationLink": "https://github.com/velkovb/hubitat-drivers/tree/main/drivers/zemismart/zms-206eu-2",
@@ -378947,7 +380713,7 @@
       "documentationLink": "https://community.hubitat.com/t/beta-home-assistant-device-bridge/67109",
       "drivers": [
         {
-          "definitionLine": 124,
+          "definitionLine": 125,
           "definitionName": "HomeAssistant Hub Parent",
           "definitionNamespace": "ymerj",
           "manifestName": "HomeAssistant Hub Parent",
@@ -378965,7 +380731,7 @@
             },
             {
               "evidence": "definition (name: \"HomeAssistant Hub Parent\", namespace: \"ymerj\", author: \"Yves Mercier\", importUrl: \"https://raw.githubusercontent.com/ymerj/HE-HA-control/main/HA%20parent.groovy\") {",
-              "line": 124,
+              "line": 125,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "raw.githubusercontent.com",
@@ -378975,96 +380741,96 @@
             },
             {
               "evidence": "unschedule()",
-              "line": 162,
+              "line": 164,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "if (logEnable) runIn(1800,logsOff)",
-              "line": 163,
+              "line": 165,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "interfaces.webSocket.connect(\"${connectionType}://${ip}:${port}/api/websocket\", ignoreSSLIssues: true)",
-              "line": 179,
-              "type": "WEBSOCKET_INTERFACE",
-              "value": true
-            },
-            {
-              "evidence": "interfaces.webSocket.sendMessage(auth)",
-              "line": 180,
-              "type": "WEBSOCKET_INTERFACE",
-              "value": true
-            },
-            {
-              "evidence": "interfaces.webSocket.sendMessage(evenements)",
               "line": 181,
               "type": "WEBSOCKET_INTERFACE",
               "value": true
             },
             {
+              "evidence": "interfaces.webSocket.sendMessage(auth)",
+              "line": 182,
+              "type": "WEBSOCKET_INTERFACE",
+              "value": true
+            },
+            {
+              "evidence": "interfaces.webSocket.sendMessage(evenements)",
+              "line": 183,
+              "type": "WEBSOCKET_INTERFACE",
+              "value": true
+            },
+            {
               "evidence": "unschedule()",
-              "line": 191,
+              "line": 193,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(state.reconnectDelay, initialize)",
-              "line": 226,
+              "line": 228,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "if (!ch) ch = addChildDevice(namespace ?: \"hubitat\", deviceType, \"${device.id}-${entity}\", [name: \"${entity}\", label: \"${friendly}\", isComponent: false])",
-              "line": 642,
+              "line": 656,
               "type": "CHILD_DEVICE_CREATE",
               "value": true
             },
             {
               "evidence": "interfaces.webSocket.sendMessage(\"${messUpd}\")",
-              "line": 1146,
+              "line": 1160,
               "type": "WEBSOCKET_INTERFACE",
               "value": true
             },
             {
               "evidence": "interfaces.webSocket.sendMessage(\"${messUpd}\")",
-              "line": 1156,
+              "line": 1170,
               "type": "WEBSOCKET_INTERFACE",
               "value": true
             },
             {
               "evidence": "interfaces.webSocket.close()",
-              "line": 1164,
+              "line": 1178,
               "type": "WEBSOCKET_INTERFACE",
               "value": true
             },
             {
               "evidence": "interfaces.webSocket.sendMessage(messUpdStr)",
-              "line": 1182,
+              "line": 1196,
               "type": "WEBSOCKET_INTERFACE",
               "value": true
             },
             {
               "evidence": "interfaces.webSocket.sendMessage(messUpdStr)",
-              "line": 1192,
+              "line": 1206,
               "type": "WEBSOCKET_INTERFACE",
               "value": true
             },
             {
               "evidence": "getChildDevices().each {",
-              "line": 1197,
+              "line": 1211,
               "type": "CHILD_DEVICE_ACCESS",
               "value": true
             }
           ],
-          "sourceBytes": 75765,
+          "sourceBytes": 76615,
           "sourceFetched": true,
-          "sourceSha256": "fe669faf1b7fadb701c1fc6ac6a1fd01f0e99d3658f19f6a8bdb869a1b4347b0",
+          "sourceSha256": "e91a0b956d54238302dd3cd735dc830c95ee1d972560efa020ff07af823cedb3",
           "sourceUrl": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/HA%20parent.groovy"
         },
         {
-          "definitionLine": 29,
+          "definitionLine": 30,
           "definitionName": "Generic Component Illuminance Sensor",
           "definitionNamespace": "community",
           "manifestName": "Generic Component Illuminance Sensor",
@@ -379082,7 +380848,7 @@
             },
             {
               "evidence": "definition(name: \"Generic Component Illuminance Sensor\", namespace: \"community\", author: \"community\", importUrl: \"https://raw.githubusercontent.com/ymerj/HE-HA-control/main/genericComponentIlluminanceSensor.groovy\")",
-              "line": 29,
+              "line": 30,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "raw.githubusercontent.com",
@@ -379091,13 +380857,13 @@
               }
             }
           ],
-          "sourceBytes": 1924,
+          "sourceBytes": 2043,
           "sourceFetched": true,
-          "sourceSha256": "071754a237bdcc91433a372bdef3e28a32398d0adc89d9dca4b2a87e06d9592f",
+          "sourceSha256": "fa47339504564416866d64342eba5ae493e3eec7f86e71732ba2f8f3e451c7c2",
           "sourceUrl": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/genericComponentIlluminanceSensor.groovy"
         },
         {
-          "definitionLine": 29,
+          "definitionLine": 30,
           "definitionName": "Generic Component Pressure Sensor",
           "definitionNamespace": "community",
           "manifestName": "Generic Component Pressure Sensor",
@@ -379115,7 +380881,7 @@
             },
             {
               "evidence": "definition(name: \"Generic Component Pressure Sensor\", namespace: \"community\", author: \"community\", importUrl: \"https://raw.githubusercontent.com/ymerj/HE-HA-control/main/genericComponentPressureSensor.groovy\")",
-              "line": 29,
+              "line": 30,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "raw.githubusercontent.com",
@@ -379124,13 +380890,13 @@
               }
             }
           ],
-          "sourceBytes": 1913,
+          "sourceBytes": 2032,
           "sourceFetched": true,
-          "sourceSha256": "ac597c60bdd85ff32f5160bb3fd0c36ccb1187925d360ea55a14b41c64eefe7f",
+          "sourceSha256": "77d2087c85bcc0c1b53750b7534d12a035586f01c6c7604ab6504ad593de7caa",
           "sourceUrl": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/genericComponentPressureSensor.groovy"
         },
         {
-          "definitionLine": 29,
+          "definitionLine": 30,
           "definitionName": "Generic Component Presence Sensor",
           "definitionNamespace": "community",
           "manifestName": "Generic Component Presence Sensor",
@@ -379148,7 +380914,7 @@
             },
             {
               "evidence": "definition(name: \"Generic Component Presence Sensor\", namespace: \"community\", author: \"community\", importUrl: \"https://raw.githubusercontent.com/ymerj/HE-HA-control/main/genericComponentPresenceSensor.groovy\")",
-              "line": 29,
+              "line": 30,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "raw.githubusercontent.com",
@@ -379157,13 +380923,13 @@
               }
             }
           ],
-          "sourceBytes": 1907,
+          "sourceBytes": 2026,
           "sourceFetched": true,
-          "sourceSha256": "c30d60cdf14fba53e2e1663ddb6edaf524600055fb97d0b2519877c7467c84f6",
+          "sourceSha256": "836854e2b948fb9924d73defebff0201e5442c75c0eb6a4901b420ee9d1c15f0",
           "sourceUrl": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/genericComponentPresenceSensor.groovy"
         },
         {
-          "definitionLine": 30,
+          "definitionLine": 31,
           "definitionName": "Generic Component Garage Door Control",
           "definitionNamespace": "community",
           "manifestName": "Generic Component Garage Door Control",
@@ -379181,7 +380947,7 @@
             },
             {
               "evidence": "definition(name: \"Generic Component Garage Door Control\", namespace: \"community\", author: \"community\", importUrl: \"https://raw.githubusercontent.com/ymerj/HE-HA-control/main/genericComponentGarageDoorControl.groovy\")",
-              "line": 30,
+              "line": 31,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "raw.githubusercontent.com",
@@ -379190,13 +380956,13 @@
               }
             }
           ],
-          "sourceBytes": 2458,
+          "sourceBytes": 2577,
           "sourceFetched": true,
-          "sourceSha256": "0784a369e39083b3df41fb3d12aa99b2765ee29ebe081a5ed8e1119288f35fc2",
+          "sourceSha256": "8ab9e1634faf8a65f974e61f0e34538322d991685726a9664b940a3bde2cc518",
           "sourceUrl": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/genericComponentGarageDoorControl.groovy"
         },
         {
-          "definitionLine": 29,
+          "definitionLine": 30,
           "definitionName": "Generic Component Battery",
           "definitionNamespace": "community",
           "manifestName": "Generic Component Battery",
@@ -379214,7 +380980,7 @@
             },
             {
               "evidence": "definition(name: \"Generic Component Battery\", namespace: \"community\", author: \"community\", importUrl: \"https://raw.githubusercontent.com/ymerj/HE-HA-control/main/genericComponentBattery.groovy\")",
-              "line": 29,
+              "line": 30,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "raw.githubusercontent.com",
@@ -379223,13 +380989,13 @@
               }
             }
           ],
-          "sourceBytes": 1888,
+          "sourceBytes": 2007,
           "sourceFetched": true,
-          "sourceSha256": "9328a248d113b2262cd9996ed34eab8c28c302ba30a25ece983764629d6f44b0",
+          "sourceSha256": "370f1310a8f56db2636baee87e3958c9df6c559bb9801199e18e7abc3de1c8c9",
           "sourceUrl": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/genericComponentBattery.groovy"
         },
         {
-          "definitionLine": 29,
+          "definitionLine": 30,
           "definitionName": "Generic Component Window Shade",
           "definitionNamespace": "community",
           "manifestName": "Generic Component Window Shade",
@@ -379247,7 +381013,7 @@
             },
             {
               "evidence": "definition(name: \"Generic Component Window Shade\", namespace: \"community\", author: \"community\", importUrl: \"https://raw.githubusercontent.com/ymerj/HE-HA-control/main/genericComponentWindowShade.groovy\")",
-              "line": 29,
+              "line": 30,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "raw.githubusercontent.com",
@@ -379256,13 +381022,13 @@
               }
             }
           ],
-          "sourceBytes": 2308,
+          "sourceBytes": 2427,
           "sourceFetched": true,
-          "sourceSha256": "9450eb56ce52f72f359dd3e73b7e9b52300758ede7ab27743a4df694b3331ec2",
+          "sourceSha256": "32faf86198ec3e095a6b98e81d514ecf9c287b26f1c07bba8f30bd50d9aa7c4b",
           "sourceUrl": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/genericComponentWindowShade.groovy"
         },
         {
-          "definitionLine": 30,
+          "definitionLine": 31,
           "definitionName": "Generic Component Carbon Dioxide Sensor",
           "definitionNamespace": "community",
           "manifestName": "Generic Component Carbon Dioxide Sensor",
@@ -379280,7 +381046,7 @@
             },
             {
               "evidence": "definition(name: \"Generic Component Carbon Dioxide Sensor\", namespace: \"community\", author: \"community\", importUrl: \"https://raw.githubusercontent.com/ymerj/HE-HA-control/main/genericComponentCarbonDioxideSensor.groovy\")",
-              "line": 30,
+              "line": 31,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "raw.githubusercontent.com",
@@ -379289,13 +381055,13 @@
               }
             }
           ],
-          "sourceBytes": 2002,
+          "sourceBytes": 2121,
           "sourceFetched": true,
-          "sourceSha256": "6421225184f70e073a9f35833bea3b325b32fd3de2777320cb0744f92687975e",
+          "sourceSha256": "f356996660f641acc2a0154892096e3f96c0541a1a9cb60f112ed0dfa43645be",
           "sourceUrl": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/genericComponentCarbonDioxideSensor.groovy"
         },
         {
-          "definitionLine": 30,
+          "definitionLine": 31,
           "definitionName": "Generic Component Radon Sensor",
           "definitionNamespace": "community",
           "manifestName": "Generic Component Radon Sensor",
@@ -379313,7 +381079,7 @@
             },
             {
               "evidence": "definition(name: \"Generic Component Radon Sensor\", namespace: \"community\", author: \"community\", importUrl: \"https://raw.githubusercontent.com/ymerj/HE-HA-control/main/genericComponentRadonSensor.groovy\")",
-              "line": 30,
+              "line": 31,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "raw.githubusercontent.com",
@@ -379322,13 +381088,13 @@
               }
             }
           ],
-          "sourceBytes": 1963,
+          "sourceBytes": 2082,
           "sourceFetched": true,
-          "sourceSha256": "9f34cb87a579330f84b470a043295a9ebfd35427cf85951cbf89b7ff0472e73b",
+          "sourceSha256": "3cb9e10f264a0ab2723a4540c7b929c76e92655be2d759b5c2c38f67822309e4",
           "sourceUrl": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/genericComponentRadonSensor.groovy"
         },
         {
-          "definitionLine": 21,
+          "definitionLine": 30,
           "definitionName": "Generic Component TimeStamp Sensor",
           "definitionNamespace": "community",
           "manifestName": "Generic Component TimeStamp Sensor",
@@ -379336,7 +381102,7 @@
           "observations": [
             {
               "evidence": "http://www.apache.org/licenses/LICENSE-2.0",
-              "line": 6,
+              "line": 9,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "www.apache.org",
@@ -379346,7 +381112,7 @@
             },
             {
               "evidence": "definition(name: \"Generic Component TimeStamp Sensor\", namespace: \"community\", author: \"community\", importUrl: \"https://raw.githubusercontent.com/ymerj/HE-HA-control/main/genericComponentTimeStampSensor.groovy\")",
-              "line": 21,
+              "line": 30,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "raw.githubusercontent.com",
@@ -379356,18 +381122,18 @@
             },
             {
               "evidence": "runOnce(activation, push, [overwrite: true])",
-              "line": 75,
+              "line": 85,
               "type": "SCHEDULING",
               "value": true
             }
           ],
-          "sourceBytes": 2934,
+          "sourceBytes": 3065,
           "sourceFetched": true,
-          "sourceSha256": "0f68604b65e97c616148075c38d3b0911da18e1c717481c4e0d146cbfe5998b1",
+          "sourceSha256": "845ebed785070881b0edc6559b036c3ee1c316b7791bc0196bb1ed5169a17a9c",
           "sourceUrl": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/genericComponentTimeStampSensor.groovy"
         },
         {
-          "definitionLine": 31,
+          "definitionLine": 32,
           "definitionName": "Generic Component Unknown Sensor",
           "definitionNamespace": "community",
           "manifestName": "Generic Component Unknown Sensor",
@@ -379385,7 +381151,7 @@
             },
             {
               "evidence": "definition(name: \"Generic Component Unknown Sensor\", namespace: \"community\", author: \"community\", importUrl: \"https://raw.githubusercontent.com/ymerj/HE-HA-control/main/genericComponentUnknownSensor.groovy\")",
-              "line": 31,
+              "line": 32,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "raw.githubusercontent.com",
@@ -379394,13 +381160,13 @@
               }
             }
           ],
-          "sourceBytes": 2574,
+          "sourceBytes": 2693,
           "sourceFetched": true,
-          "sourceSha256": "747f54194a2e2c26dca4dc071228685b8a198f20e2031149b8009407111cc913",
+          "sourceSha256": "25f108bc619effb7d25867d9da384a307921d36607804c5e898b3971addede5b",
           "sourceUrl": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/genericComponentUnknownSensor.groovy"
         },
         {
-          "definitionLine": 30,
+          "definitionLine": 31,
           "definitionName": "Generic Component Volatile Organic Compounds Sensor",
           "definitionNamespace": "community",
           "manifestName": "Generic Component Volatile Organic Compounds Sensor",
@@ -379418,7 +381184,7 @@
             },
             {
               "evidence": "definition(name: \"Generic Component Volatile Organic Compounds Sensor\", namespace: \"community\", author: \"community\", importUrl: \"https://raw.githubusercontent.com/ymerj/HE-HA-control/main/genericComponentVolatileOrganicCompoundsSensor.groov",
-              "line": 30,
+              "line": 31,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "raw.githubusercontent.com",
@@ -379427,13 +381193,13 @@
               }
             }
           ],
-          "sourceBytes": 1999,
+          "sourceBytes": 2118,
           "sourceFetched": true,
-          "sourceSha256": "abbaf1ae17f693e3a6259325ec4a82a90ecc4016e09e51aba5c5a5c67695fd65",
+          "sourceSha256": "120065e5e3df58c098a7403038cb4ecda221fc3368057439861153097ed0e9a2",
           "sourceUrl": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/genericComponentVolatileOrganicCompoundsSensor.groovy"
         },
         {
-          "definitionLine": 28,
+          "definitionLine": 29,
           "definitionName": "Generic Component pm25 Sensor",
           "definitionNamespace": "community",
           "manifestName": "Generic Component pm25 Sensor",
@@ -379451,7 +381217,7 @@
             },
             {
               "evidence": "definition(name: \"Generic Component pm25 Sensor\", namespace: \"community\", author: \"community\", importUrl: \"https://raw.githubusercontent.com/ymerj/HE-HA-control/main/genericComponentpm25Sensor.groovy\")",
-              "line": 28,
+              "line": 29,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "raw.githubusercontent.com",
@@ -379460,13 +381226,13 @@
               }
             }
           ],
-          "sourceBytes": 1942,
+          "sourceBytes": 2061,
           "sourceFetched": true,
-          "sourceSha256": "78a97f21ea7c5790375ae154d9c13b3fe35c9b26f4211344a80235be56373701",
+          "sourceSha256": "34a26297c3936dd2802874a2b4d345ea41bfbe179056b9bdf9e753b83f666fc0",
           "sourceUrl": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/genericComponentpm25Sensor.groovy"
         },
         {
-          "definitionLine": 29,
+          "definitionLine": 30,
           "definitionName": "Generic Component Number",
           "definitionNamespace": "community",
           "manifestName": "Generic Component Number",
@@ -379484,7 +381250,7 @@
             },
             {
               "evidence": "definition(name: \"Generic Component Number\", namespace: \"community\", author: \"community\", importUrl: \"https://raw.githubusercontent.com/ymerj/HE-HA-control/main/genericComponentNumber.groovy\")",
-              "line": 29,
+              "line": 30,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "raw.githubusercontent.com",
@@ -379493,13 +381259,13 @@
               }
             }
           ],
-          "sourceBytes": 2383,
+          "sourceBytes": 2502,
           "sourceFetched": true,
-          "sourceSha256": "7566be54eebc5484e2f1dd4ab3c411931aca80942421b81c0d81bec676f07cea",
+          "sourceSha256": "c6120157fd0043dacc719c2abb8ffab6cbe2f5b771966cdbb6af2612e4daab10",
           "sourceUrl": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/genericComponentNumber.groovy"
         },
         {
-          "definitionLine": 31,
+          "definitionLine": 32,
           "definitionName": "Generic Component Door Control",
           "definitionNamespace": "community",
           "manifestName": "Generic Component Door Control",
@@ -379517,7 +381283,7 @@
             },
             {
               "evidence": "definition(name: \"Generic Component Door Control\", namespace: \"community\", author: \"community\", importUrl: \"https://raw.githubusercontent.com/ymerj/HE-HA-control/main/genericComponentDoorControl.groovy\")",
-              "line": 31,
+              "line": 32,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "raw.githubusercontent.com",
@@ -379526,13 +381292,13 @@
               }
             }
           ],
-          "sourceBytes": 2520,
+          "sourceBytes": 2639,
           "sourceFetched": true,
-          "sourceSha256": "5723df282245f86d7888c22b07a7d97769b16b5a42dd4265cb07cfb28d25e321",
+          "sourceSha256": "096be9e7ed48db36dcd0126514f6a88fc406f5775a2524dda19d9eb1d5d63b4e",
           "sourceUrl": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/genericComponentDoorControl.groovy"
         },
         {
-          "definitionLine": 33,
+          "definitionLine": 34,
           "definitionName": "Generic Component Window Blind",
           "definitionNamespace": "community",
           "manifestName": "Generic Component Window Blind",
@@ -379550,7 +381316,7 @@
             },
             {
               "evidence": "definition(name: \"Generic Component Window Blind\", namespace: \"community\", author: \"community\", importUrl: \"https://raw.githubusercontent.com/ymerj/HE-HA-control/main/genericComponentWindowBlind.groovy\")",
-              "line": 33,
+              "line": 34,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "raw.githubusercontent.com",
@@ -379559,13 +381325,13 @@
               }
             }
           ],
-          "sourceBytes": 3273,
+          "sourceBytes": 3392,
           "sourceFetched": true,
-          "sourceSha256": "d7b14e44b213b64c292fe3f27b0b75b020e2af9b07d0c800d98b7ce0a7d9d56c",
+          "sourceSha256": "9e2662887a4ea10fcd6d579465d994710edf20b17faedb7e6bcb25226ce8633a",
           "sourceUrl": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/genericComponentWindowBlind.groovy"
         },
         {
-          "definitionLine": 28,
+          "definitionLine": 29,
           "definitionName": "Generic Component Pushable Button",
           "definitionNamespace": "community",
           "manifestName": "Generic Component Pushable Button",
@@ -379583,7 +381349,7 @@
             },
             {
               "evidence": "definition(name: \"Generic Component Pushable Button\", namespace: \"community\", author: \"community\", importUrl: \"https://raw.githubusercontent.com/ymerj/HE-HA-control/main/genericComponentPushableButton.groovy\")",
-              "line": 28,
+              "line": 29,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "raw.githubusercontent.com",
@@ -379592,13 +381358,13 @@
               }
             }
           ],
-          "sourceBytes": 1991,
+          "sourceBytes": 2114,
           "sourceFetched": true,
-          "sourceSha256": "9ed7a1bd097f7744b4d73ef1afe40a5d4ea238316140c93545aa8373d7354e1d",
+          "sourceSha256": "0d3f07a199c63b65f1dcb81fc571da6a4cceec5633cb05bf8f9c424c0e9277e4",
           "sourceUrl": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/genericComponentPushableButton.groovy"
         },
         {
-          "definitionLine": 35,
+          "definitionLine": 36,
           "definitionName": "HADB Generic Component Thermostat",
           "definitionNamespace": "community",
           "manifestName": "HADB Generic Component Thermostat",
@@ -379616,7 +381382,7 @@
             },
             {
               "evidence": "definition(name: 'HADB Generic Component Thermostat', namespace: 'community', author: 'community', importUrl: \"https://raw.githubusercontent.com/ymerj/HE-HA-control/main/HADBgenericComponentThermostat.groovy\")",
-              "line": 35,
+              "line": 36,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "raw.githubusercontent.com",
@@ -379626,18 +381392,18 @@
             },
             {
               "evidence": "if (logEnable) runIn(1800,logsOff)",
-              "line": 74,
+              "line": 76,
               "type": "SCHEDULING",
               "value": true
             }
           ],
-          "sourceBytes": 6062,
+          "sourceBytes": 6181,
           "sourceFetched": true,
-          "sourceSha256": "45099096ecef2fe47d77ec4b7462c13dfcb096e0dfae92f48a0845eea0fce708",
+          "sourceSha256": "8a0ddf58829c9aef75b5e022a797049f2d2c72af8dad3e6fb9fec9f68d5dd522",
           "sourceUrl": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/HADBgenericComponentThermostat.groovy"
         },
         {
-          "definitionLine": 20,
+          "definitionLine": 21,
           "definitionName": "HADB Generic Component Valve",
           "definitionNamespace": "community",
           "manifestName": "HADB Generic Component Valve",
@@ -379655,7 +381421,7 @@
             },
             {
               "evidence": "definition(name: \"HADB Generic Component Valve\", namespace: \"community\", author: \"community\", importUrl: \"https://raw.githubusercontent.com/ymerj/HE-HA-control/main/HADBgenericComponentValve.groovy\")",
-              "line": 20,
+              "line": 21,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "raw.githubusercontent.com",
@@ -379664,13 +381430,13 @@
               }
             }
           ],
-          "sourceBytes": 1944,
+          "sourceBytes": 2066,
           "sourceFetched": true,
-          "sourceSha256": "c985e4311168562be4d01a4f9cad2a92efe383007e27c80c7b8c325f6e565e8f",
+          "sourceSha256": "885b3eecc5959f39d2aba730add7ed7a2e2a6beeea26d0c4cc567c17f5baa982",
           "sourceUrl": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/HADBgenericComponentValve.groovy"
         },
         {
-          "definitionLine": 22,
+          "definitionLine": 23,
           "definitionName": "HADB Generic Component Humidifier",
           "definitionNamespace": "community",
           "manifestName": "HADB Generic Component Humidifier",
@@ -379688,7 +381454,7 @@
             },
             {
               "evidence": "definition(name: \"HADB Generic Component Humidifier\", namespace: \"community\", author: \"community\", importUrl: \"https://raw.githubusercontent.com/ymerj/HE-HA-control/main/HADBgenericComponentHumidifier.groovy\")",
-              "line": 22,
+              "line": 23,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "raw.githubusercontent.com",
@@ -379697,13 +381463,13 @@
               }
             }
           ],
-          "sourceBytes": 3013,
+          "sourceBytes": 3132,
           "sourceFetched": true,
-          "sourceSha256": "3cb3c9e33954212dc5adf70078281fe352dd3c8b7ae87edd34976010b2d4ab5b",
+          "sourceSha256": "055107d1718d8ded5c2ebf25ccbcf55bcf8d33682fae8fe276b766a8fa76197a",
           "sourceUrl": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/HADBgenericComponentHumidifier.groovy"
         },
         {
-          "definitionLine": 20,
+          "definitionLine": 21,
           "definitionName": "HADB Generic Component Event",
           "definitionNamespace": "community",
           "manifestName": "HADB Generic Component Event",
@@ -379721,7 +381487,7 @@
             },
             {
               "evidence": "definition(name: \"HADB Generic Component Event\", namespace: \"community\", author: \"community\", importUrl: \"https://raw.githubusercontent.com/ymerj/HE-HA-control/main/HADBgenericComponentEvent.groovy\")",
-              "line": 20,
+              "line": 21,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "raw.githubusercontent.com",
@@ -379730,13 +381496,13 @@
               }
             }
           ],
-          "sourceBytes": 2312,
+          "sourceBytes": 2419,
           "sourceFetched": true,
-          "sourceSha256": "fbbb4e00c695ceadf15cbaa6939dc7bb9899f0c317fb608c48b089d1ccabc80b",
+          "sourceSha256": "f83dd21bea9b24e4a46c6a1fe978d423641f04e0e7ac9013b12e3ed6903df9ff",
           "sourceUrl": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/HADBgenericComponentEvent.groovy"
         },
         {
-          "definitionLine": 44,
+          "definitionLine": 45,
           "definitionName": "HADB Generic Component Occupancy Sensor",
           "definitionNamespace": "community",
           "manifestName": "HADB Generic Component Occupancy Sensor",
@@ -379754,7 +381520,7 @@
             },
             {
               "evidence": "definition(name: \"HADB Generic Component Occupancy Sensor\", namespace: \"community\", author: \"community\", importUrl: \"https://raw.githubusercontent.com/ymerj/HE-HA-control/main/HADBgenericComponentOccupancySensor.groovy\")",
-              "line": 44,
+              "line": 45,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "raw.githubusercontent.com",
@@ -379763,13 +381529,13 @@
               }
             }
           ],
-          "sourceBytes": 3831,
+          "sourceBytes": 3951,
           "sourceFetched": true,
-          "sourceSha256": "7511684c579fef7968bc561ed9b4f8aebec80186e6878d536172838d0837583f",
+          "sourceSha256": "5af992372e36499af296663b3311c662bfe2ddff52d15c307d90831a506be47d",
           "sourceUrl": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/HADBgenericComponentOccupancySensor.groovy"
         },
         {
-          "definitionLine": 29,
+          "definitionLine": 30,
           "definitionName": "HADB Generic Component Text",
           "definitionNamespace": "community",
           "manifestName": "HADB Generic Component Text",
@@ -379787,7 +381553,7 @@
             },
             {
               "evidence": "definition(name: \"HADB Generic Component Text\", namespace: \"community\", author: \"community\", importUrl: \"https://raw.githubusercontent.com/ymerj/HE-HA-control/main/HADBgenericComponentText.groovy\")",
-              "line": 29,
+              "line": 30,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "raw.githubusercontent.com",
@@ -379796,13 +381562,13 @@
               }
             }
           ],
-          "sourceBytes": 2118,
+          "sourceBytes": 2243,
           "sourceFetched": true,
-          "sourceSha256": "4b5a48bfe7a1db2268d3d0ee57c45f244fe511ef11e5e9ad100d83ce62299d9e",
+          "sourceSha256": "cf31a749fe3757e46ed0013f327af77c49883434863bde20ce4f40f8e1118aea",
           "sourceUrl": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/HADBgenericComponentText.groovy"
         },
         {
-          "definitionLine": 27,
+          "definitionLine": 28,
           "definitionName": "HADB Generic Component Vacuum",
           "definitionNamespace": "community",
           "manifestName": "HADB Generic Component Vacuum",
@@ -379820,7 +381586,7 @@
             },
             {
               "evidence": "definition(name: \"HADB Generic Component Vacuum\", namespace: \"community\", author: \"community\", importUrl: \"https://raw.githubusercontent.com/ymerj/HE-HA-control/main/HADBgenericComponentVacuum.groovy\")",
-              "line": 27,
+              "line": 28,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "raw.githubusercontent.com",
@@ -379829,13 +381595,13 @@
               }
             }
           ],
-          "sourceBytes": 2787,
+          "sourceBytes": 2908,
           "sourceFetched": true,
-          "sourceSha256": "649a0f1786a69a921077922731e4d7bde1ba3637cbff0046fbad721e49ecd060",
+          "sourceSha256": "661e1c708c8ff26443b38680fa2a43ab962ff6f2e91121be829876ccabddfc8e",
           "sourceUrl": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/HADBgenericComponentVacuum.groovy"
         },
         {
-          "definitionLine": 32,
+          "definitionLine": 33,
           "definitionName": "HADB Generic Component Media Player",
           "definitionNamespace": "community",
           "manifestName": "HADB Generic Component Media Player",
@@ -379853,7 +381619,7 @@
             },
             {
               "evidence": "definition(name: \"HADB Generic Component Media Player\", namespace: \"community\", author: \"community\", importUrl: \"https://raw.githubusercontent.com/ymerj/HE-HA-control/main/HADBgenericComponentMediaPlayer.groovy\")",
-              "line": 32,
+              "line": 33,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "raw.githubusercontent.com",
@@ -379862,13 +381628,13 @@
               }
             }
           ],
-          "sourceBytes": 5826,
+          "sourceBytes": 5943,
           "sourceFetched": true,
-          "sourceSha256": "834e51f5365ed6bd5b1baac4a19ac1d0f44f7a7b313d3a1f1950812f3b234075",
+          "sourceSha256": "1ae021dc2763dd7ea0349660fd9d7ecd370bff410372678162a1d156c57bb438",
           "sourceUrl": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/HADBgenericComponentMediaPlayer.groovy"
         },
         {
-          "definitionLine": 27,
+          "definitionLine": 28,
           "definitionName": "HADB Generic Component Select",
           "definitionNamespace": "community",
           "manifestName": "HADB Generic Component Select",
@@ -379886,7 +381652,7 @@
             },
             {
               "evidence": "definition(name: \"HADB Generic Component Select\", namespace: \"community\", author: \"community\", importUrl: \"https://raw.githubusercontent.com/ymerj/HE-HA-control/main/HADBgenericComponentSelect.groovy\")",
-              "line": 27,
+              "line": 28,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "raw.githubusercontent.com",
@@ -379895,9 +381661,9 @@
               }
             }
           ],
-          "sourceBytes": 2174,
+          "sourceBytes": 2295,
           "sourceFetched": true,
-          "sourceSha256": "ba7aeb202afecb24a19fae354a48b237420c4111c5e250aea5d3886a0aa86b9a",
+          "sourceSha256": "d171d35a0abc28b01a24b7e9f2c737a3c6017588b7a64decd95fe6d141fe7ae3",
           "sourceUrl": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/HADBgenericComponentSelect.groovy"
         },
         {
@@ -379928,13 +381694,13 @@
               }
             }
           ],
-          "sourceBytes": 1811,
+          "sourceBytes": 1929,
           "sourceFetched": true,
-          "sourceSha256": "9f9702341458ee3881e50f76c063c16e18e4414bfc560d9fd205cac0c2ddf947",
+          "sourceSha256": "43ee90b8c38daf14bd6117083eac9bfe1d21fd0dc64b75d8299b87cf3d39b778",
           "sourceUrl": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/HADBgenericComponentGasDetector.groovy"
         },
         {
-          "definitionLine": 27,
+          "definitionLine": 28,
           "definitionName": "HADB Generic Component Lock",
           "definitionNamespace": "community",
           "manifestName": "HADB Generic Component Lock",
@@ -379952,7 +381718,7 @@
             },
             {
               "evidence": "definition(name: \"HADB Generic Component Lock\", namespace: \"community\", author: \"community\", importUrl: \"https://raw.githubusercontent.com/ymerj/HE-HA-control/main/HADBgenericComponentLock.groovy\")",
-              "line": 27,
+              "line": 28,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "raw.githubusercontent.com",
@@ -379961,13 +381727,13 @@
               }
             }
           ],
-          "sourceBytes": 2019,
+          "sourceBytes": 2142,
           "sourceFetched": true,
-          "sourceSha256": "cf63f82ac86b981ed8a9a83fb86f88d3a5d85668ce699d9ae1cbce9bbdc55276",
+          "sourceSha256": "03207988ef5abf7d9aef1b7b0fd62500501e33fa07b307ebcef47930d6d83629",
           "sourceUrl": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/HADBgenericComponentLock.groovy"
         },
         {
-          "definitionLine": 22,
+          "definitionLine": 23,
           "definitionName": "HADB Generic Component Siren",
           "definitionNamespace": "community",
           "manifestName": "HADB Generic Component Siren",
@@ -379985,7 +381751,7 @@
             },
             {
               "evidence": "definition(name: \"HADB Generic Component Siren\", namespace: \"community\", author: \"Yves Mercier\", importUrl: \"https://raw.githubusercontent.com/ymerj/HE-HA-control/main/HADBgenericComponentSiren.groovy\")",
-              "line": 22,
+              "line": 23,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "raw.githubusercontent.com",
@@ -379994,13 +381760,13 @@
               }
             }
           ],
-          "sourceBytes": 2473,
+          "sourceBytes": 2595,
           "sourceFetched": true,
-          "sourceSha256": "bdce6353548be4111d59693aab052bca21a6e1338143911dabbb8312a119335a",
+          "sourceSha256": "4510d85d4cdfeda8381665c96f1894dfc0ce1ffac34b5c32d91a2d57e9a5f824",
           "sourceUrl": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/HADBgenericComponentSiren.groovy"
         },
         {
-          "definitionLine": 27,
+          "definitionLine": 28,
           "definitionName": "HADB Generic Component Scene",
           "definitionNamespace": "community",
           "manifestName": "HADB Generic Component Scene",
@@ -380018,7 +381784,7 @@
             },
             {
               "evidence": "definition(name: \"HADB Generic Component Scene\", namespace: \"community\", author: \"community\", importUrl: \"https://raw.githubusercontent.com/ymerj/HE-HA-control/main/HADBgenericComponentScene.groovy\")",
-              "line": 27,
+              "line": 28,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "raw.githubusercontent.com",
@@ -380027,13 +381793,13 @@
               }
             }
           ],
-          "sourceBytes": 1925,
+          "sourceBytes": 2046,
           "sourceFetched": true,
-          "sourceSha256": "381344eb485df95c55dc436ba662ed08751b7186d3d281f166342361ab6ea491",
+          "sourceSha256": "a55f73684193eb8df34e345db9b771ba7cc5b8c70c75ba4729f18b62b066dbe4",
           "sourceUrl": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/HADBgenericComponentScene.groovy"
         },
         {
-          "definitionLine": 27,
+          "definitionLine": 28,
           "definitionName": "HADB generic Component DateTime",
           "definitionNamespace": "community",
           "manifestName": "HADB Generic Component DateTime",
@@ -380051,7 +381817,7 @@
             },
             {
               "evidence": "definition(name: \"HADB generic Component DateTime\", namespace: \"community\", author: \"community\", importUrl: \"https://raw.githubusercontent.com/ymerj/HE-HA-control/main/HADBgenericComponentDateTime.groovy\")",
-              "line": 27,
+              "line": 28,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "raw.githubusercontent.com",
@@ -380060,13 +381826,13 @@
               }
             }
           ],
-          "sourceBytes": 2211,
+          "sourceBytes": 2330,
           "sourceFetched": true,
-          "sourceSha256": "54f98515ec2d7c321940828240f08ec1a10009a8eae5c46a24263e7967b8b13e",
+          "sourceSha256": "588f0ec1d19aa2ffe779b3bca93d08a60965f0044d1c07f4a304b552863f7503",
           "sourceUrl": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/HADBgenericComponentDateTime.groovy"
         },
         {
-          "definitionLine": 27,
+          "definitionLine": 28,
           "definitionName": "HADB Generic Component Notify",
           "definitionNamespace": "community",
           "manifestName": "HADB Generic Component Notify",
@@ -380084,7 +381850,7 @@
             },
             {
               "evidence": "definition(name: \"HADB Generic Component Notify\", namespace: \"community\", author: \"community\", importUrl: \"https://raw.githubusercontent.com/ymerj/HE-HA-control/main/HADBgenericComponentNotify.groovy\")",
-              "line": 27,
+              "line": 28,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "raw.githubusercontent.com",
@@ -380093,13 +381859,13 @@
               }
             }
           ],
-          "sourceBytes": 2205,
+          "sourceBytes": 2330,
           "sourceFetched": true,
-          "sourceSha256": "bbbac61a58f94d25a792a96eafdcf7d33cfd9d7e79c4954e2c724aad6e9c31e0",
+          "sourceSha256": "eb3ffda83488cb5344b0f9559209fe0b0a9607b6b0a19da8847e63329ef4c5d7",
           "sourceUrl": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/HADBgenericComponentNotify.groovy"
         },
         {
-          "definitionLine": 27,
+          "definitionLine": 28,
           "definitionName": "HADB Generic Component Current Meter",
           "definitionNamespace": "community",
           "manifestName": "HADB Generic Component Current Meter",
@@ -380117,7 +381883,7 @@
             },
             {
               "evidence": "definition(name: \"HADB Generic Component Current Meter\", namespace: \"community\", author: \"community\", importUrl: \"https://raw.githubusercontent.com/ymerj/HE-HA-control/main/HADBgenericComponentCurrentMeter.groovy\")",
-              "line": 27,
+              "line": 28,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "raw.githubusercontent.com",
@@ -380126,13 +381892,13 @@
               }
             }
           ],
-          "sourceBytes": 1839,
+          "sourceBytes": 1960,
           "sourceFetched": true,
-          "sourceSha256": "2483daf9dbf64a57c40be1a8d1f9d7d45e573de22f40b9ffbd9884ff6cdd61ce",
+          "sourceSha256": "f68965abfdb5b4385eaeafde339876d9549f7576f5ca3505f9a05656a5238015",
           "sourceUrl": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/HADBgenericComponentCurrentMeter.groovy"
         },
         {
-          "definitionLine": 27,
+          "definitionLine": 28,
           "definitionName": "HADB Generic Component Panel",
           "definitionNamespace": "community",
           "manifestName": "HADB Generic Component Panel",
@@ -380150,7 +381916,7 @@
             },
             {
               "evidence": "definition(name: \"HADB Generic Component Panel\", namespace: \"community\", author: \"community\", importUrl: \"https://raw.githubusercontent.com/ymerj/HE-HA-control/main/HADBgenericComponentPanel.groovy\")",
-              "line": 27,
+              "line": 28,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "raw.githubusercontent.com",
@@ -380159,13 +381925,13 @@
               }
             }
           ],
-          "sourceBytes": 2614,
+          "sourceBytes": 2735,
           "sourceFetched": true,
-          "sourceSha256": "281cee1f0657ff6658f2dfa1ce0b636312d3bdbdbcca89636f7dcda09c3cdfae",
+          "sourceSha256": "db72ed467ce2132ca3909f4bf7778ef0df28c71f6fa3f356f108902fa8a9ea00",
           "sourceUrl": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/HADBgenericComponentPanel.groovy"
         },
         {
-          "definitionLine": 27,
+          "definitionLine": 28,
           "definitionName": "HADB Generic Component Lawn Mower",
           "definitionNamespace": "community",
           "manifestName": "HADB Generic Component Lawn Mower",
@@ -380183,7 +381949,7 @@
             },
             {
               "evidence": "definition(name: \"HADB Generic Component Lawn Mower\", namespace: \"community\", author: \"community\", importUrl: \"https://raw.githubusercontent.com/ymerj/HE-HA-control/main/HADBgenericComponentLawnMower.groovy\")",
-              "line": 27,
+              "line": 28,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "raw.githubusercontent.com",
@@ -380192,13 +381958,13 @@
               }
             }
           ],
-          "sourceBytes": 2220,
+          "sourceBytes": 2339,
           "sourceFetched": true,
-          "sourceSha256": "73d558e58d37532923a0a3033b41a2d209c38f8cc23f66365d4245f14cac68d9",
+          "sourceSha256": "133f6796fb52b3582027138d96900ba206d0b485482a8996381cc32b43e9ef4d",
           "sourceUrl": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/HADBgenericComponentLawnMower.groovy"
         },
         {
-          "definitionLine": 27,
+          "definitionLine": 28,
           "definitionName": "HADB Generic Component Signal Strength Sensor",
           "definitionNamespace": "community",
           "manifestName": "HADB Generic Component Signal Strength Sensor",
@@ -380216,7 +381982,7 @@
             },
             {
               "evidence": "definition(name: \"HADB Generic Component Signal Strength Sensor\", namespace: \"community\", author: \"community\", importUrl: \"https://raw.githubusercontent.com/ymerj/HE-HA-control/main/HADBgenericComponentSignalStrengthSensor.groovy\")",
-              "line": 27,
+              "line": 28,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "raw.githubusercontent.com",
@@ -380225,10 +381991,175 @@
               }
             }
           ],
-          "sourceBytes": 1922,
+          "sourceBytes": 2044,
           "sourceFetched": true,
-          "sourceSha256": "4aa403b57e0d2d837752cc470a1d443f56e55fa5d2e9bf4c6faa5ced858002e7",
+          "sourceSha256": "a700688d61c782dce43e54b52eee5bd42f3974adda730c279a532ea886030d34",
           "sourceUrl": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/HADBgenericComponentSignalStrengthSensor.groovy"
+        },
+        {
+          "definitionLine": 27,
+          "definitionName": "HADB Generic Component Voltage Sensor",
+          "definitionNamespace": "community",
+          "manifestName": "HADB Generic Component Voltage Sensor",
+          "manifestNamespace": "community",
+          "observations": [
+            {
+              "evidence": "http://www.apache.org/licenses/LICENSE-2.0",
+              "line": 9,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "www.apache.org",
+                "scheme": "http",
+                "url": "http://www.apache.org/licenses/LICENSE-2.0"
+              }
+            },
+            {
+              "evidence": "definition(name: \"HADB Generic Component Voltage Sensor\", namespace: \"community\", author: \"community\", importUrl: \"https://raw.githubusercontent.com/ymerj/HE-HA-control/main/HADBgenericComponentVoltageSensor.groovy\")",
+              "line": 27,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "raw.githubusercontent.com",
+                "scheme": "https",
+                "url": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/HADBgenericComponentVoltageSensor.groovy"
+              }
+            }
+          ],
+          "sourceBytes": 1906,
+          "sourceFetched": true,
+          "sourceSha256": "288dfd4b6353addce102d5d34e3ec78f6f104d91bbab319fb64d03428310e297",
+          "sourceUrl": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/HADBgenericComponentVoltageSensor.groovy"
+        },
+        {
+          "definitionLine": 27,
+          "definitionName": "HADB Generic Component Temperature Sensor",
+          "definitionNamespace": "community",
+          "manifestName": "HADB Generic Component Temperature Sensor",
+          "manifestNamespace": "community",
+          "observations": [
+            {
+              "evidence": "http://www.apache.org/licenses/LICENSE-2.0",
+              "line": 9,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "www.apache.org",
+                "scheme": "http",
+                "url": "http://www.apache.org/licenses/LICENSE-2.0"
+              }
+            },
+            {
+              "evidence": "definition(name: \"HADB Generic Component Temperature Sensor\", namespace: \"community\", author: \"community\", importUrl: \"https://raw.githubusercontent.com/ymerj/HE-HA-control/main/HADBgenericComponentTemperatureSensor.groovy\")",
+              "line": 27,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "raw.githubusercontent.com",
+                "scheme": "https",
+                "url": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/HADBgenericComponentTemperatureSensor.groovy"
+              }
+            }
+          ],
+          "sourceBytes": 2250,
+          "sourceFetched": true,
+          "sourceSha256": "dbd745782e306e3c2894dddea613de967f006779d0c3f33633fed04cbcbef558",
+          "sourceUrl": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/HADBgenericComponentTemperatureSensor.groovy"
+        },
+        {
+          "definitionLine": 27,
+          "definitionName": "HADB Generic Component Power Meter",
+          "definitionNamespace": "community",
+          "manifestName": "HADB Generic Component Power Meter",
+          "manifestNamespace": "community",
+          "observations": [
+            {
+              "evidence": "http://www.apache.org/licenses/LICENSE-2.0",
+              "line": 9,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "www.apache.org",
+                "scheme": "http",
+                "url": "http://www.apache.org/licenses/LICENSE-2.0"
+              }
+            },
+            {
+              "evidence": "definition(name: \"HADB Generic Component Power Meter\", namespace: \"community\", author: \"community\", importUrl: \"https://raw.githubusercontent.com/ymerj/HE-HA-control/main/HADBgenericComponentPowerMeter.groovy\")",
+              "line": 27,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "raw.githubusercontent.com",
+                "scheme": "https",
+                "url": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/HADBgenericComponentPowerMeter.groovy"
+              }
+            }
+          ],
+          "sourceBytes": 1890,
+          "sourceFetched": true,
+          "sourceSha256": "ecb7f2eadb7effa4ea2a42c3e2a5e31f4aefa692f929216918148bc30e6c77ba",
+          "sourceUrl": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/HADBgenericComponentPowerMeter.groovy"
+        },
+        {
+          "definitionLine": 27,
+          "definitionName": "HADB Generic Component Humidity Sensor",
+          "definitionNamespace": "community",
+          "manifestName": "HADB Generic Component Humidity Sensor",
+          "manifestNamespace": "community",
+          "observations": [
+            {
+              "evidence": "http://www.apache.org/licenses/LICENSE-2.0",
+              "line": 9,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "www.apache.org",
+                "scheme": "http",
+                "url": "http://www.apache.org/licenses/LICENSE-2.0"
+              }
+            },
+            {
+              "evidence": "definition(name: \"HADB Generic Component Humidity Sensor\", namespace: \"community\", author: \"community\", importUrl: \"https://raw.githubusercontent.com/ymerj/HE-HA-control/main/HADBgenericComponentHumiditySensor.groovy\")",
+              "line": 27,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "raw.githubusercontent.com",
+                "scheme": "https",
+                "url": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/HADBgenericComponentHumiditySensor.groovy"
+              }
+            }
+          ],
+          "sourceBytes": 2246,
+          "sourceFetched": true,
+          "sourceSha256": "19f2f258a77e1f19c75467413a37ba8e5b856cc4842361fc490ab2b080133364",
+          "sourceUrl": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/HADBgenericComponentHumiditySensor.groovy"
+        },
+        {
+          "definitionLine": 27,
+          "definitionName": "HADB Generic Component Energy Meter",
+          "definitionNamespace": "community",
+          "manifestName": "HADB Generic Component Energy Meter",
+          "manifestNamespace": "community",
+          "observations": [
+            {
+              "evidence": "http://www.apache.org/licenses/LICENSE-2.0",
+              "line": 9,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "www.apache.org",
+                "scheme": "http",
+                "url": "http://www.apache.org/licenses/LICENSE-2.0"
+              }
+            },
+            {
+              "evidence": "definition(name: \"HADB Generic Component Energy Meter\", namespace: \"community\", author: \"community\", importUrl: \"https://raw.githubusercontent.com/ymerj/HE-HA-control/main/HADBgenericComponentEnergyMeter.groovy\")",
+              "line": 27,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "raw.githubusercontent.com",
+                "scheme": "https",
+                "url": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/HADBgenericComponentEnergyMeter.groovy"
+              }
+            }
+          ],
+          "sourceBytes": 1894,
+          "sourceFetched": true,
+          "sourceSha256": "c91922126fd79771ecb035b2db860fc313a739167cd16f76167cb6c5ea193a15",
+          "sourceUrl": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/HADBgenericComponentEnergyMeter.groovy"
         }
       ],
       "manifestFetched": true,
@@ -380247,7 +382178,7 @@
         "Tools & Utilities",
         "Water"
       ],
-      "version": "2.33"
+      "version": "2.34"
     },
     {
       "apps": [
@@ -381115,18 +383046,18 @@
   "repositoriesFetched": 231,
   "repositoryCount": 232,
   "schemaVersion": "1",
-  "snapshotGenerated": "2026-12-13T13:40:35Z",
+  "snapshotGenerated": "2026-12-14T14:35:07Z",
   "source": "https://raw.githubusercontent.com/HubitatCommunity/hubitat-packagerepositories/master/repositories.json",
   "sourceAnalysisVersion": "1",
   "sourcePassCompleted": true,
   "sourceStats": {
-    "componentsAttempted": 2475,
+    "componentsAttempted": 2486,
     "componentsFailed": 10,
-    "componentsFetched": 2465,
-    "componentsWithObservations": 2324,
-    "definitionsVerified": 2454,
-    "distinctSourceUrls": 2459,
+    "componentsFetched": 2476,
+    "componentsWithObservations": 2335,
+    "definitionsVerified": 2465,
+    "distinctSourceUrls": 2470,
     "sourceUrlsFailed": 10,
-    "sourceUrlsFetched": 2449
+    "sourceUrlsFetched": 2460
   }
 }

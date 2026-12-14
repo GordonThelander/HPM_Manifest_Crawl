@@ -4,7 +4,7 @@
     "browserOnly": true,
     "uploadsHubInventory": false
   },
-  "recordCount": 517,
+  "recordCount": 519,
   "records": [
     {
       "author": null,
@@ -4290,7 +4290,7 @@
       "kind": "APP",
       "lifecycleFlags": [],
       "links": {
-        "community": "https://community.hubitat.com/t/release-hubitat-automation-map/165524",
+        "community": "https://community.hubitat.com/t/release-hai-engine-automation-rules-in-plain-words-with-a-browser-editor/167631",
         "documentation": "https://github.com/GordonThelander/HAI-Engine/blob/main/docs/user-guide.md"
       },
       "networkEvidence": {
@@ -9450,6 +9450,47 @@
       "summary": "Multi-day forecast for Hubitat: a dashboard tile plus device attributes for rules (Open-Meteo, NWS, OpenWeatherMap, or keyed provider)."
     },
     {
+      "author": "Jamie Curnow",
+      "authority": "HPM_PACKAGE",
+      "definitionIdentities": [
+        {
+          "basis": "manifestIdentity",
+          "name": "Offsite Backup",
+          "namespace": "Jamie Curnow"
+        },
+        {
+          "basis": "sourceIdentity",
+          "name": "Offsite Backup",
+          "namespace": "offsitebackup"
+        }
+      ],
+      "displayName": "Offsite Backup",
+      "evidenceChecks": {
+        "communityLink": "MISSING",
+        "definitionIdentity": "MISMATCH",
+        "documentationLink": "PRESENT",
+        "httpsTransport": "PASS",
+        "manifestFetch": "PASS",
+        "sourceFetch": "PASS"
+      },
+      "id": "hpm:e6a9ef88-1002-44db-a8ef-2f60baaa3a65",
+      "kind": "APP",
+      "lifecycleFlags": [],
+      "links": {
+        "documentation": "https://github.com/jc21/hubitat-offsite-backup",
+        "source": "https://raw.githubusercontent.com/jc21/hubitat-offsite-backup/main/offsite-backup.groovy"
+      },
+      "networkEvidence": {
+        "classification": "INSUFFICIENT",
+        "reviewed": false
+      },
+      "packageName": "Offsite Backup",
+      "qualityFlags": [
+        "IDENTITY_MISMATCH"
+      ],
+      "summary": "Periodically creates a full hub backup and pushes it to a GitHub repo and/or an HTTP endpoint."
+    },
+    {
       "author": "Taylor Brown(@thecloudtaylor)",
       "authority": "HPM_PACKAGE",
       "definitionIdentities": [
@@ -11214,6 +11255,42 @@
         "IDENTITY_MISMATCH"
       ],
       "summary": "A Parent App with children to set two switches to always be inversed to each other.  Can be disabled with its own switch.  Useful for folks who hate boolean!"
+    },
+    {
+      "author": "Rayzurbock",
+      "authority": "HPM_PACKAGE",
+      "definitionIdentities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "BigTalker3-Child-DEV",
+          "namespace": "rayzurbock"
+        },
+        {
+          "basis": "sourceIdentity",
+          "name": "BigTalker3-Parent-DEV",
+          "namespace": "rayzurbock"
+        }
+      ],
+      "displayName": "BigTalker3-DEV",
+      "evidenceChecks": {
+        "communityLink": "MISSING",
+        "definitionIdentity": "MATCH",
+        "documentationLink": "MISSING",
+        "httpsTransport": "PASS",
+        "manifestFetch": "PASS",
+        "sourceFetch": "PASS"
+      },
+      "id": "manifest:2e5221d79cf04cf726c4",
+      "kind": "APP",
+      "lifecycleFlags": [],
+      "links": {},
+      "networkEvidence": {
+        "classification": "INSUFFICIENT",
+        "reviewed": false
+      },
+      "packageName": "BigTalker3-DEV",
+      "qualityFlags": [],
+      "summary": "Development builds of BigTalker3 for beta testing. Installs alongside the stable release."
     },
     {
       "author": "Sebastian YEPES FERNANDEZ",
@@ -17541,5 +17618,5 @@
     }
   ],
   "schemaVersion": "1.0",
-  "snapshotGenerated": "2026-12-13T13:40:35Z"
+  "snapshotGenerated": "2026-12-14T14:35:07Z"
 }

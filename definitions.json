@@ -1,6 +1,6 @@
 {
   "dataset": "definitions",
-  "definitionCount": 2475,
+  "definitionCount": 2486,
   "definitions": [
     {
       "id": "definition:706834b0d3ee09dcb183",
@@ -3422,6 +3422,57 @@
       "sourceIdentity": {
         "name": "Linktap MQTT Controller",
         "namespace": "HE_pfta"
+      }
+    },
+    {
+      "id": "definition:09ae911f61a68729daa9",
+      "kind": "DRIVER",
+      "manifestIdentity": {
+        "name": "B-hyve Connector",
+        "namespace": "gordonthelander"
+      },
+      "observationCounts": {
+        "CHILD_DEVICE_ACCESS": 2,
+        "CHILD_DEVICE_CREATE": 1,
+        "HTTP_CALL": 2,
+        "NETWORK_URL_LITERAL": 2,
+        "SCHEDULING": 10,
+        "WEBSOCKET_INTERFACE": 5
+      },
+      "packageId": "hpm:19396af4-e594-4a02-a644-78d1281b8b39",
+      "source": {
+        "bytes": 24462,
+        "definitionLine": 19,
+        "fetched": true,
+        "sha256": "78b67bca482edd0c4d2fe73b25fc663712ab6598f8e3ecb8644c3a19b095fe7d",
+        "url": "https://raw.githubusercontent.com/GordonThelander/hubitat-bhyve/main/drivers/B_hyve_Connector_Driver.groovy"
+      },
+      "sourceIdentity": {
+        "name": "B-hyve Connector",
+        "namespace": "gordonthelander"
+      }
+    },
+    {
+      "id": "definition:d77d2109087728c88fa1",
+      "kind": "DRIVER",
+      "manifestIdentity": {
+        "name": "B-hyve Zone",
+        "namespace": "gordonthelander"
+      },
+      "observationCounts": {
+        "NETWORK_URL_LITERAL": 1
+      },
+      "packageId": "hpm:19396af4-e594-4a02-a644-78d1281b8b39",
+      "source": {
+        "bytes": 1667,
+        "definitionLine": 14,
+        "fetched": true,
+        "sha256": "f7cdea74d77a5caedce766ca000caba625cbba3482fbd88907c351b202e6d9c5",
+        "url": "https://raw.githubusercontent.com/GordonThelander/hubitat-bhyve/main/drivers/B_hyve_Zone_Driver.groovy"
+      },
+      "sourceIdentity": {
+        "name": "B-hyve Zone",
+        "namespace": "gordonthelander"
       }
     },
     {
@@ -9955,7 +10006,7 @@
         "CAPABILITY_REFERENCE": 1,
         "EVENT_SUBSCRIPTION": 5,
         "HTTP_CALL": 17,
-        "NETWORK_URL_LITERAL": 21,
+        "NETWORK_URL_LITERAL": 22,
         "OAUTH_ACCESS_TOKEN": 5,
         "OAUTH_API_MAPPINGS": 1,
         "OAUTH_ENABLED": 1,
@@ -9963,10 +10014,10 @@
       },
       "packageId": "hpm:4d7a2e91-0c35-4b8f-a6e2-9f1c3b5d7e80",
       "source": {
-        "bytes": 550052,
+        "bytes": 550163,
         "definitionLine": 14,
         "fetched": true,
-        "sha256": "7a541ca3f892c66c33bd1096349de2a590f9772b6f1aa69c8671641ac1d6c09a",
+        "sha256": "1b6d6cb0e599e4384346e05e0ccc4d0204bf755fdef1571b1c8b5e34f77d92e9",
         "url": "https://raw.githubusercontent.com/GordonThelander/HAI-Engine/main/apps/hai_engine_app.groovy"
       },
       "sourceIdentity": {
@@ -34057,6 +34108,32 @@
       }
     },
     {
+      "id": "definition:90f9b5d648e82aabca55",
+      "kind": "APP",
+      "manifestIdentity": {
+        "name": "Offsite Backup",
+        "namespace": "Jamie Curnow"
+      },
+      "observationCounts": {
+        "CAPABILITY_REFERENCE": 1,
+        "HTTP_CALL": 5,
+        "NETWORK_URL_LITERAL": 6,
+        "SCHEDULING": 3
+      },
+      "packageId": "hpm:e6a9ef88-1002-44db-a8ef-2f60baaa3a65",
+      "source": {
+        "bytes": 6054,
+        "definitionLine": 13,
+        "fetched": true,
+        "sha256": "8717376f5fd64fa4ecf53da2065e73a82fa4cb6b013f6de3d2ba66cd89478154",
+        "url": "https://raw.githubusercontent.com/jc21/hubitat-offsite-backup/main/offsite-backup.groovy"
+      },
+      "sourceIdentity": {
+        "name": "Offsite Backup",
+        "namespace": "offsitebackup"
+      }
+    },
+    {
       "id": "definition:18f6ab9eac4a3623e27b",
       "kind": "DRIVER",
       "manifestIdentity": {
@@ -38983,10 +39060,10 @@
       },
       "packageId": "manifest:1fb36d6ab3dd1abe2238",
       "source": {
-        "bytes": 284118,
-        "definitionLine": 100,
+        "bytes": 288622,
+        "definitionLine": 104,
         "fetched": true,
-        "sha256": "9ff4969d59acd0821ced82fec52b13ea0fca486ea2457d53e2acb7031a0d2f15",
+        "sha256": "020d03a6d231e13a3382a7d1a1b7f4f6cae9af9778db1020de83c70f8151877b",
         "url": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/main/Reolink%20Integration/ParentApp.groovy"
       },
       "sourceIdentity": {
@@ -39004,14 +39081,14 @@
       "observationCounts": {
         "HTTP_CALL": 1,
         "NETWORK_URL_LITERAL": 1,
-        "SCHEDULING": 3
+        "SCHEDULING": 5
       },
       "packageId": "manifest:1fb36d6ab3dd1abe2238",
       "source": {
-        "bytes": 26570,
-        "definitionLine": 36,
+        "bytes": 30079,
+        "definitionLine": 39,
         "fetched": true,
-        "sha256": "b95a700f104e0be7064c559b64c7def23df03c6002a59419e4b3f3bcac34be39",
+        "sha256": "be43087942286e804876d5fd82122e84932627cc567498ae19a382e50640458f",
         "url": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/main/Reolink%20Integration/CameraDriver.groovy"
       },
       "sourceIdentity": {
@@ -39031,10 +39108,10 @@
       },
       "packageId": "manifest:1fb36d6ab3dd1abe2238",
       "source": {
-        "bytes": 8996,
-        "definitionLine": 36,
+        "bytes": 9445,
+        "definitionLine": 38,
         "fetched": true,
-        "sha256": "5cb75d002bfcbff39c7883ca6bebfb5a83280738bff6dd34f93edd0189ff02f4",
+        "sha256": "d790621cb84e1618767332a4a90d7151fcbde64d9d5010af1f0e53baae05ba5f",
         "url": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/main/Reolink%20Integration/StandaloneDevices.groovy"
       },
       "sourceIdentity": {
@@ -39056,10 +39133,10 @@
       },
       "packageId": "manifest:1fb36d6ab3dd1abe2238",
       "source": {
-        "bytes": 22132,
-        "definitionLine": 34,
+        "bytes": 22289,
+        "definitionLine": 36,
         "fetched": true,
-        "sha256": "40b8e3bf3d63ab79d833929a720bb7d2cc047ba46b4bba04c0dce16c193d4b93",
+        "sha256": "f9f56c296aa9bdc312828ff3ac468ec84ccf730f7ff3a8912226c9fa5487e756",
         "url": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/main/Reolink%20Integration/DoorbellDriver.groovy"
       },
       "sourceIdentity": {
@@ -39081,10 +39158,10 @@
       },
       "packageId": "manifest:1fb36d6ab3dd1abe2238",
       "source": {
-        "bytes": 58113,
-        "definitionLine": 56,
+        "bytes": 58562,
+        "definitionLine": 58,
         "fetched": true,
-        "sha256": "80db13d92831f7b16aeec64aa2d6ddc86ef0fb22440db72f5133f9364f0785cc",
+        "sha256": "6d0911ec47c251215ec5ea7660a65b2f98a727e7b6cce8d660c318d5a84e787c",
         "url": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/main/Reolink%20Integration/ReolinkDeviceBridge.groovy"
       },
       "sourceIdentity": {
@@ -40122,6 +40199,60 @@
       "sourceIdentity": {
         "name": "Ecovacs GOAT A3000 Mower WS",
         "namespace": "kurtsanders"
+      }
+    },
+    {
+      "id": "definition:179a5896fbd1955b9af4",
+      "kind": "APP",
+      "manifestIdentity": {
+        "name": "BigTalker3-Child-DEV",
+        "namespace": "rayzurbock"
+      },
+      "observationCounts": {
+        "CAPABILITY_REFERENCE": 106,
+        "EVENT_SUBSCRIPTION": 15,
+        "HTTP_CALL": 2,
+        "NETWORK_URL_LITERAL": 8,
+        "SCHEDULING": 9
+      },
+      "packageId": "manifest:2e5221d79cf04cf726c4",
+      "source": {
+        "bytes": 282766,
+        "definitionLine": 1,
+        "fetched": true,
+        "sha256": "ae249b1e7a244e00f24d22f54beb98feff2b506ab331dfd12fce1177b85a15a0",
+        "url": "https://raw.githubusercontent.com/rayzurbock/BigTalker3/development/smartapps/rayzurbock/BigTalker3-Child-DEV.groovy"
+      },
+      "sourceIdentity": {
+        "name": "BigTalker3-Child-DEV",
+        "namespace": "rayzurbock"
+      }
+    },
+    {
+      "id": "definition:aacf12ceb72c91423b01",
+      "kind": "APP",
+      "manifestIdentity": {
+        "name": "BigTalker3-Parent-DEV",
+        "namespace": "rayzurbock"
+      },
+      "observationCounts": {
+        "CAPABILITY_REFERENCE": 23,
+        "EVENT_SUBSCRIPTION": 1,
+        "HTTP_CALL": 5,
+        "NETWORK_URL_LITERAL": 12,
+        "SCHEDULING": 8
+      },
+      "packageId": "manifest:2e5221d79cf04cf726c4",
+      "source": {
+        "bytes": 108391,
+        "definitionLine": 1,
+        "fetched": true,
+        "sha256": "f241533551ee6cd18424e41a28586895a7db8ab01072478cca74d367ca869e6d",
+        "url": "https://raw.githubusercontent.com/rayzurbock/BigTalker3/development/smartapps/rayzurbock/BigTalker3-Parent-DEV.groovy"
+      },
+      "sourceIdentity": {
+        "name": "BigTalker3-Parent-DEV",
+        "namespace": "rayzurbock"
       }
     },
     {
@@ -45582,6 +45713,31 @@
       }
     },
     {
+      "id": "definition:b32b4fae1604f625cc94",
+      "kind": "DRIVER",
+      "manifestIdentity": {
+        "name": "Shelly 1PM Gen4 (Local Zigbee)",
+        "namespace": "velkovb"
+      },
+      "observationCounts": {
+        "SCHEDULING": 2,
+        "SEND_HUB_COMMAND": 2,
+        "ZIGBEE_API_REFERENCE": 13
+      },
+      "packageId": "manifest:659a5a8e1854f7666199",
+      "source": {
+        "bytes": 8647,
+        "definitionLine": 21,
+        "fetched": true,
+        "sha256": "d901cbf8351c7dfd1ab3f3c02f44ff2d32803faad8278b64a6d4e02d787c99ba",
+        "url": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/drivers/shelly/1pm-gen4/shelly-1pm-gen4.groovy"
+      },
+      "sourceIdentity": {
+        "name": "Shelly 1PM Gen4 (Local Zigbee)",
+        "namespace": "velkovb"
+      }
+    },
+    {
       "id": "definition:849a79f874aebf86c66d",
       "kind": "DRIVER",
       "manifestIdentity": {
@@ -45644,10 +45800,10 @@
       },
       "packageId": "manifest:65dc5b60d9fd11e8b97b",
       "source": {
-        "bytes": 2312,
-        "definitionLine": 20,
+        "bytes": 2419,
+        "definitionLine": 21,
         "fetched": true,
-        "sha256": "fbbb4e00c695ceadf15cbaa6939dc7bb9899f0c317fb608c48b089d1ccabc80b",
+        "sha256": "f83dd21bea9b24e4a46c6a1fe978d423641f04e0e7ac9013b12e3ed6903df9ff",
         "url": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/HADBgenericComponentEvent.groovy"
       },
       "sourceIdentity": {
@@ -45668,14 +45824,37 @@
       },
       "packageId": "manifest:65dc5b60d9fd11e8b97b",
       "source": {
-        "bytes": 6062,
-        "definitionLine": 35,
+        "bytes": 6181,
+        "definitionLine": 36,
         "fetched": true,
-        "sha256": "45099096ecef2fe47d77ec4b7462c13dfcb096e0dfae92f48a0845eea0fce708",
+        "sha256": "8a0ddf58829c9aef75b5e022a797049f2d2c72af8dad3e6fb9fec9f68d5dd522",
         "url": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/HADBgenericComponentThermostat.groovy"
       },
       "sourceIdentity": {
         "name": "HADB Generic Component Thermostat",
+        "namespace": "community"
+      }
+    },
+    {
+      "id": "definition:2d7058713658e2072fac",
+      "kind": "DRIVER",
+      "manifestIdentity": {
+        "name": "HADB Generic Component Voltage Sensor",
+        "namespace": "community"
+      },
+      "observationCounts": {
+        "NETWORK_URL_LITERAL": 2
+      },
+      "packageId": "manifest:65dc5b60d9fd11e8b97b",
+      "source": {
+        "bytes": 1906,
+        "definitionLine": 27,
+        "fetched": true,
+        "sha256": "288dfd4b6353addce102d5d34e3ec78f6f104d91bbab319fb64d03428310e297",
+        "url": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/HADBgenericComponentVoltageSensor.groovy"
+      },
+      "sourceIdentity": {
+        "name": "HADB Generic Component Voltage Sensor",
         "namespace": "community"
       }
     },
@@ -45691,10 +45870,10 @@
       },
       "packageId": "manifest:65dc5b60d9fd11e8b97b",
       "source": {
-        "bytes": 1944,
-        "definitionLine": 20,
+        "bytes": 2066,
+        "definitionLine": 21,
         "fetched": true,
-        "sha256": "c985e4311168562be4d01a4f9cad2a92efe383007e27c80c7b8c325f6e565e8f",
+        "sha256": "885b3eecc5959f39d2aba730add7ed7a2e2a6beeea26d0c4cc567c17f5baa982",
         "url": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/HADBgenericComponentValve.groovy"
       },
       "sourceIdentity": {
@@ -45714,14 +45893,37 @@
       },
       "packageId": "manifest:65dc5b60d9fd11e8b97b",
       "source": {
-        "bytes": 2019,
-        "definitionLine": 27,
+        "bytes": 2142,
+        "definitionLine": 28,
         "fetched": true,
-        "sha256": "cf63f82ac86b981ed8a9a83fb86f88d3a5d85668ce699d9ae1cbce9bbdc55276",
+        "sha256": "03207988ef5abf7d9aef1b7b0fd62500501e33fa07b307ebcef47930d6d83629",
         "url": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/HADBgenericComponentLock.groovy"
       },
       "sourceIdentity": {
         "name": "HADB Generic Component Lock",
+        "namespace": "community"
+      }
+    },
+    {
+      "id": "definition:4b886feb839369cde511",
+      "kind": "DRIVER",
+      "manifestIdentity": {
+        "name": "HADB Generic Component Energy Meter",
+        "namespace": "community"
+      },
+      "observationCounts": {
+        "NETWORK_URL_LITERAL": 2
+      },
+      "packageId": "manifest:65dc5b60d9fd11e8b97b",
+      "source": {
+        "bytes": 1894,
+        "definitionLine": 27,
+        "fetched": true,
+        "sha256": "c91922126fd79771ecb035b2db860fc313a739167cd16f76167cb6c5ea193a15",
+        "url": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/HADBgenericComponentEnergyMeter.groovy"
+      },
+      "sourceIdentity": {
+        "name": "HADB Generic Component Energy Meter",
         "namespace": "community"
       }
     },
@@ -45737,10 +45939,10 @@
       },
       "packageId": "manifest:65dc5b60d9fd11e8b97b",
       "source": {
-        "bytes": 2787,
-        "definitionLine": 27,
+        "bytes": 2908,
+        "definitionLine": 28,
         "fetched": true,
-        "sha256": "649a0f1786a69a921077922731e4d7bde1ba3637cbff0046fbad721e49ecd060",
+        "sha256": "661e1c708c8ff26443b38680fa2a43ab962ff6f2e91121be829876ccabddfc8e",
         "url": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/HADBgenericComponentVacuum.groovy"
       },
       "sourceIdentity": {
@@ -45760,10 +45962,10 @@
       },
       "packageId": "manifest:65dc5b60d9fd11e8b97b",
       "source": {
-        "bytes": 2211,
-        "definitionLine": 27,
+        "bytes": 2330,
+        "definitionLine": 28,
         "fetched": true,
-        "sha256": "54f98515ec2d7c321940828240f08ec1a10009a8eae5c46a24263e7967b8b13e",
+        "sha256": "588f0ec1d19aa2ffe779b3bca93d08a60965f0044d1c07f4a304b552863f7503",
         "url": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/HADBgenericComponentDateTime.groovy"
       },
       "sourceIdentity": {
@@ -45783,10 +45985,10 @@
       },
       "packageId": "manifest:65dc5b60d9fd11e8b97b",
       "source": {
-        "bytes": 1924,
-        "definitionLine": 29,
+        "bytes": 2043,
+        "definitionLine": 30,
         "fetched": true,
-        "sha256": "071754a237bdcc91433a372bdef3e28a32398d0adc89d9dca4b2a87e06d9592f",
+        "sha256": "fa47339504564416866d64342eba5ae493e3eec7f86e71732ba2f8f3e451c7c2",
         "url": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/genericComponentIlluminanceSensor.groovy"
       },
       "sourceIdentity": {
@@ -45806,10 +46008,10 @@
       },
       "packageId": "manifest:65dc5b60d9fd11e8b97b",
       "source": {
-        "bytes": 3273,
-        "definitionLine": 33,
+        "bytes": 3392,
+        "definitionLine": 34,
         "fetched": true,
-        "sha256": "d7b14e44b213b64c292fe3f27b0b75b020e2af9b07d0c800d98b7ce0a7d9d56c",
+        "sha256": "9e2662887a4ea10fcd6d579465d994710edf20b17faedb7e6bcb25226ce8633a",
         "url": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/genericComponentWindowBlind.groovy"
       },
       "sourceIdentity": {
@@ -45829,10 +46031,10 @@
       },
       "packageId": "manifest:65dc5b60d9fd11e8b97b",
       "source": {
-        "bytes": 2520,
-        "definitionLine": 31,
+        "bytes": 2639,
+        "definitionLine": 32,
         "fetched": true,
-        "sha256": "5723df282245f86d7888c22b07a7d97769b16b5a42dd4265cb07cfb28d25e321",
+        "sha256": "096be9e7ed48db36dcd0126514f6a88fc406f5775a2524dda19d9eb1d5d63b4e",
         "url": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/genericComponentDoorControl.groovy"
       },
       "sourceIdentity": {
@@ -45856,10 +46058,10 @@
       },
       "packageId": "manifest:65dc5b60d9fd11e8b97b",
       "source": {
-        "bytes": 75765,
-        "definitionLine": 124,
+        "bytes": 76615,
+        "definitionLine": 125,
         "fetched": true,
-        "sha256": "fe669faf1b7fadb701c1fc6ac6a1fd01f0e99d3658f19f6a8bdb869a1b4347b0",
+        "sha256": "e91a0b956d54238302dd3cd735dc830c95ee1d972560efa020ff07af823cedb3",
         "url": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/HA%20parent.groovy"
       },
       "sourceIdentity": {
@@ -45880,14 +46082,37 @@
       },
       "packageId": "manifest:65dc5b60d9fd11e8b97b",
       "source": {
-        "bytes": 2934,
-        "definitionLine": 21,
+        "bytes": 3065,
+        "definitionLine": 30,
         "fetched": true,
-        "sha256": "0f68604b65e97c616148075c38d3b0911da18e1c717481c4e0d146cbfe5998b1",
+        "sha256": "845ebed785070881b0edc6559b036c3ee1c316b7791bc0196bb1ed5169a17a9c",
         "url": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/genericComponentTimeStampSensor.groovy"
       },
       "sourceIdentity": {
         "name": "Generic Component TimeStamp Sensor",
+        "namespace": "community"
+      }
+    },
+    {
+      "id": "definition:7662648d6b6552ba0c3b",
+      "kind": "DRIVER",
+      "manifestIdentity": {
+        "name": "HADB Generic Component Humidity Sensor",
+        "namespace": "community"
+      },
+      "observationCounts": {
+        "NETWORK_URL_LITERAL": 2
+      },
+      "packageId": "manifest:65dc5b60d9fd11e8b97b",
+      "source": {
+        "bytes": 2246,
+        "definitionLine": 27,
+        "fetched": true,
+        "sha256": "19f2f258a77e1f19c75467413a37ba8e5b856cc4842361fc490ab2b080133364",
+        "url": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/HADBgenericComponentHumiditySensor.groovy"
+      },
+      "sourceIdentity": {
+        "name": "HADB Generic Component Humidity Sensor",
         "namespace": "community"
       }
     },
@@ -45903,10 +46128,10 @@
       },
       "packageId": "manifest:65dc5b60d9fd11e8b97b",
       "source": {
-        "bytes": 2205,
-        "definitionLine": 27,
+        "bytes": 2330,
+        "definitionLine": 28,
         "fetched": true,
-        "sha256": "bbbac61a58f94d25a792a96eafdcf7d33cfd9d7e79c4954e2c724aad6e9c31e0",
+        "sha256": "eb3ffda83488cb5344b0f9559209fe0b0a9607b6b0a19da8847e63329ef4c5d7",
         "url": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/HADBgenericComponentNotify.groovy"
       },
       "sourceIdentity": {
@@ -45926,10 +46151,10 @@
       },
       "packageId": "manifest:65dc5b60d9fd11e8b97b",
       "source": {
-        "bytes": 1888,
-        "definitionLine": 29,
+        "bytes": 2007,
+        "definitionLine": 30,
         "fetched": true,
-        "sha256": "9328a248d113b2262cd9996ed34eab8c28c302ba30a25ece983764629d6f44b0",
+        "sha256": "370f1310a8f56db2636baee87e3958c9df6c559bb9801199e18e7abc3de1c8c9",
         "url": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/genericComponentBattery.groovy"
       },
       "sourceIdentity": {
@@ -45949,10 +46174,10 @@
       },
       "packageId": "manifest:65dc5b60d9fd11e8b97b",
       "source": {
-        "bytes": 1999,
-        "definitionLine": 30,
+        "bytes": 2118,
+        "definitionLine": 31,
         "fetched": true,
-        "sha256": "abbaf1ae17f693e3a6259325ec4a82a90ecc4016e09e51aba5c5a5c67695fd65",
+        "sha256": "120065e5e3df58c098a7403038cb4ecda221fc3368057439861153097ed0e9a2",
         "url": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/genericComponentVolatileOrganicCompoundsSensor.groovy"
       },
       "sourceIdentity": {
@@ -45972,10 +46197,10 @@
       },
       "packageId": "manifest:65dc5b60d9fd11e8b97b",
       "source": {
-        "bytes": 2220,
-        "definitionLine": 27,
+        "bytes": 2339,
+        "definitionLine": 28,
         "fetched": true,
-        "sha256": "73d558e58d37532923a0a3033b41a2d209c38f8cc23f66365d4245f14cac68d9",
+        "sha256": "133f6796fb52b3582027138d96900ba206d0b485482a8996381cc32b43e9ef4d",
         "url": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/HADBgenericComponentLawnMower.groovy"
       },
       "sourceIdentity": {
@@ -45995,10 +46220,10 @@
       },
       "packageId": "manifest:65dc5b60d9fd11e8b97b",
       "source": {
-        "bytes": 2473,
-        "definitionLine": 22,
+        "bytes": 2595,
+        "definitionLine": 23,
         "fetched": true,
-        "sha256": "bdce6353548be4111d59693aab052bca21a6e1338143911dabbb8312a119335a",
+        "sha256": "4510d85d4cdfeda8381665c96f1894dfc0ce1ffac34b5c32d91a2d57e9a5f824",
         "url": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/HADBgenericComponentSiren.groovy"
       },
       "sourceIdentity": {
@@ -46018,14 +46243,37 @@
       },
       "packageId": "manifest:65dc5b60d9fd11e8b97b",
       "source": {
-        "bytes": 1913,
-        "definitionLine": 29,
+        "bytes": 2032,
+        "definitionLine": 30,
         "fetched": true,
-        "sha256": "ac597c60bdd85ff32f5160bb3fd0c36ccb1187925d360ea55a14b41c64eefe7f",
+        "sha256": "77d2087c85bcc0c1b53750b7534d12a035586f01c6c7604ab6504ad593de7caa",
         "url": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/genericComponentPressureSensor.groovy"
       },
       "sourceIdentity": {
         "name": "Generic Component Pressure Sensor",
+        "namespace": "community"
+      }
+    },
+    {
+      "id": "definition:96be0ded38c39266bae6",
+      "kind": "DRIVER",
+      "manifestIdentity": {
+        "name": "HADB Generic Component Power Meter",
+        "namespace": "community"
+      },
+      "observationCounts": {
+        "NETWORK_URL_LITERAL": 2
+      },
+      "packageId": "manifest:65dc5b60d9fd11e8b97b",
+      "source": {
+        "bytes": 1890,
+        "definitionLine": 27,
+        "fetched": true,
+        "sha256": "ecb7f2eadb7effa4ea2a42c3e2a5e31f4aefa692f929216918148bc30e6c77ba",
+        "url": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/HADBgenericComponentPowerMeter.groovy"
+      },
+      "sourceIdentity": {
+        "name": "HADB Generic Component Power Meter",
         "namespace": "community"
       }
     },
@@ -46041,14 +46289,37 @@
       },
       "packageId": "manifest:65dc5b60d9fd11e8b97b",
       "source": {
-        "bytes": 2174,
-        "definitionLine": 27,
+        "bytes": 2295,
+        "definitionLine": 28,
         "fetched": true,
-        "sha256": "ba7aeb202afecb24a19fae354a48b237420c4111c5e250aea5d3886a0aa86b9a",
+        "sha256": "d171d35a0abc28b01a24b7e9f2c737a3c6017588b7a64decd95fe6d141fe7ae3",
         "url": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/HADBgenericComponentSelect.groovy"
       },
       "sourceIdentity": {
         "name": "HADB Generic Component Select",
+        "namespace": "community"
+      }
+    },
+    {
+      "id": "definition:9e559058548ed417965a",
+      "kind": "DRIVER",
+      "manifestIdentity": {
+        "name": "HADB Generic Component Temperature Sensor",
+        "namespace": "community"
+      },
+      "observationCounts": {
+        "NETWORK_URL_LITERAL": 2
+      },
+      "packageId": "manifest:65dc5b60d9fd11e8b97b",
+      "source": {
+        "bytes": 2250,
+        "definitionLine": 27,
+        "fetched": true,
+        "sha256": "dbd745782e306e3c2894dddea613de967f006779d0c3f33633fed04cbcbef558",
+        "url": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/HADBgenericComponentTemperatureSensor.groovy"
+      },
+      "sourceIdentity": {
+        "name": "HADB Generic Component Temperature Sensor",
         "namespace": "community"
       }
     },
@@ -46064,10 +46335,10 @@
       },
       "packageId": "manifest:65dc5b60d9fd11e8b97b",
       "source": {
-        "bytes": 2383,
-        "definitionLine": 29,
+        "bytes": 2502,
+        "definitionLine": 30,
         "fetched": true,
-        "sha256": "7566be54eebc5484e2f1dd4ab3c411931aca80942421b81c0d81bec676f07cea",
+        "sha256": "c6120157fd0043dacc719c2abb8ffab6cbe2f5b771966cdbb6af2612e4daab10",
         "url": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/genericComponentNumber.groovy"
       },
       "sourceIdentity": {
@@ -46087,10 +46358,10 @@
       },
       "packageId": "manifest:65dc5b60d9fd11e8b97b",
       "source": {
-        "bytes": 1925,
-        "definitionLine": 27,
+        "bytes": 2046,
+        "definitionLine": 28,
         "fetched": true,
-        "sha256": "381344eb485df95c55dc436ba662ed08751b7186d3d281f166342361ab6ea491",
+        "sha256": "a55f73684193eb8df34e345db9b771ba7cc5b8c70c75ba4729f18b62b066dbe4",
         "url": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/HADBgenericComponentScene.groovy"
       },
       "sourceIdentity": {
@@ -46110,10 +46381,10 @@
       },
       "packageId": "manifest:65dc5b60d9fd11e8b97b",
       "source": {
-        "bytes": 2614,
-        "definitionLine": 27,
+        "bytes": 2735,
+        "definitionLine": 28,
         "fetched": true,
-        "sha256": "281cee1f0657ff6658f2dfa1ce0b636312d3bdbdbcca89636f7dcda09c3cdfae",
+        "sha256": "db72ed467ce2132ca3909f4bf7778ef0df28c71f6fa3f356f108902fa8a9ea00",
         "url": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/HADBgenericComponentPanel.groovy"
       },
       "sourceIdentity": {
@@ -46133,10 +46404,10 @@
       },
       "packageId": "manifest:65dc5b60d9fd11e8b97b",
       "source": {
-        "bytes": 1839,
-        "definitionLine": 27,
+        "bytes": 1960,
+        "definitionLine": 28,
         "fetched": true,
-        "sha256": "2483daf9dbf64a57c40be1a8d1f9d7d45e573de22f40b9ffbd9884ff6cdd61ce",
+        "sha256": "f68965abfdb5b4385eaeafde339876d9549f7576f5ca3505f9a05656a5238015",
         "url": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/HADBgenericComponentCurrentMeter.groovy"
       },
       "sourceIdentity": {
@@ -46156,10 +46427,10 @@
       },
       "packageId": "manifest:65dc5b60d9fd11e8b97b",
       "source": {
-        "bytes": 2308,
-        "definitionLine": 29,
+        "bytes": 2427,
+        "definitionLine": 30,
         "fetched": true,
-        "sha256": "9450eb56ce52f72f359dd3e73b7e9b52300758ede7ab27743a4df694b3331ec2",
+        "sha256": "32faf86198ec3e095a6b98e81d514ecf9c287b26f1c07bba8f30bd50d9aa7c4b",
         "url": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/genericComponentWindowShade.groovy"
       },
       "sourceIdentity": {
@@ -46179,10 +46450,10 @@
       },
       "packageId": "manifest:65dc5b60d9fd11e8b97b",
       "source": {
-        "bytes": 1811,
+        "bytes": 1929,
         "definitionLine": 27,
         "fetched": true,
-        "sha256": "9f9702341458ee3881e50f76c063c16e18e4414bfc560d9fd205cac0c2ddf947",
+        "sha256": "43ee90b8c38daf14bd6117083eac9bfe1d21fd0dc64b75d8299b87cf3d39b778",
         "url": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/HADBgenericComponentGasDetector.groovy"
       },
       "sourceIdentity": {
@@ -46202,10 +46473,10 @@
       },
       "packageId": "manifest:65dc5b60d9fd11e8b97b",
       "source": {
-        "bytes": 5826,
-        "definitionLine": 32,
+        "bytes": 5943,
+        "definitionLine": 33,
         "fetched": true,
-        "sha256": "834e51f5365ed6bd5b1baac4a19ac1d0f44f7a7b313d3a1f1950812f3b234075",
+        "sha256": "1ae021dc2763dd7ea0349660fd9d7ecd370bff410372678162a1d156c57bb438",
         "url": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/HADBgenericComponentMediaPlayer.groovy"
       },
       "sourceIdentity": {
@@ -46225,10 +46496,10 @@
       },
       "packageId": "manifest:65dc5b60d9fd11e8b97b",
       "source": {
-        "bytes": 1922,
-        "definitionLine": 27,
+        "bytes": 2044,
+        "definitionLine": 28,
         "fetched": true,
-        "sha256": "4aa403b57e0d2d837752cc470a1d443f56e55fa5d2e9bf4c6faa5ced858002e7",
+        "sha256": "a700688d61c782dce43e54b52eee5bd42f3974adda730c279a532ea886030d34",
         "url": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/HADBgenericComponentSignalStrengthSensor.groovy"
       },
       "sourceIdentity": {
@@ -46248,10 +46519,10 @@
       },
       "packageId": "manifest:65dc5b60d9fd11e8b97b",
       "source": {
-        "bytes": 2458,
-        "definitionLine": 30,
+        "bytes": 2577,
+        "definitionLine": 31,
         "fetched": true,
-        "sha256": "0784a369e39083b3df41fb3d12aa99b2765ee29ebe081a5ed8e1119288f35fc2",
+        "sha256": "8ab9e1634faf8a65f974e61f0e34538322d991685726a9664b940a3bde2cc518",
         "url": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/genericComponentGarageDoorControl.groovy"
       },
       "sourceIdentity": {
@@ -46271,10 +46542,10 @@
       },
       "packageId": "manifest:65dc5b60d9fd11e8b97b",
       "source": {
-        "bytes": 2002,
-        "definitionLine": 30,
+        "bytes": 2121,
+        "definitionLine": 31,
         "fetched": true,
-        "sha256": "6421225184f70e073a9f35833bea3b325b32fd3de2777320cb0744f92687975e",
+        "sha256": "f356996660f641acc2a0154892096e3f96c0541a1a9cb60f112ed0dfa43645be",
         "url": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/genericComponentCarbonDioxideSensor.groovy"
       },
       "sourceIdentity": {
@@ -46294,10 +46565,10 @@
       },
       "packageId": "manifest:65dc5b60d9fd11e8b97b",
       "source": {
-        "bytes": 3013,
-        "definitionLine": 22,
+        "bytes": 3132,
+        "definitionLine": 23,
         "fetched": true,
-        "sha256": "3cb3c9e33954212dc5adf70078281fe352dd3c8b7ae87edd34976010b2d4ab5b",
+        "sha256": "055107d1718d8ded5c2ebf25ccbcf55bcf8d33682fae8fe276b766a8fa76197a",
         "url": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/HADBgenericComponentHumidifier.groovy"
       },
       "sourceIdentity": {
@@ -46317,10 +46588,10 @@
       },
       "packageId": "manifest:65dc5b60d9fd11e8b97b",
       "source": {
-        "bytes": 3831,
-        "definitionLine": 44,
+        "bytes": 3951,
+        "definitionLine": 45,
         "fetched": true,
-        "sha256": "7511684c579fef7968bc561ed9b4f8aebec80186e6878d536172838d0837583f",
+        "sha256": "5af992372e36499af296663b3311c662bfe2ddff52d15c307d90831a506be47d",
         "url": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/HADBgenericComponentOccupancySensor.groovy"
       },
       "sourceIdentity": {
@@ -46340,10 +46611,10 @@
       },
       "packageId": "manifest:65dc5b60d9fd11e8b97b",
       "source": {
-        "bytes": 1963,
-        "definitionLine": 30,
+        "bytes": 2082,
+        "definitionLine": 31,
         "fetched": true,
-        "sha256": "9f34cb87a579330f84b470a043295a9ebfd35427cf85951cbf89b7ff0472e73b",
+        "sha256": "3cb9e10f264a0ab2723a4540c7b929c76e92655be2d759b5c2c38f67822309e4",
         "url": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/genericComponentRadonSensor.groovy"
       },
       "sourceIdentity": {
@@ -46363,10 +46634,10 @@
       },
       "packageId": "manifest:65dc5b60d9fd11e8b97b",
       "source": {
-        "bytes": 1991,
-        "definitionLine": 28,
+        "bytes": 2114,
+        "definitionLine": 29,
         "fetched": true,
-        "sha256": "9ed7a1bd097f7744b4d73ef1afe40a5d4ea238316140c93545aa8373d7354e1d",
+        "sha256": "0d3f07a199c63b65f1dcb81fc571da6a4cceec5633cb05bf8f9c424c0e9277e4",
         "url": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/genericComponentPushableButton.groovy"
       },
       "sourceIdentity": {
@@ -46386,10 +46657,10 @@
       },
       "packageId": "manifest:65dc5b60d9fd11e8b97b",
       "source": {
-        "bytes": 1942,
-        "definitionLine": 28,
+        "bytes": 2061,
+        "definitionLine": 29,
         "fetched": true,
-        "sha256": "78a97f21ea7c5790375ae154d9c13b3fe35c9b26f4211344a80235be56373701",
+        "sha256": "34a26297c3936dd2802874a2b4d345ea41bfbe179056b9bdf9e753b83f666fc0",
         "url": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/genericComponentpm25Sensor.groovy"
       },
       "sourceIdentity": {
@@ -46409,10 +46680,10 @@
       },
       "packageId": "manifest:65dc5b60d9fd11e8b97b",
       "source": {
-        "bytes": 2118,
-        "definitionLine": 29,
+        "bytes": 2243,
+        "definitionLine": 30,
         "fetched": true,
-        "sha256": "4b5a48bfe7a1db2268d3d0ee57c45f244fe511ef11e5e9ad100d83ce62299d9e",
+        "sha256": "cf31a749fe3757e46ed0013f327af77c49883434863bde20ce4f40f8e1118aea",
         "url": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/HADBgenericComponentText.groovy"
       },
       "sourceIdentity": {
@@ -46432,10 +46703,10 @@
       },
       "packageId": "manifest:65dc5b60d9fd11e8b97b",
       "source": {
-        "bytes": 1907,
-        "definitionLine": 29,
+        "bytes": 2026,
+        "definitionLine": 30,
         "fetched": true,
-        "sha256": "c30d60cdf14fba53e2e1663ddb6edaf524600055fb97d0b2519877c7467c84f6",
+        "sha256": "836854e2b948fb9924d73defebff0201e5442c75c0eb6a4901b420ee9d1c15f0",
         "url": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/genericComponentPresenceSensor.groovy"
       },
       "sourceIdentity": {
@@ -46455,10 +46726,10 @@
       },
       "packageId": "manifest:65dc5b60d9fd11e8b97b",
       "source": {
-        "bytes": 2574,
-        "definitionLine": 31,
+        "bytes": 2693,
+        "definitionLine": 32,
         "fetched": true,
-        "sha256": "747f54194a2e2c26dca4dc071228685b8a198f20e2031149b8009407111cc913",
+        "sha256": "25f108bc619effb7d25867d9da384a307921d36607804c5e898b3971addede5b",
         "url": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/genericComponentUnknownSensor.groovy"
       },
       "sourceIdentity": {
@@ -62309,7 +62580,7 @@
     }
   ],
   "schemaVersion": "1.0",
-  "snapshotGenerated": "2026-12-13T13:40:35Z",
+  "snapshotGenerated": "2026-12-14T14:35:07Z",
   "source": {
     "file": "hpm_package_index.json",
     "schemaVersion": "1",

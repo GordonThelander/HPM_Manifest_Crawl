@@ -1,9 +1,9 @@
 {
   "counts": {
     "BOTH": 188,
-    "CLOUD": 280,
+    "CLOUD": 283,
     "INSUFFICIENT": 321,
-    "LAN": 213
+    "LAN": 214
   },
   "dataset": "network-evidence-guide",
   "method": {
@@ -13,7 +13,7 @@
     "observed": "literal external hosts after a source definition and Hubitat LAN primitives found by bounded static analysis",
     "reviewed": "Automation Map dependency conclusions matched using its reviewed rules"
   },
-  "packageCount": 1002,
+  "packageCount": 1006,
   "packages": [
     {
       "author": "Jo Rhett",
@@ -2910,6 +2910,37 @@
       "id": "manifest:26e1d06cad308b386bfe",
       "manifestUrl": "https://raw.githubusercontent.com/rayzurbock/BigTalker3/main/packageManifest.json",
       "name": "BigTalker3",
+      "observed": {
+        "externalHosts": [
+          "api.open-meteo.com",
+          "cash.app",
+          "lowrance.cc",
+          "paypal.me",
+          "statusbits.github.io",
+          "venmo.com",
+          "www.domain.com"
+        ],
+        "lanPrimitives": [],
+        "sourceFilesAnalysed": 2,
+        "urlLiteralCount": 20
+      },
+      "reviewed": [],
+      "tags": []
+    },
+    {
+      "author": "Rayzurbock",
+      "category": "Notifications",
+      "classification": "CLOUD",
+      "communityUrl": null,
+      "declared": {
+        "cloudTag": false,
+        "lanTag": false
+      },
+      "description": "Development builds of BigTalker3 for beta testing. Installs alongside the stable release.",
+      "documentationUrl": null,
+      "id": "manifest:2e5221d79cf04cf726c4",
+      "manifestUrl": "https://raw.githubusercontent.com/rayzurbock/BigTalker3/main/packageManifest-DEV.json",
+      "name": "BigTalker3-DEV",
       "observed": {
         "externalHosts": [
           "api.open-meteo.com",
@@ -8546,7 +8577,7 @@
       "author": "Gordon Thelander",
       "category": "Automations",
       "classification": "CLOUD",
-      "communityUrl": "https://community.hubitat.com/t/release-hubitat-automation-map/165524",
+      "communityUrl": "https://community.hubitat.com/t/release-hai-engine-automation-rules-in-plain-words-with-a-browser-editor/167631",
       "declared": {
         "cloudTag": false,
         "lanTag": false
@@ -8563,7 +8594,7 @@
         ],
         "lanPrimitives": [],
         "sourceFilesAnalysed": 4,
-        "urlLiteralCount": 36
+        "urlLiteralCount": 37
       },
       "reviewed": [],
       "tags": [
@@ -9281,8 +9312,8 @@
       "observed": {
         "externalHosts": [],
         "lanPrimitives": [],
-        "sourceFilesAnalysed": 37,
-        "urlLiteralCount": 76
+        "sourceFilesAnalysed": 42,
+        "urlLiteralCount": 86
       },
       "reviewed": [
         {
@@ -17492,6 +17523,33 @@
       "tags": []
     },
     {
+      "author": "Jamie Curnow",
+      "category": "Utility",
+      "classification": "CLOUD",
+      "communityUrl": null,
+      "declared": {
+        "cloudTag": false,
+        "lanTag": false
+      },
+      "description": "Periodically creates a full hub backup and pushes it to a GitHub repo and/or an HTTP endpoint.",
+      "documentationUrl": "https://github.com/jc21/hubitat-offsite-backup",
+      "id": "hpm:e6a9ef88-1002-44db-a8ef-2f60baaa3a65",
+      "manifestUrl": "https://github.com/jc21/hubitat-offsite-backup/releases/latest/download/packageManifest.json",
+      "name": "Offsite Backup",
+      "observed": {
+        "externalHosts": [
+          "api.github.com"
+        ],
+        "lanPrimitives": [],
+        "sourceFilesAnalysed": 1,
+        "urlLiteralCount": 6
+      },
+      "reviewed": [],
+      "tags": [
+        "Tools & Utilities"
+      ]
+    },
+    {
       "author": "Robert Morris",
       "category": "Convenience",
       "classification": "INSUFFICIENT",
@@ -17643,6 +17701,35 @@
         "LAN",
         "Misc. Devices",
         "Multimedia"
+      ]
+    },
+    {
+      "author": "Gordon Thelander",
+      "category": "Integrations",
+      "classification": "CLOUD",
+      "communityUrl": "https://community.hubitat.com/t/release-orbit-b-hyve/168100",
+      "declared": {
+        "cloudTag": true,
+        "lanTag": false
+      },
+      "description": "Controls Orbit b-hyve irrigation timers through the b-hyve cloud, with one Valve and Switch device per zone and live state over a websocket. Drivers only, no app. Reports battery voltage, signal and rain delay, and corrects missed state every 15 minutes.",
+      "documentationUrl": "https://github.com/GordonThelander/hubitat-bhyve/blob/main/README.md",
+      "id": "hpm:19396af4-e594-4a02-a644-78d1281b8b39",
+      "manifestUrl": "https://raw.githubusercontent.com/GordonThelander/hubitat-bhyve/main/packageManifest.json",
+      "name": "Orbit B-hyve",
+      "observed": {
+        "externalHosts": [
+          "api.orbitbhyve.com"
+        ],
+        "lanPrimitives": [],
+        "sourceFilesAnalysed": 2,
+        "urlLiteralCount": 3
+      },
+      "reviewed": [],
+      "tags": [
+        "Cloud",
+        "Irrigation",
+        "Valves"
       ]
     },
     {
@@ -21469,6 +21556,46 @@
       "tags": [
         "Tools & Utilities"
       ]
+    },
+    {
+      "author": "velkovb",
+      "category": "Control",
+      "classification": "LAN",
+      "communityUrl": null,
+      "declared": {
+        "cloudTag": false,
+        "lanTag": false
+      },
+      "description": "Local Zigbee relay for the full-size Shelly 1PM Gen4 with electrical metering and cumulative energy readback.",
+      "documentationUrl": "https://github.com/velkovb/hubitat-drivers/tree/main/drivers/shelly/1pm-gen4",
+      "id": "manifest:659a5a8e1854f7666199",
+      "manifestUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/drivers/shelly/1pm-gen4/packageManifest.json",
+      "name": "Shelly 1PM Gen4 (Local Zigbee)",
+      "observed": {
+        "externalHosts": [],
+        "lanPrimitives": [
+          "SEND_HUB_COMMAND"
+        ],
+        "sourceFilesAnalysed": 1,
+        "urlLiteralCount": 0
+      },
+      "reviewed": [
+        {
+          "dependencies": [
+            {
+              "class": "LOCAL_DEVICE",
+              "name": "Shelly Device",
+              "runtimeCriticality": "RUNTIME",
+              "transport": "LAN"
+            }
+          ],
+          "documentation": [],
+          "id": "shelly-native",
+          "name": "Shelly Integration",
+          "status": "VERIFIED_CORE"
+        }
+      ],
+      "tags": []
     },
     {
       "author": "Chris Busch",
@@ -30206,5 +30333,5 @@
     }
   ],
   "schemaVersion": "1.0",
-  "snapshotGenerated": "2026-12-13T13:40:35Z"
+  "snapshotGenerated": "2026-12-14T14:35:07Z"
 }

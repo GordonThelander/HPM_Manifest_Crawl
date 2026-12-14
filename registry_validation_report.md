@@ -1,9 +1,9 @@
 # Registry validation report
 
-- Snapshot: `2026-12-13T13:40:35Z`
+- Snapshot: `2026-12-14T14:35:07Z`
 - HPM repositories in master list: **232**
 - Repositories fetched successfully: **231**
-- Packages indexed: **1002**
+- Packages indexed: **1006**
 - Source-definition pass completed: **true**
 - Cache used: No - first/network run; 0 network fetches and zero cache hits.
 - Recorded fetch/parse errors: **13**
@@ -135,8 +135,8 @@ Live-HPM note: no HPM package currently matches the canary substring.
 
 | Entry ID | Entry | Field | Contains value | Packages matched |
 | --- | --- | --- | --- | --- |
-| shelly-native | Shelly Integration | driverName | Shelly | 9 |
-| shelly-mqtt | Shelly MQTT Variant | driverName | Shelly | 9 |
+| shelly-native | Shelly Integration | driverName | Shelly | 10 |
+| shelly-mqtt | Shelly MQTT Variant | driverName | Shelly | 10 |
 | ring | Ring Integration | driverName | Ring | 19 |
 | matter-bridge | Matter Bridge / Controller | driverName | Matter | 7 |
 
@@ -197,7 +197,7 @@ Maker API three-entry false-collision canary: **PASS** if neither `home-assistan
 
 ## G. Unrepresented packages
 
-Total packages not matched by any registry entry: **897**
+Total packages not matched by any registry entry: **900**
 
 Candidate subset below is limited to category `Integrations` or tags containing `LAN` or `Cloud`, as specified.
 
@@ -261,6 +261,7 @@ Candidate subset below is limited to category `Integrations` or tags containing 
 | Ernie Miller (@ernie) | Virtual Motion Sensor with Switch | Integrations | Lights & Switches | https://raw.githubusercontent.com/ernie/hubitat/main/drivers/package-manifests/virtual-motion-sensor-with-switch.json |
 | Ernie Miller (@ernie) | Zooz Power Switch w/State | Integrations | Appliances, Energy Monitoring, Lights & Switches, ZWave | https://raw.githubusercontent.com/ernie/hubitat/main/drivers/package-manifests/zooz-power-switch-with-state.json |
 | Gary J. Milne | Precipitation and Weather Monitor for NWS Data | Integrations | Irrigation, Weather, Temperature & Humidity, Water | https://raw.githubusercontent.com/GaryMilne/Hubitat-Apps/main/packageManifestApps.json |
+| Gordon Thelander | Orbit B-hyve | Integrations | Irrigation, Valves, Cloud | https://raw.githubusercontent.com/GordonThelander/hubitat-bhyve/main/packageManifest.json |
 | HERMES Automation | HERMES Home Dispatch Solution | Security | Alarm Systems, Safety & Security, Monitoring, Cloud, Automations & Groups, Notifications | https://hermes-automation.com/app-code/home-dispatch/hubitat/manifests/hermes-home-dispatch-package.json |
 | Hugo Haas | Internet Connection Monitor | Utility | Cloud, Monitoring | https://raw.githubusercontent.com/hugoh/hubitat-internet-monitor/master/packageManifest.json |
 | Hugo Haas | Samsung Tizen TV Control | Integrations | LAN | https://raw.githubusercontent.com/hugoh/samsung-tizen-tv-control/main/hubitat/packageManifest.json |
@@ -631,8 +632,8 @@ Candidate subset below is limited to category `Integrations` or tags containing 
 | E. Schema defects | 0 |
 | F1. Duplicate identifiers | 0 |
 | F2. Genuine overlap pairs | 6 |
-| G. Unrepresented packages | 897 |
-| G candidate subset | 398 |
+| G. Unrepresented packages | 900 |
+| G candidate subset | 399 |
 
 ## H. Enrichment summary
 
@@ -642,13 +643,13 @@ The source pass is static and non-executing. Observations are implementation fac
 
 | Measure | Count |
 | --- | --- |
-| Distinct source URLs | 2459 |
-| Source URLs fetched | 2449 |
+| Distinct source URLs | 2470 |
+| Source URLs fetched | 2460 |
 | Source URLs failed | 10 |
-| Components attempted | 2475 |
-| Components fetched | 2465 |
-| Literal definitions verified | 2454 |
-| Components with observations | 2324 |
+| Components attempted | 2486 |
+| Components fetched | 2476 |
+| Literal definitions verified | 2465 |
+| Components with observations | 2335 |
 
 ### Official Hubitat documentation pass
 
