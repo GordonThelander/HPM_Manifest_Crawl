@@ -5135,6 +5135,21 @@ window.CONTRIBUTOR_ACTIVITY = {
           "packageId": "hpm:c32c9228-fa6f-4392-b5c4-fb2e8ce8adcb",
           "packageName": "Amazon Fire TV (ADB)",
           "summary": "Amazon Fire TV (ADB): added."
+        },
+        {
+          "category": "Convenience",
+          "changeTypes": [
+            "DECLARED_DEFINITIONS_CHANGED",
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:f0339c1f557ca0b98facc572",
+          "observedAt": "2026-12-15T19:42:06Z",
+          "observedCommit": null,
+          "packageId": "hpm:288f6961-3656-4020-884b-7af401aec5a9",
+          "packageName": "SoundSmart - 2 Zone Matrix (MZ21)",
+          "summary": "SoundSmart - 2 Zone Matrix (MZ21): updated, changed declared definitions."
         }
       ],
       "appCount": 3,
@@ -5153,7 +5168,7 @@ window.CONTRIBUTOR_ACTIVITY = {
       "driverCount": 22,
       "id": "contributor:b1dde56d932db37bddb9",
       "name": "VH",
-      "observedActivityCount": 8,
+      "observedActivityCount": 9,
       "packages": [
         {
           "appCount": 0,
@@ -5367,14 +5382,14 @@ window.CONTRIBUTOR_ACTIVITY = {
           "appCount": 0,
           "category": "Convenience",
           "communityUrl": null,
-          "documentationUrl": null,
+          "documentationUrl": "https://github.com/hhorigian/hubitat_SoundSmart_2Zonas",
           "driverCount": 3,
           "id": "hpm:288f6961-3656-4020-884b-7af401aec5a9",
           "manifestUrl": "https://raw.githubusercontent.com/hhorigian/hubitat_SoundSmart_2Zonas/refs/heads/main/packageManifest.json",
           "name": "SoundSmart - 2 Zone Matrix (MZ21)",
-          "publisherDate": "2026-06-24",
+          "publisherDate": "2026-12-14",
           "repositoryUrl": "https://raw.githubusercontent.com/hhorigian/mainfiles/main/repository.json",
-          "version": "1.0"
+          "version": "1.0.1"
         },
         {
           "appCount": 0,
@@ -8897,6 +8912,20 @@ window.CONTRIBUTOR_ACTIVITY = {
           "packageId": "hpm:118e71c2-286f-418d-8966-45934dbd0584",
           "packageName": "Android TV Remote",
           "summary": "Android TV Remote: updated."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:7a1e6bc40821884254f74e56",
+          "observedAt": "2026-12-15T19:42:06Z",
+          "observedCommit": null,
+          "packageId": "hpm:c9f26998-9303-409e-987c-72b43c6d9d0c",
+          "packageName": "Hub Inspector",
+          "summary": "Hub Inspector: updated."
         }
       ],
       "appCount": 6,
@@ -8919,7 +8948,7 @@ window.CONTRIBUTOR_ACTIVITY = {
       "driverCount": 16,
       "id": "contributor:7875859b9cf29ece5325",
       "name": "hubitrep",
-      "observedActivityCount": 70,
+      "observedActivityCount": 71,
       "packages": [
         {
           "appCount": 1,
@@ -8969,9 +8998,9 @@ window.CONTRIBUTOR_ACTIVITY = {
           "id": "hpm:c9f26998-9303-409e-987c-72b43c6d9d0c",
           "manifestUrl": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/HubInspector/packageManifest.json",
           "name": "Hub Inspector",
-          "publisherDate": "2026-12-11",
+          "publisherDate": "2026-12-14",
           "repositoryUrl": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/repository.json",
-          "version": "6.4.5"
+          "version": "6.4.6"
         },
         {
           "appCount": 2,
@@ -10929,6 +10958,34 @@ window.CONTRIBUTOR_ACTIVITY = {
           "packageId": "manifest:1fb36d6ab3dd1abe2238",
           "packageName": "Reolink Integration",
           "summary": "Reolink Integration: updated."
+        },
+        {
+          "category": "Safety & Security",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:3bd83d54caa35a1637e9b0a1",
+          "observedAt": "2026-12-15T19:42:06Z",
+          "observedCommit": null,
+          "packageId": "manifest:1fb36d6ab3dd1abe2238",
+          "packageName": "Reolink Integration",
+          "summary": "Reolink Integration: updated."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:d7cdbcaaa4b07a881d399258",
+          "observedAt": "2026-12-15T19:42:06Z",
+          "observedCommit": null,
+          "packageId": "manifest:2198e51ff4278066f040",
+          "packageName": "Roborock Integration",
+          "summary": "Roborock Integration: updated."
         }
       ],
       "appCount": 9,
@@ -10955,7 +11012,7 @@ window.CONTRIBUTOR_ACTIVITY = {
       "driverCount": 22,
       "id": "contributor:7eb31971c1852a991d3b",
       "name": "jdthomas24",
-      "observedActivityCount": 92,
+      "observedActivityCount": 94,
       "packages": [
         {
           "appCount": 1,
@@ -11057,9 +11114,9 @@ window.CONTRIBUTOR_ACTIVITY = {
           "id": "manifest:1fb36d6ab3dd1abe2238",
           "manifestUrl": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Reolink%20Integration/packagemanifest.json",
           "name": "Reolink Integration",
-          "publisherDate": "2026-12-13",
+          "publisherDate": "2026-12-14",
           "repositoryUrl": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps/refs/heads/main/repo.json",
-          "version": "1.6.24"
+          "version": "1.6.25"
         },
         {
           "appCount": 1,
@@ -11070,9 +11127,9 @@ window.CONTRIBUTOR_ACTIVITY = {
           "id": "manifest:2198e51ff4278066f040",
           "manifestUrl": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Roborock%20Integration/packageManifest.json",
           "name": "Roborock Integration",
-          "publisherDate": "2026-12-09",
+          "publisherDate": "2026-12-14",
           "repositoryUrl": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps/refs/heads/main/repo.json",
-          "version": "1.1.2"
+          "version": "1.1.3"
         },
         {
           "appCount": 0,
@@ -17443,6 +17500,20 @@ window.CONTRIBUTOR_ACTIVITY = {
           "packageId": "manifest:4d5414b319c79ad9a652",
           "packageName": "Amcrest ASH26",
           "summary": "Amcrest ASH26: updated."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:de5d27788bc8b75c51319469",
+          "observedAt": "2026-12-15T19:42:06Z",
+          "observedCommit": null,
+          "packageId": "manifest:e81b1393b05b5472c2ba",
+          "packageName": "Reolink Floodlight Camera",
+          "summary": "Reolink Floodlight Camera: updated."
         }
       ],
       "appCount": 1,
@@ -17457,7 +17528,7 @@ window.CONTRIBUTOR_ACTIVITY = {
       "driverCount": 7,
       "id": "contributor:9421d6940089773abfd2",
       "name": "David LaPorte",
-      "observedActivityCount": 15,
+      "observedActivityCount": 16,
       "packages": [
         {
           "appCount": 0,
@@ -17520,9 +17591,9 @@ window.CONTRIBUTOR_ACTIVITY = {
           "id": "manifest:e81b1393b05b5472c2ba",
           "manifestUrl": "https://raw.githubusercontent.com/dlaporte/Hubitat/main/ReolinkFloodlight/packageManifest.json",
           "name": "Reolink Floodlight Camera",
-          "publisherDate": "2026-11-23",
+          "publisherDate": "2026-12-15",
           "repositoryUrl": "https://raw.githubusercontent.com/dlaporte/Hubitat/main/repository.json",
-          "version": "0.11.0"
+          "version": "0.11.1"
         },
         {
           "appCount": 1,
@@ -19996,6 +20067,174 @@ window.CONTRIBUTOR_ACTIVITY = {
     {
       "activity": [
         {
+          "category": "Integrations",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:bbd53476f4c08a725b1f7a60",
+          "observedAt": "2026-09-29T05:54:41Z",
+          "observedCommit": null,
+          "packageId": "manifest:72e748fdb165aace597b",
+          "packageName": "PETLIBRO Granary Feeder",
+          "summary": "PETLIBRO Granary Feeder: added."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:924c2d53dd9d9640562968d9",
+          "observedAt": "2026-10-17T04:43:20Z",
+          "observedCommit": null,
+          "packageId": "manifest:72e748fdb165aace597b",
+          "packageName": "PETLIBRO Granary Feeder",
+          "summary": "PETLIBRO Granary Feeder: updated."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:b418380126172e7dc2557bfb",
+          "observedAt": "2026-11-04T06:44:10Z",
+          "observedCommit": null,
+          "packageId": "manifest:fb778c8e9ec5e6457aa8",
+          "packageName": "Rivian Connect",
+          "summary": "Rivian Connect: updated."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:9d4c9ad304d3176cce6f199a",
+          "observedAt": "2026-11-14T06:47:15Z",
+          "observedCommit": null,
+          "packageId": "manifest:75342398988060a11f59",
+          "packageName": "Mitsubishi Comfort",
+          "summary": "Mitsubishi Comfort: added."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:3963af03c42d3c5196fce2b0",
+          "observedAt": "2026-11-18T07:45:28Z",
+          "observedCommit": null,
+          "packageId": "manifest:75342398988060a11f59",
+          "packageName": "Mitsubishi Comfort",
+          "summary": "Mitsubishi Comfort: updated."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:523b078b88999de8a3d24766",
+          "observedAt": "2026-12-15T19:42:06Z",
+          "observedCommit": null,
+          "packageId": "manifest:e6b900966fb81ac4c3a6",
+          "packageName": "Cync",
+          "summary": "Cync: added."
+        }
+      ],
+      "appCount": 2,
+      "categories": [
+        {
+          "name": "Integrations",
+          "packageCount": 5
+        }
+      ],
+      "currentPackageCount": 5,
+      "currentRank": 55,
+      "driverCount": 7,
+      "id": "contributor:cab465e8481008331040",
+      "name": "Jeff Lupien",
+      "observedActivityCount": 6,
+      "packages": [
+        {
+          "appCount": 0,
+          "category": "Integrations",
+          "communityUrl": null,
+          "documentationUrl": "https://github.com/jlupien/hubitat-drivers/tree/master/cync#readme",
+          "driverCount": 2,
+          "id": "manifest:e6b900966fb81ac4c3a6",
+          "manifestUrl": "https://raw.githubusercontent.com/jlupien/hubitat-drivers/master/cync/packageManifest.json",
+          "name": "Cync",
+          "publisherDate": "2026-12-15",
+          "repositoryUrl": "https://raw.githubusercontent.com/jlupien/hubitat-drivers/refs/heads/master/repository.json",
+          "version": "1.2.1"
+        },
+        {
+          "appCount": 1,
+          "category": "Integrations",
+          "communityUrl": null,
+          "documentationUrl": "https://github.com/jlupien/hubitat-drivers/tree/master/hatch#readme",
+          "driverCount": 1,
+          "id": "manifest:63ab0e07867ceca918a0",
+          "manifestUrl": "https://raw.githubusercontent.com/jlupien/hubitat-drivers/master/hatch/packageManifest.json",
+          "name": "Hatch Connect",
+          "publisherDate": "2026-03-14",
+          "repositoryUrl": "https://raw.githubusercontent.com/jlupien/hubitat-drivers/refs/heads/master/repository.json",
+          "version": "1.3.1"
+        },
+        {
+          "appCount": 0,
+          "category": "Integrations",
+          "communityUrl": null,
+          "documentationUrl": "https://github.com/jlupien/hubitat-drivers/tree/master/mitsubishi-comfort#readme",
+          "driverCount": 2,
+          "id": "manifest:75342398988060a11f59",
+          "manifestUrl": "https://raw.githubusercontent.com/jlupien/hubitat-drivers/master/mitsubishi-comfort/packageManifest.json",
+          "name": "Mitsubishi Comfort",
+          "publisherDate": "2026-11-17",
+          "repositoryUrl": "https://raw.githubusercontent.com/jlupien/hubitat-drivers/refs/heads/master/repository.json",
+          "version": "1.1.2"
+        },
+        {
+          "appCount": 0,
+          "category": "Integrations",
+          "communityUrl": null,
+          "documentationUrl": "https://github.com/jlupien/hubitat-drivers/tree/master/granary-feeder#readme",
+          "driverCount": 1,
+          "id": "manifest:72e748fdb165aace597b",
+          "manifestUrl": "https://raw.githubusercontent.com/jlupien/hubitat-drivers/master/granary-feeder/packageManifest.json",
+          "name": "PETLIBRO Granary Feeder",
+          "publisherDate": "2026-10-16",
+          "repositoryUrl": "https://raw.githubusercontent.com/jlupien/hubitat-drivers/refs/heads/master/repository.json",
+          "version": "1.1.0"
+        },
+        {
+          "appCount": 1,
+          "category": "Integrations",
+          "communityUrl": null,
+          "documentationUrl": "https://github.com/jlupien/hubitat-drivers/tree/master/rivian-connect#readme",
+          "driverCount": 1,
+          "id": "manifest:fb778c8e9ec5e6457aa8",
+          "manifestUrl": "https://raw.githubusercontent.com/jlupien/hubitat-drivers/master/rivian-connect/packageManifest.json",
+          "name": "Rivian Connect",
+          "publisherDate": "2025-02-11",
+          "repositoryUrl": "https://raw.githubusercontent.com/jlupien/hubitat-drivers/refs/heads/master/repository.json",
+          "version": "1.1.4"
+        }
+      ]
+    },
+    {
+      "activity": [
+        {
           "category": "Uncategorised",
           "changeTypes": [
             "BROKEN",
@@ -20034,7 +20273,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 5,
-      "currentRank": 55,
+      "currentRank": 56,
       "driverCount": 5,
       "id": "contributor:9619c4d65c3732de0732",
       "name": "Justin Walker (augoisms)",
@@ -20196,7 +20435,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 5,
-      "currentRank": 56,
+      "currentRank": 57,
       "driverCount": 9,
       "id": "contributor:533265d5e0daeb04adb8",
       "name": "Marc Hedish",
@@ -20328,7 +20567,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 5,
-      "currentRank": 57,
+      "currentRank": 58,
       "driverCount": 5,
       "id": "contributor:b6677fde1eefa57898a1",
       "name": "nh.schottfam",
@@ -20402,6 +20641,339 @@ window.CONTRIBUTOR_ACTIVITY = {
       ]
     },
     {
+      "activity": [
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:79294f3feb3959afd5e23bab",
+          "observedAt": "2026-12-01T16:19:12Z",
+          "observedCommit": null,
+          "packageId": "hpm:e4b5f6a7-0c1d-4243-bd5e-6f7a8b9c0d04",
+          "packageName": "Hub Metric Graphing",
+          "summary": "Hub Metric Graphing: added."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:e9b7e58ba7fe11203c09342d",
+          "observedAt": "2026-12-01T16:19:12Z",
+          "observedCommit": null,
+          "packageId": "hpm:b7e8c9d0-3f4a-4576-aa8b-9c0d1e2f3a07",
+          "packageName": "Hub Sensor Graphing",
+          "summary": "Hub Sensor Graphing: added."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:0f0b832f2a51b480ddd2b441",
+          "observedAt": "2026-12-02T21:46:19Z",
+          "observedCommit": null,
+          "packageId": "hpm:e4b5f6a7-0c1d-4243-bd5e-6f7a8b9c0d04",
+          "packageName": "Hub Metric Graphing",
+          "summary": "Hub Metric Graphing: updated."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "DECLARED_DEFINITIONS_CHANGED",
+            "MANIFEST_CHANGED",
+            "SOURCE_LOCATION_CHANGED",
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:dd58c757c33f7296aa19c808",
+          "observedAt": "2026-12-02T21:46:19Z",
+          "observedCommit": null,
+          "packageId": "hpm:b7e8c9d0-3f4a-4576-aa8b-9c0d1e2f3a07",
+          "packageName": "Hub Device Graphing",
+          "summary": "Hub Device Graphing: updated, changed manifest location, changed source location, changed declared definitions."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "DECLARED_DEFINITIONS_CHANGED",
+            "SOURCE_LOCATION_CHANGED",
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:3f69fc449872e521deaf1c76",
+          "observedAt": "2026-12-05T08:06:37Z",
+          "observedCommit": null,
+          "packageId": "hpm:e4b5f6a7-0c1d-4243-bd5e-6f7a8b9c0d04",
+          "packageName": "Hub Metric Graphing",
+          "summary": "Hub Metric Graphing: updated, changed source location, changed declared definitions."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "DECLARED_DEFINITIONS_CHANGED",
+            "SOURCE_LOCATION_CHANGED",
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:a19f7aeaebe5c5165e71d782",
+          "observedAt": "2026-12-05T08:06:37Z",
+          "observedCommit": null,
+          "packageId": "hpm:b7e8c9d0-3f4a-4576-aa8b-9c0d1e2f3a07",
+          "packageName": "Hub Device Graphing",
+          "summary": "Hub Device Graphing: updated, changed source location, changed declared definitions."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:055cb39e597d18f09b55d149",
+          "observedAt": "2026-12-07T08:39:21Z",
+          "observedCommit": null,
+          "packageId": "hpm:e4b5f6a7-0c1d-4243-bd5e-6f7a8b9c0d04",
+          "packageName": "Hub Metric Graphing",
+          "summary": "Hub Metric Graphing: updated."
+        },
+        {
+          "category": "Convenience",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:7b3553e26737809f68ff3311",
+          "observedAt": "2026-12-07T08:39:21Z",
+          "observedCommit": null,
+          "packageId": "hpm:a9c4d1e2-6b7f-4839-9d0a-1b2c3d4e5f10",
+          "packageName": "Hub Flow Builder",
+          "summary": "Hub Flow Builder: added."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:ed334ccb3319ebd23522ba30",
+          "observedAt": "2026-12-07T08:39:21Z",
+          "observedCommit": null,
+          "packageId": "hpm:b7e8c9d0-3f4a-4576-aa8b-9c0d1e2f3a07",
+          "packageName": "Hub Device Graphing",
+          "summary": "Hub Device Graphing: updated."
+        },
+        {
+          "category": "Convenience",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:c9d13c8910a40f0c74117f47",
+          "observedAt": "2026-12-08T11:03:21Z",
+          "observedCommit": null,
+          "packageId": "hpm:a9c4d1e2-6b7f-4839-9d0a-1b2c3d4e5f10",
+          "packageName": "Hub Flow Builder",
+          "summary": "Hub Flow Builder: updated."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:b0c5c92774fb893ee625722f",
+          "observedAt": "2026-12-10T14:39:08Z",
+          "observedCommit": null,
+          "packageId": "hpm:e4b5f6a7-0c1d-4243-bd5e-6f7a8b9c0d04",
+          "packageName": "Hub Metric Graphing",
+          "summary": "Hub Metric Graphing: updated."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:d6abb2bf3ff23bba231fedfe",
+          "observedAt": "2026-12-10T14:39:08Z",
+          "observedCommit": null,
+          "packageId": "hpm:b7e8c9d0-3f4a-4576-aa8b-9c0d1e2f3a07",
+          "packageName": "Hub Device Graphing",
+          "summary": "Hub Device Graphing: updated."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:0edb2f9b43a7ba7b3aa02daf",
+          "observedAt": "2026-12-15T19:42:06Z",
+          "observedCommit": null,
+          "packageId": "hpm:c3d4e5f6-7a8b-4910-8c2d-3e4f5a6b7c08",
+          "packageName": "Hub Bulk Updater",
+          "summary": "Hub Bulk Updater: added."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:38cf0cf40cd67edb246f7036",
+          "observedAt": "2026-12-15T19:42:06Z",
+          "observedCommit": null,
+          "packageId": "hpm:b7e8c9d0-3f4a-4576-aa8b-9c0d1e2f3a07",
+          "packageName": "Hub Device Graphing",
+          "summary": "Hub Device Graphing: updated."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:3c2738d29344a0b329da7f3c",
+          "observedAt": "2026-12-15T19:42:06Z",
+          "observedCommit": null,
+          "packageId": "hpm:e4b5f6a7-0c1d-4243-bd5e-6f7a8b9c0d04",
+          "packageName": "Hub Metric Graphing",
+          "summary": "Hub Metric Graphing: updated."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:ada3dba4ce39b626fc304ce2",
+          "observedAt": "2026-12-15T19:42:06Z",
+          "observedCommit": null,
+          "packageId": "hpm:f1a2b3c4-9d8e-4712-8a6b-5c4d3e2f1a09",
+          "packageName": "Hub Battery Monitor",
+          "summary": "Hub Battery Monitor: added."
+        },
+        {
+          "category": "Convenience",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:c70595bbb641873fb2c0d651",
+          "observedAt": "2026-12-15T19:42:06Z",
+          "observedCommit": null,
+          "packageId": "hpm:a9c4d1e2-6b7f-4839-9d0a-1b2c3d4e5f10",
+          "packageName": "Hub Flow Builder",
+          "summary": "Hub Flow Builder: updated."
+        }
+      ],
+      "appCount": 8,
+      "categories": [
+        {
+          "name": "Convenience",
+          "packageCount": 1
+        },
+        {
+          "name": "Utility",
+          "packageCount": 4
+        }
+      ],
+      "currentPackageCount": 5,
+      "currentRank": 59,
+      "driverCount": 0,
+      "id": "contributor:b18f7f8f012699c56c91",
+      "name": "Rasmus Christiansen",
+      "observedActivityCount": 17,
+      "packages": [
+        {
+          "appCount": 1,
+          "category": "Utility",
+          "communityUrl": null,
+          "documentationUrl": "https://github.com/rcconsult-hubitat/Hub_Battery_Monitor#readme",
+          "driverCount": 0,
+          "id": "hpm:f1a2b3c4-9d8e-4712-8a6b-5c4d3e2f1a09",
+          "manifestUrl": "https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Battery_Monitor/main/packageManifest.json",
+          "name": "Hub Battery Monitor",
+          "publisherDate": "2026-12-15",
+          "repositoryUrl": "https://raw.githubusercontent.com/rcconsult-hubitat/HPM/main/repository.json",
+          "version": "1.0.1"
+        },
+        {
+          "appCount": 1,
+          "category": "Utility",
+          "communityUrl": null,
+          "documentationUrl": "https://github.com/rcconsult-hubitat/Hub_Bulk_Updater#readme",
+          "driverCount": 0,
+          "id": "hpm:c3d4e5f6-7a8b-4910-8c2d-3e4f5a6b7c08",
+          "manifestUrl": "https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Bulk_Updater/main/packageManifest.json",
+          "name": "Hub Bulk Updater",
+          "publisherDate": "2026-12-15",
+          "repositoryUrl": "https://raw.githubusercontent.com/rcconsult-hubitat/HPM/main/repository.json",
+          "version": "1.0.0"
+        },
+        {
+          "appCount": 2,
+          "category": "Utility",
+          "communityUrl": null,
+          "documentationUrl": "https://github.com/rcconsult-hubitat/Hub_Device_Graphing#readme",
+          "driverCount": 0,
+          "id": "hpm:b7e8c9d0-3f4a-4576-aa8b-9c0d1e2f3a07",
+          "manifestUrl": "https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Device_Graphing/main/packageManifest.json",
+          "name": "Hub Device Graphing",
+          "publisherDate": "2026-12-15",
+          "repositoryUrl": "https://raw.githubusercontent.com/rcconsult-hubitat/HPM/main/repository.json",
+          "version": "1.3.1"
+        },
+        {
+          "appCount": 2,
+          "category": "Convenience",
+          "communityUrl": null,
+          "documentationUrl": "https://github.com/rcconsult-hubitat/Hub_Flow_Builder#readme",
+          "driverCount": 0,
+          "id": "hpm:a9c4d1e2-6b7f-4839-9d0a-1b2c3d4e5f10",
+          "manifestUrl": "https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Flow_Builder/main/packageManifest.json",
+          "name": "Hub Flow Builder",
+          "publisherDate": "2026-12-15",
+          "repositoryUrl": "https://raw.githubusercontent.com/rcconsult-hubitat/HPM/main/repository.json",
+          "version": "1.2.0"
+        },
+        {
+          "appCount": 2,
+          "category": "Utility",
+          "communityUrl": null,
+          "documentationUrl": "https://github.com/rcconsult-hubitat/Hub_Metric_Graphing#readme",
+          "driverCount": 0,
+          "id": "hpm:e4b5f6a7-0c1d-4243-bd5e-6f7a8b9c0d04",
+          "manifestUrl": "https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Metric_Graphing/main/packageManifest.json",
+          "name": "Hub Metric Graphing",
+          "publisherDate": "2026-12-15",
+          "repositoryUrl": "https://raw.githubusercontent.com/rcconsult-hubitat/HPM/main/repository.json",
+          "version": "1.4.0"
+        }
+      ]
+    },
+    {
       "activity": [],
       "appCount": 4,
       "categories": [
@@ -20411,7 +20983,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 5,
-      "currentRank": 58,
+      "currentRank": 60,
       "driverCount": 1,
       "id": "contributor:eab1426393d8d85b1a21",
       "name": "Schwark Satyavolu",
@@ -20494,7 +21066,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 5,
-      "currentRank": 59,
+      "currentRank": 61,
       "driverCount": 4,
       "id": "contributor:481420db54aa06c573e6",
       "name": "TRATO",
@@ -20634,7 +21206,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 5,
-      "currentRank": 60,
+      "currentRank": 62,
       "driverCount": 6,
       "id": "contributor:25f18c19b276b4da951e",
       "name": "Vartan Horigian",
@@ -20725,7 +21297,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 4,
-      "currentRank": 61,
+      "currentRank": 63,
       "driverCount": 3,
       "id": "contributor:444e3baa77df0efb4f8a",
       "name": "Amos Yuen",
@@ -20799,7 +21371,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 4,
-      "currentRank": 62,
+      "currentRank": 64,
       "driverCount": 3,
       "id": "contributor:c1a1d3aec78894857022",
       "name": "Andrew Nunes",
@@ -21047,7 +21619,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 4,
-      "currentRank": 63,
+      "currentRank": 65,
       "driverCount": 8,
       "id": "contributor:d76fe297915816119376",
       "name": "Brent Rossow",
@@ -21121,7 +21693,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 4,
-      "currentRank": 64,
+      "currentRank": 66,
       "driverCount": 8,
       "id": "contributor:bc95cd261e6e9cb4d1bc",
       "name": "David Kilgore",
@@ -21228,7 +21800,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 4,
-      "currentRank": 65,
+      "currentRank": 67,
       "driverCount": 14,
       "id": "contributor:5077082f1f4545730ee3",
       "name": "Gary J. Milne",
@@ -21447,7 +22019,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 4,
-      "currentRank": 66,
+      "currentRank": 68,
       "driverCount": 6,
       "id": "contributor:a3f4f2d680c55697cfed",
       "name": "Heatvent",
@@ -21654,7 +22226,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 4,
-      "currentRank": 67,
+      "currentRank": 69,
       "driverCount": 6,
       "id": "contributor:cfc84bc507432c7b472f",
       "name": "Jamie Curnow",
@@ -21711,147 +22283,6 @@ window.CONTRIBUTOR_ACTIVITY = {
           "publisherDate": "2026-12-14",
           "repositoryUrl": "https://raw.githubusercontent.com/jc21/hubitat-packages/refs/heads/main/repository.json",
           "version": "1.0.0"
-        }
-      ]
-    },
-    {
-      "activity": [
-        {
-          "category": "Integrations",
-          "changeTypes": [
-            "ADDED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:bbd53476f4c08a725b1f7a60",
-          "observedAt": "2026-09-29T05:54:41Z",
-          "observedCommit": null,
-          "packageId": "manifest:72e748fdb165aace597b",
-          "packageName": "PETLIBRO Granary Feeder",
-          "summary": "PETLIBRO Granary Feeder: added."
-        },
-        {
-          "category": "Integrations",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:924c2d53dd9d9640562968d9",
-          "observedAt": "2026-10-17T04:43:20Z",
-          "observedCommit": null,
-          "packageId": "manifest:72e748fdb165aace597b",
-          "packageName": "PETLIBRO Granary Feeder",
-          "summary": "PETLIBRO Granary Feeder: updated."
-        },
-        {
-          "category": "Integrations",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:b418380126172e7dc2557bfb",
-          "observedAt": "2026-11-04T06:44:10Z",
-          "observedCommit": null,
-          "packageId": "manifest:fb778c8e9ec5e6457aa8",
-          "packageName": "Rivian Connect",
-          "summary": "Rivian Connect: updated."
-        },
-        {
-          "category": "Integrations",
-          "changeTypes": [
-            "ADDED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:9d4c9ad304d3176cce6f199a",
-          "observedAt": "2026-11-14T06:47:15Z",
-          "observedCommit": null,
-          "packageId": "manifest:75342398988060a11f59",
-          "packageName": "Mitsubishi Comfort",
-          "summary": "Mitsubishi Comfort: added."
-        },
-        {
-          "category": "Integrations",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:3963af03c42d3c5196fce2b0",
-          "observedAt": "2026-11-18T07:45:28Z",
-          "observedCommit": null,
-          "packageId": "manifest:75342398988060a11f59",
-          "packageName": "Mitsubishi Comfort",
-          "summary": "Mitsubishi Comfort: updated."
-        }
-      ],
-      "appCount": 2,
-      "categories": [
-        {
-          "name": "Integrations",
-          "packageCount": 4
-        }
-      ],
-      "currentPackageCount": 4,
-      "currentRank": 68,
-      "driverCount": 5,
-      "id": "contributor:cab465e8481008331040",
-      "name": "Jeff Lupien",
-      "observedActivityCount": 5,
-      "packages": [
-        {
-          "appCount": 1,
-          "category": "Integrations",
-          "communityUrl": null,
-          "documentationUrl": "https://github.com/jlupien/hubitat-drivers/tree/master/hatch#readme",
-          "driverCount": 1,
-          "id": "manifest:63ab0e07867ceca918a0",
-          "manifestUrl": "https://raw.githubusercontent.com/jlupien/hubitat-drivers/master/hatch/packageManifest.json",
-          "name": "Hatch Connect",
-          "publisherDate": "2026-03-14",
-          "repositoryUrl": "https://raw.githubusercontent.com/jlupien/hubitat-drivers/refs/heads/master/repository.json",
-          "version": "1.3.1"
-        },
-        {
-          "appCount": 0,
-          "category": "Integrations",
-          "communityUrl": null,
-          "documentationUrl": "https://github.com/jlupien/hubitat-drivers/tree/master/mitsubishi-comfort#readme",
-          "driverCount": 2,
-          "id": "manifest:75342398988060a11f59",
-          "manifestUrl": "https://raw.githubusercontent.com/jlupien/hubitat-drivers/master/mitsubishi-comfort/packageManifest.json",
-          "name": "Mitsubishi Comfort",
-          "publisherDate": "2026-11-17",
-          "repositoryUrl": "https://raw.githubusercontent.com/jlupien/hubitat-drivers/refs/heads/master/repository.json",
-          "version": "1.1.2"
-        },
-        {
-          "appCount": 0,
-          "category": "Integrations",
-          "communityUrl": null,
-          "documentationUrl": "https://github.com/jlupien/hubitat-drivers/tree/master/granary-feeder#readme",
-          "driverCount": 1,
-          "id": "manifest:72e748fdb165aace597b",
-          "manifestUrl": "https://raw.githubusercontent.com/jlupien/hubitat-drivers/master/granary-feeder/packageManifest.json",
-          "name": "PETLIBRO Granary Feeder",
-          "publisherDate": "2026-10-16",
-          "repositoryUrl": "https://raw.githubusercontent.com/jlupien/hubitat-drivers/refs/heads/master/repository.json",
-          "version": "1.1.0"
-        },
-        {
-          "appCount": 1,
-          "category": "Integrations",
-          "communityUrl": null,
-          "documentationUrl": "https://github.com/jlupien/hubitat-drivers/tree/master/rivian-connect#readme",
-          "driverCount": 1,
-          "id": "manifest:fb778c8e9ec5e6457aa8",
-          "manifestUrl": "https://raw.githubusercontent.com/jlupien/hubitat-drivers/master/rivian-connect/packageManifest.json",
-          "name": "Rivian Connect",
-          "publisherDate": "2025-02-11",
-          "repositoryUrl": "https://raw.githubusercontent.com/jlupien/hubitat-drivers/refs/heads/master/repository.json",
-          "version": "1.1.4"
         }
       ]
     },
@@ -21922,7 +22353,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 4,
-      "currentRank": 69,
+      "currentRank": 70,
       "driverCount": 5,
       "id": "contributor:2d75732690e3beab6f20",
       "name": "Konnected Inc.",
@@ -22021,7 +22452,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 4,
-      "currentRank": 70,
+      "currentRank": 71,
       "driverCount": 4,
       "id": "contributor:e41b0335a4f175b441dc",
       "name": "Matthew Scott",
@@ -22095,7 +22526,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 4,
-      "currentRank": 71,
+      "currentRank": 72,
       "driverCount": 13,
       "id": "contributor:4b5193dd133034da237d",
       "name": "Mike Coffey",
@@ -22169,7 +22600,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 4,
-      "currentRank": 72,
+      "currentRank": 73,
       "driverCount": 5,
       "id": "contributor:d5b99369301700849f5b",
       "name": "Neil Jackson",
@@ -22239,7 +22670,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 4,
-      "currentRank": 73,
+      "currentRank": 74,
       "driverCount": 8,
       "id": "contributor:9f8392a98b2ce28e0b43",
       "name": "ritchierich",
@@ -22436,7 +22867,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 4,
-      "currentRank": 74,
+      "currentRank": 75,
       "driverCount": 4,
       "id": "contributor:f3da15a034710d97b293",
       "name": "Supun Vidana Pathiranage",
@@ -22510,7 +22941,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 3,
-      "currentRank": 75,
+      "currentRank": 76,
       "driverCount": 4,
       "id": "contributor:cee983d8e6b96e6ef325",
       "name": "Anthony S.",
@@ -22567,7 +22998,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 3,
-      "currentRank": 76,
+      "currentRank": 77,
       "driverCount": 6,
       "id": "contributor:3596f1682995837f7b07",
       "name": "Barry A. Burke",
@@ -22774,7 +23205,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 3,
-      "currentRank": 77,
+      "currentRank": 78,
       "driverCount": 4,
       "id": "contributor:3172af7815418f7a47a9",
       "name": "CSteele",
@@ -22835,7 +23266,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 3,
-      "currentRank": 78,
+      "currentRank": 79,
       "driverCount": 2,
       "id": "contributor:7eaa23ee69b0bbfe4bfd",
       "name": "Dale Coghlan",
@@ -22925,7 +23356,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 3,
-      "currentRank": 79,
+      "currentRank": 80,
       "driverCount": 25,
       "id": "contributor:611aae72a99d4d1b12ed",
       "name": "David Gutheinz",
@@ -23011,7 +23442,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 3,
-      "currentRank": 80,
+      "currentRank": 81,
       "driverCount": 5,
       "id": "contributor:5915c6fdaa7f64cc648f",
       "name": "David Manuel",
@@ -23144,7 +23575,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 3,
-      "currentRank": 81,
+      "currentRank": 82,
       "driverCount": 3,
       "id": "contributor:76f08fecfe8559caf77b",
       "name": "Eduardo Simioni",
@@ -23332,7 +23763,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 3,
-      "currentRank": 82,
+      "currentRank": 83,
       "driverCount": 5,
       "id": "contributor:46597a8da5c59b361028",
       "name": "Ephrayim (evdev)",
@@ -23405,7 +23836,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 3,
-      "currentRank": 83,
+      "currentRank": 84,
       "driverCount": 33,
       "id": "contributor:95ddb4398df47ba60e65",
       "name": "Eric Maycock",
@@ -23481,7 +23912,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 3,
-      "currentRank": 84,
+      "currentRank": 85,
       "driverCount": 2,
       "id": "contributor:88882392d6898bc22a6d",
       "name": "Hugo Haas",
@@ -23581,7 +24012,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 3,
-      "currentRank": 85,
+      "currentRank": 86,
       "driverCount": 4,
       "id": "contributor:9311c76fc09a45386899",
       "name": "ke7lvb",
@@ -23657,7 +24088,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 3,
-      "currentRank": 86,
+      "currentRank": 87,
       "driverCount": 9,
       "id": "contributor:bbb6c748da75b7a64027",
       "name": "lnjustin",
@@ -23737,7 +24168,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 3,
-      "currentRank": 87,
+      "currentRank": 88,
       "driverCount": 4,
       "id": "contributor:a188cfb1e97ae0f2a405",
       "name": "Maxime Boissonneault",
@@ -23798,7 +24229,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 3,
-      "currentRank": 88,
+      "currentRank": 89,
       "driverCount": 5,
       "id": "contributor:afc5281b69164b2c8703",
       "name": "mbarone",
@@ -23859,7 +24290,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 3,
-      "currentRank": 89,
+      "currentRank": 90,
       "driverCount": 2,
       "id": "contributor:604f2d17b722196e6463",
       "name": "napalmcsr",
@@ -23903,243 +24334,6 @@ window.CONTRIBUTOR_ACTIVITY = {
           "publisherDate": "2020-09-24",
           "repositoryUrl": "https://raw.githubusercontent.com/napalmcsr/Hubitat_Napalmcsr/master/docs/HPM.json",
           "version": "2.2"
-        }
-      ]
-    },
-    {
-      "activity": [
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "ADDED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:79294f3feb3959afd5e23bab",
-          "observedAt": "2026-12-01T16:19:12Z",
-          "observedCommit": null,
-          "packageId": "hpm:e4b5f6a7-0c1d-4243-bd5e-6f7a8b9c0d04",
-          "packageName": "Hub Metric Graphing",
-          "summary": "Hub Metric Graphing: added."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "ADDED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:e9b7e58ba7fe11203c09342d",
-          "observedAt": "2026-12-01T16:19:12Z",
-          "observedCommit": null,
-          "packageId": "hpm:b7e8c9d0-3f4a-4576-aa8b-9c0d1e2f3a07",
-          "packageName": "Hub Sensor Graphing",
-          "summary": "Hub Sensor Graphing: added."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:0f0b832f2a51b480ddd2b441",
-          "observedAt": "2026-12-02T21:46:19Z",
-          "observedCommit": null,
-          "packageId": "hpm:e4b5f6a7-0c1d-4243-bd5e-6f7a8b9c0d04",
-          "packageName": "Hub Metric Graphing",
-          "summary": "Hub Metric Graphing: updated."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "DECLARED_DEFINITIONS_CHANGED",
-            "MANIFEST_CHANGED",
-            "SOURCE_LOCATION_CHANGED",
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:dd58c757c33f7296aa19c808",
-          "observedAt": "2026-12-02T21:46:19Z",
-          "observedCommit": null,
-          "packageId": "hpm:b7e8c9d0-3f4a-4576-aa8b-9c0d1e2f3a07",
-          "packageName": "Hub Device Graphing",
-          "summary": "Hub Device Graphing: updated, changed manifest location, changed source location, changed declared definitions."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "DECLARED_DEFINITIONS_CHANGED",
-            "SOURCE_LOCATION_CHANGED",
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:3f69fc449872e521deaf1c76",
-          "observedAt": "2026-12-05T08:06:37Z",
-          "observedCommit": null,
-          "packageId": "hpm:e4b5f6a7-0c1d-4243-bd5e-6f7a8b9c0d04",
-          "packageName": "Hub Metric Graphing",
-          "summary": "Hub Metric Graphing: updated, changed source location, changed declared definitions."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "DECLARED_DEFINITIONS_CHANGED",
-            "SOURCE_LOCATION_CHANGED",
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:a19f7aeaebe5c5165e71d782",
-          "observedAt": "2026-12-05T08:06:37Z",
-          "observedCommit": null,
-          "packageId": "hpm:b7e8c9d0-3f4a-4576-aa8b-9c0d1e2f3a07",
-          "packageName": "Hub Device Graphing",
-          "summary": "Hub Device Graphing: updated, changed source location, changed declared definitions."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:055cb39e597d18f09b55d149",
-          "observedAt": "2026-12-07T08:39:21Z",
-          "observedCommit": null,
-          "packageId": "hpm:e4b5f6a7-0c1d-4243-bd5e-6f7a8b9c0d04",
-          "packageName": "Hub Metric Graphing",
-          "summary": "Hub Metric Graphing: updated."
-        },
-        {
-          "category": "Convenience",
-          "changeTypes": [
-            "ADDED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:7b3553e26737809f68ff3311",
-          "observedAt": "2026-12-07T08:39:21Z",
-          "observedCommit": null,
-          "packageId": "hpm:a9c4d1e2-6b7f-4839-9d0a-1b2c3d4e5f10",
-          "packageName": "Hub Flow Builder",
-          "summary": "Hub Flow Builder: added."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:ed334ccb3319ebd23522ba30",
-          "observedAt": "2026-12-07T08:39:21Z",
-          "observedCommit": null,
-          "packageId": "hpm:b7e8c9d0-3f4a-4576-aa8b-9c0d1e2f3a07",
-          "packageName": "Hub Device Graphing",
-          "summary": "Hub Device Graphing: updated."
-        },
-        {
-          "category": "Convenience",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:c9d13c8910a40f0c74117f47",
-          "observedAt": "2026-12-08T11:03:21Z",
-          "observedCommit": null,
-          "packageId": "hpm:a9c4d1e2-6b7f-4839-9d0a-1b2c3d4e5f10",
-          "packageName": "Hub Flow Builder",
-          "summary": "Hub Flow Builder: updated."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:b0c5c92774fb893ee625722f",
-          "observedAt": "2026-12-10T14:39:08Z",
-          "observedCommit": null,
-          "packageId": "hpm:e4b5f6a7-0c1d-4243-bd5e-6f7a8b9c0d04",
-          "packageName": "Hub Metric Graphing",
-          "summary": "Hub Metric Graphing: updated."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:d6abb2bf3ff23bba231fedfe",
-          "observedAt": "2026-12-10T14:39:08Z",
-          "observedCommit": null,
-          "packageId": "hpm:b7e8c9d0-3f4a-4576-aa8b-9c0d1e2f3a07",
-          "packageName": "Hub Device Graphing",
-          "summary": "Hub Device Graphing: updated."
-        }
-      ],
-      "appCount": 6,
-      "categories": [
-        {
-          "name": "Convenience",
-          "packageCount": 1
-        },
-        {
-          "name": "Utility",
-          "packageCount": 2
-        }
-      ],
-      "currentPackageCount": 3,
-      "currentRank": 90,
-      "driverCount": 0,
-      "id": "contributor:b18f7f8f012699c56c91",
-      "name": "Rasmus Christiansen",
-      "observedActivityCount": 12,
-      "packages": [
-        {
-          "appCount": 2,
-          "category": "Utility",
-          "communityUrl": null,
-          "documentationUrl": "https://github.com/rcconsult-hubitat/Hub_Device_Graphing#readme",
-          "driverCount": 0,
-          "id": "hpm:b7e8c9d0-3f4a-4576-aa8b-9c0d1e2f3a07",
-          "manifestUrl": "https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Device_Graphing/main/packageManifest.json",
-          "name": "Hub Device Graphing",
-          "publisherDate": "2026-12-10",
-          "repositoryUrl": "https://raw.githubusercontent.com/rcconsult-hubitat/HPM/main/repository.json",
-          "version": "1.3.0"
-        },
-        {
-          "appCount": 2,
-          "category": "Convenience",
-          "communityUrl": null,
-          "documentationUrl": "https://github.com/rcconsult-hubitat/Hub_Flow_Builder#readme",
-          "driverCount": 0,
-          "id": "hpm:a9c4d1e2-6b7f-4839-9d0a-1b2c3d4e5f10",
-          "manifestUrl": "https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Flow_Builder/main/packageManifest.json",
-          "name": "Hub Flow Builder",
-          "publisherDate": "2026-12-07",
-          "repositoryUrl": "https://raw.githubusercontent.com/rcconsult-hubitat/HPM/main/repository.json",
-          "version": "1.1.1"
-        },
-        {
-          "appCount": 2,
-          "category": "Utility",
-          "communityUrl": null,
-          "documentationUrl": "https://github.com/rcconsult-hubitat/Hub_Metric_Graphing#readme",
-          "driverCount": 0,
-          "id": "hpm:e4b5f6a7-0c1d-4243-bd5e-6f7a8b9c0d04",
-          "manifestUrl": "https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Metric_Graphing/main/packageManifest.json",
-          "name": "Hub Metric Graphing",
-          "publisherDate": "2026-12-10",
-          "repositoryUrl": "https://raw.githubusercontent.com/rcconsult-hubitat/HPM/main/repository.json",
-          "version": "1.3.0"
         }
       ]
     },
@@ -26258,7 +26452,36 @@ window.CONTRIBUTOR_ACTIVITY = {
       ]
     },
     {
-      "activity": [],
+      "activity": [
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:503a6c9b1269472dca9fc29f",
+          "observedAt": "2026-12-15T19:42:06Z",
+          "observedCommit": null,
+          "packageId": "manifest:1b0b0412acea5a14e9f7",
+          "packageName": "LinknLink eMotion Ultra + IR Remotes",
+          "summary": "LinknLink eMotion Ultra + IR Remotes: added."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:8c09dc5c7775276270e06ae0",
+          "observedAt": "2026-12-15T19:42:06Z",
+          "observedCommit": null,
+          "packageId": "manifest:4989b0292e990bbb0365",
+          "packageName": "LinknLink Remote Import (UNTESTED)",
+          "summary": "LinknLink Remote Import (UNTESTED): added."
+        }
+      ],
       "appCount": 2,
       "categories": [
         {
@@ -26268,6 +26491,50 @@ window.CONTRIBUTOR_ACTIVITY = {
       ],
       "currentPackageCount": 2,
       "currentRank": 115,
+      "driverCount": 5,
+      "id": "contributor:99cc3e4701ceba5e3539",
+      "name": "Jeremy Coates (jercoates)",
+      "observedActivityCount": 2,
+      "packages": [
+        {
+          "appCount": 1,
+          "category": "Integrations",
+          "communityUrl": null,
+          "documentationUrl": "https://github.com/jercoates/Hubitat-Things#linknlink-emotion-ultra--ir-remotes",
+          "driverCount": 3,
+          "id": "manifest:1b0b0412acea5a14e9f7",
+          "manifestUrl": "https://raw.githubusercontent.com/jercoates/Hubitat-Things/main/packageManifest-linknlink.json",
+          "name": "LinknLink eMotion Ultra + IR Remotes",
+          "publisherDate": "2026-12-11",
+          "repositoryUrl": "https://raw.githubusercontent.com/jercoates/Hubitat-Things/main/repository.json",
+          "version": "1.2.0"
+        },
+        {
+          "appCount": 1,
+          "category": "Integrations",
+          "communityUrl": null,
+          "documentationUrl": "https://github.com/jercoates/Hubitat-Things#linknlink-remote-import-standalone-untested",
+          "driverCount": 2,
+          "id": "manifest:4989b0292e990bbb0365",
+          "manifestUrl": "https://raw.githubusercontent.com/jercoates/Hubitat-Things/main/packageManifest-linknlink-remotes.json",
+          "name": "LinknLink Remote Import (UNTESTED)",
+          "publisherDate": "2026-12-11",
+          "repositoryUrl": "https://raw.githubusercontent.com/jercoates/Hubitat-Things/main/repository.json",
+          "version": "0.1.0"
+        }
+      ]
+    },
+    {
+      "activity": [],
+      "appCount": 2,
+      "categories": [
+        {
+          "name": "Integrations",
+          "packageCount": 2
+        }
+      ],
+      "currentPackageCount": 2,
+      "currentRank": 116,
       "driverCount": 6,
       "id": "contributor:fedf3ceedc1273b3d69d",
       "name": "JoKneeMo <https://github.com/JoKneeMo>",
@@ -26311,7 +26578,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 2,
-      "currentRank": 116,
+      "currentRank": 117,
       "driverCount": 1,
       "id": "contributor:8877f3f9cde1f2b8e13b",
       "name": "Kevin LaFramboise (@krlaframboise)",
@@ -26384,7 +26651,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 2,
-      "currentRank": 117,
+      "currentRank": 118,
       "driverCount": 2,
       "id": "contributor:9b3159c24cdaba381613",
       "name": "kkossev",
@@ -26473,7 +26740,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 2,
-      "currentRank": 118,
+      "currentRank": 119,
       "driverCount": 5,
       "id": "contributor:cfe7eb8fa1d840424f18",
       "name": "Mathew Beall",
@@ -26517,7 +26784,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 2,
-      "currentRank": 119,
+      "currentRank": 120,
       "driverCount": 1,
       "id": "contributor:648248be560395b56188",
       "name": "Matt Hammond",
@@ -26565,7 +26832,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 2,
-      "currentRank": 120,
+      "currentRank": 121,
       "driverCount": 0,
       "id": "contributor:15ac50b026e59a5f76a0",
       "name": "Mattias Fornander (@mfornander)",
@@ -26613,7 +26880,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 2,
-      "currentRank": 121,
+      "currentRank": 122,
       "driverCount": 1,
       "id": "contributor:cfdd150d04c77fcf99ed",
       "name": "Miles Budnek",
@@ -26673,7 +26940,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 2,
-      "currentRank": 122,
+      "currentRank": 123,
       "driverCount": 2,
       "id": "contributor:a8001880109c362a9fdb",
       "name": "n3!",
@@ -26717,7 +26984,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 2,
-      "currentRank": 123,
+      "currentRank": 124,
       "driverCount": 1,
       "id": "contributor:9563f49fca68d622c285",
       "name": "Nelson Clark",
@@ -26761,7 +27028,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 2,
-      "currentRank": 124,
+      "currentRank": 125,
       "driverCount": 3,
       "id": "contributor:5264454bcf8a55a617b7",
       "name": "Paul Hutton",
@@ -26805,7 +27072,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 2,
-      "currentRank": 125,
+      "currentRank": 126,
       "driverCount": 2,
       "id": "contributor:e5e37caad93a2e4bba53",
       "name": "Ramdev Shallem",
@@ -26849,7 +27116,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 2,
-      "currentRank": 126,
+      "currentRank": 127,
       "driverCount": 1,
       "id": "contributor:08e115ea52313bdb2dd1",
       "name": "Randall Norviel",
@@ -26893,7 +27160,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 2,
-      "currentRank": 127,
+      "currentRank": 128,
       "driverCount": 2,
       "id": "contributor:d38d404a45ce4a1ae211",
       "name": "Raul Martin Rodriguez",
@@ -26941,7 +27208,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 2,
-      "currentRank": 128,
+      "currentRank": 129,
       "driverCount": 3,
       "id": "contributor:27b96c198c53592f4b6d",
       "name": "Simon Burke",
@@ -26985,7 +27252,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 2,
-      "currentRank": 129,
+      "currentRank": 130,
       "driverCount": 2,
       "id": "contributor:f7092c2563f96d8ebd93",
       "name": "StarkTemplar",
@@ -27033,7 +27300,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 2,
-      "currentRank": 130,
+      "currentRank": 131,
       "driverCount": 5,
       "id": "contributor:ddb8a7b385656aadd452",
       "name": "Taylor Brown(@thecloudtaylor)",
@@ -27077,7 +27344,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 2,
-      "currentRank": 131,
+      "currentRank": 132,
       "driverCount": 2,
       "id": "contributor:272f8a5abd3191f1acd8",
       "name": "Tim Dodd",
@@ -27121,7 +27388,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 2,
-      "currentRank": 132,
+      "currentRank": 133,
       "driverCount": 0,
       "id": "contributor:bc915e335e56e9ef122e",
       "name": "Tony Fleisher",
@@ -27194,7 +27461,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 2,
-      "currentRank": 133,
+      "currentRank": 134,
       "driverCount": 3,
       "id": "contributor:052eda442afd1ae5d69d",
       "name": "vision9074",
@@ -27242,7 +27509,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 2,
-      "currentRank": 134,
+      "currentRank": 135,
       "driverCount": 0,
       "id": "contributor:3ee480dcc6d55fba0b2b",
       "name": "Wesley M. Conner",
@@ -27329,7 +27596,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 2,
-      "currentRank": 135,
+      "currentRank": 136,
       "driverCount": 5,
       "id": "contributor:ba3ff7cff9a8f45b1481",
       "name": "youzer-name",
@@ -27373,7 +27640,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 2,
-      "currentRank": 136,
+      "currentRank": 137,
       "driverCount": 3,
       "id": "contributor:3353abab317cbb5e1bb8",
       "name": "ZRanger1(JEM)",
@@ -27417,7 +27684,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 137,
+      "currentRank": 138,
       "driverCount": 3,
       "id": "contributor:9ebc2f114646e8498d7b",
       "name": "Alex Lee Yuk Cheung & Dominick Meglio",
@@ -27448,7 +27715,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 138,
+      "currentRank": 139,
       "driverCount": 1,
       "id": "contributor:4766d18cb719a716cbf8",
       "name": "Andrew Webster",
@@ -27494,7 +27761,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 139,
+      "currentRank": 140,
       "driverCount": 0,
       "id": "contributor:11c0ba5a3766990c3f78",
       "name": "Armand Peter Welsh",
@@ -27525,7 +27792,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 140,
+      "currentRank": 141,
       "driverCount": 3,
       "id": "contributor:4d3ada00f82d743d4d94",
       "name": "Art Ardolino",
@@ -27556,7 +27823,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 141,
+      "currentRank": 142,
       "driverCount": 1,
       "id": "contributor:0ea2ec854ddf7b93c7b0",
       "name": "Awth Wathje",
@@ -27587,7 +27854,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 142,
+      "currentRank": 143,
       "driverCount": 0,
       "id": "contributor:01a00cf264f0269f2f9d",
       "name": "Azfar Khandoker",
@@ -27618,7 +27885,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 143,
+      "currentRank": 144,
       "driverCount": 2,
       "id": "contributor:abfea55b690ec9fc7954",
       "name": "Ben Castellucci",
@@ -27649,7 +27916,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 144,
+      "currentRank": 145,
       "driverCount": 0,
       "id": "contributor:ab2cfb4edbe468b4048b",
       "name": "Bill Fleming",
@@ -27751,7 +28018,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 145,
+      "currentRank": 146,
       "driverCount": 2,
       "id": "contributor:593f46d943aec70bf3c1",
       "name": "BPTWorld",
@@ -27782,7 +28049,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 146,
+      "currentRank": 147,
       "driverCount": 2,
       "id": "contributor:12297751d692f8e9771a",
       "name": "Brad sileo",
@@ -27813,7 +28080,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 147,
+      "currentRank": 148,
       "driverCount": 4,
       "id": "contributor:0a685eaad17dc8ff51ea",
       "name": "Brian Blank",
@@ -27873,7 +28140,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 148,
+      "currentRank": 149,
       "driverCount": 1,
       "id": "contributor:72cbe6eb80a4e0144048",
       "name": "C Steele",
@@ -27904,7 +28171,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 149,
+      "currentRank": 150,
       "driverCount": 2,
       "id": "contributor:be521bd53f9af1d49653",
       "name": "Chaue Shen",
@@ -27950,7 +28217,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 150,
+      "currentRank": 151,
       "driverCount": 1,
       "id": "contributor:3fc5dead1997ca8a5a71",
       "name": "Chris Busch",
@@ -27981,7 +28248,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 151,
+      "currentRank": 152,
       "driverCount": 0,
       "id": "contributor:4646e34aa7acceb37645",
       "name": "Chris Sader",
@@ -28113,7 +28380,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 152,
+      "currentRank": 153,
       "driverCount": 2,
       "id": "contributor:0f00650a7998f2493444",
       "name": "Christer Lundin",
@@ -28144,7 +28411,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 153,
+      "currentRank": 154,
       "driverCount": 6,
       "id": "contributor:97379ae0ebbba3b46803",
       "name": "christi999",
@@ -28206,7 +28473,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 154,
+      "currentRank": 155,
       "driverCount": 5,
       "id": "contributor:950fb77d3da2b8017206",
       "name": "classic-dave",
@@ -28237,7 +28504,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 155,
+      "currentRank": 156,
       "driverCount": 25,
       "id": "contributor:21e5b5d816783343eed8",
       "name": "codahq",
@@ -28268,7 +28535,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 156,
+      "currentRank": 157,
       "driverCount": 3,
       "id": "contributor:0287c8a40062f2e26bf1",
       "name": "corinuss",
@@ -28299,7 +28566,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 157,
+      "currentRank": 158,
       "driverCount": 0,
       "id": "contributor:f86b4b4a5d12cdaf148c",
       "name": "Craig Romei",
@@ -28403,7 +28670,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 158,
+      "currentRank": 159,
       "driverCount": 12,
       "id": "contributor:3a08db153771d4ffc1fc",
       "name": "craigde",
@@ -28434,7 +28701,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 159,
+      "currentRank": 160,
       "driverCount": 1,
       "id": "contributor:963ced0da3610aa44c93",
       "name": "cSteele",
@@ -28465,7 +28732,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 160,
+      "currentRank": 161,
       "driverCount": 1,
       "id": "contributor:65bee55a0af809e76900",
       "name": "Curtis Ide",
@@ -28496,7 +28763,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 161,
+      "currentRank": 162,
       "driverCount": 23,
       "id": "contributor:cf8d966c34c95a70525e",
       "name": "Dan Cox (level99 fork); Niklas Gustafsson (original upstream)",
@@ -28612,7 +28879,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 162,
+      "currentRank": 163,
       "driverCount": 0,
       "id": "contributor:09c2c1f1bae09e1e8a55",
       "name": "Dan Danache",
@@ -28728,7 +28995,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 163,
+      "currentRank": 164,
       "driverCount": 1,
       "id": "contributor:e2a1a9d6497ce82b1a2a",
       "name": "Dan Danache (@agamemnon.dandanache)",
@@ -28759,7 +29026,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 164,
+      "currentRank": 165,
       "driverCount": 1,
       "id": "contributor:5504c4083f20d7fff23c",
       "name": "dan.t",
@@ -28790,7 +29057,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 165,
+      "currentRank": 166,
       "driverCount": 1,
       "id": "contributor:69c45f22c0dcdce7b384",
       "name": "Daniel Segall",
@@ -28836,7 +29103,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 166,
+      "currentRank": 167,
       "driverCount": 1,
       "id": "contributor:7c75a97dcda364d1907d",
       "name": "Daniel Segall (dds82)",
@@ -28867,7 +29134,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 167,
+      "currentRank": 168,
       "driverCount": 2,
       "id": "contributor:9613ac904c1d28e3c88b",
       "name": "dbadge",
@@ -28898,7 +29165,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 168,
+      "currentRank": 169,
       "driverCount": 2,
       "id": "contributor:a73ba7cf0dd8592adedb",
       "name": "Dominick Meglio & Eric Maycock",
@@ -28929,7 +29196,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 169,
+      "currentRank": 170,
       "driverCount": 3,
       "id": "contributor:6dde8f2290059440a172",
       "name": "Doug Beard/Brian Wilson",
@@ -28960,7 +29227,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 170,
+      "currentRank": 171,
       "driverCount": 0,
       "id": "contributor:8b932b1c49d1bf9d8d84",
       "name": "Doug Renze",
@@ -29006,7 +29273,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 171,
+      "currentRank": 172,
       "driverCount": 3,
       "id": "contributor:debcb46e339968cfedb3",
       "name": "Electrified-Home",
@@ -29080,7 +29347,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 172,
+      "currentRank": 173,
       "driverCount": 0,
       "id": "contributor:b8d898940c7c1f7508b9",
       "name": "Ephrayim",
@@ -29111,7 +29378,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 173,
+      "currentRank": 174,
       "driverCount": 1,
       "id": "contributor:0024ce686cf2b9971ab0",
       "name": "Erik Dasque",
@@ -29185,7 +29452,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 174,
+      "currentRank": 175,
       "driverCount": 5,
       "id": "contributor:9f18513ee222efc16581",
       "name": "evdev",
@@ -29216,7 +29483,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 175,
+      "currentRank": 176,
       "driverCount": 1,
       "id": "contributor:02e680d2174ca39bf1b2",
       "name": "Garth Braithwaite",
@@ -29247,7 +29514,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 176,
+      "currentRank": 177,
       "driverCount": 1,
       "id": "contributor:6fe9cca284a6cd968a93",
       "name": "Greg Billings",
@@ -29489,7 +29756,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 177,
+      "currentRank": 178,
       "driverCount": 0,
       "id": "contributor:a7a60ab44fd79a4a32f3",
       "name": "Haven",
@@ -29569,7 +29836,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 178,
+      "currentRank": 179,
       "driverCount": 0,
       "id": "contributor:7740a32ebcc0ba4a339f",
       "name": "HERMES Automation",
@@ -29605,6 +29872,20 @@ window.CONTRIBUTOR_ACTIVITY = {
           "packageId": "manifest:ceb14cd02c1abefade67",
           "packageName": "Eight Sleep Pod (Unofficial)",
           "summary": "Eight Sleep Pod (Unofficial): added."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:c1cf5f682033640bc70eff3f",
+          "observedAt": "2026-12-15T19:42:06Z",
+          "observedCommit": null,
+          "packageId": "manifest:ceb14cd02c1abefade67",
+          "packageName": "Eight Sleep Pod (Unofficial)",
+          "summary": "Eight Sleep Pod (Unofficial): updated."
         }
       ],
       "appCount": 1,
@@ -29615,11 +29896,11 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 179,
+      "currentRank": 180,
       "driverCount": 2,
       "id": "contributor:ca187f5f846e7468a8a8",
       "name": "Hubitat Eight Sleep Project",
-      "observedActivityCount": 1,
+      "observedActivityCount": 2,
       "packages": [
         {
           "appCount": 1,
@@ -29630,9 +29911,9 @@ window.CONTRIBUTOR_ACTIVITY = {
           "id": "manifest:ceb14cd02c1abefade67",
           "manifestUrl": "https://raw.githubusercontent.com/mateomanzari/hubitat-eight-sleep/main/packageManifest.json",
           "name": "Eight Sleep Pod (Unofficial)",
-          "publisherDate": "2026-12-03",
+          "publisherDate": "2026-12-14",
           "repositoryUrl": "https://raw.githubusercontent.com/mateomanzari/hubitat-eight-sleep/main/repository.json",
-          "version": "0.6.0-beta.1"
+          "version": "0.6.2-beta.7"
         }
       ]
     },
@@ -29719,7 +30000,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 180,
+      "currentRank": 181,
       "driverCount": 1,
       "id": "contributor:7b12dd21d2d7392d3573",
       "name": "hubitrep (original by Dave Gutheinz)",
@@ -29779,7 +30060,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 181,
+      "currentRank": 182,
       "driverCount": 9,
       "id": "contributor:5caa224e199583883eb3",
       "name": "Ionut Turturica",
@@ -29810,7 +30091,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 182,
+      "currentRank": 183,
       "driverCount": 0,
       "id": "contributor:cf5e8049fefaa570c4d9",
       "name": "J M Pierce / Schwark Satyavolu",
@@ -29898,7 +30179,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 183,
+      "currentRank": 184,
       "driverCount": 0,
       "id": "contributor:35b6f68997baedd17771",
       "name": "Jaime Botero",
@@ -29944,7 +30225,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 184,
+      "currentRank": 185,
       "driverCount": 8,
       "id": "contributor:c3f9a7ee66c12128ad5b",
       "name": "Jake Lehner",
@@ -29975,7 +30256,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 185,
+      "currentRank": 186,
       "driverCount": 1,
       "id": "contributor:375253e4778f3449fa8e",
       "name": "James Schlackman",
@@ -30006,7 +30287,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 186,
+      "currentRank": 187,
       "driverCount": 1,
       "id": "contributor:eea2f53f4e1237c2af11",
       "name": "Jean Bilodeau",
@@ -30037,7 +30318,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 187,
+      "currentRank": 188,
       "driverCount": 0,
       "id": "contributor:69e9feb5f1aecf17f309",
       "name": "Jeffrey Zimmerman",
@@ -30059,6 +30340,52 @@ window.CONTRIBUTOR_ACTIVITY = {
       ]
     },
     {
+      "activity": [
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:b62ac1ebe631c7e7a7d1621f",
+          "observedAt": "2026-12-15T19:42:06Z",
+          "observedCommit": null,
+          "packageId": "manifest:98454fa634797f139fa5",
+          "packageName": "Aeotec HEM Gen2 Dual Clamp",
+          "summary": "Aeotec HEM Gen2 Dual Clamp: added."
+        }
+      ],
+      "appCount": 0,
+      "categories": [
+        {
+          "name": "Utility",
+          "packageCount": 1
+        }
+      ],
+      "currentPackageCount": 1,
+      "currentRank": 189,
+      "driverCount": 1,
+      "id": "contributor:7047e358d2fc2d1555a3",
+      "name": "Jeremy (jercoates)",
+      "observedActivityCount": 1,
+      "packages": [
+        {
+          "appCount": 0,
+          "category": "Utility",
+          "communityUrl": null,
+          "documentationUrl": "https://github.com/jercoates/Hubitat-Things#aeotec-hem-gen2-dual-clamp",
+          "driverCount": 1,
+          "id": "manifest:98454fa634797f139fa5",
+          "manifestUrl": "https://raw.githubusercontent.com/jercoates/Hubitat-Things/main/packageManifest-aeotec.json",
+          "name": "Aeotec HEM Gen2 Dual Clamp",
+          "publisherDate": "2026-12-12",
+          "repositoryUrl": "https://raw.githubusercontent.com/jercoates/Hubitat-Things/main/repository.json",
+          "version": "1.1.2"
+        }
+      ]
+    },
+    {
       "activity": [],
       "appCount": 0,
       "categories": [
@@ -30068,7 +30395,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 188,
+      "currentRank": 190,
       "driverCount": 1,
       "id": "contributor:2852527b01a3fbe70078",
       "name": "Jeremy Kister (@jkister)",
@@ -30099,7 +30426,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 189,
+      "currentRank": 191,
       "driverCount": 0,
       "id": "contributor:38c5b7de7aac86d2aafa",
       "name": "Jessica Jones",
@@ -30130,7 +30457,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 190,
+      "currentRank": 192,
       "driverCount": 1,
       "id": "contributor:a6e77f2d2954c6204042",
       "name": "Jo Rhett",
@@ -30161,7 +30488,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 191,
+      "currentRank": 193,
       "driverCount": 1,
       "id": "contributor:9f6d718a9b1d17aafa2f",
       "name": "johndc7",
@@ -30192,7 +30519,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 192,
+      "currentRank": 194,
       "driverCount": 1,
       "id": "contributor:3eb770d22e7227d73006",
       "name": "Joseph Kregloh",
@@ -30223,7 +30550,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 193,
+      "currentRank": 195,
       "driverCount": 0,
       "id": "contributor:0587eeef5b080fa89a15",
       "name": "Josh Lobe",
@@ -30254,7 +30581,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 194,
+      "currentRank": 196,
       "driverCount": 1,
       "id": "contributor:26e490d18a65f88f4250",
       "name": "Josh Rosenberg",
@@ -30314,7 +30641,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 195,
+      "currentRank": 197,
       "driverCount": 0,
       "id": "contributor:441cf02dbecb34d45a37",
       "name": "joyfulhouse",
@@ -30345,7 +30672,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 196,
+      "currentRank": 198,
       "driverCount": 0,
       "id": "contributor:f912b2e7a868e750e809",
       "name": "Ken Washington",
@@ -30376,7 +30703,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 197,
+      "currentRank": 199,
       "driverCount": 1,
       "id": "contributor:00ab3c63e8e20d3e210e",
       "name": "Kestutis Triponis",
@@ -30423,7 +30750,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 198,
+      "currentRank": 200,
       "driverCount": 2,
       "id": "contributor:3ebf80c7fec559a9ad8c",
       "name": "Kevin Kahl",
@@ -31357,6 +31684,20 @@ window.CONTRIBUTOR_ACTIVITY = {
           "packageId": "manifest:7afca99889f23291349b",
           "packageName": "MCP Rule Server",
           "summary": "MCP Rule Server: updated."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:3e9e732027e301e09b6f85e4",
+          "observedAt": "2026-12-15T19:42:06Z",
+          "observedCommit": null,
+          "packageId": "manifest:7afca99889f23291349b",
+          "packageName": "MCP Rule Server",
+          "summary": "MCP Rule Server: updated."
         }
       ],
       "appCount": 2,
@@ -31367,11 +31708,11 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 199,
+      "currentRank": 201,
       "driverCount": 0,
       "id": "contributor:d39995a25b561fdfb85a",
       "name": "kingpanther13",
-      "observedActivityCount": 65,
+      "observedActivityCount": 66,
       "packages": [
         {
           "appCount": 2,
@@ -31382,9 +31723,9 @@ window.CONTRIBUTOR_ACTIVITY = {
           "id": "manifest:7afca99889f23291349b",
           "manifestUrl": "https://raw.githubusercontent.com/kingpanther13/Hubitat-local-MCP-server/main/packageManifest.json",
           "name": "MCP Rule Server",
-          "publisherDate": "2026-12-13",
+          "publisherDate": "2026-12-14",
           "repositoryUrl": "https://raw.githubusercontent.com/kingpanther13/Hubitat-local-MCP-server/main/repository.json",
-          "version": "5.4.2"
+          "version": "5.4.5"
         }
       ]
     },
@@ -31414,7 +31755,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 200,
+      "currentRank": 202,
       "driverCount": 1,
       "id": "contributor:049ac82534a5d71e7d35",
       "name": "Krassimir kkossev",
@@ -31445,7 +31786,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 201,
+      "currentRank": 203,
       "driverCount": 1,
       "id": "contributor:17107ae9c8fb20832ab8",
       "name": "Kris Linquist",
@@ -31476,7 +31817,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 202,
+      "currentRank": 204,
       "driverCount": 2,
       "id": "contributor:6c9e08e5ef89cdd60a12",
       "name": "Kurt Sanders & Dominick Meglio",
@@ -31507,7 +31848,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 203,
+      "currentRank": 205,
       "driverCount": 1,
       "id": "contributor:fd56c2959df2a69c544f",
       "name": "lgkahn",
@@ -31538,7 +31879,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 204,
+      "currentRank": 206,
       "driverCount": 0,
       "id": "contributor:dce2816d52d102318698",
       "name": "lnustin",
@@ -31668,7 +32009,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 205,
+      "currentRank": 207,
       "driverCount": 2,
       "id": "contributor:87306824ba4899e14679",
       "name": "Lyle Pakula",
@@ -31730,7 +32071,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 206,
+      "currentRank": 208,
       "driverCount": 14,
       "id": "contributor:cd320960655cae36770e",
       "name": "Mads Kristensen",
@@ -31761,7 +32102,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 207,
+      "currentRank": 209,
       "driverCount": 3,
       "id": "contributor:7b3e3701ffc874471808",
       "name": "Marco Felicio (maffpt@gmail.com)",
@@ -31792,7 +32133,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 208,
+      "currentRank": 210,
       "driverCount": 1,
       "id": "contributor:12248add050220fe79f8",
       "name": "Mark Weninger/Joe Page",
@@ -31823,7 +32164,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 209,
+      "currentRank": 211,
       "driverCount": 1,
       "id": "contributor:28ed5c51a64fe36062e5",
       "name": "Martin Kura, kkossev",
@@ -31925,7 +32266,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 210,
+      "currentRank": 212,
       "driverCount": 1,
       "id": "contributor:11858a934cc929a87591",
       "name": "Matt Palermo",
@@ -31956,7 +32297,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 211,
+      "currentRank": 213,
       "driverCount": 1,
       "id": "contributor:fa92690f22b34aad9937",
       "name": "Matthew Petro (@matthewpetro)",
@@ -31987,7 +32328,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 212,
+      "currentRank": 214,
       "driverCount": 5,
       "id": "contributor:95ea6b3a390693791087",
       "name": "mclass",
@@ -32018,7 +32359,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 213,
+      "currentRank": 215,
       "driverCount": 4,
       "id": "contributor:77c71ee34b7bc0399d08",
       "name": "Michael van Dam",
@@ -32078,7 +32419,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 214,
+      "currentRank": 216,
       "driverCount": 1,
       "id": "contributor:28cacb11e32812b5fe4f",
       "name": "Mike Maxwell",
@@ -32124,7 +32465,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 215,
+      "currentRank": 217,
       "driverCount": 1,
       "id": "contributor:89f4ec76e24f3c63d866",
       "name": "mluckolson",
@@ -32155,7 +32496,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 216,
+      "currentRank": 218,
       "driverCount": 0,
       "id": "contributor:20e25452fadd27337ba0",
       "name": "mrmikeface",
@@ -32186,7 +32527,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 217,
+      "currentRank": 219,
       "driverCount": 1,
       "id": "contributor:5bb854beb33ab506edff",
       "name": "Muxa, kkossev",
@@ -32217,7 +32558,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 218,
+      "currentRank": 220,
       "driverCount": 1,
       "id": "contributor:377c43626ed83efa4068",
       "name": "Nathan Spencer & Dominick Meglio",
@@ -32277,7 +32618,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 219,
+      "currentRank": 221,
       "driverCount": 8,
       "id": "contributor:4df8ce971e4d183757d7",
       "name": "Nu Tech Software Solutions, Inc. & Dominick Meglio",
@@ -32308,7 +32649,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 220,
+      "currentRank": 222,
       "driverCount": 1,
       "id": "contributor:74234e98afe7498fb5da",
       "name": "null",
@@ -32339,7 +32680,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 221,
+      "currentRank": 223,
       "driverCount": 1,
       "id": "contributor:e76933a157abbe15e5be",
       "name": "obeisser",
@@ -32370,7 +32711,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 222,
+      "currentRank": 224,
       "driverCount": 4,
       "id": "contributor:2f17695622d65646cef1",
       "name": "Patrick Wogan",
@@ -32401,7 +32742,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 223,
+      "currentRank": 225,
       "driverCount": 3,
       "id": "contributor:4bf2a2d9be0309577ffd",
       "name": "Paul Harrison",
@@ -32432,7 +32773,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 224,
+      "currentRank": 226,
       "driverCount": 2,
       "id": "contributor:e63f3bf26ba8da9464b8",
       "name": "Pedro Andrade",
@@ -32463,7 +32804,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 225,
+      "currentRank": 227,
       "driverCount": 0,
       "id": "contributor:807b36e9795cc15d6844",
       "name": "pentalingual",
@@ -32494,7 +32835,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 226,
+      "currentRank": 228,
       "driverCount": 2,
       "id": "contributor:d2494d7c187d7a41092f",
       "name": "Rangner FG",
@@ -32525,7 +32866,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 227,
+      "currentRank": 229,
       "driverCount": 1,
       "id": "contributor:5b89a0e4515b72e61e65",
       "name": "Reid Baldwin",
@@ -32571,7 +32912,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 228,
+      "currentRank": 230,
       "driverCount": 1,
       "id": "contributor:ebccf1c767568e25bf35",
       "name": "Ricardo Nogueira Garcia (based on Bryan Copeland)",
@@ -32617,7 +32958,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 229,
+      "currentRank": 231,
       "driverCount": 4,
       "id": "contributor:36756ab6908c1d7a4af5",
       "name": "Ricardo Nogueira Garcia (based on Jonathan Bradshaw)",
@@ -32677,7 +33018,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 230,
+      "currentRank": 232,
       "driverCount": 1,
       "id": "contributor:c5864bbeb58102920ce0",
       "name": "Ricardo Nogueira Garcia (based on keltymd)",
@@ -32723,7 +33064,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 231,
+      "currentRank": 233,
       "driverCount": 1,
       "id": "contributor:d1d2fcffb065447207e1",
       "name": "Ricardo Nogueira Garcia (based on SmartThings)",
@@ -32813,7 +33154,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 232,
+      "currentRank": 234,
       "driverCount": 1,
       "id": "contributor:d27989952c94368a22e2",
       "name": "Ricardo Nogueira Garcia (based on VH/TRATO)",
@@ -32844,7 +33185,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 233,
+      "currentRank": 235,
       "driverCount": 1,
       "id": "contributor:9e17b87b33cf8da4a30b",
       "name": "rnoia",
@@ -32905,7 +33246,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 234,
+      "currentRank": 236,
       "driverCount": 1,
       "id": "contributor:db31653beddb2aaf9669",
       "name": "Rob Cummings",
@@ -32936,7 +33277,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 235,
+      "currentRank": 237,
       "driverCount": 9,
       "id": "contributor:207f87a235ac732860cd",
       "name": "Robert Alan Heyes",
@@ -32967,7 +33308,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 236,
+      "currentRank": 238,
       "driverCount": 1,
       "id": "contributor:2713e60259607ad1d8d5",
       "name": "Rory Jaffe",
@@ -32998,7 +33339,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 237,
+      "currentRank": 239,
       "driverCount": 1,
       "id": "contributor:d63affda83dc7c1a55d8",
       "name": "Russ Vrolyk",
@@ -33029,7 +33370,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 238,
+      "currentRank": 240,
       "driverCount": 4,
       "id": "contributor:076da9d03b43ba975391",
       "name": "Russell Goldin",
@@ -33060,7 +33401,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 239,
+      "currentRank": 241,
       "driverCount": 1,
       "id": "contributor:4a7d6073f179ab7191e1",
       "name": "Ryan DeShone",
@@ -33106,7 +33447,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 240,
+      "currentRank": 242,
       "driverCount": 2,
       "id": "contributor:65e9a0efe7c0653af109",
       "name": "sab0276",
@@ -33137,7 +33478,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 241,
+      "currentRank": 243,
       "driverCount": 6,
       "id": "contributor:43c34218d903c1a35bab",
       "name": "Samuel C. Auclair",
@@ -33168,7 +33509,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 242,
+      "currentRank": 244,
       "driverCount": 0,
       "id": "contributor:ab6643ba51d3bf8019f0",
       "name": "Scott Wade",
@@ -33199,7 +33540,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 243,
+      "currentRank": 245,
       "driverCount": 1,
       "id": "contributor:57401b590fa288e5a075",
       "name": "Scottma61 (Original) / Aniva (Patch)",
@@ -33292,7 +33633,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 244,
+      "currentRank": 246,
       "driverCount": 68,
       "id": "contributor:45735072cb5a4e1fb32b",
       "name": "ShellyUSA, Daniel Winks",
@@ -33338,7 +33679,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 245,
+      "currentRank": 247,
       "driverCount": 1,
       "id": "contributor:84a41b081d41fa54529d",
       "name": "signal15",
@@ -33369,7 +33710,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 246,
+      "currentRank": 248,
       "driverCount": 1,
       "id": "contributor:9a379d8493ec287521d5",
       "name": "SORS",
@@ -33416,7 +33757,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 247,
+      "currentRank": 249,
       "driverCount": 30,
       "id": "contributor:1737c8cdf203372ca660",
       "name": "Steven Barcus",
@@ -33447,7 +33788,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 248,
+      "currentRank": 250,
       "driverCount": 3,
       "id": "contributor:680be587ba5a94d69204",
       "name": "Steven Dale",
@@ -33478,7 +33819,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 249,
+      "currentRank": 251,
       "driverCount": 0,
       "id": "contributor:f0065c1f45bf6b1d5d58",
       "name": "Taylor Vierrether",
@@ -33509,7 +33850,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 250,
+      "currentRank": 252,
       "driverCount": 1,
       "id": "contributor:4b3cb752336fd2bd01a2",
       "name": "Terrel Allen",
@@ -33540,7 +33881,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 251,
+      "currentRank": 253,
       "driverCount": 0,
       "id": "contributor:8ee4ab3e718eeb57eeae",
       "name": "TheBearMay",
@@ -33586,7 +33927,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 252,
+      "currentRank": 254,
       "driverCount": 1,
       "id": "contributor:70e9f5530d45c42c4744",
       "name": "TheCase",
@@ -33617,7 +33958,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 253,
+      "currentRank": 255,
       "driverCount": 0,
       "id": "contributor:7d5afc77b7d9fd6886a3",
       "name": "TheDanHealy",
@@ -33648,7 +33989,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 254,
+      "currentRank": 256,
       "driverCount": 2,
       "id": "contributor:aded9e2c5c57232eae75",
       "name": "Thomas Howard",
@@ -33679,7 +34020,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 255,
+      "currentRank": 257,
       "driverCount": 3,
       "id": "contributor:11674668553ffcc8770c",
       "name": "tinkorswim",
@@ -33753,7 +34094,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 256,
+      "currentRank": 258,
       "driverCount": 3,
       "id": "contributor:35dc5aff06542b2c6a54",
       "name": "Tobey Ljungberg",
@@ -33784,7 +34125,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 257,
+      "currentRank": 259,
       "driverCount": 6,
       "id": "contributor:f79b56140024d7668fa8",
       "name": "Todd",
@@ -33815,7 +34156,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 258,
+      "currentRank": 260,
       "driverCount": 1,
       "id": "contributor:bd2f6cbc2a8bc5dfec77",
       "name": "TR-Systems",
@@ -33846,7 +34187,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 259,
+      "currentRank": 261,
       "driverCount": 1,
       "id": "contributor:fe417dbbfca8a5140013",
       "name": "Travis Tomka",
@@ -33948,7 +34289,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 260,
+      "currentRank": 262,
       "driverCount": 1,
       "id": "contributor:2e46c4122819bb72fd5c",
       "name": "Trunzoc/Sleuth",
@@ -33979,7 +34320,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 261,
+      "currentRank": 263,
       "driverCount": 1,
       "id": "contributor:c0169b8774e9ef9eb1c9",
       "name": "uDevel",
@@ -34010,7 +34351,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 262,
+      "currentRank": 264,
       "driverCount": 0,
       "id": "contributor:0d7795bd85122e9c9ea5",
       "name": "UltronOfSpace",
@@ -34041,7 +34382,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 263,
+      "currentRank": 265,
       "driverCount": 1,
       "id": "contributor:3cfe986a247c5ae9cd27",
       "name": "Victor Santana",
@@ -34101,7 +34442,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 264,
+      "currentRank": 266,
       "driverCount": 1,
       "id": "contributor:43e3c3b9a75a2dd734a3",
       "name": "viertaxa",
@@ -34132,7 +34473,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 265,
+      "currentRank": 267,
       "driverCount": 1,
       "id": "contributor:0fc0469097552eede65b",
       "name": "Vincent van Didden",
@@ -34163,7 +34504,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 266,
+      "currentRank": 268,
       "driverCount": 5,
       "id": "contributor:ca4823a0a208aa6ab9ea",
       "name": "Vyrolan",
@@ -34194,7 +34535,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 267,
+      "currentRank": 269,
       "driverCount": 1,
       "id": "contributor:10b1e9e1c48029622d09",
       "name": "WalksOnAir",
@@ -34225,7 +34566,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 268,
+      "currentRank": 270,
       "driverCount": 3,
       "id": "contributor:7d9c33a19dcfd53b7eac",
       "name": "WarlockWeary + Claude AI + ChatGPT + Grok",
@@ -34285,7 +34626,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 269,
+      "currentRank": 271,
       "driverCount": 1,
       "id": "contributor:9fea13bdd5881e51b7bc",
       "name": "waterboysh",
@@ -34373,7 +34714,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 270,
+      "currentRank": 272,
       "driverCount": 2,
       "id": "contributor:6db542f5b830daa06a83",
       "name": "WBEVAN",
@@ -34495,7 +34836,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 271,
+      "currentRank": 273,
       "driverCount": 41,
       "id": "contributor:bd0f62eeeda2c2cbcd20",
       "name": "ymerj",
@@ -34526,7 +34867,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 272,
+      "currentRank": 274,
       "driverCount": 2,
       "id": "contributor:a3f57f1ce6aff5b0d6c6",
       "name": "Yonatan Striem Amit",
@@ -34557,7 +34898,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 273,
+      "currentRank": 275,
       "driverCount": 1,
       "id": "contributor:045e192d454d71c69590",
       "name": "Zac Shenker",
@@ -34805,14 +35146,14 @@ window.CONTRIBUTOR_ACTIVITY = {
       "packages": []
     }
   ],
-  "currentContributorCount": 273,
-  "currentPackageCount": 1006,
+  "currentContributorCount": 275,
+  "currentPackageCount": 1012,
   "dataset": "contributor-activity",
   "history": {
-    "attributedEventCount": 1134,
-    "eventCount": 1132,
+    "attributedEventCount": 1150,
+    "eventCount": 1148,
     "firstObservedAt": "2026-08-13T08:50:24Z",
-    "lastObservedAt": "2026-12-14T14:35:07Z"
+    "lastObservedAt": "2026-12-15T19:42:06Z"
   },
   "method": {
     "aliases": "not merged without explicit reviewed evidence",
@@ -34823,10 +35164,10 @@ window.CONTRIBUTOR_ACTIVITY = {
     "publisherDates": "publisher-declared package release dates, shown separately from observed activity",
     "ranking": "unique packages in the current successful community package snapshot"
   },
-  "observedContributorCount": 278,
-  "rankedPackageCount": 1004,
+  "observedContributorCount": 280,
+  "rankedPackageCount": 1010,
   "schemaVersion": "1.0",
-  "snapshotGenerated": "2026-12-14T14:35:07Z",
+  "snapshotGenerated": "2026-12-15T19:42:06Z",
   "sources": {
     "changes": "package_changes.json",
     "definitions": "definitions.json",

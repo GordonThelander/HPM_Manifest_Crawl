@@ -1,9 +1,9 @@
 # Registry validation report
 
-- Snapshot: `2026-12-14T14:35:07Z`
-- HPM repositories in master list: **232**
-- Repositories fetched successfully: **231**
-- Packages indexed: **1006**
+- Snapshot: `2026-12-15T19:42:06Z`
+- HPM repositories in master list: **233**
+- Repositories fetched successfully: **232**
+- Packages indexed: **1012**
 - Source-definition pass completed: **true**
 - Cache used: No - first/network run; 0 network fetches and zero cache hits.
 - Recorded fetch/parse errors: **13**
@@ -197,7 +197,7 @@ Maker API three-entry false-collision canary: **PASS** if neither `home-assistan
 
 ## G. Unrepresented packages
 
-Total packages not matched by any registry entry: **900**
+Total packages not matched by any registry entry: **906**
 
 Candidate subset below is limited to category `Integrations` or tags containing `LAN` or `Cloud`, as specified.
 
@@ -278,6 +278,8 @@ Candidate subset below is limited to category `Integrations` or tags containing 
 | Jean P. May, Jr. | Dashboard Variable Device | Integrations | Misc. Devices | https://raw.githubusercontent.com/thebearmay/hubitat/main/manifests/dashVariableManifest.json |
 | Jean P. May, Jr. | File Manager for Extended Character Sets | Integrations |  | https://raw.githubusercontent.com/thebearmay/hubitat/main/manifests/fmExtManifest.json |
 | Jean P. May, Jr. | Hubitat Ping Device | Integrations | Misc. Devices | https://raw.githubusercontent.com/thebearmay/hubitat/main/manifests/hubPingManifest.json |
+| Jeremy Coates | LinknLink Remote Import (UNTESTED) | Integrations |  | https://raw.githubusercontent.com/jercoates/Hubitat-Things/main/packageManifest-linknlink-remotes.json |
+| Jeremy Coates | LinknLink eMotion Ultra + IR Remotes | Integrations |  | https://raw.githubusercontent.com/jercoates/Hubitat-Things/main/packageManifest-linknlink.json |
 | JoKneeMo | AdGuard Home DNS Manager (Unofficial) | Integrations |  | https://raw.githubusercontent.com/JoKneeMo/hubitat/main/adguardhome/packageManifest.json |
 | Joe Page | Android TV+ | Integrations | Multimedia | https://raw.githubusercontent.com/jpage4500/hubitat-drivers/master/android-tv-plus/packageManifest.json |
 | Joe Page | Google Photos Cloud | Utility | Cloud, Dashboards, Multimedia | https://raw.githubusercontent.com/jpage4500/hubitat-drivers/master/google-photos-cloud/packageManifest.json |
@@ -537,6 +539,7 @@ Candidate subset below is limited to category `Integrations` or tags containing 
 | jdc72 | Oppo Disc Player | Control | LAN, Misc. Devices, Multimedia | https://raw.githubusercontent.com/jdc72/Hubitat/main/oppo_disc_player/packageManifest.json |
 | jedbro | Initial State Event Streamer | Integrations | Dashboards | https://raw.githubusercontent.com/jedbro/initialstate-smartapp/master/packageManifest.json |
 | jlslate | Navien NaviLink (Cloud) | Integrations | Water Heater, Cloud, MQTT, Energy Monitoring, jlslate | https://raw.githubusercontent.com/jlslate/hubitat-navien/main/packageManifest.json |
+| jlupien | Cync | Integrations | Cync, GE, GE Lighting, Light, Neon, RGBW | https://raw.githubusercontent.com/jlupien/hubitat-drivers/master/cync/packageManifest.json |
 | jlupien | Hatch Connect | Integrations | Hatch, Rest, Rest+, Baby, Nursery, Sound Machine, Night Light, Sleep | https://raw.githubusercontent.com/jlupien/hubitat-drivers/master/hatch/packageManifest.json |
 | jlupien | Mitsubishi Comfort | Integrations | Mitsubishi, Comfort, Kumo Cloud, Mini Split, Thermostat, HVAC | https://raw.githubusercontent.com/jlupien/hubitat-drivers/master/mitsubishi-comfort/packageManifest.json |
 | jlupien | PETLIBRO Granary Feeder | Integrations | PETLIBRO, Pet, Feeder, Cat, Dog, Granary | https://raw.githubusercontent.com/jlupien/hubitat-drivers/master/granary-feeder/packageManifest.json |
@@ -632,8 +635,8 @@ Candidate subset below is limited to category `Integrations` or tags containing 
 | E. Schema defects | 0 |
 | F1. Duplicate identifiers | 0 |
 | F2. Genuine overlap pairs | 6 |
-| G. Unrepresented packages | 900 |
-| G candidate subset | 399 |
+| G. Unrepresented packages | 906 |
+| G candidate subset | 402 |
 
 ## H. Enrichment summary
 
@@ -643,13 +646,13 @@ The source pass is static and non-executing. Observations are implementation fac
 
 | Measure | Count |
 | --- | --- |
-| Distinct source URLs | 2470 |
-| Source URLs fetched | 2460 |
+| Distinct source URLs | 2482 |
+| Source URLs fetched | 2472 |
 | Source URLs failed | 10 |
-| Components attempted | 2486 |
-| Components fetched | 2476 |
-| Literal definitions verified | 2465 |
-| Components with observations | 2335 |
+| Components attempted | 2498 |
+| Components fetched | 2488 |
+| Literal definitions verified | 2477 |
+| Components with observations | 2345 |
 
 ### Official Hubitat documentation pass
 

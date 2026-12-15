@@ -1,9 +1,9 @@
 {
   "counts": {
     "BOTH": 188,
-    "CLOUD": 283,
-    "INSUFFICIENT": 321,
-    "LAN": 214
+    "CLOUD": 282,
+    "INSUFFICIENT": 326,
+    "LAN": 216
   },
   "dataset": "network-evidence-guide",
   "method": {
@@ -13,7 +13,7 @@
     "observed": "literal external hosts after a source definition and Hubitat LAN primitives found by bounded static analysis",
     "reviewed": "Automation Map dependency conclusions matched using its reviewed rules"
   },
-  "packageCount": 1006,
+  "packageCount": 1012,
   "packages": [
     {
       "author": "Jo Rhett",
@@ -694,6 +694,31 @@
         "Lights & Switches",
         "ZWave"
       ]
+    },
+    {
+      "author": "Jeremy (jercoates)",
+      "category": "Utility",
+      "classification": "LAN",
+      "communityUrl": null,
+      "declared": {
+        "cloudTag": false,
+        "lanTag": false
+      },
+      "description": "Per-leg wattage, kWh, and daily/monthly energy rollups for the Aeotec Home Energy Meter Gen2 (DSB28).",
+      "documentationUrl": "https://github.com/jercoates/Hubitat-Things#aeotec-hem-gen2-dual-clamp",
+      "id": "manifest:98454fa634797f139fa5",
+      "manifestUrl": "https://raw.githubusercontent.com/jercoates/Hubitat-Things/main/packageManifest-aeotec.json",
+      "name": "Aeotec HEM Gen2 Dual Clamp",
+      "observed": {
+        "externalHosts": [],
+        "lanPrimitives": [
+          "SEND_HUB_COMMAND"
+        ],
+        "sourceFilesAnalysed": 1,
+        "urlLiteralCount": 0
+      },
+      "reviewed": [],
+      "tags": []
     },
     {
       "author": "Rene Boer",
@@ -4102,6 +4127,36 @@
       },
       "reviewed": [],
       "tags": []
+    },
+    {
+      "author": "Jeff Lupien",
+      "category": "Integrations",
+      "classification": "INSUFFICIENT",
+      "communityUrl": null,
+      "declared": {
+        "cloudTag": false,
+        "lanTag": false
+      },
+      "description": "Control GE Cync Wi-Fi lights through the Cync cloud",
+      "documentationUrl": "https://github.com/jlupien/hubitat-drivers/tree/master/cync#readme",
+      "id": "manifest:e6b900966fb81ac4c3a6",
+      "manifestUrl": "https://raw.githubusercontent.com/jlupien/hubitat-drivers/master/cync/packageManifest.json",
+      "name": "Cync",
+      "observed": {
+        "externalHosts": [],
+        "lanPrimitives": [],
+        "sourceFilesAnalysed": 2,
+        "urlLiteralCount": 6
+      },
+      "reviewed": [],
+      "tags": [
+        "Cync",
+        "GE",
+        "GE Lighting",
+        "Light",
+        "Neon",
+        "RGBW"
+      ]
     },
     {
       "author": "mclass",
@@ -9980,6 +10035,75 @@
       ]
     },
     {
+      "author": "Rasmus Christiansen",
+      "category": "Utility",
+      "classification": "INSUFFICIENT",
+      "communityUrl": null,
+      "declared": {
+        "cloudTag": false,
+        "lanTag": false
+      },
+      "description": "Monitor all battery-powered Hubitat devices in one clean table—with automatic device discovery, offline/stale detection, drain-rate trends and Critical forecasts, multi-device history comparison, dashboard graph URLs, and customizable alert notifications.",
+      "documentationUrl": "https://github.com/rcconsult-hubitat/Hub_Battery_Monitor#readme",
+      "id": "hpm:f1a2b3c4-9d8e-4712-8a6b-5c4d3e2f1a09",
+      "manifestUrl": "https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Battery_Monitor/main/packageManifest.json",
+      "name": "Hub Battery Monitor",
+      "observed": {
+        "externalHosts": [],
+        "lanPrimitives": [],
+        "sourceFilesAnalysed": 1,
+        "urlLiteralCount": 0
+      },
+      "reviewed": [],
+      "tags": [
+        "Buttons",
+        "Dashboards",
+        "Doors & Windows",
+        "Locks",
+        "Monitoring",
+        "Multi Sensors",
+        "Notifications",
+        "Safety & Security",
+        "Temperature & Humidity",
+        "Tools & Utilities",
+        "Zigbee",
+        "ZWave"
+      ]
+    },
+    {
+      "author": "Rasmus Christiansen",
+      "category": "Utility",
+      "classification": "INSUFFICIENT",
+      "communityUrl": null,
+      "declared": {
+        "cloudTag": false,
+        "lanTag": false
+      },
+      "description": "Compare and bulk-update device states, room assignments, custom commands, and driver preferences across multiple Hubitat devices side by side—with automatic driver discovery, battery vs. mains power indicators, diff preview, and 1-click Undo.",
+      "documentationUrl": "https://github.com/rcconsult-hubitat/Hub_Bulk_Updater#readme",
+      "id": "hpm:c3d4e5f6-7a8b-4910-8c2d-3e4f5a6b7c08",
+      "manifestUrl": "https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Bulk_Updater/main/packageManifest.json",
+      "name": "Hub Bulk Updater",
+      "observed": {
+        "externalHosts": [],
+        "lanPrimitives": [],
+        "sourceFilesAnalysed": 1,
+        "urlLiteralCount": 0
+      },
+      "reviewed": [],
+      "tags": [
+        "Climate Control",
+        "Lights & Switches",
+        "Locks",
+        "Matter",
+        "Monitoring",
+        "Tools & Utilities",
+        "Window Coverings",
+        "Zigbee",
+        "ZWave"
+      ]
+    },
+    {
       "author": "Jean P. May, Jr.",
       "category": "Utility",
       "classification": "CLOUD",
@@ -10073,7 +10197,7 @@
         "cloudTag": false,
         "lanTag": false
       },
-      "description": "Build, test, and manage your smart home automations visually on an interactive flow canvas—with guided migration from 32 Hubitat rule apps, dry-run simulation, version history, and optional AI/MCP integration.",
+      "description": "Build, test, and manage your smart home automations visually on an interactive flow canvas—with guided migration from 41 Hubitat rule sources, interactive step-through simulation, flow duplication, version history, and optional AI/MCP integration.",
       "documentationUrl": "https://github.com/rcconsult-hubitat/Hub_Flow_Builder#readme",
       "id": "hpm:a9c4d1e2-6b7f-4839-9d0a-1b2c3d4e5f10",
       "manifestUrl": "https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Flow_Builder/main/packageManifest.json",
@@ -14430,6 +14554,58 @@
         "Misc. Devices",
         "Tools & Utilities"
       ]
+    },
+    {
+      "author": "Jeremy Coates (jercoates)",
+      "category": "Integrations",
+      "classification": "LAN",
+      "communityUrl": null,
+      "declared": {
+        "cloudTag": false,
+        "lanTag": false
+      },
+      "description": "Local MQTT presence/zone sensors and IR remote control for the LinknLink eMotion Ultra. eMotion Pro support is untested.",
+      "documentationUrl": "https://github.com/jercoates/Hubitat-Things#linknlink-emotion-ultra--ir-remotes",
+      "id": "manifest:1b0b0412acea5a14e9f7",
+      "manifestUrl": "https://raw.githubusercontent.com/jercoates/Hubitat-Things/main/packageManifest-linknlink.json",
+      "name": "LinknLink eMotion Ultra + IR Remotes",
+      "observed": {
+        "externalHosts": [],
+        "lanPrimitives": [
+          "HUB_ACTION",
+          "LAN_PROTOCOL",
+          "PARSE_LAN_MESSAGE",
+          "SEND_HUB_COMMAND",
+          "UDP_PROTOCOL"
+        ],
+        "sourceFilesAnalysed": 4,
+        "urlLiteralCount": 4
+      },
+      "reviewed": [],
+      "tags": []
+    },
+    {
+      "author": "Jeremy Coates (jercoates)",
+      "category": "Integrations",
+      "classification": "INSUFFICIENT",
+      "communityUrl": null,
+      "declared": {
+        "cloudTag": false,
+        "lanTag": false
+      },
+      "description": "UNTESTED on a real eRemote. Copies IR remotes you built in the LinknLink phone app into Hubitat. Use the eMotion package above if you have an Ultra or Pro.",
+      "documentationUrl": "https://github.com/jercoates/Hubitat-Things#linknlink-remote-import-standalone-untested",
+      "id": "manifest:4989b0292e990bbb0365",
+      "manifestUrl": "https://raw.githubusercontent.com/jercoates/Hubitat-Things/main/packageManifest-linknlink-remotes.json",
+      "name": "LinknLink Remote Import (UNTESTED)",
+      "observed": {
+        "externalHosts": [],
+        "lanPrimitives": [],
+        "sourceFilesAnalysed": 3,
+        "urlLiteralCount": 0
+      },
+      "reviewed": [],
+      "tags": []
     },
     {
       "author": "Krassimir Kossev",
@@ -20549,7 +20725,7 @@
     {
       "author": "jdthomas24",
       "category": "Integrations",
-      "classification": "CLOUD",
+      "classification": "INSUFFICIENT",
       "communityUrl": "https://community.hubitat.com/t/167268",
       "declared": {
         "cloudTag": false,
@@ -20561,12 +20737,10 @@
       "manifestUrl": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Roborock%20Integration/packageManifest.json",
       "name": "Roborock Integration",
       "observed": {
-        "externalHosts": [
-          "usiot.roborock.com"
-        ],
+        "externalHosts": [],
         "lanPrimitives": [],
         "sourceFilesAnalysed": 3,
-        "urlLiteralCount": 10
+        "urlLiteralCount": 9
       },
       "reviewed": [],
       "tags": [
@@ -23760,13 +23934,13 @@
       "author": "VH",
       "category": "Convenience",
       "classification": "CLOUD",
-      "communityUrl": "RA",
+      "communityUrl": null,
       "declared": {
         "cloudTag": false,
         "lanTag": false
       },
       "description": "SoundSmart MZ21 - 2 Zone Amplified Audio Matrix with Master zone",
-      "documentationUrl": null,
+      "documentationUrl": "https://github.com/hhorigian/hubitat_SoundSmart_2Zonas",
       "id": "hpm:288f6961-3656-4020-884b-7af401aec5a9",
       "manifestUrl": "https://raw.githubusercontent.com/hhorigian/hubitat_SoundSmart_2Zonas/refs/heads/main/packageManifest.json",
       "name": "SoundSmart - 2 Zone Matrix (MZ21)",
@@ -30333,5 +30507,5 @@
     }
   ],
   "schemaVersion": "1.0",
-  "snapshotGenerated": "2026-12-14T14:35:07Z"
+  "snapshotGenerated": "2026-12-15T19:42:06Z"
 }

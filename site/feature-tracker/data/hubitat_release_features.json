@@ -1,17 +1,17 @@
 {
   "baselineEstablished": true,
   "changesThisHarvest": {
-    "added": 0,
+    "added": 10,
     "removed": 0,
     "updated": 0
   },
   "counts": {
-    "features": 4261,
-    "linkedDetails": 75,
-    "newlyPossible": 1163,
-    "releaseBuilds": 357,
+    "features": 4271,
+    "linkedDetails": 74,
+    "newlyPossible": 1165,
+    "releaseBuilds": 358,
     "releaseTopics": 34,
-    "unavailableDetails": 2
+    "unavailableDetails": 3
   },
   "dataset": "hubitat-release-features",
   "details": [
@@ -709,18 +709,6 @@
     },
     {
       "author": "Victor Urvantsev",
-      "createdAt": "2021-01-06T19:56:40.700Z",
-      "id": "detail:61057",
-      "qualifications": [],
-      "sourceUrl": "https://community.hubitat.com/t/assign-static-ip-to-your-c5-c7-hub/61057/1",
-      "staffAuthored": true,
-      "summary": "There's now a way to assign a static IP to the hub's Ethernet connection, using a built in Settings - Networking configurator. Provide new static IP address (which must belong to the same subnet as current DHCP provided one), default gateway (usually IP address of the router), and DNS server information. Click Save and switch to static IP button to save configuration. Make sure you see a confirmation (or an error message if provided info is invalid). Reboot the hub - this configuration will take take effect once reboot is completed. If you saved static IP but changed your mind before rebooting, clicking Switch to DHCP now button will revert the changes. There's no need to reboot. If you s...",
-      "title": "[2.2.5] - Assign static IP to your C5/C7 hub",
-      "topicId": 61057,
-      "updatedAt": "2021-05-11T20:40:43.798Z"
-    },
-    {
-      "author": "Victor Urvantsev",
       "createdAt": "2021-01-06T20:34:29.728Z",
       "id": "detail:61062",
       "qualifications": [],
@@ -937,6 +925,240 @@
     }
   ],
   "features": [
+    {
+      "author": "Victor Urvantsev",
+      "availability": "DOCUMENTED_IN_RELEASE",
+      "classificationConfidence": "RULE_BASED",
+      "detailIds": [],
+      "evidenceType": "BUG_FIX",
+      "explorerLinks": [],
+      "fingerprint": "e50f5d435949813a2ab79f2a99bb4706ec6004d2347ca98597be30bdede8f620",
+      "id": "release:167413:6:item:9",
+      "newlyPossible": false,
+      "qualifications": [],
+      "releaseFamily": "2.5.3",
+      "releaseId": "release:167413:6",
+      "releaseVersion": "2.5.3.152",
+      "releasedAt": "2026-12-14T16:39:13.111Z",
+      "section": "Bug Fixes",
+      "sourceUrl": "https://community.hubitat.com/t/release-2-5-3-available/167413/6",
+      "staffAuthored": true,
+      "subsystem": "Z-Wave",
+      "summary": "Fixed Z-Wave JS migration failures between certain radio firmware versions. Restored missing wake-up interval reports and removed false missed-wakeup warnings for devices that don’t need to wake up periodically.",
+      "topicUrl": "https://community.hubitat.com/t/release-2-5-3-available/167413"
+    },
+    {
+      "author": "Victor Urvantsev",
+      "availability": "DOCUMENTED_IN_RELEASE",
+      "classificationConfidence": "RULE_BASED",
+      "detailIds": [],
+      "evidenceType": "BUG_FIX",
+      "explorerLinks": [],
+      "fingerprint": "5e6ed7946b5e9fab87523285ed07c400109dda70be85420ceb70783e9549ee91",
+      "id": "release:167413:6:item:8",
+      "newlyPossible": false,
+      "qualifications": [],
+      "releaseFamily": "2.5.3",
+      "releaseId": "release:167413:6",
+      "releaseVersion": "2.5.3.152",
+      "releasedAt": "2026-12-14T16:39:13.111Z",
+      "section": "Bug Fixes",
+      "sourceUrl": "https://community.hubitat.com/t/release-2-5-3-available/167413/6",
+      "staffAuthored": true,
+      "subsystem": "Z-Wave",
+      "summary": "Fixed Z-Wave shade position reporting for devices that send only their target position. The Z-Wave Node State page also updates more reliably after settings changes.",
+      "topicUrl": "https://community.hubitat.com/t/release-2-5-3-available/167413"
+    },
+    {
+      "author": "Victor Urvantsev",
+      "availability": "DOCUMENTED_IN_RELEASE",
+      "classificationConfidence": "RULE_BASED",
+      "detailIds": [],
+      "evidenceType": "BUG_FIX",
+      "explorerLinks": [],
+      "fingerprint": "6116a4fc8e38d8d63a53bfe33a538c247b0a46039a32898ff115a52e7c08c4cd",
+      "id": "release:167413:6:item:7",
+      "newlyPossible": false,
+      "qualifications": [],
+      "releaseFamily": "2.5.3",
+      "releaseId": "release:167413:6",
+      "releaseVersion": "2.5.3.152",
+      "releasedAt": "2026-12-14T16:39:13.111Z",
+      "section": "Bug Fixes",
+      "sourceUrl": "https://community.hubitat.com/t/release-2-5-3-available/167413/6",
+      "staffAuthored": true,
+      "subsystem": "Dashboards",
+      "summary": "Adjusted how legacy Hubitat Dashboard resizes when the mobile keyboard opens.",
+      "topicUrl": "https://community.hubitat.com/t/release-2-5-3-available/167413"
+    },
+    {
+      "author": "Victor Urvantsev",
+      "availability": "DOCUMENTED_IN_RELEASE",
+      "classificationConfidence": "RULE_BASED",
+      "detailIds": [],
+      "evidenceType": "BUG_FIX",
+      "explorerLinks": [],
+      "fingerprint": "18a5d0f75b96d8bcc53c1812d1b5b30aba5c47b8838cc0cb6cc4b340a621b907",
+      "id": "release:167413:6:item:6",
+      "newlyPossible": false,
+      "qualifications": [],
+      "releaseFamily": "2.5.3",
+      "releaseId": "release:167413:6",
+      "releaseVersion": "2.5.3.152",
+      "releasedAt": "2026-12-14T16:39:13.111Z",
+      "section": "Bug Fixes",
+      "sourceUrl": "https://community.hubitat.com/t/release-2-5-3-available/167413/6",
+      "staffAuthored": true,
+      "subsystem": "Dashboards",
+      "summary": "Fixed PIN handling on newly created dashboards and improved how some app forms are submitted.",
+      "topicUrl": "https://community.hubitat.com/t/release-2-5-3-available/167413"
+    },
+    {
+      "author": "Victor Urvantsev",
+      "availability": "DOCUMENTED_IN_RELEASE",
+      "classificationConfidence": "RULE_BASED",
+      "detailIds": [],
+      "evidenceType": "APP_CHANGE",
+      "explorerLinks": [],
+      "fingerprint": "ef9c9a04ff540cbd26ebd6e6a142ddb2374f2ee91899fa609d8a4ac93d83f0a2",
+      "id": "release:167413:6:item:5",
+      "newlyPossible": false,
+      "qualifications": [],
+      "releaseFamily": "2.5.3",
+      "releaseId": "release:167413:6",
+      "releaseVersion": "2.5.3.152",
+      "releasedAt": "2026-12-14T16:39:13.111Z",
+      "section": "App Changes",
+      "sourceUrl": "https://community.hubitat.com/t/release-2-5-3-available/167413/6",
+      "staffAuthored": true,
+      "subsystem": "Devices",
+      "summary": "webCoRE pistons now load current device details each time they run. Thanks to @nh.schottfam.",
+      "topicUrl": "https://community.hubitat.com/t/release-2-5-3-available/167413"
+    },
+    {
+      "author": "Victor Urvantsev",
+      "availability": "DOCUMENTED_IN_RELEASE",
+      "classificationConfidence": "RULE_BASED",
+      "detailIds": [],
+      "evidenceType": "APP_CHANGE",
+      "explorerLinks": [
+        {
+          "basis": "UNIQUE_EXACT_NAME",
+          "name": "Reolink Integration",
+          "recordId": "manifest:1fb36d6ab3dd1abe2238",
+          "recordType": "HPM_PACKAGE"
+        }
+      ],
+      "fingerprint": "7ade4c6a8dab27fe63af2791213d413096793ea44c36f0a0e6dc4791826d4f0a",
+      "id": "release:167413:6:item:4",
+      "newlyPossible": false,
+      "qualifications": [],
+      "releaseFamily": "2.5.3",
+      "releaseId": "release:167413:6",
+      "releaseVersion": "2.5.3.152",
+      "releasedAt": "2026-12-14T16:39:13.111Z",
+      "section": "App Changes",
+      "sourceUrl": "https://community.hubitat.com/t/release-2-5-3-available/167413/6",
+      "staffAuthored": true,
+      "subsystem": "Apps",
+      "summary": "Reolink Integration adds spotlight modes, schedules, and brightness controls for supported cameras connected over HTTP. The hub also shows the camera’s current spotlight settings.",
+      "topicUrl": "https://community.hubitat.com/t/release-2-5-3-available/167413"
+    },
+    {
+      "author": "Victor Urvantsev",
+      "availability": "DOCUMENTED_IN_RELEASE",
+      "classificationConfidence": "RULE_BASED",
+      "detailIds": [],
+      "evidenceType": "APP_CHANGE",
+      "explorerLinks": [
+        {
+          "basis": "UNIQUE_EXACT_NAME",
+          "name": "Doorbell",
+          "recordId": "official-device:32994259f70f3f3b36d8",
+          "recordType": "OFFICIAL_DEVICE"
+        }
+      ],
+      "fingerprint": "c0152f45e1f6596d320c96f7397d41891662f7f286a0ab63ea8874d2b075188f",
+      "id": "release:167413:6:item:3",
+      "newlyPossible": false,
+      "qualifications": [],
+      "releaseFamily": "2.5.3",
+      "releaseId": "release:167413:6",
+      "releaseVersion": "2.5.3.152",
+      "releasedAt": "2026-12-14T16:39:13.111Z",
+      "section": "App Changes",
+      "sourceUrl": "https://community.hubitat.com/t/release-2-5-3-available/167413/6",
+      "staffAuthored": true,
+      "subsystem": "Dashboards",
+      "summary": "Reolink dashboard snapshots refresh on request when the saved image is out of date. Fixed duplicate button events from a single doorbell ring and improved navigation in Tips & Troubleshooting. Thanks to @JdThomas24.",
+      "topicUrl": "https://community.hubitat.com/t/release-2-5-3-available/167413"
+    },
+    {
+      "author": "Victor Urvantsev",
+      "availability": "DOCUMENTED_IN_RELEASE",
+      "classificationConfidence": "REVIEW",
+      "detailIds": [],
+      "evidenceType": "OTHER_CHANGE",
+      "explorerLinks": [],
+      "fingerprint": "b3e88d343a468283c971f4f5bf359030bd517e9d21b04c0365e83f67bd40ccbd",
+      "id": "release:167413:6:item:2",
+      "newlyPossible": true,
+      "qualifications": [],
+      "releaseFamily": "2.5.3",
+      "releaseId": "release:167413:6",
+      "releaseVersion": "2.5.3.152",
+      "releasedAt": "2026-12-14T16:39:13.111Z",
+      "section": "Uncategorised",
+      "sourceUrl": "https://community.hubitat.com/t/release-2-5-3-available/167413/6",
+      "staffAuthored": true,
+      "subsystem": "Z-Wave",
+      "summary": "Added a support download for Z-Wave JS radio data.",
+      "topicUrl": "https://community.hubitat.com/t/release-2-5-3-available/167413"
+    },
+    {
+      "author": "Victor Urvantsev",
+      "availability": "DOCUMENTED_IN_RELEASE",
+      "classificationConfidence": "REVIEW",
+      "detailIds": [],
+      "evidenceType": "OTHER_CHANGE",
+      "explorerLinks": [],
+      "fingerprint": "48036824f91dc28d8c69c2b6c9bca1bcf3c8e54a7c8fdb42f907c5100f9f9645",
+      "id": "release:167413:6:item:1",
+      "newlyPossible": false,
+      "qualifications": [],
+      "releaseFamily": "2.5.3",
+      "releaseId": "release:167413:6",
+      "releaseVersion": "2.5.3.152",
+      "releasedAt": "2026-12-14T16:39:13.111Z",
+      "section": "Uncategorised",
+      "sourceUrl": "https://community.hubitat.com/t/release-2-5-3-available/167413/6",
+      "staffAuthored": true,
+      "subsystem": "Zigbee",
+      "summary": "Snoozing a high Zigbee traffic warning in Troubleshooting Center also hides it in Hub Alerts. The alert links to troubleshooting details.",
+      "topicUrl": "https://community.hubitat.com/t/release-2-5-3-available/167413"
+    },
+    {
+      "author": "Victor Urvantsev",
+      "availability": "DOCUMENTED_IN_RELEASE",
+      "classificationConfidence": "REVIEW",
+      "detailIds": [],
+      "evidenceType": "OTHER_CHANGE",
+      "explorerLinks": [],
+      "fingerprint": "0177657812c9097b03c388f63958a0c663a85da85deeb4980a1b23114a89e133",
+      "id": "release:167413:6:item:0",
+      "newlyPossible": true,
+      "qualifications": [],
+      "releaseFamily": "2.5.3",
+      "releaseId": "release:167413:6",
+      "releaseVersion": "2.5.3.152",
+      "releasedAt": "2026-12-14T16:39:13.111Z",
+      "section": "Uncategorised",
+      "sourceUrl": "https://community.hubitat.com/t/release-2-5-3-available/167413/6",
+      "staffAuthored": true,
+      "subsystem": "Devices",
+      "summary": "Added support for mobile app widgets to read device status over local and cloud connections.",
+      "topicUrl": "https://community.hubitat.com/t/release-2-5-3-available/167413"
+    },
     {
       "author": "Victor Urvantsev",
       "availability": "DOCUMENTED_IN_RELEASE",
@@ -82518,9 +82740,7 @@
       "author": "Victor Urvantsev",
       "availability": "DOCUMENTED_IN_RELEASE",
       "classificationConfidence": "RULE_BASED",
-      "detailIds": [
-        "detail:61057"
-      ],
+      "detailIds": [],
       "evidenceType": "PLATFORM_CHANGE",
       "explorerLinks": [],
       "fingerprint": "ac463255498af2bbd44ac5c247828d489526615d39bc51465a39fd58e9619b08",
@@ -103580,9 +103800,79 @@
       "observedAt": "2026-12-11T15:31:34Z",
       "releaseVersion": "2.5.3.149",
       "sourceUrl": "https://community.hubitat.com/t/release-2-5-3-available/167413/5"
+    },
+    {
+      "change": "ADDED",
+      "featureId": "release:167413:6:item:0",
+      "observedAt": "2026-12-15T19:47:42Z",
+      "releaseVersion": "2.5.3.152",
+      "sourceUrl": "https://community.hubitat.com/t/release-2-5-3-available/167413/6"
+    },
+    {
+      "change": "ADDED",
+      "featureId": "release:167413:6:item:1",
+      "observedAt": "2026-12-15T19:47:42Z",
+      "releaseVersion": "2.5.3.152",
+      "sourceUrl": "https://community.hubitat.com/t/release-2-5-3-available/167413/6"
+    },
+    {
+      "change": "ADDED",
+      "featureId": "release:167413:6:item:2",
+      "observedAt": "2026-12-15T19:47:42Z",
+      "releaseVersion": "2.5.3.152",
+      "sourceUrl": "https://community.hubitat.com/t/release-2-5-3-available/167413/6"
+    },
+    {
+      "change": "ADDED",
+      "featureId": "release:167413:6:item:3",
+      "observedAt": "2026-12-15T19:47:42Z",
+      "releaseVersion": "2.5.3.152",
+      "sourceUrl": "https://community.hubitat.com/t/release-2-5-3-available/167413/6"
+    },
+    {
+      "change": "ADDED",
+      "featureId": "release:167413:6:item:4",
+      "observedAt": "2026-12-15T19:47:42Z",
+      "releaseVersion": "2.5.3.152",
+      "sourceUrl": "https://community.hubitat.com/t/release-2-5-3-available/167413/6"
+    },
+    {
+      "change": "ADDED",
+      "featureId": "release:167413:6:item:5",
+      "observedAt": "2026-12-15T19:47:42Z",
+      "releaseVersion": "2.5.3.152",
+      "sourceUrl": "https://community.hubitat.com/t/release-2-5-3-available/167413/6"
+    },
+    {
+      "change": "ADDED",
+      "featureId": "release:167413:6:item:6",
+      "observedAt": "2026-12-15T19:47:42Z",
+      "releaseVersion": "2.5.3.152",
+      "sourceUrl": "https://community.hubitat.com/t/release-2-5-3-available/167413/6"
+    },
+    {
+      "change": "ADDED",
+      "featureId": "release:167413:6:item:7",
+      "observedAt": "2026-12-15T19:47:42Z",
+      "releaseVersion": "2.5.3.152",
+      "sourceUrl": "https://community.hubitat.com/t/release-2-5-3-available/167413/6"
+    },
+    {
+      "change": "ADDED",
+      "featureId": "release:167413:6:item:8",
+      "observedAt": "2026-12-15T19:47:42Z",
+      "releaseVersion": "2.5.3.152",
+      "sourceUrl": "https://community.hubitat.com/t/release-2-5-3-available/167413/6"
+    },
+    {
+      "change": "ADDED",
+      "featureId": "release:167413:6:item:9",
+      "observedAt": "2026-12-15T19:47:42Z",
+      "releaseVersion": "2.5.3.152",
+      "sourceUrl": "https://community.hubitat.com/t/release-2-5-3-available/167413/6"
     }
   ],
-  "lastSuccessfulHarvest": "2026-12-14T14:40:37Z",
+  "lastSuccessfulHarvest": "2026-12-15T19:47:42Z",
   "method": {
     "automationMapIndependent": true,
     "failedHarvestReplacesOutput": false,
@@ -103592,6 +103882,26 @@
     "remoteHtmlRendered": false
   },
   "releases": [
+    {
+      "author": "Victor Urvantsev",
+      "bugFixCount": 4,
+      "detailIds": [],
+      "featureCount": 10,
+      "id": "release:167413:6",
+      "newlyPossibleCount": 2,
+      "postNumber": 6,
+      "previousVersion": "2.5.3.149",
+      "releaseFamily": "2.5.3",
+      "releasedAt": "2026-12-14T16:39:13.111Z",
+      "sourceFingerprint": "f88344de62cdf87e9a49df23fa893031d1224e21d21cba93074c1eda7f5253eb",
+      "sourceUrl": "https://community.hubitat.com/t/release-2-5-3-available/167413/6",
+      "staffAuthored": true,
+      "title": "Release 2.5.3.152",
+      "topicId": 167413,
+      "topicUrl": "https://community.hubitat.com/t/release-2-5-3-available/167413",
+      "updatedAt": "2026-12-14T19:44:56.129Z",
+      "version": "2.5.3.152"
+    },
     {
       "author": "Victor Urvantsev",
       "bugFixCount": 4,
@@ -109802,7 +110112,6 @@
       "author": "Victor Urvantsev",
       "bugFixCount": 51,
       "detailIds": [
-        "detail:61057",
         "detail:61062"
       ],
       "featureCount": 109,
@@ -114423,10 +114732,21 @@
       "releasedAt": "2026-12-10T14:20:24.405Z",
       "sourceUrl": "https://community.hubitat.com/t/release-2-5-3-available/167413/5",
       "version": "2.5.3.149"
+    },
+    {
+      "bugFixCount": 4,
+      "featureCount": 10,
+      "newlyPossibleCount": 2,
+      "releaseFamily": "2.5.3",
+      "releaseId": "release:167413:6",
+      "releasedAt": "2026-12-14T16:39:13.111Z",
+      "sourceUrl": "https://community.hubitat.com/t/release-2-5-3-available/167413/6",
+      "version": "2.5.3.152"
     }
   ],
   "unavailableDetails": [
     "https://community.hubitat.com/t/2-5-0-145-c8pro-js-runtime-exceptions-on-145/164136",
+    "https://community.hubitat.com/t/assign-static-ip-to-your-c5-c7-hub/61057",
     "https://community.hubitat.com/t/beta-release-2-4-2-available/153886"
   ]
 }

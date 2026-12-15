@@ -2,7 +2,7 @@
   "counts": {
     "COMMUNITY_APP": 80,
     "COMMUNITY_DRIVER": 536,
-    "HPM_PACKAGE": 1006,
+    "HPM_PACKAGE": 1012,
     "OFFICIAL_DEVICE": 1089
   },
   "dataset": "package-explorer",
@@ -11,7 +11,7 @@
     "claimBoundaries": "Official, community, HPM, source and network evidence remain separately labelled.",
     "remoteContentRenderedAsText": true
   },
-  "recordCount": 2711,
+  "recordCount": 2717,
   "records": [
     {
       "category": "Button Controller Apps",
@@ -19865,6 +19865,86 @@
       "version": null
     },
     {
+      "author": "Jeremy (jercoates)",
+      "category": "Utility",
+      "classification": "HPM_PACKAGE_AVAILABLE",
+      "dateReleased": "2026-12-12",
+      "definitions": [
+        {
+          "id": "definition:c2ec579136b5cee1317e",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": "Aeotec HEM Gen2 Dual Clamp",
+          "namespace": "jercoates",
+          "sourceUrl": "https://raw.githubusercontent.com/jercoates/Hubitat-Things/main/drivers/aeotec-hem-gen2-dual.groovy"
+        }
+      ],
+      "description": "Per-leg wattage, kWh, and daily/monthly energy rollups for the Aeotec Home Energy Meter Gen2 (DSB28).",
+      "evidence": [
+        {
+          "classification": "HPM_PACKAGE_AVAILABLE",
+          "label": "HPM metadata"
+        },
+        {
+          "classification": "SOURCE_IDENTITY_MATCH",
+          "label": "Source identity"
+        }
+      ],
+      "hasDocumentation": true,
+      "health": {
+        "checks": [
+          {
+            "name": "communityLink",
+            "status": "MISSING"
+          },
+          {
+            "name": "definitionIdentity",
+            "status": "MATCH"
+          },
+          {
+            "name": "documentationLink",
+            "status": "PRESENT"
+          },
+          {
+            "name": "httpsTransport",
+            "status": "PASS"
+          },
+          {
+            "name": "manifestFetch",
+            "status": "PASS"
+          },
+          {
+            "name": "sourceFetch",
+            "status": "PASS"
+          }
+        ],
+        "classification": "PASS"
+      },
+      "id": "manifest:98454fa634797f139fa5",
+      "kinds": [
+        "DRIVER"
+      ],
+      "links": {
+        "community": null,
+        "documentation": "https://github.com/jercoates/Hubitat-Things#aeotec-hem-gen2-dual-clamp",
+        "manifest": "https://raw.githubusercontent.com/jercoates/Hubitat-Things/main/packageManifest-aeotec.json",
+        "repository": "https://github.com/jercoates/Hubitat-Things"
+      },
+      "name": "Aeotec HEM Gen2 Dual Clamp",
+      "network": {
+        "classification": "LAN",
+        "declared": {
+          "cloudTag": false,
+          "lanTag": false
+        },
+        "externalHosts": [],
+        "reviewed": []
+      },
+      "recordType": "HPM_PACKAGE",
+      "tags": [],
+      "version": "1.1.2"
+    },
+    {
       "author": "Rene Boer",
       "category": "Integrations",
       "classification": "HPM_PACKAGE_AVAILABLE",
@@ -30847,6 +30927,101 @@
       "version": "2.0.9"
     },
     {
+      "author": "Jeff Lupien",
+      "category": "Integrations",
+      "classification": "HPM_PACKAGE_AVAILABLE",
+      "dateReleased": "2026-12-15",
+      "definitions": [
+        {
+          "id": "definition:5127365784d9e36c11bd",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": "Cync",
+          "namespace": "jlupien",
+          "sourceUrl": "https://raw.githubusercontent.com/jlupien/hubitat-drivers/master/cync/drivers/cync.groovy"
+        },
+        {
+          "id": "definition:17843d0d39c8b7484a72",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": "Cync Light",
+          "namespace": "jlupien",
+          "sourceUrl": "https://raw.githubusercontent.com/jlupien/hubitat-drivers/master/cync/drivers/cync-light.groovy"
+        }
+      ],
+      "description": "Control GE Cync Wi-Fi lights through the Cync cloud",
+      "evidence": [
+        {
+          "classification": "HPM_PACKAGE_AVAILABLE",
+          "label": "HPM metadata"
+        },
+        {
+          "classification": "SOURCE_IDENTITY_MATCH",
+          "label": "Source identity"
+        }
+      ],
+      "hasDocumentation": true,
+      "health": {
+        "checks": [
+          {
+            "name": "communityLink",
+            "status": "MISSING"
+          },
+          {
+            "name": "definitionIdentity",
+            "status": "MATCH"
+          },
+          {
+            "name": "documentationLink",
+            "status": "PRESENT"
+          },
+          {
+            "name": "httpsTransport",
+            "status": "PASS"
+          },
+          {
+            "name": "manifestFetch",
+            "status": "PASS"
+          },
+          {
+            "name": "sourceFetch",
+            "status": "PASS"
+          }
+        ],
+        "classification": "PASS"
+      },
+      "id": "manifest:e6b900966fb81ac4c3a6",
+      "kinds": [
+        "DRIVER"
+      ],
+      "links": {
+        "community": null,
+        "documentation": "https://github.com/jlupien/hubitat-drivers/tree/master/cync#readme",
+        "manifest": "https://raw.githubusercontent.com/jlupien/hubitat-drivers/master/cync/packageManifest.json",
+        "repository": "https://github.com/jlupien/hubitat-drivers"
+      },
+      "name": "Cync",
+      "network": {
+        "classification": "INSUFFICIENT",
+        "declared": {
+          "cloudTag": false,
+          "lanTag": false
+        },
+        "externalHosts": [],
+        "reviewed": []
+      },
+      "recordType": "HPM_PACKAGE",
+      "tags": [
+        "Cync",
+        "GE",
+        "GE Lighting",
+        "Light",
+        "Neon",
+        "RGBW"
+      ],
+      "version": "1.2.1"
+    },
+    {
       "author": "mclass",
       "category": null,
       "classification": "HPM_PACKAGE_AVAILABLE",
@@ -35237,7 +35412,7 @@
       "author": "Hubitat Eight Sleep Project",
       "category": "Integrations",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-12-03",
+      "dateReleased": "2026-12-14",
       "definitions": [
         {
           "id": "definition:f991b15f5dc08d08e6bc",
@@ -35332,7 +35507,7 @@
       },
       "recordType": "HPM_PACKAGE",
       "tags": [],
-      "version": "0.6.0-beta.1"
+      "version": "0.6.2-beta.7"
     },
     {
       "author": "Kestutis Triponis",
@@ -49762,6 +49937,189 @@
       "version": "2.4.1"
     },
     {
+      "author": "Rasmus Christiansen",
+      "category": "Utility",
+      "classification": "HPM_PACKAGE_AVAILABLE",
+      "dateReleased": "2026-12-15",
+      "definitions": [
+        {
+          "id": "definition:b9895ad0d6e55f141de0",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "APP",
+          "name": "Hub Battery Monitor",
+          "namespace": "rcHubBatteryMonitor",
+          "sourceUrl": "https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Battery_Monitor/main/Hub_Battery_Monitor.groovy"
+        }
+      ],
+      "description": "Monitor all battery-powered Hubitat devices in one clean table-with automatic device discovery, offline/stale detection, drain-rate trends and Critical forecasts, multi-device history comparison, dashboard graph URLs, and customizable alert notifications.",
+      "evidence": [
+        {
+          "classification": "HPM_PACKAGE_AVAILABLE",
+          "label": "HPM metadata"
+        },
+        {
+          "classification": "SOURCE_IDENTITY_MATCH",
+          "label": "Source identity"
+        }
+      ],
+      "hasDocumentation": true,
+      "health": {
+        "checks": [
+          {
+            "name": "communityLink",
+            "status": "MISSING"
+          },
+          {
+            "name": "definitionIdentity",
+            "status": "MATCH"
+          },
+          {
+            "name": "documentationLink",
+            "status": "PRESENT"
+          },
+          {
+            "name": "httpsTransport",
+            "status": "PASS"
+          },
+          {
+            "name": "manifestFetch",
+            "status": "PASS"
+          },
+          {
+            "name": "sourceFetch",
+            "status": "PASS"
+          }
+        ],
+        "classification": "PASS"
+      },
+      "id": "hpm:f1a2b3c4-9d8e-4712-8a6b-5c4d3e2f1a09",
+      "kinds": [
+        "APP"
+      ],
+      "links": {
+        "community": null,
+        "documentation": "https://github.com/rcconsult-hubitat/Hub_Battery_Monitor#readme",
+        "manifest": "https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Battery_Monitor/main/packageManifest.json",
+        "repository": "https://github.com/rcconsult-hubitat/Hub_Battery_Monitor"
+      },
+      "name": "Hub Battery Monitor",
+      "network": {
+        "classification": "INSUFFICIENT",
+        "declared": {
+          "cloudTag": false,
+          "lanTag": false
+        },
+        "externalHosts": [],
+        "reviewed": []
+      },
+      "recordType": "HPM_PACKAGE",
+      "tags": [
+        "Buttons",
+        "Dashboards",
+        "Doors & Windows",
+        "Locks",
+        "Monitoring",
+        "Multi Sensors",
+        "Notifications",
+        "Safety & Security",
+        "Temperature & Humidity",
+        "Tools & Utilities",
+        "Zigbee",
+        "ZWave"
+      ],
+      "version": "1.0.1"
+    },
+    {
+      "author": "Rasmus Christiansen",
+      "category": "Utility",
+      "classification": "HPM_PACKAGE_AVAILABLE",
+      "dateReleased": "2026-12-15",
+      "definitions": [
+        {
+          "id": "definition:094d9f6c8c1ca90ad4ef",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "APP",
+          "name": "Hub Bulk Updater",
+          "namespace": "rcHubBulkUpdater",
+          "sourceUrl": "https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Bulk_Updater/main/Hub_Bulk_Updater.groovy"
+        }
+      ],
+      "description": "Compare and bulk-update device states, room assignments, custom commands, and driver preferences across multiple Hubitat devices side by side-with automatic driver discovery, battery vs. mains power indicators, diff preview, and 1-click Undo.",
+      "evidence": [
+        {
+          "classification": "HPM_PACKAGE_AVAILABLE",
+          "label": "HPM metadata"
+        },
+        {
+          "classification": "SOURCE_IDENTITY_MATCH",
+          "label": "Source identity"
+        }
+      ],
+      "hasDocumentation": true,
+      "health": {
+        "checks": [
+          {
+            "name": "communityLink",
+            "status": "MISSING"
+          },
+          {
+            "name": "definitionIdentity",
+            "status": "MATCH"
+          },
+          {
+            "name": "documentationLink",
+            "status": "PRESENT"
+          },
+          {
+            "name": "httpsTransport",
+            "status": "PASS"
+          },
+          {
+            "name": "manifestFetch",
+            "status": "PASS"
+          },
+          {
+            "name": "sourceFetch",
+            "status": "PASS"
+          }
+        ],
+        "classification": "PASS"
+      },
+      "id": "hpm:c3d4e5f6-7a8b-4910-8c2d-3e4f5a6b7c08",
+      "kinds": [
+        "APP"
+      ],
+      "links": {
+        "community": null,
+        "documentation": "https://github.com/rcconsult-hubitat/Hub_Bulk_Updater#readme",
+        "manifest": "https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Bulk_Updater/main/packageManifest.json",
+        "repository": "https://github.com/rcconsult-hubitat/Hub_Bulk_Updater"
+      },
+      "name": "Hub Bulk Updater",
+      "network": {
+        "classification": "INSUFFICIENT",
+        "declared": {
+          "cloudTag": false,
+          "lanTag": false
+        },
+        "externalHosts": [],
+        "reviewed": []
+      },
+      "recordType": "HPM_PACKAGE",
+      "tags": [
+        "Climate Control",
+        "Lights & Switches",
+        "Locks",
+        "Matter",
+        "Monitoring",
+        "Tools & Utilities",
+        "Window Coverings",
+        "Zigbee",
+        "ZWave"
+      ],
+      "version": "1.0.0"
+    },
+    {
       "author": "Jean P. May, Jr.",
       "category": "Utility",
       "classification": "HPM_PACKAGE_AVAILABLE",
@@ -49847,7 +50205,7 @@
       "author": "Rasmus Christiansen",
       "category": "Utility",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-12-10",
+      "dateReleased": "2026-12-15",
       "definitions": [
         {
           "id": "definition:b8f7e1dbbc7fe4b98ed4",
@@ -49939,7 +50297,7 @@
         "Temperature & Humidity",
         "Tools & Utilities"
       ],
-      "version": "1.3.0"
+      "version": "1.3.1"
     },
     {
       "author": "Jean P. May, Jr.",
@@ -50029,7 +50387,7 @@
       "author": "Rasmus Christiansen",
       "category": "Convenience",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-12-07",
+      "dateReleased": "2026-12-15",
       "definitions": [
         {
           "id": "definition:ad1b3dd60343a9727e58",
@@ -50048,7 +50406,7 @@
           "sourceUrl": "https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Flow_Builder/main/Hub_Flow_Builder_Flow.groovy"
         }
       ],
-      "description": "Build, test, and manage your smart home automations visually on an interactive flow canvas-with guided migration from 32 Hubitat rule apps, dry-run simulation, version history, and optional AI/MCP integration.",
+      "description": "Build, test, and manage your smart home automations visually on an interactive flow canvas-with guided migration from 41 Hubitat rule sources, interactive step-through simulation, flow duplication, version history, and optional AI/MCP integration.",
       "evidence": [
         {
           "classification": "HPM_PACKAGE_AVAILABLE",
@@ -50123,7 +50481,7 @@
         "Safety & Security",
         "Tools & Utilities"
       ],
-      "version": "1.1.1"
+      "version": "1.2.0"
     },
     {
       "author": "Jean P. May, Jr.",
@@ -50299,7 +50657,7 @@
       "author": "hubitrep",
       "category": "Utility",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-12-11",
+      "dateReleased": "2026-12-14",
       "definitions": [
         {
           "id": "definition:ffdf6e2418345b7f15d7",
@@ -50376,13 +50734,13 @@
         "Monitoring",
         "Tools & Utilities"
       ],
-      "version": "6.4.5"
+      "version": "6.4.6"
     },
     {
       "author": "Rasmus Christiansen",
       "category": "Utility",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-12-10",
+      "dateReleased": "2026-12-15",
       "definitions": [
         {
           "id": "definition:342ed152872907647039",
@@ -50468,7 +50826,7 @@
         "Monitoring",
         "Tools & Utilities"
       ],
-      "version": "1.3.0"
+      "version": "1.4.0"
     },
     {
       "author": "Jean P. May, Jr.",
@@ -64786,6 +65144,208 @@
       "version": "1.1.1"
     },
     {
+      "author": "Jeremy Coates (jercoates)",
+      "category": "Integrations",
+      "classification": "HPM_PACKAGE_AVAILABLE",
+      "dateReleased": "2026-12-11",
+      "definitions": [
+        {
+          "id": "definition:627e25bc6d52058d6448",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "APP",
+          "name": "LinknLink Device Service",
+          "namespace": "jercoates",
+          "sourceUrl": "https://raw.githubusercontent.com/jercoates/Hubitat-Things/main/apps/linknlink-device-service.groovy"
+        },
+        {
+          "id": "definition:173467f536b02eb4dc72",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": "LinknLink IR Remote",
+          "namespace": "jercoates",
+          "sourceUrl": "https://raw.githubusercontent.com/jercoates/Hubitat-Things/main/drivers/linknlink-ir-remote.groovy"
+        },
+        {
+          "id": "definition:d5bd7f6070b7170d656f",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": "LinknLink MQTT Listener",
+          "namespace": "jercoates",
+          "sourceUrl": "https://raw.githubusercontent.com/jercoates/Hubitat-Things/main/drivers/linknlink-mqtt-listener.groovy"
+        },
+        {
+          "id": "definition:6119fe24a78b39ee1f62",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": "LinknLink eMotion Ultra",
+          "namespace": "jercoates",
+          "sourceUrl": "https://raw.githubusercontent.com/jercoates/Hubitat-Things/main/drivers/linknlink-emotion-ultra.groovy"
+        }
+      ],
+      "description": "Local MQTT presence/zone sensors and IR remote control for the LinknLink eMotion Ultra. eMotion Pro support is untested.",
+      "evidence": [
+        {
+          "classification": "HPM_PACKAGE_AVAILABLE",
+          "label": "HPM metadata"
+        },
+        {
+          "classification": "SOURCE_IDENTITY_MATCH",
+          "label": "Source identity"
+        }
+      ],
+      "hasDocumentation": true,
+      "health": {
+        "checks": [
+          {
+            "name": "communityLink",
+            "status": "MISSING"
+          },
+          {
+            "name": "definitionIdentity",
+            "status": "MATCH"
+          },
+          {
+            "name": "documentationLink",
+            "status": "PRESENT"
+          },
+          {
+            "name": "httpsTransport",
+            "status": "PASS"
+          },
+          {
+            "name": "manifestFetch",
+            "status": "PASS"
+          },
+          {
+            "name": "sourceFetch",
+            "status": "PASS"
+          }
+        ],
+        "classification": "PASS"
+      },
+      "id": "manifest:1b0b0412acea5a14e9f7",
+      "kinds": [
+        "APP",
+        "DRIVER"
+      ],
+      "links": {
+        "community": null,
+        "documentation": "https://github.com/jercoates/Hubitat-Things#linknlink-emotion-ultra--ir-remotes",
+        "manifest": "https://raw.githubusercontent.com/jercoates/Hubitat-Things/main/packageManifest-linknlink.json",
+        "repository": "https://github.com/jercoates/Hubitat-Things"
+      },
+      "name": "LinknLink eMotion Ultra + IR Remotes",
+      "network": {
+        "classification": "LAN",
+        "declared": {
+          "cloudTag": false,
+          "lanTag": false
+        },
+        "externalHosts": [],
+        "reviewed": []
+      },
+      "recordType": "HPM_PACKAGE",
+      "tags": [],
+      "version": "1.2.0"
+    },
+    {
+      "author": "Jeremy Coates (jercoates)",
+      "category": "Integrations",
+      "classification": "HPM_PACKAGE_AVAILABLE",
+      "dateReleased": "2026-12-11",
+      "definitions": [
+        {
+          "id": "definition:bf3715051e378ef0e5da",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "APP",
+          "name": "LinknLink Remote Import",
+          "namespace": "jercoates",
+          "sourceUrl": "https://raw.githubusercontent.com/jercoates/Hubitat-Things/main/apps/linknlink-remote-import.groovy"
+        },
+        {
+          "id": "definition:0d1296fd056ee7943e54",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": "LinknLink App Remote",
+          "namespace": "jercoates",
+          "sourceUrl": "https://raw.githubusercontent.com/jercoates/Hubitat-Things/main/drivers/linknlink-app-remote.groovy"
+        },
+        {
+          "id": "definition:cdca077f37b1b7d0a8c4",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": "LinknLink Remote Listener",
+          "namespace": "jercoates",
+          "sourceUrl": "https://raw.githubusercontent.com/jercoates/Hubitat-Things/main/drivers/linknlink-remote-listener.groovy"
+        }
+      ],
+      "description": "UNTESTED on a real eRemote. Copies IR remotes you built in the LinknLink phone app into Hubitat. Use the eMotion package above if you have an Ultra or Pro.",
+      "evidence": [
+        {
+          "classification": "HPM_PACKAGE_AVAILABLE",
+          "label": "HPM metadata"
+        },
+        {
+          "classification": "SOURCE_IDENTITY_MATCH",
+          "label": "Source identity"
+        }
+      ],
+      "hasDocumentation": true,
+      "health": {
+        "checks": [
+          {
+            "name": "communityLink",
+            "status": "MISSING"
+          },
+          {
+            "name": "definitionIdentity",
+            "status": "MATCH"
+          },
+          {
+            "name": "documentationLink",
+            "status": "PRESENT"
+          },
+          {
+            "name": "httpsTransport",
+            "status": "PASS"
+          },
+          {
+            "name": "manifestFetch",
+            "status": "PASS"
+          },
+          {
+            "name": "sourceFetch",
+            "status": "PASS"
+          }
+        ],
+        "classification": "PASS"
+      },
+      "id": "manifest:4989b0292e990bbb0365",
+      "kinds": [
+        "APP",
+        "DRIVER"
+      ],
+      "links": {
+        "community": null,
+        "documentation": "https://github.com/jercoates/Hubitat-Things#linknlink-remote-import-standalone-untested",
+        "manifest": "https://raw.githubusercontent.com/jercoates/Hubitat-Things/main/packageManifest-linknlink-remotes.json",
+        "repository": "https://github.com/jercoates/Hubitat-Things"
+      },
+      "name": "LinknLink Remote Import (UNTESTED)",
+      "network": {
+        "classification": "INSUFFICIENT",
+        "declared": {
+          "cloudTag": false,
+          "lanTag": false
+        },
+        "externalHosts": [],
+        "reviewed": []
+      },
+      "recordType": "HPM_PACKAGE",
+      "tags": [],
+      "version": "0.1.0"
+    },
+    {
       "author": "Krassimir Kossev",
       "category": "Control",
       "classification": "HPM_PACKAGE_AVAILABLE",
@@ -67006,7 +67566,7 @@
       "author": "kingpanther13",
       "category": "Integrations",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-12-13",
+      "dateReleased": "2026-12-14",
       "definitions": [
         {
           "id": "definition:d758132dcd74db160242",
@@ -67088,7 +67648,7 @@
       },
       "recordType": "HPM_PACKAGE",
       "tags": [],
-      "version": "5.4.2"
+      "version": "5.4.5"
     },
     {
       "author": "Justin Leonard",
@@ -82274,7 +82834,7 @@
       "author": "David LaPorte",
       "category": "Integrations",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-11-23",
+      "dateReleased": "2026-12-15",
       "definitions": [
         {
           "id": "definition:7511a88eb05ae261ab82",
@@ -82377,13 +82937,13 @@
       },
       "recordType": "HPM_PACKAGE",
       "tags": [],
-      "version": "0.11.0"
+      "version": "0.11.1"
     },
     {
       "author": "jdthomas24",
       "category": "Safety & Security",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-12-13",
+      "dateReleased": "2026-12-14",
       "definitions": [
         {
           "id": "definition:eff50c9724d7ddc97d85",
@@ -82525,7 +83085,7 @@
         "Doorbell",
         "Safety & Security"
       ],
-      "version": "1.6.24"
+      "version": "1.6.25"
     },
     {
       "author": "Andrew Nunes",
@@ -84452,7 +85012,7 @@
       "author": "jdthomas24",
       "category": "Integrations",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-12-09",
+      "dateReleased": "2026-12-14",
       "definitions": [
         {
           "id": "definition:4d11cbd8fa19379a2193",
@@ -84533,14 +85093,12 @@
       },
       "name": "Roborock Integration",
       "network": {
-        "classification": "CLOUD",
+        "classification": "INSUFFICIENT",
         "declared": {
           "cloudTag": false,
           "lanTag": false
         },
-        "externalHosts": [
-          "usiot.roborock.com"
-        ],
+        "externalHosts": [],
         "reviewed": []
       },
       "recordType": "HPM_PACKAGE",
@@ -84548,7 +85106,7 @@
         "Appliances",
         "Cleaning"
       ],
-      "version": "1.1.2"
+      "version": "1.1.3"
     },
     {
       "author": "Bloodtick Jones",
@@ -94971,10 +95529,10 @@
       "author": "VH",
       "category": "Convenience",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-06-24",
+      "dateReleased": "2026-12-14",
       "definitions": [
         {
-          "id": "definition:d8de01de97623237832a",
+          "id": "definition:5c004b2b248d58970d56",
           "identityEvidence": "SOURCE_IDENTITY",
           "kind": "DRIVER",
           "name": "SoundSmart - Player",
@@ -94982,7 +95540,7 @@
           "sourceUrl": "https://raw.githubusercontent.com/hhorigian/hubitat_SoundSmart_2Zonas/refs/heads/main/Player/Hubitat_TRATO_SoundSmart-Player_Driver.groovy"
         },
         {
-          "id": "definition:1582fe7841d086d19268",
+          "id": "definition:57010d5ef6c3dcda9ce5",
           "identityEvidence": "SOURCE_IDENTITY",
           "kind": "DRIVER",
           "name": "SoundSmart MZ21",
@@ -94990,7 +95548,7 @@
           "sourceUrl": "https://raw.githubusercontent.com/hhorigian/hubitat_SoundSmart_2Zonas/refs/heads/main/Hubitat_TRATO_SoundSmart_2Zonas_Parent.groovy"
         },
         {
-          "id": "definition:b4803023ed507f56993f",
+          "id": "definition:5766b62fce79d7606cf0",
           "identityEvidence": "SOURCE_IDENTITY",
           "kind": "DRIVER",
           "name": "SoundSmart MZ21 - Zona",
@@ -95009,12 +95567,12 @@
           "label": "Source identity"
         }
       ],
-      "hasDocumentation": false,
+      "hasDocumentation": true,
       "health": {
         "checks": [
           {
             "name": "communityLink",
-            "status": "PRESENT"
+            "status": "MISSING"
           },
           {
             "name": "definitionIdentity",
@@ -95022,11 +95580,11 @@
           },
           {
             "name": "documentationLink",
-            "status": "MISSING"
+            "status": "PRESENT"
           },
           {
             "name": "httpsTransport",
-            "status": "WARN"
+            "status": "PASS"
           },
           {
             "name": "manifestFetch",
@@ -95044,8 +95602,8 @@
         "DRIVER"
       ],
       "links": {
-        "community": "RA",
-        "documentation": null,
+        "community": null,
+        "documentation": "https://github.com/hhorigian/hubitat_SoundSmart_2Zonas",
         "manifest": "https://raw.githubusercontent.com/hhorigian/hubitat_SoundSmart_2Zonas/refs/heads/main/packageManifest.json",
         "repository": "https://github.com/hhorigian/hubitat_SoundSmart_2Zonas"
       },
@@ -95067,7 +95625,7 @@
       "tags": [
         "Speakers"
       ],
-      "version": "1.0"
+      "version": "1.0.1"
     },
     {
       "author": "VH",
@@ -141418,5 +141976,5 @@
     }
   ],
   "schemaVersion": "1.0",
-  "snapshotGenerated": "2026-12-14T14:35:07Z"
+  "snapshotGenerated": "2026-12-15T19:42:06Z"
 }

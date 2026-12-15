@@ -4,7 +4,7 @@
     "browserOnly": true,
     "uploadsHubInventory": false
   },
-  "recordCount": 519,
+  "recordCount": 523,
   "records": [
     {
       "author": null,
@@ -7287,7 +7287,7 @@
       },
       "packageName": "Hub Flow Builder",
       "qualityFlags": [],
-      "summary": "Build, test, and manage your smart home automations visually on an interactive flow canvas-with guided migration from 32 Hubitat rule apps, dry-run simulation, version history, and optional AI/MCP integration."
+      "summary": "Build, test, and manage your smart home automations visually on an interactive flow canvas-with guided migration from 41 Hubitat rule sources, interactive step-through simulation, flow duplication, version history, and optional AI/MCP integration."
     },
     {
       "author": "youzer-name",
@@ -8145,6 +8145,40 @@
       "packageName": "Google Photos Cloud",
       "qualityFlags": [],
       "summary": "Google Photos slideshow for Hubitat dashboards (Picker + app-created albums)"
+    },
+    {
+      "author": "Rasmus Christiansen",
+      "authority": "HPM_PACKAGE",
+      "definitionIdentities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "Hub Bulk Updater",
+          "namespace": "rcHubBulkUpdater"
+        }
+      ],
+      "displayName": "Hub Bulk Updater",
+      "evidenceChecks": {
+        "communityLink": "MISSING",
+        "definitionIdentity": "MATCH",
+        "documentationLink": "PRESENT",
+        "httpsTransport": "PASS",
+        "manifestFetch": "PASS",
+        "sourceFetch": "PASS"
+      },
+      "id": "hpm:c3d4e5f6-7a8b-4910-8c2d-3e4f5a6b7c08",
+      "kind": "APP",
+      "lifecycleFlags": [],
+      "links": {
+        "documentation": "https://github.com/rcconsult-hubitat/Hub_Bulk_Updater#readme",
+        "source": "https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Bulk_Updater/main/Hub_Bulk_Updater.groovy"
+      },
+      "networkEvidence": {
+        "classification": "INSUFFICIENT",
+        "reviewed": false
+      },
+      "packageName": "Hub Bulk Updater",
+      "qualityFlags": [],
+      "summary": "Compare and bulk-update device states, room assignments, custom commands, and driver preferences across multiple Hubitat devices side by side-with automatic driver discovery, battery vs. mains power indicators, diff preview, and 1-click Undo."
     },
     {
       "author": "VH",
@@ -9481,7 +9515,7 @@
         "source": "https://raw.githubusercontent.com/jc21/hubitat-offsite-backup/main/offsite-backup.groovy"
       },
       "networkEvidence": {
-        "classification": "INSUFFICIENT",
+        "classification": "CLOUD",
         "reviewed": false
       },
       "packageName": "Offsite Backup",
@@ -9743,6 +9777,40 @@
       "packageName": "BWA Spa Manager - Local TCP Direct Connection Device Driver",
       "qualityFlags": [],
       "summary": "Integrates your locally connected (Hubitat Hub and SPA must be on the same home network) connected Hot Tub/Spa system (Balboa WiFi controller) into the Hubitat environment.  Use this Hubitat device driver only version to directly TCP connect to the SPA WiFi controller."
+    },
+    {
+      "author": "Rasmus Christiansen",
+      "authority": "HPM_PACKAGE",
+      "definitionIdentities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "Hub Battery Monitor",
+          "namespace": "rcHubBatteryMonitor"
+        }
+      ],
+      "displayName": "Hub Battery Monitor",
+      "evidenceChecks": {
+        "communityLink": "MISSING",
+        "definitionIdentity": "MATCH",
+        "documentationLink": "PRESENT",
+        "httpsTransport": "PASS",
+        "manifestFetch": "PASS",
+        "sourceFetch": "PASS"
+      },
+      "id": "hpm:f1a2b3c4-9d8e-4712-8a6b-5c4d3e2f1a09",
+      "kind": "APP",
+      "lifecycleFlags": [],
+      "links": {
+        "documentation": "https://github.com/rcconsult-hubitat/Hub_Battery_Monitor#readme",
+        "source": "https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Battery_Monitor/main/Hub_Battery_Monitor.groovy"
+      },
+      "networkEvidence": {
+        "classification": "INSUFFICIENT",
+        "reviewed": false
+      },
+      "packageName": "Hub Battery Monitor",
+      "qualityFlags": [],
+      "summary": "Monitor all battery-powered Hubitat devices in one clean table-with automatic device discovery, offline/stale detection, drain-rate trends and Critical forecasts, multi-device history comparison, dashboard graph URLs, and customizable alert notifications."
     },
     {
       "author": "Dominick Meglio",
@@ -10811,6 +10879,40 @@
       "summary": "Schlage WiFi Locks for Hubitat"
     },
     {
+      "author": "Jeremy Coates (jercoates)",
+      "authority": "HPM_PACKAGE",
+      "definitionIdentities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "LinknLink Device Service",
+          "namespace": "jercoates"
+        }
+      ],
+      "displayName": "LinknLink eMotion Ultra + IR Remotes",
+      "evidenceChecks": {
+        "communityLink": "MISSING",
+        "definitionIdentity": "MATCH",
+        "documentationLink": "PRESENT",
+        "httpsTransport": "PASS",
+        "manifestFetch": "PASS",
+        "sourceFetch": "PASS"
+      },
+      "id": "manifest:1b0b0412acea5a14e9f7",
+      "kind": "APP",
+      "lifecycleFlags": [],
+      "links": {
+        "documentation": "https://github.com/jercoates/Hubitat-Things#linknlink-emotion-ultra--ir-remotes",
+        "source": "https://raw.githubusercontent.com/jercoates/Hubitat-Things/main/apps/linknlink-device-service.groovy"
+      },
+      "networkEvidence": {
+        "classification": "INSUFFICIENT",
+        "reviewed": false
+      },
+      "packageName": "LinknLink eMotion Ultra + IR Remotes",
+      "qualityFlags": [],
+      "summary": "Local MQTT presence/zone sensors and IR remote control for the LinknLink eMotion Ultra. eMotion Pro support is untested."
+    },
+    {
       "author": "Brian Wilson",
       "authority": "HPM_PACKAGE",
       "definitionIdentities": [
@@ -11285,7 +11387,7 @@
       "lifecycleFlags": [],
       "links": {},
       "networkEvidence": {
-        "classification": "INSUFFICIENT",
+        "classification": "CLOUD",
         "reviewed": false
       },
       "packageName": "BigTalker3-DEV",
@@ -11922,6 +12024,40 @@
       "packageName": "Vacation Lighting Simulator",
       "qualityFlags": [],
       "summary": "An enhanced Hibitat app to simulate light and switch behaviors of an occupied home while you are away or on Vacation. Allows many customizations, summary notifications, and easy testing."
+    },
+    {
+      "author": "Jeremy Coates (jercoates)",
+      "authority": "HPM_PACKAGE",
+      "definitionIdentities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "LinknLink Remote Import",
+          "namespace": "jercoates"
+        }
+      ],
+      "displayName": "LinknLink Remote Import (UNTESTED)",
+      "evidenceChecks": {
+        "communityLink": "MISSING",
+        "definitionIdentity": "MATCH",
+        "documentationLink": "PRESENT",
+        "httpsTransport": "PASS",
+        "manifestFetch": "PASS",
+        "sourceFetch": "PASS"
+      },
+      "id": "manifest:4989b0292e990bbb0365",
+      "kind": "APP",
+      "lifecycleFlags": [],
+      "links": {
+        "documentation": "https://github.com/jercoates/Hubitat-Things#linknlink-remote-import-standalone-untested",
+        "source": "https://raw.githubusercontent.com/jercoates/Hubitat-Things/main/apps/linknlink-remote-import.groovy"
+      },
+      "networkEvidence": {
+        "classification": "INSUFFICIENT",
+        "reviewed": false
+      },
+      "packageName": "LinknLink Remote Import (UNTESTED)",
+      "qualityFlags": [],
+      "summary": "UNTESTED on a real eRemote. Copies IR remotes you built in the LinknLink phone app into Hubitat. Use the eMotion package above if you have an Ultra or Pro."
     },
     {
       "author": "Albert Mulder",
@@ -17618,5 +17754,5 @@
     }
   ],
   "schemaVersion": "1.0",
-  "snapshotGenerated": "2026-12-14T14:35:07Z"
+  "snapshotGenerated": "2026-12-15T19:42:06Z"
 }
