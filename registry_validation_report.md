@@ -1,12 +1,12 @@
 # Registry validation report
 
-- Snapshot: `2026-12-15T19:42:06Z`
+- Snapshot: `2026-12-16T11:51:13Z`
 - HPM repositories in master list: **233**
 - Repositories fetched successfully: **232**
 - Packages indexed: **1012**
 - Source-definition pass completed: **true**
 - Cache used: No - first/network run; 0 network fetches and zero cache hits.
-- Recorded fetch/parse errors: **13**
+- Recorded fetch/parse errors: **14**
 
 ## A. Dead rules
 
@@ -612,6 +612,7 @@ Candidate subset below is limited to category `Integrations` or tags containing 
 | --- | --- | --- |
 | manifest | https://raw.githubusercontent.com/GaryMilne/Hubitat-TileBuilder/main/packageManifestTileBuilder.json | JSON parse error: JSONDecodeError: Illegal trailing comma before end of object: line 61 column 139 (char 3182) |
 | manifest | https://raw.githubusercontent.com/HubitatCommunity/Hubitat-BetterLaundryMonitor/master/docs/Hubitat-BetterLaundryMonitor.json | JSON parse error: JSONDecodeError: Invalid control character at: line 3 column 89 (char 139) |
+| manifest | https://raw.githubusercontent.com/InovelliUSA/Hubitat/master/Drivers/driversG2.json | JSON parse error: JSONDecodeError: Expecting ',' delimiter: line 224 column 2 (char 9603) |
 | repository | http://hubconnect.hubitatcommunity.com/HPM/HubConnectManifest.json | non-HTTPS URL rejected: http://hubconnect.hubitatcommunity.com/HPM/HubConnectManifest.json |
 | source | https://raw.githubusercontent.com/JeffreyZimms/Home-Environment-Aggregator/main/Home_Environment_Aggregator_and_Logic.groovy | HTTP 404 |
 | source | https://raw.githubusercontent.com/brianblank/HubitatHaywardAquaConnect/main/src/driver-HaywardTemperatureSensor.groovy | UTF-8 decode error: 'utf-8' codec can't decode byte 0xb0 in position 599: invalid start byte |
@@ -646,13 +647,13 @@ The source pass is static and non-executing. Observations are implementation fac
 
 | Measure | Count |
 | --- | --- |
-| Distinct source URLs | 2482 |
-| Source URLs fetched | 2472 |
+| Distinct source URLs | 2460 |
+| Source URLs fetched | 2450 |
 | Source URLs failed | 10 |
-| Components attempted | 2498 |
-| Components fetched | 2488 |
-| Literal definitions verified | 2477 |
-| Components with observations | 2345 |
+| Components attempted | 2476 |
+| Components fetched | 2466 |
+| Literal definitions verified | 2455 |
+| Components with observations | 2323 |
 
 ### Official Hubitat documentation pass
 

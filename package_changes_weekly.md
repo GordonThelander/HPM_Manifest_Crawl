@@ -1,9 +1,13 @@
 # HPM package changes - weekly digest
 
-Latest observation: `2026-12-15T19:42:06Z`.
+Latest observation: `2026-12-16T11:51:13Z`.
 
-**62 package change(s):** added 17, declared definitions changed 2, removed 3, source location changed 3, updated 42
+**56 package change(s):** added 15, broken 1, declared definitions changed 3, source location changed 4, updated 41
 
+- [MCP Rule Server: updated.](https://raw.githubusercontent.com/kingpanther13/Hubitat-local-MCP-server/main/packageManifest.json)
+- [Inovelli Drivers (Gen 2): updated, changed source location, changed declared definitions, became unavailable.](https://raw.githubusercontent.com/InovelliUSA/Hubitat/master/Drivers/driversG2.json)
+- [HAI Engine: updated.](https://raw.githubusercontent.com/GordonThelander/HAI-Engine/main/packageManifest.json)
+- [File Manager+: updated.](https://raw.githubusercontent.com/jpage4500/hubitat-drivers/master/file-manager-app/packageManifest.json)
 - [SoundSmart - 2 Zone Matrix (MZ21): updated, changed declared definitions.](https://raw.githubusercontent.com/hhorigian/hubitat_SoundSmart_2Zonas/refs/heads/main/packageManifest.json)
 - [Roborock Integration: updated.](https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Roborock%20Integration/packageManifest.json)
 - [Reolink Integration: updated.](https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Reolink%20Integration/packagemanifest.json)
@@ -56,15 +60,5 @@ Latest observation: `2026-12-15T19:42:06Z`.
 - [Hub Metric Graphing: updated.](https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Metric_Graphing/main/packageManifest.json)
 - [Hub Device Graphing: updated.](https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Device_Graphing/main/packageManifest.json)
 - [Aqara Power Plug H2 EU (SP-P05E): added.](https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/drivers/aqara/h2-power-plug/packageManifest.json)
-- [Weight Guru Bathroom Scale Integration: removed.](https://raw.githubusercontent.com/KurtSanders/HubitatPackages/refs/heads/master/resources/apps/Weight-Guru/packageManifest.json)
-- [Sofabaton Integration: updated.](https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/SofaBaton%20Integration/packagemanifest.json)
-- [SignalBricks Telemetry: updated.](https://raw.githubusercontent.com/spinrag/hubitat/main/signalbricksTelemetry/packageManifest.json)
-- [OwnTracks: updated.](https://raw.githubusercontent.com/wir3z/hubitat/main/owntracks-hubitat/packageManifest.json)
-- [Mailbox Watcher & Notifier: added.](https://raw.githubusercontent.com/KurtSanders/HubitatPackages/refs/heads/master/resources/apps/Malbox-Watcher-Notifier/packageManifest.json)
-- [Log Monitor: updated.](https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/LogMonitor/packageManifest.json)
-- [Hubitat on Apple Menubar: removed.](https://raw.githubusercontent.com/KurtSanders/Hubitat-Xbar/main/packageManifest.json)
-- [HAI Engine: updated.](https://raw.githubusercontent.com/GordonThelander/HAI-Engine/main/packageManifest.json)
-- [Date & Time Utilities: added.](https://raw.githubusercontent.com/KurtSanders/HubitatPackages/refs/heads/master/resources/apps/Date-Time-Utilities/packageManifest.json)
-- [BWA Spa Manager - Cloud Control: removed.](https://raw.githubusercontent.com/KurtSanders/HBBWASpaManager/refs/heads/master/Cloud-Control/packageManifest.json)
 
 [Browse the complete changelog](https://github.com/GordonThelander/HPM_Manifest_Crawl/tree/main/site/package-feed)

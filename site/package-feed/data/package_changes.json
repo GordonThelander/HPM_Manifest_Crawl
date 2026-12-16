@@ -1,8 +1,388 @@
 {
   "baselineEstablished": true,
   "dataset": "package-changes",
-  "eventCount": 1148,
+  "eventCount": 1152,
   "events": [
+    {
+      "changeTypes": [
+        "UPDATED"
+      ],
+      "currentPackage": {
+        "author": "kingpanther13",
+        "category": "Integrations",
+        "components": {
+          "apps": [
+            "definition:22a957c4597a12f41429",
+            "definition:d758132dcd74db160242"
+          ],
+          "drivers": []
+        },
+        "dateReleased": "2026-12-15",
+        "description": "Native MCP server for Hubitat with built-in rule engine. Control devices and create automations via Claude AI or other MCP clients.",
+        "hpmPackageId": null,
+        "id": "manifest:7afca99889f23291349b",
+        "links": {
+          "community": null,
+          "documentation": "https://github.com/kingpanther13/Hubitat-local-MCP-server/blob/main/README.md"
+        },
+        "manifest": {
+          "fetched": true,
+          "url": "https://raw.githubusercontent.com/kingpanther13/Hubitat-local-MCP-server/main/packageManifest.json"
+        },
+        "name": "MCP Rule Server",
+        "repository": {
+          "author": "kingpanther13",
+          "name": "kingpanther13",
+          "url": "https://raw.githubusercontent.com/kingpanther13/Hubitat-local-MCP-server/main/repository.json"
+        },
+        "tags": [],
+        "version": "5.4.6"
+      },
+      "detail": "Version 5.4.5 to 5.4.6.",
+      "evidence": [
+        {
+          "label": "Manifest",
+          "url": "https://raw.githubusercontent.com/kingpanther13/Hubitat-local-MCP-server/main/packageManifest.json"
+        },
+        {
+          "label": "Repository",
+          "url": "https://github.com/kingpanther13/Hubitat-local-MCP-server"
+        }
+      ],
+      "health": {
+        "broken": false,
+        "reasons": []
+      },
+      "id": "change:d149ee305d2b8b626e586b3e",
+      "observedAt": "2026-12-16T11:51:13Z",
+      "packageId": "manifest:7afca99889f23291349b",
+      "packageName": "MCP Rule Server",
+      "previousPackage": {
+        "author": "kingpanther13",
+        "category": "Integrations",
+        "components": {
+          "apps": [
+            "definition:22a957c4597a12f41429",
+            "definition:d758132dcd74db160242"
+          ],
+          "drivers": []
+        },
+        "dateReleased": "2026-12-14",
+        "description": "Native MCP server for Hubitat with built-in rule engine. Control devices and create automations via Claude AI or other MCP clients.",
+        "hpmPackageId": null,
+        "id": "manifest:7afca99889f23291349b",
+        "links": {
+          "community": null,
+          "documentation": "https://github.com/kingpanther13/Hubitat-local-MCP-server/blob/main/README.md"
+        },
+        "manifest": {
+          "fetched": true,
+          "url": "https://raw.githubusercontent.com/kingpanther13/Hubitat-local-MCP-server/main/packageManifest.json"
+        },
+        "name": "MCP Rule Server",
+        "repository": {
+          "author": "kingpanther13",
+          "name": "kingpanther13",
+          "url": "https://raw.githubusercontent.com/kingpanther13/Hubitat-local-MCP-server/main/repository.json"
+        },
+        "tags": [],
+        "version": "5.4.5"
+      },
+      "summary": "MCP Rule Server: updated."
+    },
+    {
+      "changeTypes": [
+        "UPDATED",
+        "SOURCE_LOCATION_CHANGED",
+        "DECLARED_DEFINITIONS_CHANGED",
+        "BROKEN"
+      ],
+      "currentPackage": {
+        "author": null,
+        "category": "Control",
+        "components": {
+          "apps": [],
+          "drivers": []
+        },
+        "dateReleased": null,
+        "description": "Drivers provided by Inovelli",
+        "hpmPackageId": null,
+        "id": "manifest:f6ec99d8234b760c1891",
+        "links": {
+          "community": null,
+          "documentation": null
+        },
+        "manifest": {
+          "fetched": false,
+          "url": "https://raw.githubusercontent.com/InovelliUSA/Hubitat/master/Drivers/driversG2.json"
+        },
+        "name": "Inovelli Drivers (Gen 2)",
+        "repository": {
+          "author": "Inovelli USA",
+          "name": "Inovelli",
+          "url": "https://raw.githubusercontent.com/InovelliUSA/Hubitat/master/repository.json"
+        },
+        "tags": [],
+        "version": null
+      },
+      "detail": "Version 20.4.30 to not declared. One or more source locations changed. The declared app or driver set changed. The manifest or every declared source could not be fetched.",
+      "evidence": [
+        {
+          "label": "Manifest",
+          "url": "https://raw.githubusercontent.com/InovelliUSA/Hubitat/master/Drivers/driversG2.json"
+        },
+        {
+          "label": "Repository",
+          "url": "https://github.com/InovelliUSA/Hubitat"
+        }
+      ],
+      "health": {
+        "broken": true,
+        "reasons": [
+          "manifest fetch failed"
+        ]
+      },
+      "id": "change:fc17ea44dd90ae8965a8f3bb",
+      "observedAt": "2026-12-16T11:51:13Z",
+      "packageId": "manifest:f6ec99d8234b760c1891",
+      "packageName": "Inovelli Drivers (Gen 2)",
+      "previousPackage": {
+        "author": "Eric Maycock",
+        "category": "Control",
+        "components": {
+          "apps": [],
+          "drivers": [
+            "definition:4dae6ae24d2ffde29494",
+            "definition:4dd79499aea011e29966",
+            "definition:4f9e41417b0b1a2b4b2e",
+            "definition:50c97ee7b805fb5128c2",
+            "definition:6acc4c414ceb0c3b92fd",
+            "definition:70edbb58b2beb9a743b6",
+            "definition:87f436c1a8822c8701a8",
+            "definition:91f5eb69ed98752e7b10",
+            "definition:995195241d28ae621f2e",
+            "definition:ac5ff9f62430be2e67fd",
+            "definition:ade9763a3e40be8d45ef",
+            "definition:aed73f7d6b61756c7b6e",
+            "definition:afacaeba6d53c975e2dc",
+            "definition:bafe02834e1d76a1fda3",
+            "definition:ce74e1d08b6cfa47f8c2",
+            "definition:d1eeefb8ac1b5c3b1f6e",
+            "definition:d8e54d97506dca90ad80",
+            "definition:db4db0b5bc3eb88c2482",
+            "definition:ddf4e067b355c57f9127",
+            "definition:e62c5837570e5fbfe0eb",
+            "definition:f565e87c3e5a58c27e0b",
+            "definition:f9b2fea945af9c4d7562"
+          ]
+        },
+        "dateReleased": "2020-04-30",
+        "description": "Drivers provided by Inovelli",
+        "hpmPackageId": null,
+        "id": "manifest:f6ec99d8234b760c1891",
+        "links": {
+          "community": null,
+          "documentation": "https://support.inovelli.com/portal/en/kb/inovelli"
+        },
+        "manifest": {
+          "fetched": true,
+          "url": "https://raw.githubusercontent.com/InovelliUSA/Hubitat/master/Drivers/driversG2.json"
+        },
+        "name": "Inovelli Drivers (Gen 2)",
+        "repository": {
+          "author": "Inovelli USA",
+          "name": "Inovelli",
+          "url": "https://raw.githubusercontent.com/InovelliUSA/Hubitat/master/repository.json"
+        },
+        "tags": [],
+        "version": "20.4.30"
+      },
+      "summary": "Inovelli Drivers (Gen 2): updated, changed source location, changed declared definitions, became unavailable."
+    },
+    {
+      "changeTypes": [
+        "UPDATED"
+      ],
+      "currentPackage": {
+        "author": "Gordon Thelander",
+        "category": "Automations",
+        "components": {
+          "apps": [
+            "definition:0fbfe257d850382d7c51",
+            "definition:5e664b68813da50b435c",
+            "definition:79ff9e17c8d87b2d5985",
+            "definition:bf9eee43f621fb8512e0"
+          ],
+          "drivers": []
+        },
+        "dateReleased": "2026-12-16",
+        "description": "A rule engine for Hubitat with a browser rule editor, an optional AI Rule Assistant and a migration app for the rules you already have, which you turn on when you need it.",
+        "hpmPackageId": "4d7a2e91-0c35-4b8f-a6e2-9f1c3b5d7e80",
+        "id": "hpm:4d7a2e91-0c35-4b8f-a6e2-9f1c3b5d7e80",
+        "links": {
+          "community": "https://community.hubitat.com/t/release-hai-engine-automation-rules-in-plain-words-with-a-browser-editor/167631",
+          "documentation": "https://github.com/GordonThelander/HAI-Engine/blob/main/docs/user-guide.md"
+        },
+        "manifest": {
+          "fetched": true,
+          "url": "https://raw.githubusercontent.com/GordonThelander/HAI-Engine/main/packageManifest.json"
+        },
+        "name": "HAI Engine",
+        "repository": {
+          "author": "Gordon Thelander",
+          "name": "Gordon Thelander",
+          "url": "https://raw.githubusercontent.com/GordonThelander/hubitat-LIFX-Light-Manager/main/repository.json"
+        },
+        "tags": [
+          "Tools & Utilities"
+        ],
+        "version": "1.0.7"
+      },
+      "detail": "Version 1.0.6 to 1.0.7.",
+      "evidence": [
+        {
+          "label": "Manifest",
+          "url": "https://raw.githubusercontent.com/GordonThelander/HAI-Engine/main/packageManifest.json"
+        },
+        {
+          "label": "Repository",
+          "url": "https://github.com/GordonThelander/HAI-Engine"
+        }
+      ],
+      "health": {
+        "broken": false,
+        "reasons": []
+      },
+      "id": "change:39b8c0ffeb19715546668a34",
+      "observedAt": "2026-12-16T11:51:13Z",
+      "packageId": "hpm:4d7a2e91-0c35-4b8f-a6e2-9f1c3b5d7e80",
+      "packageName": "HAI Engine",
+      "previousPackage": {
+        "author": "Gordon Thelander",
+        "category": "Automations",
+        "components": {
+          "apps": [
+            "definition:0fbfe257d850382d7c51",
+            "definition:5e664b68813da50b435c",
+            "definition:79ff9e17c8d87b2d5985",
+            "definition:bf9eee43f621fb8512e0"
+          ],
+          "drivers": []
+        },
+        "dateReleased": "2026-12-13",
+        "description": "A rule engine for Hubitat with a browser rule editor, an optional AI Rule Assistant and a migration app for the rules you already have, which you turn on when you need it.",
+        "hpmPackageId": "4d7a2e91-0c35-4b8f-a6e2-9f1c3b5d7e80",
+        "id": "hpm:4d7a2e91-0c35-4b8f-a6e2-9f1c3b5d7e80",
+        "links": {
+          "community": "https://community.hubitat.com/t/release-hai-engine-automation-rules-in-plain-words-with-a-browser-editor/167631",
+          "documentation": "https://github.com/GordonThelander/HAI-Engine/blob/main/docs/user-guide.md"
+        },
+        "manifest": {
+          "fetched": true,
+          "url": "https://raw.githubusercontent.com/GordonThelander/HAI-Engine/main/packageManifest.json"
+        },
+        "name": "HAI Engine",
+        "repository": {
+          "author": "Gordon Thelander",
+          "name": "Gordon Thelander",
+          "url": "https://raw.githubusercontent.com/GordonThelander/hubitat-LIFX-Light-Manager/main/repository.json"
+        },
+        "tags": [
+          "Tools & Utilities"
+        ],
+        "version": "1.0.6"
+      },
+      "summary": "HAI Engine: updated."
+    },
+    {
+      "changeTypes": [
+        "UPDATED"
+      ],
+      "currentPackage": {
+        "author": "Joe Page",
+        "category": "Utility",
+        "components": {
+          "apps": [
+            "definition:bfe7ab3ef70bf4e53d88"
+          ],
+          "drivers": []
+        },
+        "dateReleased": "2026-12-14",
+        "description": "File Manager with multiple file uploads, folders and more",
+        "hpmPackageId": "4c7902e3-c9e2-4d3c-aea0-94e046ca5545",
+        "id": "hpm:4c7902e3-c9e2-4d3c-aea0-94e046ca5545",
+        "links": {
+          "community": "https://community.hubitat.com/t/file-manager-beta/156586",
+          "documentation": null
+        },
+        "manifest": {
+          "fetched": true,
+          "url": "https://raw.githubusercontent.com/jpage4500/hubitat-drivers/master/file-manager-app/packageManifest.json"
+        },
+        "name": "File Manager+",
+        "repository": {
+          "author": "Joe Page",
+          "name": "Joe Page",
+          "url": "https://raw.githubusercontent.com/jpage4500/hubitat-drivers/master/repository.json"
+        },
+        "tags": [
+          "Tools & Utilities"
+        ],
+        "version": "1.0.10"
+      },
+      "detail": "Version 1.0.9 to 1.0.10.",
+      "evidence": [
+        {
+          "label": "Manifest",
+          "url": "https://raw.githubusercontent.com/jpage4500/hubitat-drivers/master/file-manager-app/packageManifest.json"
+        },
+        {
+          "label": "Repository",
+          "url": "https://github.com/jpage4500/hubitat-drivers"
+        }
+      ],
+      "health": {
+        "broken": false,
+        "reasons": []
+      },
+      "id": "change:6e14a89fc03c589f6cce6fb6",
+      "observedAt": "2026-12-16T11:51:13Z",
+      "packageId": "hpm:4c7902e3-c9e2-4d3c-aea0-94e046ca5545",
+      "packageName": "File Manager+",
+      "previousPackage": {
+        "author": "Joe Page",
+        "category": "Utility",
+        "components": {
+          "apps": [
+            "definition:bfe7ab3ef70bf4e53d88"
+          ],
+          "drivers": []
+        },
+        "dateReleased": "2025-09-02",
+        "description": "File Manager with multiple file uploads, folders and more",
+        "hpmPackageId": "4c7902e3-c9e2-4d3c-aea0-94e046ca5545",
+        "id": "hpm:4c7902e3-c9e2-4d3c-aea0-94e046ca5545",
+        "links": {
+          "community": "https://community.hubitat.com/t/file-manager-beta/156586",
+          "documentation": null
+        },
+        "manifest": {
+          "fetched": true,
+          "url": "https://raw.githubusercontent.com/jpage4500/hubitat-drivers/master/file-manager-app/packageManifest.json"
+        },
+        "name": "File Manager+",
+        "repository": {
+          "author": "Joe Page",
+          "name": "Joe Page",
+          "url": "https://raw.githubusercontent.com/jpage4500/hubitat-drivers/master/repository.json"
+        },
+        "tags": [
+          "Tools & Utilities"
+        ],
+        "version": "1.0.9"
+      },
+      "summary": "File Manager+: updated."
+    },
     {
       "changeTypes": [
         "UPDATED",
@@ -100803,6 +101183,6 @@
   "historicalSnapshotsCompared": 10,
   "historySource": "completed Git crawl snapshots",
   "schemaVersion": "1.0",
-  "snapshotGenerated": "2026-12-15T19:42:06Z",
-  "updatedAt": "2026-12-15T19:42:06Z"
+  "snapshotGenerated": "2026-12-16T11:51:13Z",
+  "updatedAt": "2026-12-16T11:51:13Z"
 }

@@ -32750,31 +32750,34 @@
           "url": null
         },
         "definitionIdentity": {
-          "components": {
-            "MATCH": 13,
-            "MISMATCH": 9
-          },
-          "status": "MISMATCH"
+          "components": {},
+          "status": "NOT_AVAILABLE"
         },
         "documentationLink": {
-          "status": "PRESENT",
-          "url": "https://support.inovelli.com/portal/en/kb/inovelli"
+          "status": "MISSING",
+          "url": null
         },
         "httpsTransport": {
           "nonHttpsUrls": [],
           "status": "PASS"
         },
         "manifestFetch": {
-          "status": "PASS",
+          "status": "FAIL",
           "url": "https://raw.githubusercontent.com/InovelliUSA/Hubitat/master/Drivers/driversG2.json"
         },
         "sourceFetch": {
-          "components": 22,
-          "fetched": 22,
-          "status": "PASS"
+          "components": 0,
+          "fetched": 0,
+          "status": "NOT_APPLICABLE"
         }
       },
-      "crawlErrors": [],
+      "crawlErrors": [
+        {
+          "level": "manifest",
+          "reason": "JSON parse error: JSONDecodeError: Expecting ',' delimiter: line 224 column 2 (char 9603)",
+          "url": "https://raw.githubusercontent.com/InovelliUSA/Hubitat/master/Drivers/driversG2.json"
+        }
+      ],
       "packageId": "manifest:f6ec99d8234b760c1891"
     },
     {
@@ -33505,7 +33508,7 @@
     }
   ],
   "schemaVersion": "1.0",
-  "snapshotGenerated": "2026-12-15T19:42:06Z",
+  "snapshotGenerated": "2026-12-16T11:51:13Z",
   "source": {
     "file": "hpm_package_index.json",
     "schemaVersion": "1",

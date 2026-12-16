@@ -1,17 +1,17 @@
 {
   "baselineEstablished": true,
   "changesThisHarvest": {
-    "added": 10,
+    "added": 0,
     "removed": 0,
     "updated": 0
   },
   "counts": {
     "features": 4271,
-    "linkedDetails": 74,
+    "linkedDetails": 75,
     "newlyPossible": 1165,
     "releaseBuilds": 358,
     "releaseTopics": 34,
-    "unavailableDetails": 3
+    "unavailableDetails": 2
   },
   "dataset": "hubitat-release-features",
   "details": [
@@ -706,6 +706,18 @@
       "title": "Rule 4.0: Wait for Elapsed Time",
       "topicId": 55166,
       "updatedAt": "2020-11-16T20:35:56.805Z"
+    },
+    {
+      "author": "Victor Urvantsev",
+      "createdAt": "2021-01-06T19:56:40.700Z",
+      "id": "detail:61057",
+      "qualifications": [],
+      "sourceUrl": "https://community.hubitat.com/t/assign-static-ip-to-your-c5-c7-hub/61057/1",
+      "staffAuthored": true,
+      "summary": "There's now a way to assign a static IP to the hub's Ethernet connection, using a built in Settings - Networking configurator. Provide new static IP address (which must belong to the same subnet as current DHCP provided one), default gateway (usually IP address of the router), and DNS server information. Click Save and switch to static IP button to save configuration. Make sure you see a confirmation (or an error message if provided info is invalid). Reboot the hub - this configuration will take take effect once reboot is completed. If you saved static IP but changed your mind before rebooting, clicking Switch to DHCP now button will revert the changes. There's no need to reboot. If you s...",
+      "title": "[2.2.5] - Assign static IP to your C5/C7 hub",
+      "topicId": 61057,
+      "updatedAt": "2021-05-11T20:40:43.798Z"
     },
     {
       "author": "Victor Urvantsev",
@@ -82740,7 +82752,9 @@
       "author": "Victor Urvantsev",
       "availability": "DOCUMENTED_IN_RELEASE",
       "classificationConfidence": "RULE_BASED",
-      "detailIds": [],
+      "detailIds": [
+        "detail:61057"
+      ],
       "evidenceType": "PLATFORM_CHANGE",
       "explorerLinks": [],
       "fingerprint": "ac463255498af2bbd44ac5c247828d489526615d39bc51465a39fd58e9619b08",
@@ -103872,7 +103886,7 @@
       "sourceUrl": "https://community.hubitat.com/t/release-2-5-3-available/167413/6"
     }
   ],
-  "lastSuccessfulHarvest": "2026-12-15T19:47:42Z",
+  "lastSuccessfulHarvest": "2026-12-16T11:56:48Z",
   "method": {
     "automationMapIndependent": true,
     "failedHarvestReplacesOutput": false,
@@ -110112,6 +110126,7 @@
       "author": "Victor Urvantsev",
       "bugFixCount": 51,
       "detailIds": [
+        "detail:61057",
         "detail:61062"
       ],
       "featureCount": 109,
@@ -114746,7 +114761,6 @@
   ],
   "unavailableDetails": [
     "https://community.hubitat.com/t/2-5-0-145-c8pro-js-runtime-exceptions-on-145/164136",
-    "https://community.hubitat.com/t/assign-static-ip-to-your-c5-c7-hub/61057",
     "https://community.hubitat.com/t/beta-release-2-4-2-available/153886"
   ]
 }

@@ -1,8 +1,8 @@
 window.NETWORK_EVIDENCE = {
   "counts": {
-    "BOTH": 188,
+    "BOTH": 187,
     "CLOUD": 282,
-    "INSUFFICIENT": 326,
+    "INSUFFICIENT": 327,
     "LAN": 216
   },
   "dataset": "network-evidence-guide",
@@ -12502,33 +12502,24 @@ window.NETWORK_EVIDENCE = {
       "tags": []
     },
     {
-      "author": "Eric Maycock",
+      "author": null,
       "category": "Control",
-      "classification": "BOTH",
+      "classification": "INSUFFICIENT",
       "communityUrl": null,
       "declared": {
         "cloudTag": false,
         "lanTag": false
       },
       "description": "Drivers provided by Inovelli",
-      "documentationUrl": "https://support.inovelli.com/portal/en/kb/inovelli",
+      "documentationUrl": null,
       "id": "manifest:f6ec99d8234b760c1891",
       "manifestUrl": "https://raw.githubusercontent.com/InovelliUSA/Hubitat/master/Drivers/driversG2.json",
       "name": "Inovelli Drivers (Gen 2)",
       "observed": {
-        "externalHosts": [
-          "community-assets.home-assistant.io",
-          "community.inovelli.com",
-          "inov.li",
-          "inovelli-my.sharepoint.com",
-          "nathanfiscus.github.io"
-        ],
-        "lanPrimitives": [
-          "HUB_ACTION",
-          "SEND_HUB_COMMAND"
-        ],
-        "sourceFilesAnalysed": 22,
-        "urlLiteralCount": 84
+        "externalHosts": [],
+        "lanPrimitives": [],
+        "sourceFilesAnalysed": 0,
+        "urlLiteralCount": 0
       },
       "reviewed": [],
       "tags": []
@@ -30507,5 +30498,5 @@ window.NETWORK_EVIDENCE = {
     }
   ],
   "schemaVersion": "1.0",
-  "snapshotGenerated": "2026-12-15T19:42:06Z"
+  "snapshotGenerated": "2026-12-16T11:51:13Z"
 };
