@@ -1557,7 +1557,7 @@ window.IDENTITY_INDEX = {
     }
   ],
   "dataset": "identity-resolver",
-  "definitionCount": 2476,
+  "definitionCount": 2477,
   "definitions": [
     {
       "id": "definition:00e3747a40065d2c0645",
@@ -3595,26 +3595,6 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://raw.githubusercontent.com/almulder/Hubitat-Drivers/main/Samsung%20Appliance%20Service/App/SAS%20-%20Samsung%20Appliance%20Service.groovy"
     },
     {
-      "id": "definition:2a81d0fb1c3216f3db1d",
-      "identities": [
-        {
-          "basis": "sourceIdentity",
-          "name": "Sonos Advanced Controller",
-          "namespace": "dwinks"
-        }
-      ],
-      "kind": "APP",
-      "package": {
-        "author": "Daniel Winks",
-        "communityUrl": null,
-        "documentationUrl": null,
-        "id": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
-        "manifestUrl": "https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json",
-        "name": "Sonos Advanced Controller"
-      },
-      "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.4/SonosAdvancedApp.groovy"
-    },
-    {
       "id": "definition:2b2a290383968d206c27",
       "identities": [
         {
@@ -4615,6 +4595,26 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://raw.githubusercontent.com/thebearmay/SensorGroupsPlus/main/ChildApps/PressureSensorPlus_ChildApp.groovy"
     },
     {
+      "id": "definition:3ee2207704ffb45b17f8",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "Sonos Advanced Controller - Playlists",
+          "namespace": "dwinks"
+        }
+      ],
+      "kind": "APP",
+      "package": {
+        "author": "Daniel Winks",
+        "communityUrl": null,
+        "documentationUrl": null,
+        "id": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
+        "manifestUrl": "https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json",
+        "name": "Sonos Advanced Controller"
+      },
+      "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.6/SonosAdvancedPlaylistsApp.groovy"
+    },
+    {
       "id": "definition:3f53615dc757bc9ae446",
       "identities": [
         {
@@ -5073,26 +5073,6 @@ window.IDENTITY_INDEX = {
         "name": "Sensor Groups+ (Resurrected)"
       },
       "sourceUrl": "https://raw.githubusercontent.com/thebearmay/SensorGroupsPlus/main/ChildApps/PowerSensorPlus_ChildApp.groovy"
-    },
-    {
-      "id": "definition:49fc4c6323f10cee82a9",
-      "identities": [
-        {
-          "basis": "sourceIdentity",
-          "name": "Sonos Advanced Controller - Playlists",
-          "namespace": "dwinks"
-        }
-      ],
-      "kind": "APP",
-      "package": {
-        "author": "Daniel Winks",
-        "communityUrl": null,
-        "documentationUrl": null,
-        "id": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
-        "manifestUrl": "https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json",
-        "name": "Sonos Advanced Controller"
-      },
-      "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.4/SonosAdvancedPlaylistsApp.groovy"
     },
     {
       "id": "definition:4a0a41f8d13d808a4ac7",
@@ -6735,6 +6715,26 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://raw.githubusercontent.com/GordonThelander/hubitat-Presence-Manager/main/apps/Presence_Manager.groovy"
     },
     {
+      "id": "definition:6b1bd3d7596bc2039c35",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "Sonos Advanced Controller",
+          "namespace": "dwinks"
+        }
+      ],
+      "kind": "APP",
+      "package": {
+        "author": "Daniel Winks",
+        "communityUrl": null,
+        "documentationUrl": null,
+        "id": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
+        "manifestUrl": "https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json",
+        "name": "Sonos Advanced Controller"
+      },
+      "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.6/SonosAdvancedApp.groovy"
+    },
+    {
       "id": "definition:6b5e9fd17849131e8412",
       "identities": [
         {
@@ -7478,6 +7478,26 @@ window.IDENTITY_INDEX = {
         "name": "Device Temperature Check"
       },
       "sourceUrl": "https://raw.githubusercontent.com/DolFan81/hubitat-packages/refs/heads/main/DeviceTemperatureChecks/DTCchildApp.groovy"
+    },
+    {
+      "id": "definition:7c9a849b2b926894ae0a",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "Sonos Advanced Controller - Discovery & Management",
+          "namespace": "dwinks"
+        }
+      ],
+      "kind": "APP",
+      "package": {
+        "author": "Daniel Winks",
+        "communityUrl": null,
+        "documentationUrl": null,
+        "id": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
+        "manifestUrl": "https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json",
+        "name": "Sonos Advanced Controller"
+      },
+      "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.6/SonosAdvancedDiscoveryApp.groovy"
     },
     {
       "id": "definition:7d5e40349a1d5f7032a4",
@@ -8303,26 +8323,6 @@ window.IDENTITY_INDEX = {
         "name": "HubiGraphs"
       },
       "sourceUrl": "https://raw.githubusercontent.com/tchoward/Hubitat/master/hubigraph_gauge.groovy"
-    },
-    {
-      "id": "definition:923301c376c5b53deffa",
-      "identities": [
-        {
-          "basis": "sourceIdentity",
-          "name": "Sonos Advanced Controller - Favorites",
-          "namespace": "dwinks"
-        }
-      ],
-      "kind": "APP",
-      "package": {
-        "author": "Daniel Winks",
-        "communityUrl": null,
-        "documentationUrl": null,
-        "id": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
-        "manifestUrl": "https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json",
-        "name": "Sonos Advanced Controller"
-      },
-      "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.4/SonosAdvancedFavoritesApp.groovy"
     },
     {
       "id": "definition:92c40f9b25e631ea6681",
@@ -9708,26 +9708,6 @@ window.IDENTITY_INDEX = {
         "name": "Netatmo Weather Station"
       },
       "sourceUrl": "https://raw.githubusercontent.com/brossow/hubitat-drivers/main/netatmo-weather-station/NetatmoWeatherStationConnect.groovy"
-    },
-    {
-      "id": "definition:ac51002cb99f65ea4421",
-      "identities": [
-        {
-          "basis": "sourceIdentity",
-          "name": "Sonos Advanced Controller - Discovery & Management",
-          "namespace": "dwinks"
-        }
-      ],
-      "kind": "APP",
-      "package": {
-        "author": "Daniel Winks",
-        "communityUrl": null,
-        "documentationUrl": null,
-        "id": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
-        "manifestUrl": "https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json",
-        "name": "Sonos Advanced Controller"
-      },
-      "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.4/SonosAdvancedDiscoveryApp.groovy"
     },
     {
       "id": "definition:acb23550fa188d979010",
@@ -12630,6 +12610,26 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://raw.githubusercontent.com/bptworld/PixoraLocator/master/hubitat/PixoraLocatorHouseholdMap.groovy"
     },
     {
+      "id": "definition:ea67f263613435be9686",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "Sonos Advanced Controller - Favorites",
+          "namespace": "dwinks"
+        }
+      ],
+      "kind": "APP",
+      "package": {
+        "author": "Daniel Winks",
+        "communityUrl": null,
+        "documentationUrl": null,
+        "id": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
+        "manifestUrl": "https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json",
+        "name": "Sonos Advanced Controller"
+      },
+      "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.6/SonosAdvancedFavoritesApp.groovy"
+    },
+    {
       "id": "definition:ea805912d9730b1adeb8",
       "identities": [
         {
@@ -14000,26 +14000,6 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://www.drdsnell.com/projects/hubitat/drivers/UnifiNetworkChild-Plug.groovy"
     },
     {
-      "id": "definition:0282596a88704187400e",
-      "identities": [
-        {
-          "basis": "sourceIdentity",
-          "name": "Sonos Advanced Battery Status",
-          "namespace": "dwinks"
-        }
-      ],
-      "kind": "DRIVER",
-      "package": {
-        "author": "Daniel Winks",
-        "communityUrl": null,
-        "documentationUrl": null,
-        "id": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
-        "manifestUrl": "https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json",
-        "name": "Sonos Advanced Controller"
-      },
-      "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.4/SonosAdvBatteryStats.groovy"
-    },
-    {
       "id": "definition:02886b02fda34b00b09f",
       "identities": [
         {
@@ -14083,26 +14063,6 @@ window.IDENTITY_INDEX = {
         "name": "Package Minoston"
       },
       "sourceUrl": "https://raw.githubusercontent.com/sky-nie/hubitat/main/minoston/minoston-outdoor-dimmer.groovy"
-    },
-    {
-      "id": "definition:02fcec13f560ba35d071",
-      "identities": [
-        {
-          "basis": "sourceIdentity",
-          "name": "WeatherSensorChild",
-          "namespace": "Snell"
-        }
-      ],
-      "kind": "DRIVER",
-      "package": {
-        "author": "David Snell",
-        "communityUrl": null,
-        "documentationUrl": null,
-        "id": "hpm:626a5598-3385-40b9-a603-44b841fea140",
-        "manifestUrl": "https://www.drdsnell.com/projects/hubitat/drivers/WeatherFlow.json",
-        "name": "WeatherFlow"
-      },
-      "sourceUrl": "https://www.drdsnell.com/projects/hubitat/drivers/WeatherSensorChild.groovy"
     },
     {
       "id": "definition:0313e5fa07a195200a0a",
@@ -14573,26 +14533,6 @@ window.IDENTITY_INDEX = {
         "name": "Package Minoston"
       },
       "sourceUrl": "https://raw.githubusercontent.com/sky-nie/hubitat/main/minoston/minoston-3-in-1-sensor.groovy"
-    },
-    {
-      "id": "definition:068e1f4c9c6d9d0d4f7e",
-      "identities": [
-        {
-          "basis": "sourceIdentity",
-          "name": "Sonos Advanced Snapshot",
-          "namespace": "dwinks"
-        }
-      ],
-      "kind": "DRIVER",
-      "package": {
-        "author": "Daniel Winks",
-        "communityUrl": null,
-        "documentationUrl": null,
-        "id": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
-        "manifestUrl": "https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json",
-        "name": "Sonos Advanced Controller"
-      },
-      "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.4/SonosAdvSnapshot.groovy"
     },
     {
       "id": "definition:06a4cc1df0b0b7602516",
@@ -15138,26 +15078,6 @@ window.IDENTITY_INDEX = {
         "name": "Package Minoston"
       },
       "sourceUrl": "https://raw.githubusercontent.com/sky-nie/hubitat/main/minoston/minoston-smart-plug-dimmer.groovy"
-    },
-    {
-      "id": "definition:09eb05a8e9bef38e6f12",
-      "identities": [
-        {
-          "basis": "sourceIdentity",
-          "name": "Sonos Advanced Playlist",
-          "namespace": "dwinks"
-        }
-      ],
-      "kind": "DRIVER",
-      "package": {
-        "author": "Daniel Winks",
-        "communityUrl": null,
-        "documentationUrl": null,
-        "id": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
-        "manifestUrl": "https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json",
-        "name": "Sonos Advanced Controller"
-      },
-      "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.4/SonosAdvPlaylist.groovy"
     },
     {
       "id": "definition:0a054bf5ee875b51e9c1",
@@ -16133,26 +16053,6 @@ window.IDENTITY_INDEX = {
         "name": "PositionGuard"
       },
       "sourceUrl": "https://raw.githubusercontent.com/positionguard/positionguard-hubitat/main/drivers/positionguard-area.groovy"
-    },
-    {
-      "id": "definition:10d9ca5e5094c7b84080",
-      "identities": [
-        {
-          "basis": "sourceIdentity",
-          "name": "Sonos Advanced Queue",
-          "namespace": "dwinks"
-        }
-      ],
-      "kind": "DRIVER",
-      "package": {
-        "author": "Daniel Winks",
-        "communityUrl": null,
-        "documentationUrl": null,
-        "id": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
-        "manifestUrl": "https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json",
-        "name": "Sonos Advanced Controller"
-      },
-      "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.4/SonosAdvQueue.groovy"
     },
     {
       "id": "definition:10dbabf692f212a8552b",
@@ -17400,6 +17300,26 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://raw.githubusercontent.com/srbarcus/YoLink/master/WaterMeterController_Device.groovy"
     },
     {
+      "id": "definition:17bfb3f119c647723775",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "LinknLink eMotion Air",
+          "namespace": "almulder"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Albert Mulder",
+        "communityUrl": null,
+        "documentationUrl": "https://github.com/almulder/Hubitat-Drivers/tree/main/LinkNLink",
+        "id": "manifest:b17528ac4b6d52d17d94",
+        "manifestUrl": "https://raw.githubusercontent.com/almulder/Hubitat-Drivers/main/hpm/linknlink-emotion-air.json",
+        "name": "LinknLink eMotion Air"
+      },
+      "sourceUrl": "https://raw.githubusercontent.com/almulder/Hubitat-Drivers/main/LinkNLink/Drivers/LinknLink%20eMotion%20Air.groovy"
+    },
+    {
       "id": "definition:17e25287768088bbd2d6",
       "identities": [
         {
@@ -18168,26 +18088,6 @@ window.IDENTITY_INDEX = {
         "name": "MolSmart - Dimmer 6CH (TCP)"
       },
       "sourceUrl": "https://raw.githubusercontent.com/hhorigian/hubitat_MolSmart_Dimmer/main/user_driver_TRATO_MolSmart_DIMMER_Driver.groovy"
-    },
-    {
-      "id": "definition:1e2373084a940044b40f",
-      "identities": [
-        {
-          "basis": "sourceIdentity",
-          "name": "Sonos Advanced Player",
-          "namespace": "dwinks"
-        }
-      ],
-      "kind": "DRIVER",
-      "package": {
-        "author": "Daniel Winks",
-        "communityUrl": null,
-        "documentationUrl": null,
-        "id": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
-        "manifestUrl": "https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json",
-        "name": "Sonos Advanced Controller"
-      },
-      "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.4/SonosAdvPlayer.groovy"
     },
     {
       "id": "definition:1e377ada2930ed695652",
@@ -21168,6 +21068,26 @@ window.IDENTITY_INDEX = {
         "name": "Aqara Floor Heating Thermostat W500"
       },
       "sourceUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/drivers/aqara/floor-heating-thermostat-w500/aqara-w500.groovy"
+    },
+    {
+      "id": "definition:33ce442cc02017854ca7",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "Sonos Advanced Favorites",
+          "namespace": "dwinks"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Daniel Winks",
+        "communityUrl": null,
+        "documentationUrl": null,
+        "id": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
+        "manifestUrl": "https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json",
+        "name": "Sonos Advanced Controller"
+      },
+      "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.6/SonosAdvFavorites.groovy"
     },
     {
       "id": "definition:33d6c8d6ff9fcc539cea",
@@ -24195,26 +24115,6 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://raw.githubusercontent.com/konnected-io/konnected-hubitat/master/drivers/konnected-button-trigger.groovy"
     },
     {
-      "id": "definition:4af578ce6f41071dd6a5",
-      "identities": [
-        {
-          "basis": "sourceIdentity",
-          "name": "BlinkAPI",
-          "namespace": "Snell"
-        }
-      ],
-      "kind": "DRIVER",
-      "package": {
-        "author": "David Snell",
-        "communityUrl": null,
-        "documentationUrl": null,
-        "id": "hpm:a5d111d0-a2be-4c6c-b55a-27cd00fb4666",
-        "manifestUrl": "https://www.drdsnell.com/projects/hubitat/drivers/BlinkManifest.json",
-        "name": "Blink Drivers"
-      },
-      "sourceUrl": "https://www.drdsnell.com/projects/hubitat/drivers/BlinkAPI.groovy"
-    },
-    {
       "id": "definition:4b11e865a5e8ae19392e",
       "identities": [
         {
@@ -25335,26 +25235,6 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://raw.githubusercontent.com/djdizzyd/hubitat/master/Drivers/zooz/zen22-dimmer.groovy"
     },
     {
-      "id": "definition:507af207e6dff40e97b1",
-      "identities": [
-        {
-          "basis": "sourceIdentity",
-          "name": "Sonos Advanced Secondaries",
-          "namespace": "dwinks"
-        }
-      ],
-      "kind": "DRIVER",
-      "package": {
-        "author": "Daniel Winks",
-        "communityUrl": null,
-        "documentationUrl": null,
-        "id": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
-        "manifestUrl": "https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json",
-        "name": "Sonos Advanced Controller"
-      },
-      "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.4/SonosAdvSecondaries.groovy"
-    },
-    {
       "id": "definition:508cf1605e0655b8acac",
       "identities": [
         {
@@ -25683,6 +25563,26 @@ window.IDENTITY_INDEX = {
         "name": "Solcast"
       },
       "sourceUrl": "https://raw.githubusercontent.com/ke7lvb/Solcast/refs/heads/main/solcast.groovy"
+    },
+    {
+      "id": "definition:535d9081d7d8c6fd19fa",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "Sonos Advanced Player",
+          "namespace": "dwinks"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Daniel Winks",
+        "communityUrl": null,
+        "documentationUrl": null,
+        "id": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
+        "manifestUrl": "https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json",
+        "name": "Sonos Advanced Controller"
+      },
+      "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.6/SonosAdvPlayer.groovy"
     },
     {
       "id": "definition:53662a17c977652b3805",
@@ -28550,26 +28450,6 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/genericComponentWindowBlind.groovy"
     },
     {
-      "id": "definition:64022755cd0cf32e1e5f",
-      "identities": [
-        {
-          "basis": "sourceIdentity",
-          "name": "WeatherSensorChild",
-          "namespace": "Snell"
-        }
-      ],
-      "kind": "DRIVER",
-      "package": {
-        "author": "David Snell",
-        "communityUrl": null,
-        "documentationUrl": null,
-        "id": "hpm:1ad94c69-cfa0-48d8-9810-a87f193fd155",
-        "manifestUrl": "https://www.drdsnell.com/projects/hubitat/drivers/WSM4Hubitat.json",
-        "name": "WSM4Hubitat"
-      },
-      "sourceUrl": "https://www.drdsnell.com/projects/hubitat/drivers/WeatherSensorChild.groovy"
-    },
-    {
       "id": "definition:6417e751a2ef524242f3",
       "identities": [
         {
@@ -30050,26 +29930,6 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://github.com/ShellyUSA/Hubitat-Drivers/releases/download/v2.17.8/ShellyButton4Blu-v2.17.8.groovy"
     },
     {
-      "id": "definition:6dd493b45b19c6285799",
-      "identities": [
-        {
-          "basis": "sourceIdentity",
-          "name": "AmbientEcowittWeather",
-          "namespace": "Snell"
-        }
-      ],
-      "kind": "DRIVER",
-      "package": {
-        "author": "David Snell",
-        "communityUrl": null,
-        "documentationUrl": null,
-        "id": "hpm:5e3b3afa-399f-4e6e-82a4-a914309d4f42",
-        "manifestUrl": "https://www.drdsnell.com/projects/hubitat/drivers/AmbientEcowittWeather.json",
-        "name": "Ambient Ecowitt Weather"
-      },
-      "sourceUrl": "https://www.drdsnell.com/projects/hubitat/drivers/AmbientEcowittWeather.groovy"
-    },
-    {
       "id": "definition:6de17bdbeb3d72df2454",
       "identities": [
         {
@@ -30755,26 +30615,6 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://raw.githubusercontent.com/bsileo/hubitat_poolcontroller/master/devicetypes/bsileo/pool-controller-body.src/pool-controller-body.groovy"
     },
     {
-      "id": "definition:728514f0ee3829ddad2b",
-      "identities": [
-        {
-          "basis": "sourceIdentity",
-          "name": "Sonos Advanced Sleep Timer",
-          "namespace": "dwinks"
-        }
-      ],
-      "kind": "DRIVER",
-      "package": {
-        "author": "Daniel Winks",
-        "communityUrl": null,
-        "documentationUrl": null,
-        "id": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
-        "manifestUrl": "https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json",
-        "name": "Sonos Advanced Controller"
-      },
-      "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.4/SonosAdvSleepTimer.groovy"
-    },
-    {
       "id": "definition:72ab41af30fa2175dd16",
       "identities": [
         {
@@ -31028,6 +30868,26 @@ window.IDENTITY_INDEX = {
         "name": "Hubitat Ring Integration (Unofficial)"
       },
       "sourceUrl": "https://raw.githubusercontent.com/HubitatCommunity/hubitat_ring_integration/v0.5.9/src/drivers/ring-virtual-camera-with-siren.groovy"
+    },
+    {
+      "id": "definition:741ea1f11dfdf18080ee",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "Sonos Advanced Queue",
+          "namespace": "dwinks"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Daniel Winks",
+        "communityUrl": null,
+        "documentationUrl": null,
+        "id": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
+        "manifestUrl": "https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json",
+        "name": "Sonos Advanced Controller"
+      },
+      "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.6/SonosAdvQueue.groovy"
     },
     {
       "id": "definition:74449a2678ab5233315b",
@@ -34365,6 +34225,26 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://raw.githubusercontent.com/tomwpublic/hubitat_unifiProtect/main/unifiProtectController"
     },
     {
+      "id": "definition:8cad2b983a46bd000d2d",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "Sonos Advanced Alarm Manager",
+          "namespace": "dwinks"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Daniel Winks",
+        "communityUrl": null,
+        "documentationUrl": null,
+        "id": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
+        "manifestUrl": "https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json",
+        "name": "Sonos Advanced Controller"
+      },
+      "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.6/SonosAdvAlarmManager.groovy"
+    },
+    {
       "id": "definition:8d0019b9a20ced1ee77b",
       "identities": [
         {
@@ -34725,26 +34605,6 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://raw.githubusercontent.com/brossow/hubitat-drivers/main/rheem-econet/EcoNetThermostat.groovy"
     },
     {
-      "id": "definition:8ed3c693fe752910d948",
-      "identities": [
-        {
-          "basis": "sourceIdentity",
-          "name": "Sonos Advanced Alarm Manager",
-          "namespace": "dwinks"
-        }
-      ],
-      "kind": "DRIVER",
-      "package": {
-        "author": "Daniel Winks",
-        "communityUrl": null,
-        "documentationUrl": null,
-        "id": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
-        "manifestUrl": "https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json",
-        "name": "Sonos Advanced Controller"
-      },
-      "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.4/SonosAdvAlarmManager.groovy"
-    },
-    {
       "id": "definition:8f4ebdf2ce75843cfef0",
       "identities": [
         {
@@ -34908,26 +34768,6 @@ window.IDENTITY_INDEX = {
         "name": "UniFi-Driver"
       },
       "sourceUrl": "https://raw.githubusercontent.com/mikec85/hubitatdrivers/master/unifi/unifi-child-device.groovy"
-    },
-    {
-      "id": "definition:8ff676f567aced3d954f",
-      "identities": [
-        {
-          "basis": "sourceIdentity",
-          "name": "Sonos Advanced Group",
-          "namespace": "dwinks"
-        }
-      ],
-      "kind": "DRIVER",
-      "package": {
-        "author": "Daniel Winks",
-        "communityUrl": null,
-        "documentationUrl": null,
-        "id": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
-        "manifestUrl": "https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json",
-        "name": "Sonos Advanced Controller"
-      },
-      "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.4/SonosAdvGroup.groovy"
     },
     {
       "id": "definition:900336030c724a9425af",
@@ -36580,6 +36420,26 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://raw.githubusercontent.com/VeloWulf/myenergiIntegration/0.2.6/drivers/hubitat-myenergi-zappi-driver.groovy"
     },
     {
+      "id": "definition:99f0a24ee98946d7e975",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "Sonos Advanced Alarm Switch",
+          "namespace": "dwinks"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Daniel Winks",
+        "communityUrl": null,
+        "documentationUrl": null,
+        "id": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
+        "manifestUrl": "https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json",
+        "name": "Sonos Advanced Controller"
+      },
+      "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.6/SonosAdvAlarmSwitch.groovy"
+    },
+    {
       "id": "definition:99ffd1afe7ce98a82e33",
       "identities": [
         {
@@ -37225,6 +37085,26 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://raw.githubusercontent.com/GordonThelander/hubitat-Presence-Manager/main/drivers/Presence_Manager_Output.groovy"
     },
     {
+      "id": "definition:9ed1c80680aac068335a",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "Sonos Advanced Sleep Timer",
+          "namespace": "dwinks"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Daniel Winks",
+        "communityUrl": null,
+        "documentationUrl": null,
+        "id": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
+        "manifestUrl": "https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json",
+        "name": "Sonos Advanced Controller"
+      },
+      "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.6/SonosAdvSleepTimer.groovy"
+    },
+    {
       "id": "definition:9f10e99afce83d084778",
       "identities": [
         {
@@ -37328,26 +37208,6 @@ window.IDENTITY_INDEX = {
         "name": "Iris v2 Motion Detector"
       },
       "sourceUrl": "https://raw.githubusercontent.com/tmastersmart/hubitat-code/main/iris-v2-motion-sensor.groovy"
-    },
-    {
-      "id": "definition:9f690a8dd0f7ad8cad0e",
-      "identities": [
-        {
-          "basis": "sourceIdentity",
-          "name": "Sonos Advanced Favorites",
-          "namespace": "dwinks"
-        }
-      ],
-      "kind": "DRIVER",
-      "package": {
-        "author": "Daniel Winks",
-        "communityUrl": null,
-        "documentationUrl": null,
-        "id": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
-        "manifestUrl": "https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json",
-        "name": "Sonos Advanced Controller"
-      },
-      "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.4/SonosAdvFavorites.groovy"
     },
     {
       "id": "definition:9f7a0685a4bfc581ea5e",
@@ -37470,6 +37330,26 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://raw.githubusercontent.com/markus-li/Hubitat/release/drivers/expanded/tasmota-universal-metering-dimmer-child-expanded.groovy"
     },
     {
+      "id": "definition:a080e467d8bb497c4016",
+      "identities": [
+        {
+          "basis": "manifestIdentity",
+          "name": "BlinkAPI",
+          "namespace": "Snell"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "David Snell",
+        "communityUrl": null,
+        "documentationUrl": null,
+        "id": "hpm:a5d111d0-a2be-4c6c-b55a-27cd00fb4666",
+        "manifestUrl": "https://www.drdsnell.com/projects/hubitat/drivers/BlinkManifest.json",
+        "name": "Blink Drivers"
+      },
+      "sourceUrl": "https://www.drdsnell.com/projects/hubitat/drivers/BlinkAPI.groovy"
+    },
+    {
       "id": "definition:a0877b326db9029d74ed",
       "identities": [
         {
@@ -37548,26 +37428,6 @@ window.IDENTITY_INDEX = {
         "name": "Home Assistant Device Bridge"
       },
       "sourceUrl": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/HADBgenericComponentScene.groovy"
-    },
-    {
-      "id": "definition:a107cc792af8d5fc956c",
-      "identities": [
-        {
-          "basis": "sourceIdentity",
-          "name": "Sonos Advanced Alarm Switch",
-          "namespace": "dwinks"
-        }
-      ],
-      "kind": "DRIVER",
-      "package": {
-        "author": "Daniel Winks",
-        "communityUrl": null,
-        "documentationUrl": null,
-        "id": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
-        "manifestUrl": "https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json",
-        "name": "Sonos Advanced Controller"
-      },
-      "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.4/SonosAdvAlarmSwitch.groovy"
     },
     {
       "id": "definition:a11e3f75972279aabaec",
@@ -39295,26 +39155,6 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/meteorological_seasons/meteorSeasons.groovy"
     },
     {
-      "id": "definition:ab486e987a10d4e3e497",
-      "identities": [
-        {
-          "basis": "sourceIdentity",
-          "name": "WeatherSensorChild",
-          "namespace": "Snell"
-        }
-      ],
-      "kind": "DRIVER",
-      "package": {
-        "author": "David Snell",
-        "communityUrl": null,
-        "documentationUrl": null,
-        "id": "hpm:5e3b3afa-399f-4e6e-82a4-a914309d4f42",
-        "manifestUrl": "https://www.drdsnell.com/projects/hubitat/drivers/AmbientEcowittWeather.json",
-        "name": "Ambient Ecowitt Weather"
-      },
-      "sourceUrl": "https://www.drdsnell.com/projects/hubitat/drivers/WeatherSensorChild.groovy"
-    },
-    {
       "id": "definition:ab55c2c78ad4934d7c64",
       "identities": [
         {
@@ -39548,6 +39388,26 @@ window.IDENTITY_INDEX = {
         "name": "Shelly Plug US Gen4 (Zigbee)"
       },
       "sourceUrl": "https://raw.githubusercontent.com/chsbusch-dot/hubitat-shelly-gen4-zigbee/main/drivers/Shelly-Plug-US-Gen4-Zigbee.groovy"
+    },
+    {
+      "id": "definition:acd339ff1fb6dedd7f39",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "Sonos Advanced Playlist",
+          "namespace": "dwinks"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Daniel Winks",
+        "communityUrl": null,
+        "documentationUrl": null,
+        "id": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
+        "manifestUrl": "https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json",
+        "name": "Sonos Advanced Controller"
+      },
+      "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.6/SonosAdvPlaylist.groovy"
     },
     {
       "id": "definition:acf4789f50a209432d2d",
@@ -45905,6 +45765,26 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://raw.githubusercontent.com/birdslikewires/hubitat/main/alertme/drivers/alertme_contact.groovy"
     },
     {
+      "id": "definition:d203c010fed3c92b29af",
+      "identities": [
+        {
+          "basis": "manifestIdentity",
+          "name": "WeatherSensorChild",
+          "namespace": "Snell"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "David Snell",
+        "communityUrl": null,
+        "documentationUrl": null,
+        "id": "hpm:1ad94c69-cfa0-48d8-9810-a87f193fd155",
+        "manifestUrl": "https://www.drdsnell.com/projects/hubitat/drivers/WSM4Hubitat.json",
+        "name": "WSM4Hubitat"
+      },
+      "sourceUrl": "https://www.drdsnell.com/projects/hubitat/drivers/WeatherSensorChild.groovy"
+    },
+    {
       "id": "definition:d22df7ef4e37e3f044dd",
       "identities": [
         {
@@ -46348,6 +46228,26 @@ window.IDENTITY_INDEX = {
         "name": "iAqualink Driver"
       },
       "sourceUrl": "https://raw.githubusercontent.com/Vyrolan/VyrolanHomeAutomation/main/Hubitat/Drivers/iAqualink/iAqualink-TempSensor.groovy"
+    },
+    {
+      "id": "definition:d56e5d57de2c2c2a7700",
+      "identities": [
+        {
+          "basis": "manifestIdentity",
+          "name": "WeatherSensorChild",
+          "namespace": "Snell"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "David Snell",
+        "communityUrl": null,
+        "documentationUrl": null,
+        "id": "hpm:626a5598-3385-40b9-a603-44b841fea140",
+        "manifestUrl": "https://www.drdsnell.com/projects/hubitat/drivers/WeatherFlow.json",
+        "name": "WeatherFlow"
+      },
+      "sourceUrl": "https://www.drdsnell.com/projects/hubitat/drivers/WeatherSensorChild.groovy"
     },
     {
       "id": "definition:d5bad337c798c7f0107b",
@@ -47260,6 +47160,26 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://raw.githubusercontent.com/bradsjm/hubitat-drivers/main/ESPHome/ESPHome-MotionSensor.groovy"
     },
     {
+      "id": "definition:dade21a758fd06633959",
+      "identities": [
+        {
+          "basis": "manifestIdentity",
+          "name": "AmbientEcowittWeather",
+          "namespace": "Snell"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "David Snell",
+        "communityUrl": null,
+        "documentationUrl": null,
+        "id": "hpm:5e3b3afa-399f-4e6e-82a4-a914309d4f42",
+        "manifestUrl": "https://www.drdsnell.com/projects/hubitat/drivers/AmbientEcowittWeather.json",
+        "name": "Ambient Ecowitt Weather"
+      },
+      "sourceUrl": "https://www.drdsnell.com/projects/hubitat/drivers/AmbientEcowittWeather.groovy"
+    },
+    {
       "id": "definition:dae9efc9a27b0ff61b2d",
       "identities": [
         {
@@ -47393,6 +47313,26 @@ window.IDENTITY_INDEX = {
         "name": "Nuki Smart Lock Integration"
       },
       "sourceUrl": "https://raw.githubusercontent.com/MAFFPT/Hubitat/master/Nuki%20Smart%20Lock/Apps%20%26%20drivers/debug/drivers/Nuki%20Smart%20Lock.groovy"
+    },
+    {
+      "id": "definition:dbb2be9c023fd86e49d7",
+      "identities": [
+        {
+          "basis": "manifestIdentity",
+          "name": "WeatherSensorChild",
+          "namespace": "Snell"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "David Snell",
+        "communityUrl": null,
+        "documentationUrl": null,
+        "id": "hpm:5e3b3afa-399f-4e6e-82a4-a914309d4f42",
+        "manifestUrl": "https://www.drdsnell.com/projects/hubitat/drivers/AmbientEcowittWeather.json",
+        "name": "Ambient Ecowitt Weather"
+      },
+      "sourceUrl": "https://www.drdsnell.com/projects/hubitat/drivers/WeatherSensorChild.groovy"
     },
     {
       "id": "definition:dbb762e128d27f2269e4",
@@ -48955,6 +48895,26 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://raw.githubusercontent.com/syepes/Hubitat/master/Drivers/Zipato/Zipato%20Mini%20RFID%20Keypad.groovy"
     },
     {
+      "id": "definition:e660eb62198be4e639cc",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "Sonos Advanced Battery Status",
+          "namespace": "dwinks"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Daniel Winks",
+        "communityUrl": null,
+        "documentationUrl": null,
+        "id": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
+        "manifestUrl": "https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json",
+        "name": "Sonos Advanced Controller"
+      },
+      "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.6/SonosAdvBatteryStats.groovy"
+    },
+    {
       "id": "definition:e6963a62a1d40aa31f2e",
       "identities": [
         {
@@ -49098,6 +49058,26 @@ window.IDENTITY_INDEX = {
         "name": "Unfolded Circle Remote 3 Integration"
       },
       "sourceUrl": "https://raw.githubusercontent.com/pharrison5/Hubitat/refs/heads/main/UnfoldedCircleIntegration/UnfoldedCircleRemote3EntityDriver.groovy"
+    },
+    {
+      "id": "definition:e70c319948db90f913bf",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "Sonos Advanced Group",
+          "namespace": "dwinks"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Daniel Winks",
+        "communityUrl": null,
+        "documentationUrl": null,
+        "id": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
+        "manifestUrl": "https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json",
+        "name": "Sonos Advanced Controller"
+      },
+      "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.6/SonosAdvGroup.groovy"
     },
     {
       "id": "definition:e71f67557fceb5ce71c5",
@@ -49365,6 +49345,26 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://www.drdsnell.com/projects/hubitat/drivers/UnifiConnectChild-UC-Display-7.groovy"
     },
     {
+      "id": "definition:e8963c3bdb449de543d0",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "Sonos Advanced Snapshot",
+          "namespace": "dwinks"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Daniel Winks",
+        "communityUrl": null,
+        "documentationUrl": null,
+        "id": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
+        "manifestUrl": "https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json",
+        "name": "Sonos Advanced Controller"
+      },
+      "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.6/SonosAdvSnapshot.groovy"
+    },
+    {
       "id": "definition:e897282d9092155c9f70",
       "identities": [
         {
@@ -49543,6 +49543,26 @@ window.IDENTITY_INDEX = {
         "name": "Mitsubishi Comfort Cloud"
       },
       "sourceUrl": "https://raw.githubusercontent.com/evdev/mitsubishi-comfort-hubitat/main/drivers/mitsubishi-comfort-wireless-sensor.groovy"
+    },
+    {
+      "id": "definition:e9583d23c8250a2854b4",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "Sonos Advanced Secondaries",
+          "namespace": "dwinks"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Daniel Winks",
+        "communityUrl": null,
+        "documentationUrl": null,
+        "id": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
+        "manifestUrl": "https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json",
+        "name": "Sonos Advanced Controller"
+      },
+      "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.6/SonosAdvSecondaries.groovy"
     },
     {
       "id": "definition:e99c5474c2228ef0ddfd",
@@ -52593,5 +52613,5 @@ window.IDENTITY_INDEX = {
     "uploadsHubInventory": false
   },
   "schemaVersion": "1.0",
-  "snapshotGenerated": "2026-12-16T11:51:13Z"
+  "snapshotGenerated": "2026-12-17T06:13:58Z"
 };

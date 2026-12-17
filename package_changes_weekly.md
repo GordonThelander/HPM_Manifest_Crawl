@@ -1,9 +1,21 @@
 # HPM package changes - weekly digest
 
-Latest observation: `2026-12-16T11:51:13Z`.
+Latest observation: `2026-12-17T06:13:58Z`.
 
-**56 package change(s):** added 15, broken 1, declared definitions changed 3, source location changed 4, updated 41
+**68 package change(s):** added 16, broken 2, declared definitions changed 7, source location changed 5, updated 48
 
+- [WeatherFlow: changed declared definitions.](https://www.drdsnell.com/projects/hubitat/drivers/WeatherFlow.json)
+- [WSM4Hubitat: changed declared definitions.](https://www.drdsnell.com/projects/hubitat/drivers/WSM4Hubitat.json)
+- [Sonos Advanced Controller: updated, changed source location.](https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json)
+- [MCP Rule Server: updated.](https://raw.githubusercontent.com/kingpanther13/Hubitat-local-MCP-server/main/packageManifest.json)
+- [LinknLink eMotion Air: added.](https://raw.githubusercontent.com/almulder/Hubitat-Drivers/main/hpm/linknlink-emotion-air.json)
+- [Hub Inspector: updated.](https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/HubInspector/packageManifest.json)
+- [Home Connect Integration V3: updated.](https://raw.githubusercontent.com/craigde/hubitat-homeconnect-v3/main/packageManifest.json)
+- [HAI Engine: updated.](https://raw.githubusercontent.com/GordonThelander/HAI-Engine/main/packageManifest.json)
+- [Flair Vents: updated.](https://raw.githubusercontent.com/ljbotero/hubitat-flair-vents/main/packageManifest.json)
+- [Blink Drivers: changed declared definitions.](https://www.drdsnell.com/projects/hubitat/drivers/BlinkManifest.json)
+- [Automation Map: updated.](https://raw.githubusercontent.com/GordonThelander/hubitat-automation-map/main/packageManifest.json)
+- [Ambient Ecowitt Weather: changed declared definitions, became unavailable.](https://www.drdsnell.com/projects/hubitat/drivers/AmbientEcowittWeather.json)
 - [MCP Rule Server: updated.](https://raw.githubusercontent.com/kingpanther13/Hubitat-local-MCP-server/main/packageManifest.json)
 - [Inovelli Drivers (Gen 2): updated, changed source location, changed declared definitions, became unavailable.](https://raw.githubusercontent.com/InovelliUSA/Hubitat/master/Drivers/driversG2.json)
 - [HAI Engine: updated.](https://raw.githubusercontent.com/GordonThelander/HAI-Engine/main/packageManifest.json)

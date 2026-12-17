@@ -3,7 +3,7 @@
     "BOTH": 187,
     "CLOUD": 282,
     "INSUFFICIENT": 327,
-    "LAN": 216
+    "LAN": 217
   },
   "dataset": "network-evidence-guide",
   "method": {
@@ -13,7 +13,7 @@
     "observed": "literal external hosts after a source definition and Hubitat LAN primitives found by bounded static analysis",
     "reviewed": "Automation Map dependency conclusions matched using its reviewed rules"
   },
-  "packageCount": 1012,
+  "packageCount": 1013,
   "packages": [
     {
       "author": "Jo Rhett",
@@ -1496,15 +1496,10 @@
       "manifestUrl": "https://www.drdsnell.com/projects/hubitat/drivers/AmbientEcowittWeather.json",
       "name": "Ambient Ecowitt Weather",
       "observed": {
-        "externalHosts": [
-          "api.ambientweather.net",
-          "www.drdsnell.com"
-        ],
-        "lanPrimitives": [
-          "PARSE_LAN_MESSAGE"
-        ],
-        "sourceFilesAnalysed": 2,
-        "urlLiteralCount": 11
+        "externalHosts": [],
+        "lanPrimitives": [],
+        "sourceFilesAnalysed": 0,
+        "urlLiteralCount": 0
       },
       "reviewed": [
         {
@@ -2632,7 +2627,7 @@
         ],
         "lanPrimitives": [],
         "sourceFilesAnalysed": 1,
-        "urlLiteralCount": 24
+        "urlLiteralCount": 26
       },
       "reviewed": [],
       "tags": [
@@ -3104,13 +3099,11 @@
       "name": "Blink Drivers",
       "observed": {
         "externalHosts": [
-          "api.oauth.blink.com",
-          "rest-prod.immedia-semi.com",
           "www.drdsnell.com"
         ],
         "lanPrimitives": [],
-        "sourceFilesAnalysed": 9,
-        "urlLiteralCount": 133
+        "sourceFilesAnalysed": 8,
+        "urlLiteralCount": 32
       },
       "reviewed": [],
       "tags": [
@@ -14547,6 +14540,36 @@
       ]
     },
     {
+      "author": "Albert Mulder",
+      "category": "Integrations",
+      "classification": "LAN",
+      "communityUrl": null,
+      "declared": {
+        "cloudTag": false,
+        "lanTag": false
+      },
+      "description": "Zigbee driver for the LinknLink eMotion Air mmWave presence sensor: presence, temperature, humidity, light, battery, button, and radar settings (vacancy timeout, sensitivity) that reach the sleeping sensor. Firmware check included.",
+      "documentationUrl": "https://github.com/almulder/Hubitat-Drivers/tree/main/LinkNLink",
+      "id": "manifest:b17528ac4b6d52d17d94",
+      "manifestUrl": "https://raw.githubusercontent.com/almulder/Hubitat-Drivers/main/hpm/linknlink-emotion-air.json",
+      "name": "LinknLink eMotion Air",
+      "observed": {
+        "externalHosts": [],
+        "lanPrimitives": [
+          "SEND_HUB_COMMAND"
+        ],
+        "sourceFilesAnalysed": 1,
+        "urlLiteralCount": 2
+      },
+      "reviewed": [],
+      "tags": [
+        "Motion Control",
+        "Multi Sensors",
+        "Presence & Location",
+        "Zigbee"
+      ]
+    },
+    {
       "author": "Jeremy Coates (jercoates)",
       "category": "Integrations",
       "classification": "LAN",
@@ -23764,7 +23787,7 @@
           "SEND_HUB_COMMAND"
         ],
         "sourceFilesAnalysed": 15,
-        "urlLiteralCount": 74
+        "urlLiteralCount": 77
       },
       "reviewed": [
         {
@@ -27801,8 +27824,8 @@
           "www.drdsnell.com"
         ],
         "lanPrimitives": [],
-        "sourceFilesAnalysed": 2,
-        "urlLiteralCount": 11
+        "sourceFilesAnalysed": 1,
+        "urlLiteralCount": 8
       },
       "reviewed": [
         {
@@ -28514,8 +28537,8 @@
           "www.drdsnell.com"
         ],
         "lanPrimitives": [],
-        "sourceFilesAnalysed": 2,
-        "urlLiteralCount": 30
+        "sourceFilesAnalysed": 1,
+        "urlLiteralCount": 27
       },
       "reviewed": [],
       "tags": [
@@ -30498,5 +30521,5 @@
     }
   ],
   "schemaVersion": "1.0",
-  "snapshotGenerated": "2026-12-16T11:51:13Z"
+  "snapshotGenerated": "2026-12-17T06:13:58Z"
 }

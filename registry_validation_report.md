@@ -1,12 +1,12 @@
 # Registry validation report
 
-- Snapshot: `2026-12-16T11:51:13Z`
+- Snapshot: `2026-12-17T06:13:58Z`
 - HPM repositories in master list: **233**
 - Repositories fetched successfully: **232**
-- Packages indexed: **1012**
+- Packages indexed: **1013**
 - Source-definition pass completed: **true**
 - Cache used: No - first/network run; 0 network fetches and zero cache hits.
-- Recorded fetch/parse errors: **14**
+- Recorded fetch/parse errors: **17**
 
 ## A. Dead rules
 
@@ -197,7 +197,7 @@ Maker API three-entry false-collision canary: **PASS** if neither `home-assistan
 
 ## G. Unrepresented packages
 
-Total packages not matched by any registry entry: **906**
+Total packages not matched by any registry entry: **907**
 
 Candidate subset below is limited to category `Integrations` or tags containing `LAN` or `Cloud`, as specified.
 
@@ -207,6 +207,7 @@ Candidate subset below is limited to category `Integrations` or tags containing 
 | Adrian Caramaliu | Aroma-Link Integration | Integrations | Climate Control | https://raw.githubusercontent.com/ady624/hubitat-aroma-link/master/packageManifest.json |
 | Adrian Caramaliu | Freestyle Libre Integration | Integrations | Health & Fitness | https://raw.githubusercontent.com/ady624/hubitat-freestyle-libre/master/packageManifest.json |
 | Albert Mulder | INTECULAR™ MQTT Connector | Integrations | MQTT, Misc. Devices | https://raw.githubusercontent.com/almulder/Hubitat-Drivers/main/hpm/InvisOutlet.json |
+| Albert Mulder | LinknLink eMotion Air | Integrations | Presence & Location, Motion Control, Multi Sensors, Zigbee | https://raw.githubusercontent.com/almulder/Hubitat-Drivers/main/hpm/linknlink-emotion-air.json |
 | Albert Mulder | SAS - Samsung Appliance Service | Integrations | Misc. Devices | https://raw.githubusercontent.com/almulder/Hubitat-Drivers/main/hpm/samsung-appliance-service.json |
 | Albert Mulder | WLED Controller | Control | Lights & Switches, LAN | https://raw.githubusercontent.com/almulder/Hubitat-Drivers/main/hpm/wled-controller.json |
 | Amos Yuen | Eight Sleep (Connect) | Integrations | Climate Control, Misc. Devices, Presence & Location, Sleep | https://raw.githubusercontent.com/amosyuen/hubitat/main/eightsleep/packageManifest.json |
@@ -624,6 +625,9 @@ Candidate subset below is limited to category `Integrations` or tags containing 
 | source | https://raw.githubusercontent.com/kkossev/Hubitat/development/Drivers/Tuya%20Zigbee%20Rain%20Sensor/Tuya_Zigbee_Rain_Sensor_lib_included.groovy | UTF-8 decode error: 'utf-8' codec can't decode byte 0x95 in position 187896: invalid start byte |
 | source | https://raw.githubusercontent.com/lgkahn/hubitat/master/myct100.groovy | UTF-8 decode error: 'utf-8' codec can't decode byte 0xb0 in position 4081: invalid start byte |
 | source | https://raw.githubusercontent.com/lgkahn/hubitat/master/stg814v4.groovey | UTF-8 decode error: 'utf-8' codec can't decode byte 0xb0 in position 4245: invalid start byte |
+| source | https://www.drdsnell.com/projects/hubitat/drivers/AmbientEcowittWeather.groovy | <urlopen error [Errno 111] Connection refused> |
+| source | https://www.drdsnell.com/projects/hubitat/drivers/BlinkAPI.groovy | <urlopen error [Errno 111] Connection refused> |
+| source | https://www.drdsnell.com/projects/hubitat/drivers/WeatherSensorChild.groovy | <urlopen error [Errno 111] Connection refused> |
 
 ## Summary
 
@@ -636,8 +640,8 @@ Candidate subset below is limited to category `Integrations` or tags containing 
 | E. Schema defects | 0 |
 | F1. Duplicate identifiers | 0 |
 | F2. Genuine overlap pairs | 6 |
-| G. Unrepresented packages | 906 |
-| G candidate subset | 402 |
+| G. Unrepresented packages | 907 |
+| G candidate subset | 403 |
 
 ## H. Enrichment summary
 
@@ -647,13 +651,13 @@ The source pass is static and non-executing. Observations are implementation fac
 
 | Measure | Count |
 | --- | --- |
-| Distinct source URLs | 2460 |
-| Source URLs fetched | 2450 |
-| Source URLs failed | 10 |
-| Components attempted | 2476 |
-| Components fetched | 2466 |
-| Literal definitions verified | 2455 |
-| Components with observations | 2323 |
+| Distinct source URLs | 2461 |
+| Source URLs fetched | 2448 |
+| Source URLs failed | 13 |
+| Components attempted | 2477 |
+| Components fetched | 2462 |
+| Literal definitions verified | 2451 |
+| Components with observations | 2319 |
 
 ### Official Hubitat documentation pass
 

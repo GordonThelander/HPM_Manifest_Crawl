@@ -1,6 +1,6 @@
 {
   "dataset": "package-health",
-  "packageCount": 1012,
+  "packageCount": 1013,
   "packages": [
     {
       "checks": {
@@ -1630,9 +1630,10 @@
         },
         "definitionIdentity": {
           "components": {
-            "MATCH": 2
+            "MATCH": 1,
+            "NOT_AVAILABLE": 1
           },
-          "status": "MATCH"
+          "status": "PARTIAL"
         },
         "documentationLink": {
           "status": "MISSING",
@@ -1648,11 +1649,17 @@
         },
         "sourceFetch": {
           "components": 2,
-          "fetched": 2,
-          "status": "PASS"
+          "fetched": 1,
+          "status": "PARTIAL"
         }
       },
-      "crawlErrors": [],
+      "crawlErrors": [
+        {
+          "level": "source",
+          "reason": "<urlopen error [Errno 111] Connection refused>",
+          "url": "https://www.drdsnell.com/projects/hubitat/drivers/WeatherSensorChild.groovy"
+        }
+      ],
       "packageId": "hpm:1ad94c69-cfa0-48d8-9810-a87f193fd155"
     },
     {
@@ -6360,9 +6367,9 @@
         },
         "definitionIdentity": {
           "components": {
-            "MATCH": 2
+            "NOT_AVAILABLE": 2
           },
-          "status": "MATCH"
+          "status": "NOT_AVAILABLE"
         },
         "documentationLink": {
           "status": "MISSING",
@@ -6378,11 +6385,22 @@
         },
         "sourceFetch": {
           "components": 2,
-          "fetched": 2,
-          "status": "PASS"
+          "fetched": 0,
+          "status": "FAIL"
         }
       },
-      "crawlErrors": [],
+      "crawlErrors": [
+        {
+          "level": "source",
+          "reason": "<urlopen error [Errno 111] Connection refused>",
+          "url": "https://www.drdsnell.com/projects/hubitat/drivers/AmbientEcowittWeather.groovy"
+        },
+        {
+          "level": "source",
+          "reason": "<urlopen error [Errno 111] Connection refused>",
+          "url": "https://www.drdsnell.com/projects/hubitat/drivers/WeatherSensorChild.groovy"
+        }
+      ],
       "packageId": "hpm:5e3b3afa-399f-4e6e-82a4-a914309d4f42"
     },
     {
@@ -6822,9 +6840,10 @@
         },
         "definitionIdentity": {
           "components": {
-            "MATCH": 2
+            "MATCH": 1,
+            "NOT_AVAILABLE": 1
           },
-          "status": "MATCH"
+          "status": "PARTIAL"
         },
         "documentationLink": {
           "status": "MISSING",
@@ -6840,11 +6859,17 @@
         },
         "sourceFetch": {
           "components": 2,
-          "fetched": 2,
-          "status": "PASS"
+          "fetched": 1,
+          "status": "PARTIAL"
         }
       },
-      "crawlErrors": [],
+      "crawlErrors": [
+        {
+          "level": "source",
+          "reason": "<urlopen error [Errno 111] Connection refused>",
+          "url": "https://www.drdsnell.com/projects/hubitat/drivers/WeatherSensorChild.groovy"
+        }
+      ],
       "packageId": "hpm:626a5598-3385-40b9-a603-44b841fea140"
     },
     {
@@ -11792,9 +11817,10 @@
         },
         "definitionIdentity": {
           "components": {
-            "MATCH": 9
+            "MATCH": 8,
+            "NOT_AVAILABLE": 1
           },
-          "status": "MATCH"
+          "status": "PARTIAL"
         },
         "documentationLink": {
           "status": "MISSING",
@@ -11810,11 +11836,17 @@
         },
         "sourceFetch": {
           "components": 9,
-          "fetched": 9,
-          "status": "PASS"
+          "fetched": 8,
+          "status": "PARTIAL"
         }
       },
-      "crawlErrors": [],
+      "crawlErrors": [
+        {
+          "level": "source",
+          "reason": "<urlopen error [Errno 111] Connection refused>",
+          "url": "https://www.drdsnell.com/projects/hubitat/drivers/BlinkAPI.groovy"
+        }
+      ],
       "packageId": "hpm:a5d111d0-a2be-4c6c-b55a-27cd00fb4666"
     },
     {
@@ -28836,6 +28868,39 @@
     {
       "checks": {
         "communityLink": {
+          "status": "MISSING",
+          "url": null
+        },
+        "definitionIdentity": {
+          "components": {
+            "MATCH": 1
+          },
+          "status": "MATCH"
+        },
+        "documentationLink": {
+          "status": "PRESENT",
+          "url": "https://github.com/almulder/Hubitat-Drivers/tree/main/LinkNLink"
+        },
+        "httpsTransport": {
+          "nonHttpsUrls": [],
+          "status": "PASS"
+        },
+        "manifestFetch": {
+          "status": "PASS",
+          "url": "https://raw.githubusercontent.com/almulder/Hubitat-Drivers/main/hpm/linknlink-emotion-air.json"
+        },
+        "sourceFetch": {
+          "components": 1,
+          "fetched": 1,
+          "status": "PASS"
+        }
+      },
+      "crawlErrors": [],
+      "packageId": "manifest:b17528ac4b6d52d17d94"
+    },
+    {
+      "checks": {
+        "communityLink": {
           "status": "PRESENT",
           "url": "https://community.hubitat.com/t/intesishome-integration/41142"
         },
@@ -33508,7 +33573,7 @@
     }
   ],
   "schemaVersion": "1.0",
-  "snapshotGenerated": "2026-12-16T11:51:13Z",
+  "snapshotGenerated": "2026-12-17T06:13:58Z",
   "source": {
     "file": "hpm_package_index.json",
     "schemaVersion": "1",

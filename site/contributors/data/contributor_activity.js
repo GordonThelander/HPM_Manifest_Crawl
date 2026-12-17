@@ -8926,6 +8926,20 @@ window.CONTRIBUTOR_ACTIVITY = {
           "packageId": "hpm:c9f26998-9303-409e-987c-72b43c6d9d0c",
           "packageName": "Hub Inspector",
           "summary": "Hub Inspector: updated."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:b675ac6f05db6e26f8e419e4",
+          "observedAt": "2026-12-17T06:13:58Z",
+          "observedCommit": null,
+          "packageId": "hpm:c9f26998-9303-409e-987c-72b43c6d9d0c",
+          "packageName": "Hub Inspector",
+          "summary": "Hub Inspector: updated."
         }
       ],
       "appCount": 6,
@@ -8948,7 +8962,7 @@ window.CONTRIBUTOR_ACTIVITY = {
       "driverCount": 16,
       "id": "contributor:7875859b9cf29ece5325",
       "name": "hubitrep",
-      "observedActivityCount": 71,
+      "observedActivityCount": 72,
       "packages": [
         {
           "appCount": 1,
@@ -8998,9 +9012,9 @@ window.CONTRIBUTOR_ACTIVITY = {
           "id": "hpm:c9f26998-9303-409e-987c-72b43c6d9d0c",
           "manifestUrl": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/HubInspector/packageManifest.json",
           "name": "Hub Inspector",
-          "publisherDate": "2026-12-14",
+          "publisherDate": "2026-12-16",
           "repositoryUrl": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/repository.json",
-          "version": "6.4.6"
+          "version": "6.4.7"
         },
         {
           "appCount": 2,
@@ -13568,6 +13582,63 @@ window.CONTRIBUTOR_ACTIVITY = {
           "packageId": "hpm:dd2714d5-9772-48e3-9560-0bd3504ca512",
           "packageName": "UnifiConnectAPI",
           "summary": "UnifiConnectAPI: added."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "BROKEN",
+            "DECLARED_DEFINITIONS_CHANGED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:56b095aba141a8800124da31",
+          "observedAt": "2026-12-17T06:13:58Z",
+          "observedCommit": null,
+          "packageId": "hpm:5e3b3afa-399f-4e6e-82a4-a914309d4f42",
+          "packageName": "Ambient Ecowitt Weather",
+          "summary": "Ambient Ecowitt Weather: changed declared definitions, became unavailable."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "DECLARED_DEFINITIONS_CHANGED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:5f86d8b35198433182ff9409",
+          "observedAt": "2026-12-17T06:13:58Z",
+          "observedCommit": null,
+          "packageId": "hpm:a5d111d0-a2be-4c6c-b55a-27cd00fb4666",
+          "packageName": "Blink Drivers",
+          "summary": "Blink Drivers: changed declared definitions."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "DECLARED_DEFINITIONS_CHANGED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:86bd900df3757cbd1a1d3db0",
+          "observedAt": "2026-12-17T06:13:58Z",
+          "observedCommit": null,
+          "packageId": "hpm:626a5598-3385-40b9-a603-44b841fea140",
+          "packageName": "WeatherFlow",
+          "summary": "WeatherFlow: changed declared definitions."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "DECLARED_DEFINITIONS_CHANGED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:a3c6531f1edb0fa6a4ae5f80",
+          "observedAt": "2026-12-17T06:13:58Z",
+          "observedCommit": null,
+          "packageId": "hpm:1ad94c69-cfa0-48d8-9810-a87f193fd155",
+          "packageName": "WSM4Hubitat",
+          "summary": "WSM4Hubitat: changed declared definitions."
         }
       ],
       "appCount": 0,
@@ -13582,7 +13653,7 @@ window.CONTRIBUTOR_ACTIVITY = {
       "driverCount": 43,
       "id": "contributor:caa9e002421ea86f5be1",
       "name": "David Snell",
-      "observedActivityCount": 36,
+      "observedActivityCount": 40,
       "packages": [
         {
           "appCount": 0,
@@ -15401,526 +15472,6 @@ window.CONTRIBUTOR_ACTIVITY = {
     {
       "activity": [
         {
-          "category": "Utilities",
-          "changeTypes": [
-            "ADDED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:6a7f05bb92e1e8ab489e0228",
-          "observedAt": "2026-11-15T06:51:49Z",
-          "observedCommit": null,
-          "packageId": "manifest:16c1c97ed4080134e9af",
-          "packageName": "PC Sleep and Wake Controller",
-          "summary": "PC Sleep and Wake Controller: added."
-        },
-        {
-          "category": "Integrations",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:9e5f9dd5789f80efbfc2e51c",
-          "observedAt": "2026-11-15T06:51:49Z",
-          "observedCommit": null,
-          "packageId": "manifest:2f745aeadadbe76da68a",
-          "packageName": "WiMeter Cloud Bridge Driver",
-          "summary": "WiMeter Cloud Bridge Driver: updated."
-        }
-      ],
-      "appCount": 0,
-      "categories": [
-        {
-          "name": "Integrations",
-          "packageCount": 5
-        },
-        {
-          "name": "Utilities",
-          "packageCount": 2
-        }
-      ],
-      "currentPackageCount": 7,
-      "currentRank": 32,
-      "driverCount": 8,
-      "id": "contributor:f1895a717b4477ee631c",
-      "name": "Aniva",
-      "observedActivityCount": 2,
-      "packages": [
-        {
-          "appCount": 0,
-          "category": "Integrations",
-          "communityUrl": null,
-          "documentationUrl": "https://github.com/aniva/hubitat01/blob/master/DirigeraBridge/README.md",
-          "driverCount": 1,
-          "id": "manifest:89379e8cc8b2a6d37714",
-          "manifestUrl": "https://raw.githubusercontent.com/aniva/hubitat01/master/DirigeraBridge/packageManifest.json",
-          "name": "IKEA DIRIGERA Bridge",
-          "publisherDate": "2026-05-25",
-          "repositoryUrl": "https://raw.githubusercontent.com/aniva/hubitat01/refs/heads/master/repository.json",
-          "version": "1.2.0"
-        },
-        {
-          "appCount": 0,
-          "category": "Integrations",
-          "communityUrl": null,
-          "documentationUrl": "https://github.com/aniva/hubitat01/blob/master/IkeaParasoll/README.md",
-          "driverCount": 1,
-          "id": "manifest:8e8fdc3e51458d6cc408",
-          "manifestUrl": "https://raw.githubusercontent.com/aniva/hubitat01/master/IkeaParasoll/packageManifest.json",
-          "name": "IKEA PARASOLL Matter Zigbee Sensor",
-          "publisherDate": "2026-05-25",
-          "repositoryUrl": "https://raw.githubusercontent.com/aniva/hubitat01/refs/heads/master/repository.json",
-          "version": "2.2.1"
-        },
-        {
-          "appCount": 0,
-          "category": "Integrations",
-          "communityUrl": null,
-          "documentationUrl": "https://github.com/aniva/hubitat01/blob/master/IkeaTimmerflotte/README.md",
-          "driverCount": 1,
-          "id": "manifest:037887a8cbfd2c5ea1ff",
-          "manifestUrl": "https://raw.githubusercontent.com/aniva/hubitat01/master/IkeaTimmerflotte/packageManifest.json",
-          "name": "IKEA TIMMERFLOTTE Matter Sensor",
-          "publisherDate": "2026-01-02",
-          "repositoryUrl": "https://raw.githubusercontent.com/aniva/hubitat01/refs/heads/master/repository.json",
-          "version": "1.0.13"
-        },
-        {
-          "appCount": 0,
-          "category": "Utilities",
-          "communityUrl": null,
-          "documentationUrl": "https://github.com/aniva/hubitat01/blob/master/PCSleepController/README.md",
-          "driverCount": 1,
-          "id": "manifest:16c1c97ed4080134e9af",
-          "manifestUrl": "https://raw.githubusercontent.com/aniva/hubitat01/master/PCSleepController/packageManifest.json",
-          "name": "PC Sleep and Wake Controller",
-          "publisherDate": "2026-11-14",
-          "repositoryUrl": "https://raw.githubusercontent.com/aniva/hubitat01/refs/heads/master/repository.json",
-          "version": "1.0.2"
-        },
-        {
-          "appCount": 0,
-          "category": "Integrations",
-          "communityUrl": null,
-          "documentationUrl": "https://github.com/aniva/hubitat01/blob/master/VindstyrkaTile/README.md",
-          "driverCount": 1,
-          "id": "manifest:0d0fc917c62096b122a4",
-          "manifestUrl": "https://raw.githubusercontent.com/aniva/hubitat01/master/VindstyrkaTile/packageManifest.json",
-          "name": "Vindstyrka Air Quality Tile",
-          "publisherDate": "2026-01-17",
-          "repositoryUrl": "https://raw.githubusercontent.com/aniva/hubitat01/refs/heads/master/repository.json",
-          "version": "2.3.0"
-        },
-        {
-          "appCount": 0,
-          "category": "Utilities",
-          "communityUrl": null,
-          "documentationUrl": "https://github.com/aniva/hubitat01/blob/master/VirtualBattery/README.md",
-          "driverCount": 1,
-          "id": "manifest:8fec75b8796a3f8fbb0a",
-          "manifestUrl": "https://raw.githubusercontent.com/aniva/hubitat01/master/VirtualBattery/packageManifest.json",
-          "name": "Virtual Smart Battery (Mutable)",
-          "publisherDate": "2026-06-01",
-          "repositoryUrl": "https://raw.githubusercontent.com/aniva/hubitat01/refs/heads/master/repository.json",
-          "version": "2.1.7"
-        },
-        {
-          "appCount": 0,
-          "category": "Integrations",
-          "communityUrl": null,
-          "documentationUrl": "https://github.com/aniva/hubitat01/blob/master/WimeterDriver/README.md",
-          "driverCount": 2,
-          "id": "manifest:2f745aeadadbe76da68a",
-          "manifestUrl": "https://raw.githubusercontent.com/aniva/hubitat01/master/WimeterDriver/packageManifest.json",
-          "name": "WiMeter Cloud Bridge Driver",
-          "publisherDate": "2026-11-02",
-          "repositoryUrl": "https://raw.githubusercontent.com/aniva/hubitat01/refs/heads/master/repository.json",
-          "version": "4.30"
-        }
-      ]
-    },
-    {
-      "activity": [
-        {
-          "category": "Uncategorised",
-          "changeTypes": [
-            "DECLARED_DEFINITIONS_CHANGED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:d04f4188695e6009bbad4997",
-          "observedAt": "2026-09-08T01:59:37Z",
-          "observedCommit": null,
-          "packageId": "hpm:245d904c-d8a4-4c35-8788-6fb5f8962335",
-          "packageName": "AverageThis",
-          "summary": "AverageThis: changed declared definitions."
-        },
-        {
-          "category": "Uncategorised",
-          "changeTypes": [
-            "DECLARED_DEFINITIONS_CHANGED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:ef7e6c38a0d035d0a07ef59e",
-          "observedAt": "2026-09-09T02:04:35Z",
-          "observedCommit": null,
-          "packageId": "hpm:245d904c-d8a4-4c35-8788-6fb5f8962335",
-          "packageName": "AverageThis",
-          "summary": "AverageThis: changed declared definitions."
-        }
-      ],
-      "appCount": 8,
-      "categories": [
-        {
-          "name": "Uncategorised",
-          "packageCount": 7
-        }
-      ],
-      "currentPackageCount": 7,
-      "currentRank": 33,
-      "driverCount": 4,
-      "id": "contributor:0f0655b75747be44393e",
-      "name": "csteele",
-      "observedActivityCount": 2,
-      "packages": [
-        {
-          "appCount": 4,
-          "category": "Uncategorised",
-          "communityUrl": "https://community.hubitat.com/t/release-auto-off-another-choice-to-automatically-turn-off-devices-after-set-amount-of-time-on/52905",
-          "documentationUrl": "https://github.com/HubitatCommunity/Auto_Off/blob/main/README.md",
-          "driverCount": 0,
-          "id": "hpm:7ff58c4c-4ee9-4089-a2ff-a178e248bdc2",
-          "manifestUrl": "https://raw.githubusercontent.com/HubitatCommunity/Auto_Off/main/docs/Auto_Off.json",
-          "name": "Auto_Off",
-          "publisherDate": "2020-10-11",
-          "repositoryUrl": "https://raw.githubusercontent.com/csteele-PD/Hubitat-public/master/repo.json",
-          "version": null
-        },
-        {
-          "appCount": 0,
-          "category": "Uncategorised",
-          "communityUrl": "https://community.hubitat.com/t/release-auto-off-another-choice-to-automatically-turn-off-devices-after-set-amount-of-time-on/52905",
-          "documentationUrl": "https://github.com/HubitatCommunity/Auto_Off/blob/main/README.md",
-          "driverCount": 0,
-          "id": "hpm:130db2f2-69b0-45a6-b27f-1416ea30ee33",
-          "manifestUrl": "https://raw.githubusercontent.com/HubitatCommunity/Auto_Off/main/docs/Auto_OffBundle.json",
-          "name": "Auto_Off Bundle",
-          "publisherDate": "2020-10-11",
-          "repositoryUrl": "https://raw.githubusercontent.com/csteele-PD/Hubitat-public/master/repo.json",
-          "version": null
-        },
-        {
-          "appCount": 3,
-          "category": "Uncategorised",
-          "communityUrl": null,
-          "documentationUrl": "https://github.com/HubitatCommunity/AverageThis/blob/master/README.md",
-          "driverCount": 0,
-          "id": "hpm:245d904c-d8a4-4c35-8788-6fb5f8962335",
-          "manifestUrl": "https://raw.githubusercontent.com/HubitatCommunity/AverageThis/master/docs/AverageThis.json",
-          "name": "AverageThis",
-          "publisherDate": "2020-10-11",
-          "repositoryUrl": "https://raw.githubusercontent.com/csteele-PD/Hubitat-public/master/repo.json",
-          "version": null
-        },
-        {
-          "appCount": 0,
-          "category": "Uncategorised",
-          "communityUrl": null,
-          "documentationUrl": "http://www.quicksmart.com/qs_etherrain.html",
-          "driverCount": 2,
-          "id": "hpm:026cd1b9-b963-4852-80a5-07328d34d4d7",
-          "manifestUrl": "https://raw.githubusercontent.com/csteele-PD/Hubitat-public/master/EtherRain/packageManifest.json",
-          "name": "EtherRain",
-          "publisherDate": "2023-10-05",
-          "repositoryUrl": "https://raw.githubusercontent.com/csteele-PD/Hubitat-public/master/repo.json",
-          "version": "2.0.1"
-        },
-        {
-          "appCount": 0,
-          "category": "Uncategorised",
-          "communityUrl": null,
-          "documentationUrl": null,
-          "driverCount": 1,
-          "id": "hpm:026cd1b9-b963-4852-80a5-07328e34d4d7",
-          "manifestUrl": "https://raw.githubusercontent.com/csteele-PD/Hubitat-public/refs/heads/master/GenericMatterOutlet/packageManifest.json",
-          "name": "Generic Matter Outlet",
-          "publisherDate": "2026-01-23",
-          "repositoryUrl": "https://raw.githubusercontent.com/csteele-PD/Hubitat-public/master/repo.json",
-          "version": "1.0.0"
-        },
-        {
-          "appCount": 1,
-          "category": "Uncategorised",
-          "communityUrl": null,
-          "documentationUrl": "https://github.com/HubitatCommunity/GetAttributeApp/blob/master/README.md",
-          "driverCount": 0,
-          "id": "hpm:1d32f650-bbe7-4700-9596-83dff854e698",
-          "manifestUrl": "https://raw.githubusercontent.com/HubitatCommunity/GetAttributeApp/master/docs/GetAttributeApp.json",
-          "name": "GetAttributeApp",
-          "publisherDate": "2020-02-07",
-          "repositoryUrl": "https://raw.githubusercontent.com/csteele-PD/Hubitat-public/master/repo.json",
-          "version": "0.4.4"
-        },
-        {
-          "appCount": 0,
-          "category": "Uncategorised",
-          "communityUrl": null,
-          "documentationUrl": null,
-          "driverCount": 1,
-          "id": "hpm:05dde39b-e9a8-4589-8d43-77e7556a20fe",
-          "manifestUrl": "https://raw.githubusercontent.com/HubitatCommunity/HoneywellThermo-TCC/master/docs/HoneywellThermo-TCC.json",
-          "name": "HoneywellThermo-TCC Driver",
-          "publisherDate": "2023-09-06",
-          "repositoryUrl": "https://raw.githubusercontent.com/csteele-PD/Hubitat-public/master/repo.json",
-          "version": "1.3.27"
-        }
-      ]
-    },
-    {
-      "activity": [
-        {
-          "category": "Integrations",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:e724dac3fef7637595273de4",
-          "observedAt": "2026-10-13T06:56:06Z",
-          "observedCommit": null,
-          "packageId": "manifest:36111776ff7d14f571dd",
-          "packageName": "CoCoHue (Hue Bridge Integration)",
-          "summary": "CoCoHue (Hue Bridge Integration): updated."
-        }
-      ],
-      "appCount": 11,
-      "categories": [
-        {
-          "name": "Control",
-          "packageCount": 1
-        },
-        {
-          "name": "Convenience",
-          "packageCount": 2
-        },
-        {
-          "name": "Integrations",
-          "packageCount": 1
-        },
-        {
-          "name": "Utility",
-          "packageCount": 3
-        }
-      ],
-      "currentPackageCount": 7,
-      "currentRank": 34,
-      "driverCount": 11,
-      "id": "contributor:d322f323ee1e799e2f34",
-      "name": "Robert Morris",
-      "observedActivityCount": 1,
-      "packages": [
-        {
-          "appCount": 1,
-          "category": "Integrations",
-          "communityUrl": "https://community.hubitat.com/t/release-cocohue-hue-bridge-integration-including-scenes/27978",
-          "documentationUrl": null,
-          "driverCount": 10,
-          "id": "manifest:36111776ff7d14f571dd",
-          "manifestUrl": "https://raw.githubusercontent.com/HubitatCommunity/CoCoHue/master/packageManifest.json",
-          "name": "CoCoHue (Hue Bridge Integration)",
-          "publisherDate": "2026-10-11",
-          "repositoryUrl": "https://raw.githubusercontent.com/RMoRobert/Hubitat/master/repository.json",
-          "version": null
-        },
-        {
-          "appCount": 2,
-          "category": "Utility",
-          "communityUrl": null,
-          "documentationUrl": null,
-          "driverCount": 0,
-          "id": "manifest:0ce8c1e1e2186983c649",
-          "manifestUrl": "https://raw.githubusercontent.com/RMoRobert/Hubitat/master/apps/DeviceActivityCheck/packageManifest.json",
-          "name": "Device Activity Check",
-          "publisherDate": "2026-06-21",
-          "repositoryUrl": "https://raw.githubusercontent.com/RMoRobert/Hubitat/master/repository.json",
-          "version": null
-        },
-        {
-          "appCount": 2,
-          "category": "Utility",
-          "communityUrl": null,
-          "documentationUrl": null,
-          "driverCount": 0,
-          "id": "manifest:995622bf5e9c99234f17",
-          "manifestUrl": "https://raw.githubusercontent.com/RMoRobert/Hubitat/master/apps/DeviceStatusAnnouncer/packageManifest.json",
-          "name": "Device Status Announcer",
-          "publisherDate": "2026-08-09",
-          "repositoryUrl": "https://raw.githubusercontent.com/RMoRobert/Hubitat/master/repository.json",
-          "version": null
-        },
-        {
-          "appCount": 2,
-          "category": "Utility",
-          "communityUrl": null,
-          "documentationUrl": null,
-          "driverCount": 0,
-          "id": "manifest:57f914089aaaaf51ec95",
-          "manifestUrl": "https://raw.githubusercontent.com/RMoRobert/Hubitat/master/apps/DimmerButtonController/packageManifest.json",
-          "name": "Dimmer Button Controller",
-          "publisherDate": "2026-05-17",
-          "repositoryUrl": "https://raw.githubusercontent.com/RMoRobert/Hubitat/master/repository.json",
-          "version": null
-        },
-        {
-          "appCount": 2,
-          "category": "Convenience",
-          "communityUrl": "https://community.hubitat.com/t/release-lights-on-motion-plus-dim-before-off-remember-individual-bulb-states-etc/7178",
-          "documentationUrl": null,
-          "driverCount": 0,
-          "id": "manifest:4f05908f120a191c7245",
-          "manifestUrl": "https://raw.githubusercontent.com/RMoRobert/Hubitat/master/apps/LightsOnMotionPlus/packageManifest.json",
-          "name": "Lights on Motion Plus",
-          "publisherDate": "2026-05-17",
-          "repositoryUrl": "https://raw.githubusercontent.com/RMoRobert/Hubitat/master/repository.json",
-          "version": null
-        },
-        {
-          "appCount": 2,
-          "category": "Convenience",
-          "communityUrl": null,
-          "documentationUrl": null,
-          "driverCount": 0,
-          "id": "manifest:a4fa7839b5dabc33ca69",
-          "manifestUrl": "https://raw.githubusercontent.com/RMoRobert/Hubitat/master/apps/OneSwitchAtATime/packageManifest.json",
-          "name": "One Switch at a Time",
-          "publisherDate": "2023-07-06",
-          "repositoryUrl": "https://raw.githubusercontent.com/RMoRobert/Hubitat/master/repository.json",
-          "version": null
-        },
-        {
-          "appCount": 0,
-          "category": "Control",
-          "communityUrl": null,
-          "documentationUrl": "https://community.hubitat.com/t/release-zooz-zen34/123044",
-          "driverCount": 1,
-          "id": "manifest:78f18ee2ab66d8c6c161",
-          "manifestUrl": "https://raw.githubusercontent.com/RMoRobert/Hubitat/master/drivers/zooz/zooz-zen34-remote-hpmManifest.json",
-          "name": "Zooz ZEN34 (Remote) Community Driver",
-          "publisherDate": "2025-02-09",
-          "repositoryUrl": "https://raw.githubusercontent.com/RMoRobert/Hubitat/master/repository.json",
-          "version": null
-        }
-      ]
-    },
-    {
-      "activity": [],
-      "appCount": 3,
-      "categories": [
-        {
-          "name": "Convenience",
-          "packageCount": 4
-        },
-        {
-          "name": "Integrations",
-          "packageCount": 1
-        },
-        {
-          "name": "Security",
-          "packageCount": 1
-        }
-      ],
-      "currentPackageCount": 6,
-      "currentRank": 35,
-      "driverCount": 5,
-      "id": "contributor:01b31c19dd0b37a99e0a",
-      "name": "Aaron Ward",
-      "observedActivityCount": 0,
-      "packages": [
-        {
-          "appCount": 0,
-          "category": "Convenience",
-          "communityUrl": null,
-          "documentationUrl": null,
-          "driverCount": 1,
-          "id": "manifest:939609c8e3cc8ad9b9dd",
-          "manifestUrl": "https://raw.githubusercontent.com/PrayerfulDrop/Hubitat/master/drivers/eco.json",
-          "name": "EcoLink Contact Sensor Custom",
-          "publisherDate": "2019-06-10",
-          "repositoryUrl": "https://raw.githubusercontent.com/PrayerfulDrop/Hubitat/master/repository.json",
-          "version": "1.0.1"
-        },
-        {
-          "appCount": 1,
-          "category": "Integrations",
-          "communityUrl": "https://community.hubitat.com/t/release-irobot-scheduler/22873",
-          "documentationUrl": "https://github.com/PrayerfulDrop/Hubitat/blob/master/Roomba/README.md",
-          "driverCount": 1,
-          "id": "manifest:04806a5fdfc03856e681",
-          "manifestUrl": "https://raw.githubusercontent.com/PrayerfulDrop/Hubitat/master/Roomba/packageManifest.json",
-          "name": "iRobot Scheduler",
-          "publisherDate": "2019-02-10",
-          "repositoryUrl": "https://raw.githubusercontent.com/PrayerfulDrop/Hubitat/master/repository.json",
-          "version": "1.3.6"
-        },
-        {
-          "appCount": 0,
-          "category": "Security",
-          "communityUrl": null,
-          "documentationUrl": null,
-          "driverCount": 1,
-          "id": "manifest:aa98466a69722abe2b97",
-          "manifestUrl": "https://raw.githubusercontent.com/PrayerfulDrop/Hubitat/master/drivers/kiddie.json",
-          "name": "Kiddie Fire Alarm Driver",
-          "publisherDate": "2019-06-10",
-          "repositoryUrl": "https://raw.githubusercontent.com/PrayerfulDrop/Hubitat/master/repository.json",
-          "version": "1.0.2"
-        },
-        {
-          "appCount": 1,
-          "category": "Convenience",
-          "communityUrl": "https://community.hubitat.com/t/release-noaa-weather-alerts/50588",
-          "documentationUrl": "https://github.com/imnotbob/Hubitat-4/blob/master/NOAA/README.md",
-          "driverCount": 1,
-          "id": "manifest:6e92340ec72d137608b7",
-          "manifestUrl": "https://raw.githubusercontent.com/imnotbob/Hubitat-4/master/NOAA/packageManifest.json",
-          "name": "NOAA Weather Alerts (Latest)",
-          "publisherDate": "2026-05-19",
-          "repositoryUrl": "https://raw.githubusercontent.com/imnotbob/Hubitat-Intesis/master/repository.json",
-          "version": "4.0.022"
-        },
-        {
-          "appCount": 0,
-          "category": "Convenience",
-          "communityUrl": null,
-          "documentationUrl": null,
-          "driverCount": 1,
-          "id": "manifest:d0fe2272e529d82a25a9",
-          "manifestUrl": "https://raw.githubusercontent.com/PrayerfulDrop/Hubitat/master/drivers/salt.json",
-          "name": "Salt Tank MQTT Driver",
-          "publisherDate": "2019-06-10",
-          "repositoryUrl": "https://raw.githubusercontent.com/PrayerfulDrop/Hubitat/master/repository.json",
-          "version": "1.0.6"
-        },
-        {
-          "appCount": 1,
-          "category": "Convenience",
-          "communityUrl": "https://community.hubitat.com/t/release-you-got-mail/17946",
-          "documentationUrl": null,
-          "driverCount": 0,
-          "id": "manifest:86f794f6af8d1088e219",
-          "manifestUrl": "https://raw.githubusercontent.com/PrayerfulDrop/Hubitat/master/You%20Got%20Mail/packageManifest.json",
-          "name": "You Got Mail",
-          "publisherDate": "2019-06-10",
-          "repositoryUrl": "https://raw.githubusercontent.com/PrayerfulDrop/Hubitat/master/repository.json",
-          "version": "1.0.7"
-        }
-      ]
-    },
-    {
-      "activity": [
-        {
           "category": "Notifications",
           "changeTypes": [
             "ADDED"
@@ -16093,6 +15644,20 @@ window.CONTRIBUTOR_ACTIVITY = {
           "packageId": "manifest:563018ccd0524c56d8c3",
           "packageName": "YoLink™ Local Hub Connector",
           "summary": "YoLink™ Local Hub Connector: updated, changed source location, changed declared definitions."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:4bdbaa072e08e19b3ee534aa",
+          "observedAt": "2026-12-17T06:13:58Z",
+          "observedCommit": null,
+          "packageId": "manifest:b17528ac4b6d52d17d94",
+          "packageName": "LinknLink eMotion Air",
+          "summary": "LinknLink eMotion Air: added."
         }
       ],
       "appCount": 5,
@@ -16103,19 +15668,19 @@ window.CONTRIBUTOR_ACTIVITY = {
         },
         {
           "name": "Integrations",
-          "packageCount": 4
+          "packageCount": 5
         },
         {
           "name": "Notifications",
           "packageCount": 1
         }
       ],
-      "currentPackageCount": 6,
-      "currentRank": 36,
-      "driverCount": 33,
+      "currentPackageCount": 7,
+      "currentRank": 32,
+      "driverCount": 34,
       "id": "contributor:8fa49887fd5ee7f96752",
       "name": "Albert Mulder",
-      "observedActivityCount": 12,
+      "observedActivityCount": 13,
       "packages": [
         {
           "appCount": 0,
@@ -16140,6 +15705,19 @@ window.CONTRIBUTOR_ACTIVITY = {
           "manifestUrl": "https://raw.githubusercontent.com/almulder/Hubitat-Drivers/main/hpm/InvisOutlet.json",
           "name": "INTECULAR™ MQTT Connector",
           "publisherDate": "2026-10-26",
+          "repositoryUrl": "https://raw.githubusercontent.com/almulder/Hubitat-Drivers/refs/heads/main/hpm/repository.json",
+          "version": null
+        },
+        {
+          "appCount": 0,
+          "category": "Integrations",
+          "communityUrl": null,
+          "documentationUrl": "https://github.com/almulder/Hubitat-Drivers/tree/main/LinkNLink",
+          "driverCount": 1,
+          "id": "manifest:b17528ac4b6d52d17d94",
+          "manifestUrl": "https://raw.githubusercontent.com/almulder/Hubitat-Drivers/main/hpm/linknlink-emotion-air.json",
+          "name": "LinknLink eMotion Air",
+          "publisherDate": "2026-12-16",
           "repositoryUrl": "https://raw.githubusercontent.com/almulder/Hubitat-Drivers/refs/heads/main/hpm/repository.json",
           "version": null
         },
@@ -16194,6 +15772,526 @@ window.CONTRIBUTOR_ACTIVITY = {
           "publisherDate": "2026-12-04",
           "repositoryUrl": "https://raw.githubusercontent.com/almulder/Hubitat-Drivers/refs/heads/main/hpm/repository.json",
           "version": null
+        }
+      ]
+    },
+    {
+      "activity": [
+        {
+          "category": "Utilities",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:6a7f05bb92e1e8ab489e0228",
+          "observedAt": "2026-11-15T06:51:49Z",
+          "observedCommit": null,
+          "packageId": "manifest:16c1c97ed4080134e9af",
+          "packageName": "PC Sleep and Wake Controller",
+          "summary": "PC Sleep and Wake Controller: added."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:9e5f9dd5789f80efbfc2e51c",
+          "observedAt": "2026-11-15T06:51:49Z",
+          "observedCommit": null,
+          "packageId": "manifest:2f745aeadadbe76da68a",
+          "packageName": "WiMeter Cloud Bridge Driver",
+          "summary": "WiMeter Cloud Bridge Driver: updated."
+        }
+      ],
+      "appCount": 0,
+      "categories": [
+        {
+          "name": "Integrations",
+          "packageCount": 5
+        },
+        {
+          "name": "Utilities",
+          "packageCount": 2
+        }
+      ],
+      "currentPackageCount": 7,
+      "currentRank": 33,
+      "driverCount": 8,
+      "id": "contributor:f1895a717b4477ee631c",
+      "name": "Aniva",
+      "observedActivityCount": 2,
+      "packages": [
+        {
+          "appCount": 0,
+          "category": "Integrations",
+          "communityUrl": null,
+          "documentationUrl": "https://github.com/aniva/hubitat01/blob/master/DirigeraBridge/README.md",
+          "driverCount": 1,
+          "id": "manifest:89379e8cc8b2a6d37714",
+          "manifestUrl": "https://raw.githubusercontent.com/aniva/hubitat01/master/DirigeraBridge/packageManifest.json",
+          "name": "IKEA DIRIGERA Bridge",
+          "publisherDate": "2026-05-25",
+          "repositoryUrl": "https://raw.githubusercontent.com/aniva/hubitat01/refs/heads/master/repository.json",
+          "version": "1.2.0"
+        },
+        {
+          "appCount": 0,
+          "category": "Integrations",
+          "communityUrl": null,
+          "documentationUrl": "https://github.com/aniva/hubitat01/blob/master/IkeaParasoll/README.md",
+          "driverCount": 1,
+          "id": "manifest:8e8fdc3e51458d6cc408",
+          "manifestUrl": "https://raw.githubusercontent.com/aniva/hubitat01/master/IkeaParasoll/packageManifest.json",
+          "name": "IKEA PARASOLL Matter Zigbee Sensor",
+          "publisherDate": "2026-05-25",
+          "repositoryUrl": "https://raw.githubusercontent.com/aniva/hubitat01/refs/heads/master/repository.json",
+          "version": "2.2.1"
+        },
+        {
+          "appCount": 0,
+          "category": "Integrations",
+          "communityUrl": null,
+          "documentationUrl": "https://github.com/aniva/hubitat01/blob/master/IkeaTimmerflotte/README.md",
+          "driverCount": 1,
+          "id": "manifest:037887a8cbfd2c5ea1ff",
+          "manifestUrl": "https://raw.githubusercontent.com/aniva/hubitat01/master/IkeaTimmerflotte/packageManifest.json",
+          "name": "IKEA TIMMERFLOTTE Matter Sensor",
+          "publisherDate": "2026-01-02",
+          "repositoryUrl": "https://raw.githubusercontent.com/aniva/hubitat01/refs/heads/master/repository.json",
+          "version": "1.0.13"
+        },
+        {
+          "appCount": 0,
+          "category": "Utilities",
+          "communityUrl": null,
+          "documentationUrl": "https://github.com/aniva/hubitat01/blob/master/PCSleepController/README.md",
+          "driverCount": 1,
+          "id": "manifest:16c1c97ed4080134e9af",
+          "manifestUrl": "https://raw.githubusercontent.com/aniva/hubitat01/master/PCSleepController/packageManifest.json",
+          "name": "PC Sleep and Wake Controller",
+          "publisherDate": "2026-11-14",
+          "repositoryUrl": "https://raw.githubusercontent.com/aniva/hubitat01/refs/heads/master/repository.json",
+          "version": "1.0.2"
+        },
+        {
+          "appCount": 0,
+          "category": "Integrations",
+          "communityUrl": null,
+          "documentationUrl": "https://github.com/aniva/hubitat01/blob/master/VindstyrkaTile/README.md",
+          "driverCount": 1,
+          "id": "manifest:0d0fc917c62096b122a4",
+          "manifestUrl": "https://raw.githubusercontent.com/aniva/hubitat01/master/VindstyrkaTile/packageManifest.json",
+          "name": "Vindstyrka Air Quality Tile",
+          "publisherDate": "2026-01-17",
+          "repositoryUrl": "https://raw.githubusercontent.com/aniva/hubitat01/refs/heads/master/repository.json",
+          "version": "2.3.0"
+        },
+        {
+          "appCount": 0,
+          "category": "Utilities",
+          "communityUrl": null,
+          "documentationUrl": "https://github.com/aniva/hubitat01/blob/master/VirtualBattery/README.md",
+          "driverCount": 1,
+          "id": "manifest:8fec75b8796a3f8fbb0a",
+          "manifestUrl": "https://raw.githubusercontent.com/aniva/hubitat01/master/VirtualBattery/packageManifest.json",
+          "name": "Virtual Smart Battery (Mutable)",
+          "publisherDate": "2026-06-01",
+          "repositoryUrl": "https://raw.githubusercontent.com/aniva/hubitat01/refs/heads/master/repository.json",
+          "version": "2.1.7"
+        },
+        {
+          "appCount": 0,
+          "category": "Integrations",
+          "communityUrl": null,
+          "documentationUrl": "https://github.com/aniva/hubitat01/blob/master/WimeterDriver/README.md",
+          "driverCount": 2,
+          "id": "manifest:2f745aeadadbe76da68a",
+          "manifestUrl": "https://raw.githubusercontent.com/aniva/hubitat01/master/WimeterDriver/packageManifest.json",
+          "name": "WiMeter Cloud Bridge Driver",
+          "publisherDate": "2026-11-02",
+          "repositoryUrl": "https://raw.githubusercontent.com/aniva/hubitat01/refs/heads/master/repository.json",
+          "version": "4.30"
+        }
+      ]
+    },
+    {
+      "activity": [
+        {
+          "category": "Uncategorised",
+          "changeTypes": [
+            "DECLARED_DEFINITIONS_CHANGED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:d04f4188695e6009bbad4997",
+          "observedAt": "2026-09-08T01:59:37Z",
+          "observedCommit": null,
+          "packageId": "hpm:245d904c-d8a4-4c35-8788-6fb5f8962335",
+          "packageName": "AverageThis",
+          "summary": "AverageThis: changed declared definitions."
+        },
+        {
+          "category": "Uncategorised",
+          "changeTypes": [
+            "DECLARED_DEFINITIONS_CHANGED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:ef7e6c38a0d035d0a07ef59e",
+          "observedAt": "2026-09-09T02:04:35Z",
+          "observedCommit": null,
+          "packageId": "hpm:245d904c-d8a4-4c35-8788-6fb5f8962335",
+          "packageName": "AverageThis",
+          "summary": "AverageThis: changed declared definitions."
+        }
+      ],
+      "appCount": 8,
+      "categories": [
+        {
+          "name": "Uncategorised",
+          "packageCount": 7
+        }
+      ],
+      "currentPackageCount": 7,
+      "currentRank": 34,
+      "driverCount": 4,
+      "id": "contributor:0f0655b75747be44393e",
+      "name": "csteele",
+      "observedActivityCount": 2,
+      "packages": [
+        {
+          "appCount": 4,
+          "category": "Uncategorised",
+          "communityUrl": "https://community.hubitat.com/t/release-auto-off-another-choice-to-automatically-turn-off-devices-after-set-amount-of-time-on/52905",
+          "documentationUrl": "https://github.com/HubitatCommunity/Auto_Off/blob/main/README.md",
+          "driverCount": 0,
+          "id": "hpm:7ff58c4c-4ee9-4089-a2ff-a178e248bdc2",
+          "manifestUrl": "https://raw.githubusercontent.com/HubitatCommunity/Auto_Off/main/docs/Auto_Off.json",
+          "name": "Auto_Off",
+          "publisherDate": "2020-10-11",
+          "repositoryUrl": "https://raw.githubusercontent.com/csteele-PD/Hubitat-public/master/repo.json",
+          "version": null
+        },
+        {
+          "appCount": 0,
+          "category": "Uncategorised",
+          "communityUrl": "https://community.hubitat.com/t/release-auto-off-another-choice-to-automatically-turn-off-devices-after-set-amount-of-time-on/52905",
+          "documentationUrl": "https://github.com/HubitatCommunity/Auto_Off/blob/main/README.md",
+          "driverCount": 0,
+          "id": "hpm:130db2f2-69b0-45a6-b27f-1416ea30ee33",
+          "manifestUrl": "https://raw.githubusercontent.com/HubitatCommunity/Auto_Off/main/docs/Auto_OffBundle.json",
+          "name": "Auto_Off Bundle",
+          "publisherDate": "2020-10-11",
+          "repositoryUrl": "https://raw.githubusercontent.com/csteele-PD/Hubitat-public/master/repo.json",
+          "version": null
+        },
+        {
+          "appCount": 3,
+          "category": "Uncategorised",
+          "communityUrl": null,
+          "documentationUrl": "https://github.com/HubitatCommunity/AverageThis/blob/master/README.md",
+          "driverCount": 0,
+          "id": "hpm:245d904c-d8a4-4c35-8788-6fb5f8962335",
+          "manifestUrl": "https://raw.githubusercontent.com/HubitatCommunity/AverageThis/master/docs/AverageThis.json",
+          "name": "AverageThis",
+          "publisherDate": "2020-10-11",
+          "repositoryUrl": "https://raw.githubusercontent.com/csteele-PD/Hubitat-public/master/repo.json",
+          "version": null
+        },
+        {
+          "appCount": 0,
+          "category": "Uncategorised",
+          "communityUrl": null,
+          "documentationUrl": "http://www.quicksmart.com/qs_etherrain.html",
+          "driverCount": 2,
+          "id": "hpm:026cd1b9-b963-4852-80a5-07328d34d4d7",
+          "manifestUrl": "https://raw.githubusercontent.com/csteele-PD/Hubitat-public/master/EtherRain/packageManifest.json",
+          "name": "EtherRain",
+          "publisherDate": "2023-10-05",
+          "repositoryUrl": "https://raw.githubusercontent.com/csteele-PD/Hubitat-public/master/repo.json",
+          "version": "2.0.1"
+        },
+        {
+          "appCount": 0,
+          "category": "Uncategorised",
+          "communityUrl": null,
+          "documentationUrl": null,
+          "driverCount": 1,
+          "id": "hpm:026cd1b9-b963-4852-80a5-07328e34d4d7",
+          "manifestUrl": "https://raw.githubusercontent.com/csteele-PD/Hubitat-public/refs/heads/master/GenericMatterOutlet/packageManifest.json",
+          "name": "Generic Matter Outlet",
+          "publisherDate": "2026-01-23",
+          "repositoryUrl": "https://raw.githubusercontent.com/csteele-PD/Hubitat-public/master/repo.json",
+          "version": "1.0.0"
+        },
+        {
+          "appCount": 1,
+          "category": "Uncategorised",
+          "communityUrl": null,
+          "documentationUrl": "https://github.com/HubitatCommunity/GetAttributeApp/blob/master/README.md",
+          "driverCount": 0,
+          "id": "hpm:1d32f650-bbe7-4700-9596-83dff854e698",
+          "manifestUrl": "https://raw.githubusercontent.com/HubitatCommunity/GetAttributeApp/master/docs/GetAttributeApp.json",
+          "name": "GetAttributeApp",
+          "publisherDate": "2020-02-07",
+          "repositoryUrl": "https://raw.githubusercontent.com/csteele-PD/Hubitat-public/master/repo.json",
+          "version": "0.4.4"
+        },
+        {
+          "appCount": 0,
+          "category": "Uncategorised",
+          "communityUrl": null,
+          "documentationUrl": null,
+          "driverCount": 1,
+          "id": "hpm:05dde39b-e9a8-4589-8d43-77e7556a20fe",
+          "manifestUrl": "https://raw.githubusercontent.com/HubitatCommunity/HoneywellThermo-TCC/master/docs/HoneywellThermo-TCC.json",
+          "name": "HoneywellThermo-TCC Driver",
+          "publisherDate": "2023-09-06",
+          "repositoryUrl": "https://raw.githubusercontent.com/csteele-PD/Hubitat-public/master/repo.json",
+          "version": "1.3.27"
+        }
+      ]
+    },
+    {
+      "activity": [
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:e724dac3fef7637595273de4",
+          "observedAt": "2026-10-13T06:56:06Z",
+          "observedCommit": null,
+          "packageId": "manifest:36111776ff7d14f571dd",
+          "packageName": "CoCoHue (Hue Bridge Integration)",
+          "summary": "CoCoHue (Hue Bridge Integration): updated."
+        }
+      ],
+      "appCount": 11,
+      "categories": [
+        {
+          "name": "Control",
+          "packageCount": 1
+        },
+        {
+          "name": "Convenience",
+          "packageCount": 2
+        },
+        {
+          "name": "Integrations",
+          "packageCount": 1
+        },
+        {
+          "name": "Utility",
+          "packageCount": 3
+        }
+      ],
+      "currentPackageCount": 7,
+      "currentRank": 35,
+      "driverCount": 11,
+      "id": "contributor:d322f323ee1e799e2f34",
+      "name": "Robert Morris",
+      "observedActivityCount": 1,
+      "packages": [
+        {
+          "appCount": 1,
+          "category": "Integrations",
+          "communityUrl": "https://community.hubitat.com/t/release-cocohue-hue-bridge-integration-including-scenes/27978",
+          "documentationUrl": null,
+          "driverCount": 10,
+          "id": "manifest:36111776ff7d14f571dd",
+          "manifestUrl": "https://raw.githubusercontent.com/HubitatCommunity/CoCoHue/master/packageManifest.json",
+          "name": "CoCoHue (Hue Bridge Integration)",
+          "publisherDate": "2026-10-11",
+          "repositoryUrl": "https://raw.githubusercontent.com/RMoRobert/Hubitat/master/repository.json",
+          "version": null
+        },
+        {
+          "appCount": 2,
+          "category": "Utility",
+          "communityUrl": null,
+          "documentationUrl": null,
+          "driverCount": 0,
+          "id": "manifest:0ce8c1e1e2186983c649",
+          "manifestUrl": "https://raw.githubusercontent.com/RMoRobert/Hubitat/master/apps/DeviceActivityCheck/packageManifest.json",
+          "name": "Device Activity Check",
+          "publisherDate": "2026-06-21",
+          "repositoryUrl": "https://raw.githubusercontent.com/RMoRobert/Hubitat/master/repository.json",
+          "version": null
+        },
+        {
+          "appCount": 2,
+          "category": "Utility",
+          "communityUrl": null,
+          "documentationUrl": null,
+          "driverCount": 0,
+          "id": "manifest:995622bf5e9c99234f17",
+          "manifestUrl": "https://raw.githubusercontent.com/RMoRobert/Hubitat/master/apps/DeviceStatusAnnouncer/packageManifest.json",
+          "name": "Device Status Announcer",
+          "publisherDate": "2026-08-09",
+          "repositoryUrl": "https://raw.githubusercontent.com/RMoRobert/Hubitat/master/repository.json",
+          "version": null
+        },
+        {
+          "appCount": 2,
+          "category": "Utility",
+          "communityUrl": null,
+          "documentationUrl": null,
+          "driverCount": 0,
+          "id": "manifest:57f914089aaaaf51ec95",
+          "manifestUrl": "https://raw.githubusercontent.com/RMoRobert/Hubitat/master/apps/DimmerButtonController/packageManifest.json",
+          "name": "Dimmer Button Controller",
+          "publisherDate": "2026-05-17",
+          "repositoryUrl": "https://raw.githubusercontent.com/RMoRobert/Hubitat/master/repository.json",
+          "version": null
+        },
+        {
+          "appCount": 2,
+          "category": "Convenience",
+          "communityUrl": "https://community.hubitat.com/t/release-lights-on-motion-plus-dim-before-off-remember-individual-bulb-states-etc/7178",
+          "documentationUrl": null,
+          "driverCount": 0,
+          "id": "manifest:4f05908f120a191c7245",
+          "manifestUrl": "https://raw.githubusercontent.com/RMoRobert/Hubitat/master/apps/LightsOnMotionPlus/packageManifest.json",
+          "name": "Lights on Motion Plus",
+          "publisherDate": "2026-05-17",
+          "repositoryUrl": "https://raw.githubusercontent.com/RMoRobert/Hubitat/master/repository.json",
+          "version": null
+        },
+        {
+          "appCount": 2,
+          "category": "Convenience",
+          "communityUrl": null,
+          "documentationUrl": null,
+          "driverCount": 0,
+          "id": "manifest:a4fa7839b5dabc33ca69",
+          "manifestUrl": "https://raw.githubusercontent.com/RMoRobert/Hubitat/master/apps/OneSwitchAtATime/packageManifest.json",
+          "name": "One Switch at a Time",
+          "publisherDate": "2023-07-06",
+          "repositoryUrl": "https://raw.githubusercontent.com/RMoRobert/Hubitat/master/repository.json",
+          "version": null
+        },
+        {
+          "appCount": 0,
+          "category": "Control",
+          "communityUrl": null,
+          "documentationUrl": "https://community.hubitat.com/t/release-zooz-zen34/123044",
+          "driverCount": 1,
+          "id": "manifest:78f18ee2ab66d8c6c161",
+          "manifestUrl": "https://raw.githubusercontent.com/RMoRobert/Hubitat/master/drivers/zooz/zooz-zen34-remote-hpmManifest.json",
+          "name": "Zooz ZEN34 (Remote) Community Driver",
+          "publisherDate": "2025-02-09",
+          "repositoryUrl": "https://raw.githubusercontent.com/RMoRobert/Hubitat/master/repository.json",
+          "version": null
+        }
+      ]
+    },
+    {
+      "activity": [],
+      "appCount": 3,
+      "categories": [
+        {
+          "name": "Convenience",
+          "packageCount": 4
+        },
+        {
+          "name": "Integrations",
+          "packageCount": 1
+        },
+        {
+          "name": "Security",
+          "packageCount": 1
+        }
+      ],
+      "currentPackageCount": 6,
+      "currentRank": 36,
+      "driverCount": 5,
+      "id": "contributor:01b31c19dd0b37a99e0a",
+      "name": "Aaron Ward",
+      "observedActivityCount": 0,
+      "packages": [
+        {
+          "appCount": 0,
+          "category": "Convenience",
+          "communityUrl": null,
+          "documentationUrl": null,
+          "driverCount": 1,
+          "id": "manifest:939609c8e3cc8ad9b9dd",
+          "manifestUrl": "https://raw.githubusercontent.com/PrayerfulDrop/Hubitat/master/drivers/eco.json",
+          "name": "EcoLink Contact Sensor Custom",
+          "publisherDate": "2019-06-10",
+          "repositoryUrl": "https://raw.githubusercontent.com/PrayerfulDrop/Hubitat/master/repository.json",
+          "version": "1.0.1"
+        },
+        {
+          "appCount": 1,
+          "category": "Integrations",
+          "communityUrl": "https://community.hubitat.com/t/release-irobot-scheduler/22873",
+          "documentationUrl": "https://github.com/PrayerfulDrop/Hubitat/blob/master/Roomba/README.md",
+          "driverCount": 1,
+          "id": "manifest:04806a5fdfc03856e681",
+          "manifestUrl": "https://raw.githubusercontent.com/PrayerfulDrop/Hubitat/master/Roomba/packageManifest.json",
+          "name": "iRobot Scheduler",
+          "publisherDate": "2019-02-10",
+          "repositoryUrl": "https://raw.githubusercontent.com/PrayerfulDrop/Hubitat/master/repository.json",
+          "version": "1.3.6"
+        },
+        {
+          "appCount": 0,
+          "category": "Security",
+          "communityUrl": null,
+          "documentationUrl": null,
+          "driverCount": 1,
+          "id": "manifest:aa98466a69722abe2b97",
+          "manifestUrl": "https://raw.githubusercontent.com/PrayerfulDrop/Hubitat/master/drivers/kiddie.json",
+          "name": "Kiddie Fire Alarm Driver",
+          "publisherDate": "2019-06-10",
+          "repositoryUrl": "https://raw.githubusercontent.com/PrayerfulDrop/Hubitat/master/repository.json",
+          "version": "1.0.2"
+        },
+        {
+          "appCount": 1,
+          "category": "Convenience",
+          "communityUrl": "https://community.hubitat.com/t/release-noaa-weather-alerts/50588",
+          "documentationUrl": "https://github.com/imnotbob/Hubitat-4/blob/master/NOAA/README.md",
+          "driverCount": 1,
+          "id": "manifest:6e92340ec72d137608b7",
+          "manifestUrl": "https://raw.githubusercontent.com/imnotbob/Hubitat-4/master/NOAA/packageManifest.json",
+          "name": "NOAA Weather Alerts (Latest)",
+          "publisherDate": "2026-05-19",
+          "repositoryUrl": "https://raw.githubusercontent.com/imnotbob/Hubitat-Intesis/master/repository.json",
+          "version": "4.0.022"
+        },
+        {
+          "appCount": 0,
+          "category": "Convenience",
+          "communityUrl": null,
+          "documentationUrl": null,
+          "driverCount": 1,
+          "id": "manifest:d0fe2272e529d82a25a9",
+          "manifestUrl": "https://raw.githubusercontent.com/PrayerfulDrop/Hubitat/master/drivers/salt.json",
+          "name": "Salt Tank MQTT Driver",
+          "publisherDate": "2019-06-10",
+          "repositoryUrl": "https://raw.githubusercontent.com/PrayerfulDrop/Hubitat/master/repository.json",
+          "version": "1.0.6"
+        },
+        {
+          "appCount": 1,
+          "category": "Convenience",
+          "communityUrl": "https://community.hubitat.com/t/release-you-got-mail/17946",
+          "documentationUrl": null,
+          "driverCount": 0,
+          "id": "manifest:86f794f6af8d1088e219",
+          "manifestUrl": "https://raw.githubusercontent.com/PrayerfulDrop/Hubitat/master/You%20Got%20Mail/packageManifest.json",
+          "name": "You Got Mail",
+          "publisherDate": "2019-06-10",
+          "repositoryUrl": "https://raw.githubusercontent.com/PrayerfulDrop/Hubitat/master/repository.json",
+          "version": "1.0.7"
         }
       ]
     },
@@ -17191,6 +17289,20 @@ window.CONTRIBUTOR_ACTIVITY = {
           "packageId": "hpm:b7e9c4a2-8d3f-4b1e-a5c6-9f0e2d1a3b8c",
           "packageName": "Home Connect Integration V3",
           "summary": "Home Connect Integration V3: updated."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:1784e953b1b2940bb9dd8ec2",
+          "observedAt": "2026-12-17T06:13:58Z",
+          "observedCommit": null,
+          "packageId": "hpm:b7e9c4a2-8d3f-4b1e-a5c6-9f0e2d1a3b8c",
+          "packageName": "Home Connect Integration V3",
+          "summary": "Home Connect Integration V3: updated."
         }
       ],
       "appCount": 3,
@@ -17217,7 +17329,7 @@ window.CONTRIBUTOR_ACTIVITY = {
       "driverCount": 18,
       "id": "contributor:56df602a3780b5728c97",
       "name": "Craig Dewar",
-      "observedActivityCount": 6,
+      "observedActivityCount": 7,
       "packages": [
         {
           "appCount": 1,
@@ -17228,9 +17340,9 @@ window.CONTRIBUTOR_ACTIVITY = {
           "id": "hpm:b7e9c4a2-8d3f-4b1e-a5c6-9f0e2d1a3b8c",
           "manifestUrl": "https://raw.githubusercontent.com/craigde/hubitat-homeconnect-v3/main/packageManifest.json",
           "name": "Home Connect Integration V3",
-          "publisherDate": "2026-12-02",
+          "publisherDate": "2026-12-14",
           "repositoryUrl": "https://raw.githubusercontent.com/craigde/hubitat-package-manager/master/repository.json",
-          "version": "3.3.26"
+          "version": "3.3.27"
         },
         {
           "appCount": 1,
@@ -18101,6 +18213,34 @@ window.CONTRIBUTOR_ACTIVITY = {
           "packageId": "hpm:4d7a2e91-0c35-4b8f-a6e2-9f1c3b5d7e80",
           "packageName": "HAI Engine",
           "summary": "HAI Engine: updated."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:338b7b9c0cdfa5b6b046db53",
+          "observedAt": "2026-12-17T06:13:58Z",
+          "observedCommit": null,
+          "packageId": "hpm:09e55dc6-79f7-4c6e-91e6-48ca516b83bf",
+          "packageName": "Automation Map",
+          "summary": "Automation Map: updated."
+        },
+        {
+          "category": "Automations",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:a0ed8d59d4af353079e5919b",
+          "observedAt": "2026-12-17T06:13:58Z",
+          "observedCommit": null,
+          "packageId": "hpm:4d7a2e91-0c35-4b8f-a6e2-9f1c3b5d7e80",
+          "packageName": "HAI Engine",
+          "summary": "HAI Engine: updated."
         }
       ],
       "appCount": 7,
@@ -18131,7 +18271,7 @@ window.CONTRIBUTOR_ACTIVITY = {
       "driverCount": 10,
       "id": "contributor:eeb2e858a103a96d7ff9",
       "name": "Gordon Thelander",
-      "observedActivityCount": 34,
+      "observedActivityCount": 36,
       "packages": [
         {
           "appCount": 1,
@@ -18144,7 +18284,7 @@ window.CONTRIBUTOR_ACTIVITY = {
           "name": "Automation Map",
           "publisherDate": "2026-11-01",
           "repositoryUrl": "https://raw.githubusercontent.com/GordonThelander/hubitat-LIFX-Light-Manager/main/repository.json",
-          "version": "2.4.61"
+          "version": "2.4.69"
         },
         {
           "appCount": 0,
@@ -18168,9 +18308,9 @@ window.CONTRIBUTOR_ACTIVITY = {
           "id": "hpm:4d7a2e91-0c35-4b8f-a6e2-9f1c3b5d7e80",
           "manifestUrl": "https://raw.githubusercontent.com/GordonThelander/HAI-Engine/main/packageManifest.json",
           "name": "HAI Engine",
-          "publisherDate": "2026-12-16",
+          "publisherDate": "2026-12-17",
           "repositoryUrl": "https://raw.githubusercontent.com/GordonThelander/hubitat-LIFX-Light-Manager/main/repository.json",
-          "version": "1.0.7"
+          "version": "1.0.8"
         },
         {
           "appCount": 1,
@@ -19906,6 +20046,21 @@ window.CONTRIBUTOR_ACTIVITY = {
           "packageId": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
           "packageName": "Sonos Advanced Controller",
           "summary": "Sonos Advanced Controller: updated, changed source location."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "SOURCE_LOCATION_CHANGED",
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:3f36eb19b0413a17923b98f9",
+          "observedAt": "2026-12-17T06:13:58Z",
+          "observedCommit": null,
+          "packageId": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
+          "packageName": "Sonos Advanced Controller",
+          "summary": "Sonos Advanced Controller: updated, changed source location."
         }
       ],
       "appCount": 7,
@@ -19936,7 +20091,7 @@ window.CONTRIBUTOR_ACTIVITY = {
       "driverCount": 16,
       "id": "contributor:2a573f71ae22762e7fa8",
       "name": "Daniel Winks",
-      "observedActivityCount": 26,
+      "observedActivityCount": 27,
       "packages": [
         {
           "appCount": 1,
@@ -19986,9 +20141,9 @@ window.CONTRIBUTOR_ACTIVITY = {
           "id": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
           "manifestUrl": "https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json",
           "name": "Sonos Advanced Controller",
-          "publisherDate": "2026-12-08",
+          "publisherDate": "2026-12-17",
           "repositoryUrl": "https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/repository.json",
-          "version": "0.20.4"
+          "version": "0.20.6"
         },
         {
           "appCount": 0,
@@ -30201,6 +30356,20 @@ window.CONTRIBUTOR_ACTIVITY = {
           "packageId": "hpm:f2f5af6b-3729-41a2-8292-48d36b485b52",
           "packageName": "Flair Vents",
           "summary": "Flair Vents: updated."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:1679353e2080b0b313f7be11",
+          "observedAt": "2026-12-17T06:13:58Z",
+          "observedCommit": null,
+          "packageId": "hpm:f2f5af6b-3729-41a2-8292-48d36b485b52",
+          "packageName": "Flair Vents",
+          "summary": "Flair Vents: updated."
         }
       ],
       "appCount": 0,
@@ -30215,7 +30384,7 @@ window.CONTRIBUTOR_ACTIVITY = {
       "driverCount": 0,
       "id": "contributor:35b6f68997baedd17771",
       "name": "Jaime Botero",
-      "observedActivityCount": 4,
+      "observedActivityCount": 5,
       "packages": [
         {
           "appCount": 0,
@@ -30226,9 +30395,9 @@ window.CONTRIBUTOR_ACTIVITY = {
           "id": "hpm:f2f5af6b-3729-41a2-8292-48d36b485b52",
           "manifestUrl": "https://raw.githubusercontent.com/ljbotero/hubitat-flair-vents/main/packageManifest.json",
           "name": "Flair Vents",
-          "publisherDate": "2026-11-29",
+          "publisherDate": "2026-12-16",
           "repositoryUrl": "https://raw.githubusercontent.com/ljbotero/hubitat-flair-vents/main/repository.json",
-          "version": "0.235"
+          "version": "0.242"
         }
       ]
     },
@@ -31744,6 +31913,20 @@ window.CONTRIBUTOR_ACTIVITY = {
           "packageId": "manifest:7afca99889f23291349b",
           "packageName": "MCP Rule Server",
           "summary": "MCP Rule Server: updated."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:f7a0c3fbe1e4e5248b418846",
+          "observedAt": "2026-12-17T06:13:58Z",
+          "observedCommit": null,
+          "packageId": "manifest:7afca99889f23291349b",
+          "packageName": "MCP Rule Server",
+          "summary": "MCP Rule Server: updated."
         }
       ],
       "appCount": 2,
@@ -31758,7 +31941,7 @@ window.CONTRIBUTOR_ACTIVITY = {
       "driverCount": 0,
       "id": "contributor:d39995a25b561fdfb85a",
       "name": "kingpanther13",
-      "observedActivityCount": 67,
+      "observedActivityCount": 68,
       "packages": [
         {
           "appCount": 2,
@@ -31769,9 +31952,9 @@ window.CONTRIBUTOR_ACTIVITY = {
           "id": "manifest:7afca99889f23291349b",
           "manifestUrl": "https://raw.githubusercontent.com/kingpanther13/Hubitat-local-MCP-server/main/packageManifest.json",
           "name": "MCP Rule Server",
-          "publisherDate": "2026-12-15",
+          "publisherDate": "2026-12-16",
           "repositoryUrl": "https://raw.githubusercontent.com/kingpanther13/Hubitat-local-MCP-server/main/repository.json",
-          "version": "5.4.6"
+          "version": "5.4.7"
         }
       ]
     },
@@ -35193,13 +35376,13 @@ window.CONTRIBUTOR_ACTIVITY = {
     }
   ],
   "currentContributorCount": 275,
-  "currentPackageCount": 1012,
+  "currentPackageCount": 1013,
   "dataset": "contributor-activity",
   "history": {
-    "attributedEventCount": 1154,
-    "eventCount": 1152,
+    "attributedEventCount": 1166,
+    "eventCount": 1164,
     "firstObservedAt": "2026-08-13T08:50:24Z",
-    "lastObservedAt": "2026-12-16T11:51:13Z"
+    "lastObservedAt": "2026-12-17T06:13:58Z"
   },
   "method": {
     "aliases": "not merged without explicit reviewed evidence",
@@ -35211,9 +35394,9 @@ window.CONTRIBUTOR_ACTIVITY = {
     "ranking": "unique packages in the current successful community package snapshot"
   },
   "observedContributorCount": 280,
-  "rankedPackageCount": 1009,
+  "rankedPackageCount": 1010,
   "schemaVersion": "1.0",
-  "snapshotGenerated": "2026-12-16T11:51:13Z",
+  "snapshotGenerated": "2026-12-17T06:13:58Z",
   "sources": {
     "changes": "package_changes.json",
     "definitions": "definitions.json",
