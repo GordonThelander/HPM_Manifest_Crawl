@@ -1,6 +1,6 @@
 window.NETWORK_EVIDENCE = {
   "counts": {
-    "BOTH": 187,
+    "BOTH": 188,
     "CLOUD": 282,
     "INSUFFICIENT": 327,
     "LAN": 217
@@ -13,7 +13,7 @@ window.NETWORK_EVIDENCE = {
     "observed": "literal external hosts after a source definition and Hubitat LAN primitives found by bounded static analysis",
     "reviewed": "Automation Map dependency conclusions matched using its reviewed rules"
   },
-  "packageCount": 1013,
+  "packageCount": 1014,
   "packages": [
     {
       "author": "Jo Rhett",
@@ -1496,10 +1496,15 @@ window.NETWORK_EVIDENCE = {
       "manifestUrl": "https://www.drdsnell.com/projects/hubitat/drivers/AmbientEcowittWeather.json",
       "name": "Ambient Ecowitt Weather",
       "observed": {
-        "externalHosts": [],
-        "lanPrimitives": [],
-        "sourceFilesAnalysed": 0,
-        "urlLiteralCount": 0
+        "externalHosts": [
+          "api.ambientweather.net",
+          "www.drdsnell.com"
+        ],
+        "lanPrimitives": [
+          "PARSE_LAN_MESSAGE"
+        ],
+        "sourceFilesAnalysed": 2,
+        "urlLiteralCount": 11
       },
       "reviewed": [
         {
@@ -3099,11 +3104,13 @@ window.NETWORK_EVIDENCE = {
       "name": "Blink Drivers",
       "observed": {
         "externalHosts": [
+          "api.oauth.blink.com",
+          "rest-prod.immedia-semi.com",
           "www.drdsnell.com"
         ],
         "lanPrimitives": [],
-        "sourceFilesAnalysed": 8,
-        "urlLiteralCount": 32
+        "sourceFilesAnalysed": 9,
+        "urlLiteralCount": 133
       },
       "reviewed": [],
       "tags": [
@@ -10036,7 +10043,7 @@ window.NETWORK_EVIDENCE = {
         "cloudTag": false,
         "lanTag": false
       },
-      "description": "Monitor all battery-powered Hubitat devices in one clean table-with automatic device discovery, offline/stale detection, drain-rate trends and Critical forecasts, multi-device history comparison, dashboard graph URLs, and customizable alert notifications.",
+      "description": "Monitor all battery-powered Hubitat devices in one clean table-with automatic device discovery, customizable status & drain-trend boundaries, battery-replacement detection, lifetime forecasts, multi-device history comparison, dashboard graph URLs, and customizable alert notifications.",
       "documentationUrl": "https://github.com/rcconsult-hubitat/Hub_Battery_Monitor#readme",
       "id": "hpm:f1a2b3c4-9d8e-4712-8a6b-5c4d3e2f1a09",
       "manifestUrl": "https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Battery_Monitor/main/packageManifest.json",
@@ -10183,7 +10190,7 @@ window.NETWORK_EVIDENCE = {
     },
     {
       "author": "Rasmus Christiansen",
-      "category": "Convenience",
+      "category": "Utility",
       "classification": "INSUFFICIENT",
       "communityUrl": null,
       "declared": {
@@ -12495,24 +12502,33 @@ window.NETWORK_EVIDENCE = {
       "tags": []
     },
     {
-      "author": null,
+      "author": "Eric Maycock",
       "category": "Control",
-      "classification": "INSUFFICIENT",
+      "classification": "BOTH",
       "communityUrl": null,
       "declared": {
         "cloudTag": false,
         "lanTag": false
       },
       "description": "Drivers provided by Inovelli",
-      "documentationUrl": null,
+      "documentationUrl": "https://support.inovelli.com/portal/en/kb/inovelli",
       "id": "manifest:f6ec99d8234b760c1891",
       "manifestUrl": "https://raw.githubusercontent.com/InovelliUSA/Hubitat/master/Drivers/driversG2.json",
       "name": "Inovelli Drivers (Gen 2)",
       "observed": {
-        "externalHosts": [],
-        "lanPrimitives": [],
-        "sourceFilesAnalysed": 0,
-        "urlLiteralCount": 0
+        "externalHosts": [
+          "community-assets.home-assistant.io",
+          "community.inovelli.com",
+          "inov.li",
+          "inovelli-my.sharepoint.com",
+          "nathanfiscus.github.io"
+        ],
+        "lanPrimitives": [
+          "HUB_ACTION",
+          "SEND_HUB_COMMAND"
+        ],
+        "sourceFilesAnalysed": 22,
+        "urlLiteralCount": 84
       },
       "reviewed": [],
       "tags": []
@@ -24345,6 +24361,35 @@ window.NETWORK_EVIDENCE = {
       ]
     },
     {
+      "author": "Jeff Lupien",
+      "category": "Integrations",
+      "classification": "INSUFFICIENT",
+      "communityUrl": null,
+      "declared": {
+        "cloudTag": false,
+        "lanTag": false
+      },
+      "description": "Propane tank level, gallons, price, and delivery status from the Superior Plus Propane US portal",
+      "documentationUrl": "https://github.com/jlupien/hubitat-drivers/tree/master/superior-plus-propane#readme",
+      "id": "manifest:a46696b9eda4013f9a1f",
+      "manifestUrl": "https://raw.githubusercontent.com/jlupien/hubitat-drivers/master/superior-plus-propane/packageManifest.json",
+      "name": "Superior Plus Propane",
+      "observed": {
+        "externalHosts": [],
+        "lanPrimitives": [],
+        "sourceFilesAnalysed": 1,
+        "urlLiteralCount": 5
+      },
+      "reviewed": [],
+      "tags": [
+        "Fuel",
+        "Heating",
+        "Propane",
+        "Superior Plus Propane",
+        "Tank"
+      ]
+    },
+    {
       "author": "Alex Lee Yuk Cheung & Dominick Meglio",
       "category": "Integrations",
       "classification": "CLOUD",
@@ -27824,8 +27869,8 @@ window.NETWORK_EVIDENCE = {
           "www.drdsnell.com"
         ],
         "lanPrimitives": [],
-        "sourceFilesAnalysed": 1,
-        "urlLiteralCount": 8
+        "sourceFilesAnalysed": 2,
+        "urlLiteralCount": 11
       },
       "reviewed": [
         {
@@ -28537,8 +28582,8 @@ window.NETWORK_EVIDENCE = {
           "www.drdsnell.com"
         ],
         "lanPrimitives": [],
-        "sourceFilesAnalysed": 1,
-        "urlLiteralCount": 27
+        "sourceFilesAnalysed": 2,
+        "urlLiteralCount": 30
       },
       "reviewed": [],
       "tags": [
@@ -30521,5 +30566,5 @@ window.NETWORK_EVIDENCE = {
     }
   ],
   "schemaVersion": "1.0",
-  "snapshotGenerated": "2026-12-17T06:13:58Z"
+  "snapshotGenerated": "2026-12-18T05:40:46Z"
 };

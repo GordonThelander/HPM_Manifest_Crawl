@@ -1,9 +1,24 @@
 # HPM package changes - weekly digest
 
-Latest observation: `2026-12-17T06:13:58Z`.
+Latest observation: `2026-12-18T05:40:46Z`.
 
-**68 package change(s):** added 16, broken 2, declared definitions changed 7, source location changed 5, updated 48
+**71 package change(s):** added 14, broken 2, declared definitions changed 12, restored 2, source location changed 7, updated 49
 
+- [WeatherFlow: changed declared definitions.](https://www.drdsnell.com/projects/hubitat/drivers/WeatherFlow.json)
+- [WSM4Hubitat: changed declared definitions.](https://www.drdsnell.com/projects/hubitat/drivers/WSM4Hubitat.json)
+- [Third Reality Custom Drivers: updated.](https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/third_reality_custom_drivers_packaging/packageManifest.json)
+- [Superior Plus Propane: added.](https://raw.githubusercontent.com/jlupien/hubitat-drivers/master/superior-plus-propane/packageManifest.json)
+- [Sonos Advanced Controller: updated, changed source location.](https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json)
+- [MyFuelPortal Propane Integration: updated.](https://raw.githubusercontent.com/mpalermo73/hubitat/main/myfuelportal/packageManifest.json)
+- [MCP Rule Server: updated.](https://raw.githubusercontent.com/kingpanther13/Hubitat-local-MCP-server/main/packageManifest.json)
+- [Inovelli Drivers (Gen 2): updated, changed source location, changed declared definitions, was restored.](https://raw.githubusercontent.com/InovelliUSA/Hubitat/master/Drivers/driversG2.json)
+- [Hub Metric Graphing: updated.](https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Metric_Graphing/main/packageManifest.json)
+- [Hub Flow Builder: updated.](https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Flow_Builder/main/packageManifest.json)
+- [Hub Device Graphing: updated.](https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Device_Graphing/main/packageManifest.json)
+- [Hub Bulk Updater: updated.](https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Bulk_Updater/main/packageManifest.json)
+- [Hub Battery Monitor: updated.](https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Battery_Monitor/main/packageManifest.json)
+- [Blink Drivers: changed declared definitions.](https://www.drdsnell.com/projects/hubitat/drivers/BlinkManifest.json)
+- [Ambient Ecowitt Weather: changed declared definitions, was restored.](https://www.drdsnell.com/projects/hubitat/drivers/AmbientEcowittWeather.json)
 - [WeatherFlow: changed declared definitions.](https://www.drdsnell.com/projects/hubitat/drivers/WeatherFlow.json)
 - [WSM4Hubitat: changed declared definitions.](https://www.drdsnell.com/projects/hubitat/drivers/WSM4Hubitat.json)
 - [Sonos Advanced Controller: updated, changed source location.](https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json)
@@ -60,17 +75,5 @@ Latest observation: `2026-12-17T06:13:58Z`.
 - [Zooz Switches Advanced Drivers: updated.](https://raw.githubusercontent.com/jtp10181/Hubitat/main/packageManifest/zooz-zen-switch-dimmer.json)
 - [MCP Rule Server: updated.](https://raw.githubusercontent.com/kingpanther13/Hubitat-local-MCP-server/main/packageManifest.json)
 - [Bambu Lab Integration: added.](https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Bambu%20Lab%20Integration/packagemanifest.json)
-- [webCoRE: updated.](https://raw.githubusercontent.com/imnotbob/webCoRE/hubitat-patches/HE/packageManager.json)
-- [frient SMSZB-120 Smoke Alarm: added.](https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/drivers/frient/smszb-120/packageManifest.json)
-- [Vacation Lighting Simulator: updated.](https://raw.githubusercontent.com/jedbro/Hubitat-Projects/refs/heads/main/Vacation%20Lighting%20Simulator/packageManifest.json)
-- [Schedule Manager: updated.](https://raw.githubusercontent.com/evcallia/hubitat/refs/heads/main/apps/schedule-manager/hpm-packageManifest.json)
-- [Roborock Integration: updated.](https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Roborock%20Integration/packageManifest.json)
-- [Reolink Integration: updated.](https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Reolink%20Integration/packagemanifest.json)
-- [POPP Radiator Thermostat: added.](https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/drivers/popp/radiator-thermostat/packageManifest.json)
-- [MCP Rule Server: updated.](https://raw.githubusercontent.com/kingpanther13/Hubitat-local-MCP-server/main/packageManifest.json)
-- [Log Monitor: updated.](https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/LogMonitor/packageManifest.json)
-- [Hub Metric Graphing: updated.](https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Metric_Graphing/main/packageManifest.json)
-- [Hub Device Graphing: updated.](https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Device_Graphing/main/packageManifest.json)
-- [Aqara Power Plug H2 EU (SP-P05E): added.](https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/drivers/aqara/h2-power-plug/packageManifest.json)
 
 [Browse the complete changelog](https://github.com/GordonThelander/HPM_Manifest_Crawl/tree/main/site/package-feed)

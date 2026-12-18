@@ -1,12 +1,12 @@
 # Registry validation report
 
-- Snapshot: `2026-12-17T06:13:58Z`
+- Snapshot: `2026-12-18T05:40:46Z`
 - HPM repositories in master list: **233**
 - Repositories fetched successfully: **232**
-- Packages indexed: **1013**
+- Packages indexed: **1014**
 - Source-definition pass completed: **true**
 - Cache used: No - first/network run; 0 network fetches and zero cache hits.
-- Recorded fetch/parse errors: **17**
+- Recorded fetch/parse errors: **13**
 
 ## A. Dead rules
 
@@ -197,7 +197,7 @@ Maker API three-entry false-collision canary: **PASS** if neither `home-assistan
 
 ## G. Unrepresented packages
 
-Total packages not matched by any registry entry: **907**
+Total packages not matched by any registry entry: **908**
 
 Candidate subset below is limited to category `Integrations` or tags containing `LAN` or `Cloud`, as specified.
 
@@ -545,6 +545,7 @@ Candidate subset below is limited to category `Integrations` or tags containing 
 | jlupien | Mitsubishi Comfort | Integrations | Mitsubishi, Comfort, Kumo Cloud, Mini Split, Thermostat, HVAC | https://raw.githubusercontent.com/jlupien/hubitat-drivers/master/mitsubishi-comfort/packageManifest.json |
 | jlupien | PETLIBRO Granary Feeder | Integrations | PETLIBRO, Pet, Feeder, Cat, Dog, Granary | https://raw.githubusercontent.com/jlupien/hubitat-drivers/master/granary-feeder/packageManifest.json |
 | jlupien | Rivian Connect | Integrations | Vehicle, Car, EV, Presence, Rivian, R1S, R1T | https://raw.githubusercontent.com/jlupien/hubitat-drivers/master/rivian-connect/packageManifest.json |
+| jlupien | Superior Plus Propane | Integrations | Superior Plus Propane, Propane, Tank, Fuel, Heating | https://raw.githubusercontent.com/jlupien/hubitat-drivers/master/superior-plus-propane/packageManifest.json |
 | jonozzz | LG ThinQ Connect Integration | Integrations | Cloud, Appliances | https://raw.githubusercontent.com/jonozzz/hubitat-thinqconnect/refs/heads/main/packageManifest.json |
 | jrfarrar | Garadget Guardian | Integrations |  | https://raw.githubusercontent.com/jrfarrar/hubitat/master/Apps/GaradgetGuardian/garadgetguardian.json |
 | jrfarrar | Garadget MQTT Driver | Integrations |  | https://raw.githubusercontent.com/jrfarrar/hubitat/master/devicehandlers/garadgetMQTT/garadgetmqtt.json |
@@ -613,7 +614,6 @@ Candidate subset below is limited to category `Integrations` or tags containing 
 | --- | --- | --- |
 | manifest | https://raw.githubusercontent.com/GaryMilne/Hubitat-TileBuilder/main/packageManifestTileBuilder.json | JSON parse error: JSONDecodeError: Illegal trailing comma before end of object: line 61 column 139 (char 3182) |
 | manifest | https://raw.githubusercontent.com/HubitatCommunity/Hubitat-BetterLaundryMonitor/master/docs/Hubitat-BetterLaundryMonitor.json | JSON parse error: JSONDecodeError: Invalid control character at: line 3 column 89 (char 139) |
-| manifest | https://raw.githubusercontent.com/InovelliUSA/Hubitat/master/Drivers/driversG2.json | JSON parse error: JSONDecodeError: Expecting ',' delimiter: line 224 column 2 (char 9603) |
 | repository | http://hubconnect.hubitatcommunity.com/HPM/HubConnectManifest.json | non-HTTPS URL rejected: http://hubconnect.hubitatcommunity.com/HPM/HubConnectManifest.json |
 | source | https://raw.githubusercontent.com/JeffreyZimms/Home-Environment-Aggregator/main/Home_Environment_Aggregator_and_Logic.groovy | HTTP 404 |
 | source | https://raw.githubusercontent.com/brianblank/HubitatHaywardAquaConnect/main/src/driver-HaywardTemperatureSensor.groovy | UTF-8 decode error: 'utf-8' codec can't decode byte 0xb0 in position 599: invalid start byte |
@@ -625,9 +625,6 @@ Candidate subset below is limited to category `Integrations` or tags containing 
 | source | https://raw.githubusercontent.com/kkossev/Hubitat/development/Drivers/Tuya%20Zigbee%20Rain%20Sensor/Tuya_Zigbee_Rain_Sensor_lib_included.groovy | UTF-8 decode error: 'utf-8' codec can't decode byte 0x95 in position 187896: invalid start byte |
 | source | https://raw.githubusercontent.com/lgkahn/hubitat/master/myct100.groovy | UTF-8 decode error: 'utf-8' codec can't decode byte 0xb0 in position 4081: invalid start byte |
 | source | https://raw.githubusercontent.com/lgkahn/hubitat/master/stg814v4.groovey | UTF-8 decode error: 'utf-8' codec can't decode byte 0xb0 in position 4245: invalid start byte |
-| source | https://www.drdsnell.com/projects/hubitat/drivers/AmbientEcowittWeather.groovy | <urlopen error [Errno 111] Connection refused> |
-| source | https://www.drdsnell.com/projects/hubitat/drivers/BlinkAPI.groovy | <urlopen error [Errno 111] Connection refused> |
-| source | https://www.drdsnell.com/projects/hubitat/drivers/WeatherSensorChild.groovy | <urlopen error [Errno 111] Connection refused> |
 
 ## Summary
 
@@ -640,8 +637,8 @@ Candidate subset below is limited to category `Integrations` or tags containing 
 | E. Schema defects | 0 |
 | F1. Duplicate identifiers | 0 |
 | F2. Genuine overlap pairs | 6 |
-| G. Unrepresented packages | 907 |
-| G candidate subset | 403 |
+| G. Unrepresented packages | 908 |
+| G candidate subset | 404 |
 
 ## H. Enrichment summary
 
@@ -651,13 +648,13 @@ The source pass is static and non-executing. Observations are implementation fac
 
 | Measure | Count |
 | --- | --- |
-| Distinct source URLs | 2461 |
-| Source URLs fetched | 2448 |
-| Source URLs failed | 13 |
-| Components attempted | 2477 |
-| Components fetched | 2462 |
-| Literal definitions verified | 2451 |
-| Components with observations | 2319 |
+| Distinct source URLs | 2484 |
+| Source URLs fetched | 2474 |
+| Source URLs failed | 10 |
+| Components attempted | 2500 |
+| Components fetched | 2490 |
+| Literal definitions verified | 2479 |
+| Components with observations | 2347 |
 
 ### Official Hubitat documentation pass
 

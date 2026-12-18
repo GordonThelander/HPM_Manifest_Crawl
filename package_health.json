@@ -1,6 +1,6 @@
 {
   "dataset": "package-health",
-  "packageCount": 1013,
+  "packageCount": 1014,
   "packages": [
     {
       "checks": {
@@ -1630,10 +1630,9 @@
         },
         "definitionIdentity": {
           "components": {
-            "MATCH": 1,
-            "NOT_AVAILABLE": 1
+            "MATCH": 2
           },
-          "status": "PARTIAL"
+          "status": "MATCH"
         },
         "documentationLink": {
           "status": "MISSING",
@@ -1649,17 +1648,11 @@
         },
         "sourceFetch": {
           "components": 2,
-          "fetched": 1,
-          "status": "PARTIAL"
+          "fetched": 2,
+          "status": "PASS"
         }
       },
-      "crawlErrors": [
-        {
-          "level": "source",
-          "reason": "<urlopen error [Errno 111] Connection refused>",
-          "url": "https://www.drdsnell.com/projects/hubitat/drivers/WeatherSensorChild.groovy"
-        }
-      ],
+      "crawlErrors": [],
       "packageId": "hpm:1ad94c69-cfa0-48d8-9810-a87f193fd155"
     },
     {
@@ -6367,9 +6360,9 @@
         },
         "definitionIdentity": {
           "components": {
-            "NOT_AVAILABLE": 2
+            "MATCH": 2
           },
-          "status": "NOT_AVAILABLE"
+          "status": "MATCH"
         },
         "documentationLink": {
           "status": "MISSING",
@@ -6385,22 +6378,11 @@
         },
         "sourceFetch": {
           "components": 2,
-          "fetched": 0,
-          "status": "FAIL"
+          "fetched": 2,
+          "status": "PASS"
         }
       },
-      "crawlErrors": [
-        {
-          "level": "source",
-          "reason": "<urlopen error [Errno 111] Connection refused>",
-          "url": "https://www.drdsnell.com/projects/hubitat/drivers/AmbientEcowittWeather.groovy"
-        },
-        {
-          "level": "source",
-          "reason": "<urlopen error [Errno 111] Connection refused>",
-          "url": "https://www.drdsnell.com/projects/hubitat/drivers/WeatherSensorChild.groovy"
-        }
-      ],
+      "crawlErrors": [],
       "packageId": "hpm:5e3b3afa-399f-4e6e-82a4-a914309d4f42"
     },
     {
@@ -6840,10 +6822,9 @@
         },
         "definitionIdentity": {
           "components": {
-            "MATCH": 1,
-            "NOT_AVAILABLE": 1
+            "MATCH": 2
           },
-          "status": "PARTIAL"
+          "status": "MATCH"
         },
         "documentationLink": {
           "status": "MISSING",
@@ -6859,17 +6840,11 @@
         },
         "sourceFetch": {
           "components": 2,
-          "fetched": 1,
-          "status": "PARTIAL"
+          "fetched": 2,
+          "status": "PASS"
         }
       },
-      "crawlErrors": [
-        {
-          "level": "source",
-          "reason": "<urlopen error [Errno 111] Connection refused>",
-          "url": "https://www.drdsnell.com/projects/hubitat/drivers/WeatherSensorChild.groovy"
-        }
-      ],
+      "crawlErrors": [],
       "packageId": "hpm:626a5598-3385-40b9-a603-44b841fea140"
     },
     {
@@ -11817,10 +11792,9 @@
         },
         "definitionIdentity": {
           "components": {
-            "MATCH": 8,
-            "NOT_AVAILABLE": 1
+            "MATCH": 9
           },
-          "status": "PARTIAL"
+          "status": "MATCH"
         },
         "documentationLink": {
           "status": "MISSING",
@@ -11836,17 +11810,11 @@
         },
         "sourceFetch": {
           "components": 9,
-          "fetched": 8,
-          "status": "PARTIAL"
+          "fetched": 9,
+          "status": "PASS"
         }
       },
-      "crawlErrors": [
-        {
-          "level": "source",
-          "reason": "<urlopen error [Errno 111] Connection refused>",
-          "url": "https://www.drdsnell.com/projects/hubitat/drivers/BlinkAPI.groovy"
-        }
-      ],
+      "crawlErrors": [],
       "packageId": "hpm:a5d111d0-a2be-4c6c-b55a-27cd00fb4666"
     },
     {
@@ -27851,6 +27819,39 @@
           "status": "MATCH"
         },
         "documentationLink": {
+          "status": "PRESENT",
+          "url": "https://github.com/jlupien/hubitat-drivers/tree/master/superior-plus-propane#readme"
+        },
+        "httpsTransport": {
+          "nonHttpsUrls": [],
+          "status": "PASS"
+        },
+        "manifestFetch": {
+          "status": "PASS",
+          "url": "https://raw.githubusercontent.com/jlupien/hubitat-drivers/master/superior-plus-propane/packageManifest.json"
+        },
+        "sourceFetch": {
+          "components": 1,
+          "fetched": 1,
+          "status": "PASS"
+        }
+      },
+      "crawlErrors": [],
+      "packageId": "manifest:a46696b9eda4013f9a1f"
+    },
+    {
+      "checks": {
+        "communityLink": {
+          "status": "MISSING",
+          "url": null
+        },
+        "definitionIdentity": {
+          "components": {
+            "MATCH": 1
+          },
+          "status": "MATCH"
+        },
+        "documentationLink": {
           "status": "MISSING",
           "url": null
         },
@@ -32815,34 +32816,31 @@
           "url": null
         },
         "definitionIdentity": {
-          "components": {},
-          "status": "NOT_AVAILABLE"
+          "components": {
+            "MATCH": 13,
+            "MISMATCH": 9
+          },
+          "status": "MISMATCH"
         },
         "documentationLink": {
-          "status": "MISSING",
-          "url": null
+          "status": "PRESENT",
+          "url": "https://support.inovelli.com/portal/en/kb/inovelli"
         },
         "httpsTransport": {
           "nonHttpsUrls": [],
           "status": "PASS"
         },
         "manifestFetch": {
-          "status": "FAIL",
+          "status": "PASS",
           "url": "https://raw.githubusercontent.com/InovelliUSA/Hubitat/master/Drivers/driversG2.json"
         },
         "sourceFetch": {
-          "components": 0,
-          "fetched": 0,
-          "status": "NOT_APPLICABLE"
+          "components": 22,
+          "fetched": 22,
+          "status": "PASS"
         }
       },
-      "crawlErrors": [
-        {
-          "level": "manifest",
-          "reason": "JSON parse error: JSONDecodeError: Expecting ',' delimiter: line 224 column 2 (char 9603)",
-          "url": "https://raw.githubusercontent.com/InovelliUSA/Hubitat/master/Drivers/driversG2.json"
-        }
-      ],
+      "crawlErrors": [],
       "packageId": "manifest:f6ec99d8234b760c1891"
     },
     {
@@ -33573,7 +33571,7 @@
     }
   ],
   "schemaVersion": "1.0",
-  "snapshotGenerated": "2026-12-17T06:13:58Z",
+  "snapshotGenerated": "2026-12-18T05:40:46Z",
   "source": {
     "file": "hpm_package_index.json",
     "schemaVersion": "1",

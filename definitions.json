@@ -1,6 +1,6 @@
 {
   "dataset": "definitions",
-  "definitionCount": 2477,
+  "definitionCount": 2500,
   "definitions": [
     {
       "id": "definition:706834b0d3ee09dcb183",
@@ -3503,24 +3503,28 @@
       }
     },
     {
-      "id": "definition:d203c010fed3c92b29af",
+      "id": "definition:64022755cd0cf32e1e5f",
       "kind": "DRIVER",
       "manifestIdentity": {
         "name": "WeatherSensorChild",
         "namespace": "Snell"
       },
-      "observationCounts": {},
+      "observationCounts": {
+        "HTTP_CALL": 1,
+        "NETWORK_URL_LITERAL": 3,
+        "SCHEDULING": 1
+      },
       "packageId": "hpm:1ad94c69-cfa0-48d8-9810-a87f193fd155",
       "source": {
-        "bytes": null,
-        "definitionLine": null,
-        "fetched": false,
-        "sha256": null,
+        "bytes": 28956,
+        "definitionLine": 88,
+        "fetched": true,
+        "sha256": "1ba90ae0869907428ff7fcfd117149690b14dbab5237c2d7719290bb2bf65b2a",
         "url": "https://www.drdsnell.com/projects/hubitat/drivers/WeatherSensorChild.groovy"
       },
       "sourceIdentity": {
-        "name": null,
-        "namespace": null
+        "name": "WeatherSensorChild",
+        "namespace": "Snell"
       }
     },
     {
@@ -3566,10 +3570,10 @@
       },
       "packageId": "hpm:1b01b412-00fc-4cf5-b7da-d9770706a467",
       "source": {
-        "bytes": 15158,
+        "bytes": 15569,
         "definitionLine": 9,
         "fetched": true,
-        "sha256": "adb561dbb13a32a1ec6df7be9ea7fe04d7f7089b46ef0927b7fae1a9125b6ba7",
+        "sha256": "362540239487cf08a08a4465ff121ea26300d1a20a771af79266c0602b1c8a3c",
         "url": "https://raw.githubusercontent.com/mpalermo73/hubitat/main/myfuelportal/apps/myFuelPortalApp.groovy"
       },
       "sourceIdentity": {
@@ -3587,10 +3591,10 @@
       "observationCounts": {},
       "packageId": "hpm:1b01b412-00fc-4cf5-b7da-d9770706a467",
       "source": {
-        "bytes": 4712,
+        "bytes": 5839,
         "definitionLine": 8,
         "fetched": true,
-        "sha256": "1a9bc2bfe050c3168039d8cca7af68155e9b580992bb0e7d32518701f53aa202",
+        "sha256": "a3c13258caa3934939c990d463c12fc056d9eecca4fd5465c82ea302bac5940f",
         "url": "https://raw.githubusercontent.com/mpalermo73/hubitat/main/myfuelportal/drivers/myFuelPortalTankDriver.groovy"
       },
       "sourceIdentity": {
@@ -10013,7 +10017,7 @@
         "bytes": 560604,
         "definitionLine": 14,
         "fetched": true,
-        "sha256": "0efaf07fe7f1fa2354841d542aa0c88b42023162740cbb3e89a85b592e6d82cc",
+        "sha256": "043b19fc669a266783c13d0d97b2fc19951e2640a5128dc948766199fe0079e3",
         "url": "https://raw.githubusercontent.com/GordonThelander/HAI-Engine/main/apps/hai_engine_app.groovy"
       },
       "sourceIdentity": {
@@ -10090,10 +10094,10 @@
       },
       "packageId": "hpm:4d7a2e91-0c35-4b8f-a6e2-9f1c3b5d7e80",
       "source": {
-        "bytes": 546699,
+        "bytes": 548797,
         "definitionLine": 12,
         "fetched": true,
-        "sha256": "649860f271967741fd4c30663980fabc10282eb45d0e8de72d72c42b5c8bf4d3",
+        "sha256": "eab46077bb792901c940c5e7e82903d0270b69d00df24c656e9e34d17b22f316",
         "url": "https://raw.githubusercontent.com/GordonThelander/HAI-Engine/main/apps/hai_checker_app.groovy"
       },
       "sourceIdentity": {
@@ -11703,45 +11707,56 @@
       }
     },
     {
-      "id": "definition:dade21a758fd06633959",
+      "id": "definition:6dd493b45b19c6285799",
       "kind": "DRIVER",
       "manifestIdentity": {
         "name": "AmbientEcowittWeather",
         "namespace": "Snell"
       },
-      "observationCounts": {},
+      "observationCounts": {
+        "CHILD_DEVICE_ACCESS": 3,
+        "CHILD_DEVICE_CREATE": 1,
+        "HTTP_CALL": 4,
+        "NETWORK_URL_LITERAL": 8,
+        "PARSE_LAN_MESSAGE": 1,
+        "SCHEDULING": 7
+      },
       "packageId": "hpm:5e3b3afa-399f-4e6e-82a4-a914309d4f42",
       "source": {
-        "bytes": null,
-        "definitionLine": null,
-        "fetched": false,
-        "sha256": null,
+        "bytes": 132193,
+        "definitionLine": 186,
+        "fetched": true,
+        "sha256": "958a8b2b151822d41a83ce3b16ed31452e216212fd3f3fc1a941ab7ada60685d",
         "url": "https://www.drdsnell.com/projects/hubitat/drivers/AmbientEcowittWeather.groovy"
       },
       "sourceIdentity": {
-        "name": null,
-        "namespace": null
+        "name": "AmbientEcowittWeather",
+        "namespace": "Snell"
       }
     },
     {
-      "id": "definition:dbb2be9c023fd86e49d7",
+      "id": "definition:ab486e987a10d4e3e497",
       "kind": "DRIVER",
       "manifestIdentity": {
         "name": "WeatherSensorChild",
         "namespace": "Snell"
       },
-      "observationCounts": {},
+      "observationCounts": {
+        "HTTP_CALL": 1,
+        "NETWORK_URL_LITERAL": 3,
+        "SCHEDULING": 1
+      },
       "packageId": "hpm:5e3b3afa-399f-4e6e-82a4-a914309d4f42",
       "source": {
-        "bytes": null,
-        "definitionLine": null,
-        "fetched": false,
-        "sha256": null,
+        "bytes": 28956,
+        "definitionLine": 88,
+        "fetched": true,
+        "sha256": "1ba90ae0869907428ff7fcfd117149690b14dbab5237c2d7719290bb2bf65b2a",
         "url": "https://www.drdsnell.com/projects/hubitat/drivers/WeatherSensorChild.groovy"
       },
       "sourceIdentity": {
-        "name": null,
-        "namespace": null
+        "name": "WeatherSensorChild",
+        "namespace": "Snell"
       }
     },
     {
@@ -12356,6 +12371,31 @@
       }
     },
     {
+      "id": "definition:02fcec13f560ba35d071",
+      "kind": "DRIVER",
+      "manifestIdentity": {
+        "name": "WeatherSensorChild",
+        "namespace": "Snell"
+      },
+      "observationCounts": {
+        "HTTP_CALL": 1,
+        "NETWORK_URL_LITERAL": 3,
+        "SCHEDULING": 1
+      },
+      "packageId": "hpm:626a5598-3385-40b9-a603-44b841fea140",
+      "source": {
+        "bytes": 28956,
+        "definitionLine": 88,
+        "fetched": true,
+        "sha256": "1ba90ae0869907428ff7fcfd117149690b14dbab5237c2d7719290bb2bf65b2a",
+        "url": "https://www.drdsnell.com/projects/hubitat/drivers/WeatherSensorChild.groovy"
+      },
+      "sourceIdentity": {
+        "name": "WeatherSensorChild",
+        "namespace": "Snell"
+      }
+    },
+    {
       "id": "definition:9ab7f6737b62998277a4",
       "kind": "DRIVER",
       "manifestIdentity": {
@@ -12380,27 +12420,6 @@
       "sourceIdentity": {
         "name": "WeatherFlow",
         "namespace": "Snell"
-      }
-    },
-    {
-      "id": "definition:d56e5d57de2c2c2a7700",
-      "kind": "DRIVER",
-      "manifestIdentity": {
-        "name": "WeatherSensorChild",
-        "namespace": "Snell"
-      },
-      "observationCounts": {},
-      "packageId": "hpm:626a5598-3385-40b9-a603-44b841fea140",
-      "source": {
-        "bytes": null,
-        "definitionLine": null,
-        "fetched": false,
-        "sha256": null,
-        "url": "https://www.drdsnell.com/projects/hubitat/drivers/WeatherSensorChild.groovy"
-      },
-      "sourceIdentity": {
-        "name": null,
-        "namespace": null
       }
     },
     {
@@ -13126,30 +13145,7 @@
       }
     },
     {
-      "id": "definition:3ee2207704ffb45b17f8",
-      "kind": "APP",
-      "manifestIdentity": {
-        "name": "Sonos Advanced Controller - Playlists",
-        "namespace": "dwinks"
-      },
-      "observationCounts": {
-        "NETWORK_URL_LITERAL": 1
-      },
-      "packageId": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
-      "source": {
-        "bytes": 11268,
-        "definitionLine": 30,
-        "fetched": true,
-        "sha256": "7375f5128218b44fd4ed4e7b21cdb10a2574d68b602bc26b059e8e1e29d79a69",
-        "url": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.6/SonosAdvancedPlaylistsApp.groovy"
-      },
-      "sourceIdentity": {
-        "name": "Sonos Advanced Controller - Playlists",
-        "namespace": "dwinks"
-      }
-    },
-    {
-      "id": "definition:6b1bd3d7596bc2039c35",
+      "id": "definition:247b56e3c6efbb88cca4",
       "kind": "APP",
       "manifestIdentity": {
         "name": "Sonos Advanced Controller",
@@ -13169,11 +13165,11 @@
       },
       "packageId": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
       "source": {
-        "bytes": 653328,
+        "bytes": 664320,
         "definitionLine": 339,
         "fetched": true,
-        "sha256": "d2853ecbb72f4ca74700bc29fef8b4676470e5ab800fd30e8858fe222528b7d3",
-        "url": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.6/SonosAdvancedApp.groovy"
+        "sha256": "afbbfbb0ae6ab8ddbacb045c4223ba6568a8a1f54d4e7d0b82826ae36d56911f",
+        "url": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.7/SonosAdvancedApp.groovy"
       },
       "sourceIdentity": {
         "name": "Sonos Advanced Controller",
@@ -13181,7 +13177,53 @@
       }
     },
     {
-      "id": "definition:7c9a849b2b926894ae0a",
+      "id": "definition:6f2d6590a8267eb41cff",
+      "kind": "APP",
+      "manifestIdentity": {
+        "name": "Sonos Advanced Controller - Playlists",
+        "namespace": "dwinks"
+      },
+      "observationCounts": {
+        "NETWORK_URL_LITERAL": 1
+      },
+      "packageId": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
+      "source": {
+        "bytes": 11268,
+        "definitionLine": 30,
+        "fetched": true,
+        "sha256": "2d378c8cdf8137b1578c345564a533711fb51ff9701d734fa71b0abb5693001b",
+        "url": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.7/SonosAdvancedPlaylistsApp.groovy"
+      },
+      "sourceIdentity": {
+        "name": "Sonos Advanced Controller - Playlists",
+        "namespace": "dwinks"
+      }
+    },
+    {
+      "id": "definition:99d873a76ead672d4857",
+      "kind": "APP",
+      "manifestIdentity": {
+        "name": "Sonos Advanced Controller - Favorites",
+        "namespace": "dwinks"
+      },
+      "observationCounts": {
+        "NETWORK_URL_LITERAL": 1
+      },
+      "packageId": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
+      "source": {
+        "bytes": 11268,
+        "definitionLine": 30,
+        "fetched": true,
+        "sha256": "af1a0c66e93a9b4fd2281ae44a4c56518ee32c9439c697f17f6581a884343468",
+        "url": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.7/SonosAdvancedFavoritesApp.groovy"
+      },
+      "sourceIdentity": {
+        "name": "Sonos Advanced Controller - Favorites",
+        "namespace": "dwinks"
+      }
+    },
+    {
+      "id": "definition:da32cf012d7a6f8b30e5",
       "kind": "APP",
       "manifestIdentity": {
         "name": "Sonos Advanced Controller - Discovery & Management",
@@ -13199,11 +13241,11 @@
       },
       "packageId": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
       "source": {
-        "bytes": 131718,
+        "bytes": 136827,
         "definitionLine": 39,
         "fetched": true,
-        "sha256": "7652a4e0f0973c997067821180dce484bfd1a50889f9c338070698c54a6910c4",
-        "url": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.6/SonosAdvancedDiscoveryApp.groovy"
+        "sha256": "90964d738f91695b81c195998f4624df1f060e60808793fc2249c5b2c108dd26",
+        "url": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.7/SonosAdvancedDiscoveryApp.groovy"
       },
       "sourceIdentity": {
         "name": "Sonos Advanced Controller - Discovery & Management",
@@ -13211,129 +13253,7 @@
       }
     },
     {
-      "id": "definition:ea67f263613435be9686",
-      "kind": "APP",
-      "manifestIdentity": {
-        "name": "Sonos Advanced Controller - Favorites",
-        "namespace": "dwinks"
-      },
-      "observationCounts": {
-        "NETWORK_URL_LITERAL": 1
-      },
-      "packageId": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
-      "source": {
-        "bytes": 11268,
-        "definitionLine": 30,
-        "fetched": true,
-        "sha256": "66657fd688f82bc26723d8c0889974357c457cd7188745f8d97f394562f93ff9",
-        "url": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.6/SonosAdvancedFavoritesApp.groovy"
-      },
-      "sourceIdentity": {
-        "name": "Sonos Advanced Controller - Favorites",
-        "namespace": "dwinks"
-      }
-    },
-    {
-      "id": "definition:33ce442cc02017854ca7",
-      "kind": "DRIVER",
-      "manifestIdentity": {
-        "name": "Sonos Advanced Favorites",
-        "namespace": "dwinks"
-      },
-      "observationCounts": {
-        "NETWORK_URL_LITERAL": 1
-      },
-      "packageId": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
-      "source": {
-        "bytes": 5747,
-        "definitionLine": 25,
-        "fetched": true,
-        "sha256": "c2b36098a66328fd4c2a0ed1f83bf50901cd64963b3771ccd089042752fdb1ec",
-        "url": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.6/SonosAdvFavorites.groovy"
-      },
-      "sourceIdentity": {
-        "name": "Sonos Advanced Favorites",
-        "namespace": "dwinks"
-      }
-    },
-    {
-      "id": "definition:535d9081d7d8c6fd19fa",
-      "kind": "DRIVER",
-      "manifestIdentity": {
-        "name": "Sonos Advanced Player",
-        "namespace": "dwinks"
-      },
-      "observationCounts": {
-        "CHILD_DEVICE_ACCESS": 1,
-        "CHILD_DEVICE_CREATE": 13,
-        "HTTP_CALL": 8,
-        "NETWORK_URL_LITERAL": 13,
-        "PARSE_LAN_MESSAGE": 1,
-        "RAW_SOCKET_INTERFACE": 6,
-        "SCHEDULING": 104,
-        "WEBSOCKET_INTERFACE": 5
-      },
-      "packageId": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
-      "source": {
-        "bytes": 566185,
-        "definitionLine": 783,
-        "fetched": true,
-        "sha256": "e18c56974abb642376b50a36722f0b6793eca781912ca790b77438fb5e251988",
-        "url": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.6/SonosAdvPlayer.groovy"
-      },
-      "sourceIdentity": {
-        "name": "Sonos Advanced Player",
-        "namespace": "dwinks"
-      }
-    },
-    {
-      "id": "definition:741ea1f11dfdf18080ee",
-      "kind": "DRIVER",
-      "manifestIdentity": {
-        "name": "Sonos Advanced Queue",
-        "namespace": "dwinks"
-      },
-      "observationCounts": {
-        "NETWORK_URL_LITERAL": 1
-      },
-      "packageId": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
-      "source": {
-        "bytes": 2172,
-        "definitionLine": 21,
-        "fetched": true,
-        "sha256": "9c0181eeafcef35691f8dcbc31c796530a50ec931ed71d28b9b57333b8ba867b",
-        "url": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.6/SonosAdvQueue.groovy"
-      },
-      "sourceIdentity": {
-        "name": "Sonos Advanced Queue",
-        "namespace": "dwinks"
-      }
-    },
-    {
-      "id": "definition:8cad2b983a46bd000d2d",
-      "kind": "DRIVER",
-      "manifestIdentity": {
-        "name": "Sonos Advanced Alarm Manager",
-        "namespace": "dwinks"
-      },
-      "observationCounts": {
-        "NETWORK_URL_LITERAL": 1
-      },
-      "packageId": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
-      "source": {
-        "bytes": 12268,
-        "definitionLine": 100,
-        "fetched": true,
-        "sha256": "43705a39c58504bcb6d8abf4d53367bd46ed21205062972bb0744d3e632e96bb",
-        "url": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.6/SonosAdvAlarmManager.groovy"
-      },
-      "sourceIdentity": {
-        "name": "Sonos Advanced Alarm Manager",
-        "namespace": "dwinks"
-      }
-    },
-    {
-      "id": "definition:99f0a24ee98946d7e975",
+      "id": "definition:33abbd6157286fabffb0",
       "kind": "DRIVER",
       "manifestIdentity": {
         "name": "Sonos Advanced Alarm Switch",
@@ -13348,8 +13268,8 @@
         "bytes": 12494,
         "definitionLine": 107,
         "fetched": true,
-        "sha256": "84a9969eeb7c72ec95f1c2c13aa7f6bac60c57c5a8e5cc4b2a7f422347e30511",
-        "url": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.6/SonosAdvAlarmSwitch.groovy"
+        "sha256": "ede2608a1da6fd6ce43373caa71502d7f32c6ac8fb28feb12b96094c43383cb1",
+        "url": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.7/SonosAdvAlarmSwitch.groovy"
       },
       "sourceIdentity": {
         "name": "Sonos Advanced Alarm Switch",
@@ -13357,54 +13277,7 @@
       }
     },
     {
-      "id": "definition:9ed1c80680aac068335a",
-      "kind": "DRIVER",
-      "manifestIdentity": {
-        "name": "Sonos Advanced Sleep Timer",
-        "namespace": "dwinks"
-      },
-      "observationCounts": {
-        "NETWORK_URL_LITERAL": 1,
-        "SCHEDULING": 1
-      },
-      "packageId": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
-      "source": {
-        "bytes": 9462,
-        "definitionLine": 101,
-        "fetched": true,
-        "sha256": "a7d77b8392b45787f60926ee49af22b7ea234cf779a11ef01b812f734e863e5d",
-        "url": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.6/SonosAdvSleepTimer.groovy"
-      },
-      "sourceIdentity": {
-        "name": "Sonos Advanced Sleep Timer",
-        "namespace": "dwinks"
-      }
-    },
-    {
-      "id": "definition:acd339ff1fb6dedd7f39",
-      "kind": "DRIVER",
-      "manifestIdentity": {
-        "name": "Sonos Advanced Playlist",
-        "namespace": "dwinks"
-      },
-      "observationCounts": {
-        "NETWORK_URL_LITERAL": 1
-      },
-      "packageId": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
-      "source": {
-        "bytes": 6039,
-        "definitionLine": 25,
-        "fetched": true,
-        "sha256": "6c6e4bb2f313e82b0356b14bf323f6b773d01172f3947ebea83336e16c0e86c5",
-        "url": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.6/SonosAdvPlaylist.groovy"
-      },
-      "sourceIdentity": {
-        "name": "Sonos Advanced Playlist",
-        "namespace": "dwinks"
-      }
-    },
-    {
-      "id": "definition:e660eb62198be4e639cc",
+      "id": "definition:36a2ee910779b1bcf593",
       "kind": "DRIVER",
       "manifestIdentity": {
         "name": "Sonos Advanced Battery Status",
@@ -13419,8 +13292,8 @@
         "bytes": 9551,
         "definitionLine": 105,
         "fetched": true,
-        "sha256": "efc9ae4ff6e0ff08ed469ab14d61ccf08af03ffc1254b3d49ddd500697e6f074",
-        "url": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.6/SonosAdvBatteryStats.groovy"
+        "sha256": "4b46f76ac5322d80b316269dfabe15592a647aa52c668fae84e8ad400cf153a7",
+        "url": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.7/SonosAdvBatteryStats.groovy"
       },
       "sourceIdentity": {
         "name": "Sonos Advanced Battery Status",
@@ -13428,7 +13301,7 @@
       }
     },
     {
-      "id": "definition:e70c319948db90f913bf",
+      "id": "definition:58577eaaec2b5d51f0c3",
       "kind": "DRIVER",
       "manifestIdentity": {
         "name": "Sonos Advanced Group",
@@ -13440,11 +13313,11 @@
       },
       "packageId": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
       "source": {
-        "bytes": 49252,
+        "bytes": 49600,
         "definitionLine": 197,
         "fetched": true,
-        "sha256": "484c77461b56a039f974a349ace2798f48d987cc7e129151ad7ae132ce268a91",
-        "url": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.6/SonosAdvGroup.groovy"
+        "sha256": "6200b7d9030c04e61c222b5ad3cf531a67558056a977b5f4804b6adc1281d317",
+        "url": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.7/SonosAdvGroup.groovy"
       },
       "sourceIdentity": {
         "name": "Sonos Advanced Group",
@@ -13452,10 +13325,10 @@
       }
     },
     {
-      "id": "definition:e8963c3bdb449de543d0",
+      "id": "definition:66b071334b665150bdb3",
       "kind": "DRIVER",
       "manifestIdentity": {
-        "name": "Sonos Advanced Snapshot",
+        "name": "Sonos Advanced Favorites",
         "namespace": "dwinks"
       },
       "observationCounts": {
@@ -13463,19 +13336,19 @@
       },
       "packageId": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
       "source": {
-        "bytes": 1932,
+        "bytes": 5747,
         "definitionLine": 25,
         "fetched": true,
-        "sha256": "b0401f2d74e4da1b79542ec68705c295c6c096143d786f90e20f1725458f819a",
-        "url": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.6/SonosAdvSnapshot.groovy"
+        "sha256": "0ddac93a007b047188964ef5622f02f438516807bd61c725d371acd523809503",
+        "url": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.7/SonosAdvFavorites.groovy"
       },
       "sourceIdentity": {
-        "name": "Sonos Advanced Snapshot",
+        "name": "Sonos Advanced Favorites",
         "namespace": "dwinks"
       }
     },
     {
-      "id": "definition:e9583d23c8250a2854b4",
+      "id": "definition:6ce34f07ef64a9f9b1c9",
       "kind": "DRIVER",
       "manifestIdentity": {
         "name": "Sonos Advanced Secondaries",
@@ -13489,11 +13362,157 @@
         "bytes": 11350,
         "definitionLine": 99,
         "fetched": true,
-        "sha256": "e1924593cbafcf09a6268b957365e09cc6e3d6974aa660fdc8c6c4167eae4035",
-        "url": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.6/SonosAdvSecondaries.groovy"
+        "sha256": "b58abdedb8361505fa71595c2647df02236988d94078692c44416505772fa35f",
+        "url": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.7/SonosAdvSecondaries.groovy"
       },
       "sourceIdentity": {
         "name": "Sonos Advanced Secondaries",
+        "namespace": "dwinks"
+      }
+    },
+    {
+      "id": "definition:7bf038eb2569c68a7695",
+      "kind": "DRIVER",
+      "manifestIdentity": {
+        "name": "Sonos Advanced Snapshot",
+        "namespace": "dwinks"
+      },
+      "observationCounts": {
+        "NETWORK_URL_LITERAL": 1
+      },
+      "packageId": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
+      "source": {
+        "bytes": 1932,
+        "definitionLine": 25,
+        "fetched": true,
+        "sha256": "0c51077e173d9d5194a4f73e146e3a0439954fcb1f9c537d3b43787f42b59f3d",
+        "url": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.7/SonosAdvSnapshot.groovy"
+      },
+      "sourceIdentity": {
+        "name": "Sonos Advanced Snapshot",
+        "namespace": "dwinks"
+      }
+    },
+    {
+      "id": "definition:875e353d18eff31412e8",
+      "kind": "DRIVER",
+      "manifestIdentity": {
+        "name": "Sonos Advanced Queue",
+        "namespace": "dwinks"
+      },
+      "observationCounts": {
+        "NETWORK_URL_LITERAL": 1
+      },
+      "packageId": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
+      "source": {
+        "bytes": 2172,
+        "definitionLine": 21,
+        "fetched": true,
+        "sha256": "b385a6ff8326c8e138486e3f8c5c29ea4720cd3581debe75c93c5efeefcc2552",
+        "url": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.7/SonosAdvQueue.groovy"
+      },
+      "sourceIdentity": {
+        "name": "Sonos Advanced Queue",
+        "namespace": "dwinks"
+      }
+    },
+    {
+      "id": "definition:b0b4ca8c215e3cf72081",
+      "kind": "DRIVER",
+      "manifestIdentity": {
+        "name": "Sonos Advanced Playlist",
+        "namespace": "dwinks"
+      },
+      "observationCounts": {
+        "NETWORK_URL_LITERAL": 1
+      },
+      "packageId": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
+      "source": {
+        "bytes": 6039,
+        "definitionLine": 25,
+        "fetched": true,
+        "sha256": "d5633adb6db354023fa56873e59a7cb61e1bc6b36267810349e40333032f0dbf",
+        "url": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.7/SonosAdvPlaylist.groovy"
+      },
+      "sourceIdentity": {
+        "name": "Sonos Advanced Playlist",
+        "namespace": "dwinks"
+      }
+    },
+    {
+      "id": "definition:dc28902ee2b9d5a7000d",
+      "kind": "DRIVER",
+      "manifestIdentity": {
+        "name": "Sonos Advanced Alarm Manager",
+        "namespace": "dwinks"
+      },
+      "observationCounts": {
+        "NETWORK_URL_LITERAL": 1
+      },
+      "packageId": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
+      "source": {
+        "bytes": 12268,
+        "definitionLine": 100,
+        "fetched": true,
+        "sha256": "d9138b427a9166c0c6874a774b9f6c1469883b4c606a07006de00cd4b2cba5ec",
+        "url": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.7/SonosAdvAlarmManager.groovy"
+      },
+      "sourceIdentity": {
+        "name": "Sonos Advanced Alarm Manager",
+        "namespace": "dwinks"
+      }
+    },
+    {
+      "id": "definition:e14609ec165bff7b568a",
+      "kind": "DRIVER",
+      "manifestIdentity": {
+        "name": "Sonos Advanced Player",
+        "namespace": "dwinks"
+      },
+      "observationCounts": {
+        "CHILD_DEVICE_ACCESS": 1,
+        "CHILD_DEVICE_CREATE": 13,
+        "HTTP_CALL": 8,
+        "NETWORK_URL_LITERAL": 13,
+        "PARSE_LAN_MESSAGE": 1,
+        "RAW_SOCKET_INTERFACE": 6,
+        "SCHEDULING": 106,
+        "WEBSOCKET_INTERFACE": 5
+      },
+      "packageId": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
+      "source": {
+        "bytes": 606673,
+        "definitionLine": 783,
+        "fetched": true,
+        "sha256": "bc166f6052f762a4d8058dd35622373844fbb7dd75f0a7d191ffd78bd628fdf8",
+        "url": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.7/SonosAdvPlayer.groovy"
+      },
+      "sourceIdentity": {
+        "name": "Sonos Advanced Player",
+        "namespace": "dwinks"
+      }
+    },
+    {
+      "id": "definition:f103499682fb19d885bf",
+      "kind": "DRIVER",
+      "manifestIdentity": {
+        "name": "Sonos Advanced Sleep Timer",
+        "namespace": "dwinks"
+      },
+      "observationCounts": {
+        "NETWORK_URL_LITERAL": 1,
+        "SCHEDULING": 1
+      },
+      "packageId": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
+      "source": {
+        "bytes": 9462,
+        "definitionLine": 101,
+        "fetched": true,
+        "sha256": "5f9bc1751f4eaac53be537460867e9253678e930214ec7ea93fba08216f90999",
+        "url": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.7/SonosAdvSleepTimer.groovy"
+      },
+      "sourceIdentity": {
+        "name": "Sonos Advanced Sleep Timer",
         "namespace": "dwinks"
       }
     },
@@ -23720,6 +23739,33 @@
       }
     },
     {
+      "id": "definition:4af578ce6f41071dd6a5",
+      "kind": "DRIVER",
+      "manifestIdentity": {
+        "name": "BlinkAPI",
+        "namespace": "Snell"
+      },
+      "observationCounts": {
+        "CHILD_DEVICE_ACCESS": 1,
+        "CHILD_DEVICE_CREATE": 8,
+        "HTTP_CALL": 69,
+        "NETWORK_URL_LITERAL": 101,
+        "SCHEDULING": 15
+      },
+      "packageId": "hpm:a5d111d0-a2be-4c6c-b55a-27cd00fb4666",
+      "source": {
+        "bytes": 256990,
+        "definitionLine": 174,
+        "fetched": true,
+        "sha256": "9a831fc987ac24b4dbb54fb62d5e66ad27b77870e238abae336bf5648549ed7a",
+        "url": "https://www.drdsnell.com/projects/hubitat/drivers/BlinkAPI.groovy"
+      },
+      "sourceIdentity": {
+        "name": "BlinkAPI",
+        "namespace": "Snell"
+      }
+    },
+    {
       "id": "definition:4ff09ace3c627a3b6cc7",
       "kind": "DRIVER",
       "manifestIdentity": {
@@ -23767,27 +23813,6 @@
       "sourceIdentity": {
         "name": "BlinkChild-Network",
         "namespace": "Snell"
-      }
-    },
-    {
-      "id": "definition:a080e467d8bb497c4016",
-      "kind": "DRIVER",
-      "manifestIdentity": {
-        "name": "BlinkAPI",
-        "namespace": "Snell"
-      },
-      "observationCounts": {},
-      "packageId": "hpm:a5d111d0-a2be-4c6c-b55a-27cd00fb4666",
-      "source": {
-        "bytes": null,
-        "definitionLine": null,
-        "fetched": false,
-        "sha256": null,
-        "url": "https://www.drdsnell.com/projects/hubitat/drivers/BlinkAPI.groovy"
-      },
-      "sourceIdentity": {
-        "name": null,
-        "namespace": null
       }
     },
     {
@@ -24465,7 +24490,7 @@
         "bytes": 109993,
         "definitionLine": 45,
         "fetched": true,
-        "sha256": "20770a86fd62c4e4caee611fcb0b9496c1c9bbf1f40198f191af2f9301a8c102",
+        "sha256": "7753278cc07cfad478483f8ffd13a71f965394b56096edf7e5c4d92b2db8ed0a",
         "url": "https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Flow_Builder/main/Hub_Flow_Builder_Flow.groovy"
       },
       "sourceIdentity": {
@@ -24493,10 +24518,10 @@
       },
       "packageId": "hpm:a9c4d1e2-6b7f-4839-9d0a-1b2c3d4e5f10",
       "source": {
-        "bytes": 153208,
+        "bytes": 155534,
         "definitionLine": 86,
         "fetched": true,
-        "sha256": "ff2d0c91fc7d9e126498135792b9c476269c4aac1999f507595033e596ff561d",
+        "sha256": "795936f0a47ae1c3e068b989bfba8c7630a701aad24791b9b504b184dc808aa5",
         "url": "https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Flow_Builder/main/Hub_Flow_Builder.groovy"
       },
       "sourceIdentity": {
@@ -28055,10 +28080,10 @@
       },
       "packageId": "hpm:b7e8c9d0-3f4a-4576-aa8b-9c0d1e2f3a07",
       "source": {
-        "bytes": 23749,
+        "bytes": 23768,
         "definitionLine": 18,
         "fetched": true,
-        "sha256": "9a7ba14bc63f44fa9c68eb910209e033f0428dc151c9533c4824c0c1f73c1c5f",
+        "sha256": "1b78c9d731983aadbbb3deb9e8d6267fee7efc0cd41c0a44930714014a78325c",
         "url": "https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Device_Graphing/main/Hub_Device_Graphing_Graph.groovy"
       },
       "sourceIdentity": {
@@ -28084,10 +28109,10 @@
       },
       "packageId": "hpm:b7e8c9d0-3f4a-4576-aa8b-9c0d1e2f3a07",
       "source": {
-        "bytes": 74696,
+        "bytes": 77929,
         "definitionLine": 71,
         "fetched": true,
-        "sha256": "a8e30233be8131e4aee47a1bdd289d8b0a1af04e2d70c10b430e222a198e14c5",
+        "sha256": "080f5c9c9ada36708ee4c5cfbf5f3147232e81f6b08a7349e0abc5c01c00b6f0",
         "url": "https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Device_Graphing/main/Hub_Device_Graphing.groovy"
       },
       "sourceIdentity": {
@@ -29412,10 +29437,10 @@
       },
       "packageId": "hpm:c3d4e5f6-7a8b-4910-8c2d-3e4f5a6b7c08",
       "source": {
-        "bytes": 20077,
+        "bytes": 20464,
         "definitionLine": 108,
         "fetched": true,
-        "sha256": "33c85f5a7e7a0cbf43b713a936e76c1189296ce83556226cd96498fa116d8d59",
+        "sha256": "ba38084a326336c10995d39343fb1fb1b9dd0b627212faa37b58d555c03021f7",
         "url": "https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Bulk_Updater/main/Hub_Bulk_Updater.groovy"
       },
       "sourceIdentity": {
@@ -33921,10 +33946,10 @@
       },
       "packageId": "hpm:e4b5f6a7-0c1d-4243-bd5e-6f7a8b9c0d04",
       "source": {
-        "bytes": 69412,
+        "bytes": 70151,
         "definitionLine": 44,
         "fetched": true,
-        "sha256": "ab5c7ecc9c80a912d767887c3908af1286a3d1681eddbdb0d622f3daa3bad631",
+        "sha256": "38df44b8090f112dfdc954503a4c831a56dd945ec1ec7083963eaebce84814b0",
         "url": "https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Metric_Graphing/main/Hub_Metric_Graphing.groovy"
       },
       "sourceIdentity": {
@@ -33950,7 +33975,7 @@
         "bytes": 27220,
         "definitionLine": 18,
         "fetched": true,
-        "sha256": "d91f90e253e3bd3fcffe25f7c603ebd38525b3bda734ae3c8e2d2870ce33748a",
+        "sha256": "b86602d996b95ffea312c0fea3765b305e0747da6ba8ef019a7f50a8be1cb0ef",
         "url": "https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Metric_Graphing/main/Hub_Metric_Graphing_Graph.groovy"
       },
       "sourceIdentity": {
@@ -35326,10 +35351,10 @@
       },
       "packageId": "hpm:f1a2b3c4-9d8e-4712-8a6b-5c4d3e2f1a09",
       "source": {
-        "bytes": 23523,
-        "definitionLine": 90,
+        "bytes": 24855,
+        "definitionLine": 95,
         "fetched": true,
-        "sha256": "5689d57c3985ad58f02c79617228c310ef0ff4edf168015a9aac861e9054a897",
+        "sha256": "ce2be197d1b3307418fb70b329a4dbf30b6d70f8091be92b582b9343178789da",
         "url": "https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Battery_Monitor/main/Hub_Battery_Monitor.groovy"
       },
       "sourceIdentity": {
@@ -52537,6 +52562,31 @@
       }
     },
     {
+      "id": "definition:0e4f3146dcb101edc78e",
+      "kind": "DRIVER",
+      "manifestIdentity": {
+        "name": "Superior Plus Propane",
+        "namespace": "jlupien"
+      },
+      "observationCounts": {
+        "HTTP_CALL": 2,
+        "NETWORK_URL_LITERAL": 5,
+        "SCHEDULING": 3
+      },
+      "packageId": "manifest:a46696b9eda4013f9a1f",
+      "source": {
+        "bytes": 29539,
+        "definitionLine": 87,
+        "fetched": true,
+        "sha256": "31378d2cd05102b11f77505fd7f30f0796259fac3f97fb84c4a5d703e0ce290a",
+        "url": "https://raw.githubusercontent.com/jlupien/hubitat-drivers/master/superior-plus-propane/drivers/superior-plus-propane.groovy"
+      },
+      "sourceIdentity": {
+        "name": "Superior Plus Propane",
+        "namespace": "jlupien"
+      }
+    },
+    {
       "id": "definition:bcf1b2573fca7f2ddf4c",
       "kind": "DRIVER",
       "manifestIdentity": {
@@ -58383,16 +58433,16 @@
       },
       "observationCounts": {
         "NETWORK_URL_LITERAL": 2,
-        "SCHEDULING": 17,
+        "SCHEDULING": 15,
         "SEND_HUB_COMMAND": 2,
-        "ZIGBEE_API_REFERENCE": 24
+        "ZIGBEE_API_REFERENCE": 27
       },
       "packageId": "manifest:d6513611d38422ced953",
       "source": {
-        "bytes": 25097,
-        "definitionLine": 47,
+        "bytes": 30991,
+        "definitionLine": 50,
         "fetched": true,
-        "sha256": "2278282fa503fd1836a6edacef21f2ba7661001fc99666aaf27a46e6b03123c4",
+        "sha256": "3ce74dfdbf0652fe4c6aadda05a5e4d50a501f44ae6b3cdf51cb771c55e36bf3",
         "url": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/third_reality_rgbw_bulb_custom/third_reality_rgbw_bulb_custom.groovy"
       },
       "sourceIdentity": {
@@ -61360,6 +61410,600 @@
       }
     },
     {
+      "id": "definition:4dae6ae24d2ffde29494",
+      "kind": "DRIVER",
+      "manifestIdentity": {
+        "name": "Inovelli Fan + Light Blue Series VZM36 (Fan)",
+        "namespace": "InovelliUSA"
+      },
+      "observationCounts": {
+        "NETWORK_URL_LITERAL": 5,
+        "SCHEDULING": 4,
+        "SEND_HUB_COMMAND": 17,
+        "ZIGBEE_API_REFERENCE": 63
+      },
+      "packageId": "manifest:f6ec99d8234b760c1891",
+      "source": {
+        "bytes": 177825,
+        "definitionLine": 49,
+        "fetched": true,
+        "sha256": "a8c64df97c3bfc06fddb01ad8aa8d2151ae7c17ec22ae71daf18c1a5986cf059",
+        "url": "https://raw.githubusercontent.com/InovelliUSA/Hubitat/master/Drivers/inovelli-fan-light-canopy-module-blue-series-vzm36.src/VZM36_Zigbee_Canopy_Fan.groovy"
+      },
+      "sourceIdentity": {
+        "name": "Inovelli VZM36 Zigbee Canopy Fan",
+        "namespace": "InovelliUSA"
+      }
+    },
+    {
+      "id": "definition:4dd79499aea011e29966",
+      "kind": "DRIVER",
+      "manifestIdentity": {
+        "name": "Inovelli Bulb Multi-Color LZW42",
+        "namespace": "InovelliUSA"
+      },
+      "observationCounts": {
+        "HUB_ACTION": 2,
+        "NETWORK_URL_LITERAL": 2,
+        "SCHEDULING": 6,
+        "SEND_HUB_COMMAND": 3,
+        "ZWAVE_API_REFERENCE": 56
+      },
+      "packageId": "manifest:f6ec99d8234b760c1891",
+      "source": {
+        "bytes": 21115,
+        "definitionLine": 78,
+        "fetched": true,
+        "sha256": "1882f0f4a60589dfadfba3f477df8ad78e8b6b399668d05f33dd4201db35b386",
+        "url": "https://raw.githubusercontent.com/InovelliUSA/Hubitat/master/Drivers/inovelli-bulb-multi-color-lzw42.src/inovelli-bulb-multi-color-lzw42.groovy"
+      },
+      "sourceIdentity": {
+        "name": "Inovelli Bulb Multi-Color LZW42",
+        "namespace": "InovelliUSA"
+      }
+    },
+    {
+      "id": "definition:4f9e41417b0b1a2b4b2e",
+      "kind": "DRIVER",
+      "manifestIdentity": {
+        "name": "Inovelli Switch LZW30",
+        "namespace": "InovelliUSA"
+      },
+      "observationCounts": {
+        "CHILD_DEVICE_CREATE": 1,
+        "HUB_ACTION": 4,
+        "NETWORK_URL_LITERAL": 2,
+        "SCHEDULING": 4,
+        "SEND_HUB_COMMAND": 2,
+        "ZWAVE_API_REFERENCE": 40
+      },
+      "packageId": "manifest:f6ec99d8234b760c1891",
+      "source": {
+        "bytes": 42439,
+        "definitionLine": 94,
+        "fetched": true,
+        "sha256": "91223f041a0511f71cd8b542ba03a823c51575ce96a8205b8f4dbbe12bbd84c7",
+        "url": "https://raw.githubusercontent.com/InovelliUSA/Hubitat/master/Drivers/inovelli-switch-lzw30.src/inovelli-switch-lzw30.groovy"
+      },
+      "sourceIdentity": {
+        "name": "Inovelli Switch LZW30",
+        "namespace": "InovelliUSA"
+      }
+    },
+    {
+      "id": "definition:50c97ee7b805fb5128c2",
+      "kind": "DRIVER",
+      "manifestIdentity": {
+        "name": "Inovelli Switch Blue Series VZM30-SN",
+        "namespace": "InovelliUSA"
+      },
+      "observationCounts": {
+        "NETWORK_URL_LITERAL": 4,
+        "SCHEDULING": 3,
+        "SEND_HUB_COMMAND": 7,
+        "ZIGBEE_API_REFERENCE": 147
+      },
+      "packageId": "manifest:f6ec99d8234b760c1891",
+      "source": {
+        "bytes": 194039,
+        "definitionLine": 57,
+        "fetched": true,
+        "sha256": "038e42a690ec3cf1c5633b1153e834c088b0ad38ef616822ac6ada10158640ef",
+        "url": "https://raw.githubusercontent.com/InovelliUSA/Hubitat/refs/heads/master/Drivers/inovelli-switch-blue-series-vzm30-sn.src/inovelli-switch-blue-series-vzm30-sn.groovy"
+      },
+      "sourceIdentity": {
+        "name": "Inovelli Switch Blue Series VZM30-SN",
+        "namespace": "InovelliUSA"
+      }
+    },
+    {
+      "id": "definition:6acc4c414ceb0c3b92fd",
+      "kind": "DRIVER",
+      "manifestIdentity": {
+        "name": "Inovelli Fan Red Series VZW35-SN",
+        "namespace": "InovelliUSA"
+      },
+      "observationCounts": {
+        "HUB_ACTION": 2,
+        "NETWORK_URL_LITERAL": 6,
+        "SCHEDULING": 7,
+        "SEND_HUB_COMMAND": 2,
+        "ZIGBEE_API_REFERENCE": 5,
+        "ZWAVE_API_REFERENCE": 142
+      },
+      "packageId": "manifest:f6ec99d8234b760c1891",
+      "source": {
+        "bytes": 157531,
+        "definitionLine": 36,
+        "fetched": true,
+        "sha256": "fdb7978b9ad8e53bba578c05bae1c999223df4e2c120f19f4a8bfc759cb8d136",
+        "url": "https://raw.githubusercontent.com/InovelliUSA/Hubitat/master/Drivers/inovelli-fan-red-series-vzw35-sn.src/inovelli-fan-red-series-vzw35-sn.groovy"
+      },
+      "sourceIdentity": {
+        "name": "Inovelli Fan Switch Red Series VZW35-SN",
+        "namespace": "InovelliUSA"
+      }
+    },
+    {
+      "id": "definition:70edbb58b2beb9a743b6",
+      "kind": "DRIVER",
+      "manifestIdentity": {
+        "name": "Inovelli Dimmer 2-in-1 Red Series VZW31-SN",
+        "namespace": "InovelliUSA"
+      },
+      "observationCounts": {
+        "HUB_ACTION": 2,
+        "NETWORK_URL_LITERAL": 6,
+        "SCHEDULING": 7,
+        "SEND_HUB_COMMAND": 2,
+        "ZIGBEE_API_REFERENCE": 6,
+        "ZWAVE_API_REFERENCE": 142
+      },
+      "packageId": "manifest:f6ec99d8234b760c1891",
+      "source": {
+        "bytes": 160427,
+        "definitionLine": 88,
+        "fetched": true,
+        "sha256": "fc7380a514a387f7694ea8e7b76ada24c171fa6e03fbe6a25385694322595dc4",
+        "url": "https://raw.githubusercontent.com/InovelliUSA/Hubitat/master/Drivers/inovelli-dimmer-red-series-vzw31-sn.src/inovelli-dimmer-red-series-vzw31-sn.groovy"
+      },
+      "sourceIdentity": {
+        "name": "Inovelli Dimmer 2-in-1 Red Series VZW31-SN",
+        "namespace": "InovelliUSA"
+      }
+    },
+    {
+      "id": "definition:87f436c1a8822c8701a8",
+      "kind": "DRIVER",
+      "manifestIdentity": {
+        "name": "Inovelli Fan + Light Blue Series VZM36 (Light)",
+        "namespace": "InovelliUSA"
+      },
+      "observationCounts": {
+        "NETWORK_URL_LITERAL": 4,
+        "SCHEDULING": 4,
+        "SEND_HUB_COMMAND": 17,
+        "ZIGBEE_API_REFERENCE": 62
+      },
+      "packageId": "manifest:f6ec99d8234b760c1891",
+      "source": {
+        "bytes": 176025,
+        "definitionLine": 45,
+        "fetched": true,
+        "sha256": "2814621a107cf80b4c7cc60d2c454108784b4e3e0adfefb585954b371c02315b",
+        "url": "https://raw.githubusercontent.com/InovelliUSA/Hubitat/master/Drivers/inovelli-fan-light-canopy-module-blue-series-vzm36.src/VZM36_Zigbee_Canopy_Light.groovy"
+      },
+      "sourceIdentity": {
+        "name": "Inovelli VZM36 Zigbee Canopy Light",
+        "namespace": "InovelliUSA"
+      }
+    },
+    {
+      "id": "definition:91f5eb69ed98752e7b10",
+      "kind": "DRIVER",
+      "manifestIdentity": {
+        "name": "Inovelli Dimmer 2-in-1 Blue Series VZM31-SN",
+        "namespace": "InovelliUSA"
+      },
+      "observationCounts": {
+        "NETWORK_URL_LITERAL": 5,
+        "SCHEDULING": 3,
+        "SEND_HUB_COMMAND": 7,
+        "ZIGBEE_API_REFERENCE": 145
+      },
+      "packageId": "manifest:f6ec99d8234b760c1891",
+      "source": {
+        "bytes": 204318,
+        "definitionLine": 201,
+        "fetched": true,
+        "sha256": "7ca0888d1faf3ea2c72c32d7bb1eaebe7d602f0a6c76d43d0e4efdacb166bef2",
+        "url": "https://raw.githubusercontent.com/InovelliUSA/Hubitat/master/Drivers/inovelli-dimmer-blue-series-vzm31-sn.src/inovelli-dimmer-blue-series-vzm31-sn.groovy"
+      },
+      "sourceIdentity": {
+        "name": "Inovelli Dimmer 2-in-1 Blue Series VZM31-SN",
+        "namespace": "InovelliUSA"
+      }
+    },
+    {
+      "id": "definition:995195241d28ae621f2e",
+      "kind": "DRIVER",
+      "manifestIdentity": {
+        "name": "Inovelli Fan + Light Red Series VZW36 (Fan)",
+        "namespace": "InovelliUSA"
+      },
+      "observationCounts": {
+        "NETWORK_URL_LITERAL": 1
+      },
+      "packageId": "manifest:f6ec99d8234b760c1891",
+      "source": {
+        "bytes": 1391,
+        "definitionLine": 6,
+        "fetched": true,
+        "sha256": "76b2577e58326ce5d3219a11e4d6efcc45c39587ca81ccbd5974ea7fa73d4e61",
+        "url": "https://raw.githubusercontent.com/InovelliUSA/Hubitat/master/Drivers/inovelli-fan-light-canopy-module-red-series-vzw36.src/VZW36_Zwave_Canopy_Fan.groovy"
+      },
+      "sourceIdentity": {
+        "name": "Inovelli VZW36 Z-Wave Canopy Fan",
+        "namespace": "InovelliUSA"
+      }
+    },
+    {
+      "id": "definition:ac5ff9f62430be2e67fd",
+      "kind": "DRIVER",
+      "manifestIdentity": {
+        "name": "Inovelli Lightstrip LZW45",
+        "namespace": "InovelliUSA"
+      },
+      "observationCounts": {
+        "CHILD_DEVICE_CREATE": 1,
+        "HUB_ACTION": 2,
+        "NETWORK_URL_LITERAL": 5,
+        "SCHEDULING": 4,
+        "SEND_HUB_COMMAND": 2,
+        "ZWAVE_API_REFERENCE": 65
+      },
+      "packageId": "manifest:f6ec99d8234b760c1891",
+      "source": {
+        "bytes": 59350,
+        "definitionLine": 50,
+        "fetched": true,
+        "sha256": "20441cdd069ecd875e72bc316fc9a1ccf96ee15b6db5516a65e058e440360e9f",
+        "url": "https://raw.githubusercontent.com/InovelliUSA/Hubitat/master/Drivers/inovelli-light-strip-lzw45.src/inovelli-light-strip-lzw45.groovy"
+      },
+      "sourceIdentity": {
+        "name": "Inovelli Light Strip LZW45",
+        "namespace": "InovelliUSA"
+      }
+    },
+    {
+      "id": "definition:ade9763a3e40be8d45ef",
+      "kind": "DRIVER",
+      "manifestIdentity": {
+        "name": "Inovelli Switch Red Series LZW30-SN",
+        "namespace": "InovelliUSA"
+      },
+      "observationCounts": {
+        "CHILD_DEVICE_CREATE": 1,
+        "HUB_ACTION": 4,
+        "NETWORK_URL_LITERAL": 5,
+        "SCHEDULING": 4,
+        "SEND_HUB_COMMAND": 2,
+        "ZWAVE_API_REFERENCE": 49
+      },
+      "packageId": "manifest:f6ec99d8234b760c1891",
+      "source": {
+        "bytes": 63076,
+        "definitionLine": 106,
+        "fetched": true,
+        "sha256": "0fc03b45125f6d2cd38bd43192575e48cfccd3e5b6de2c549a1ac146ca5a5bd5",
+        "url": "https://raw.githubusercontent.com/InovelliUSA/Hubitat/master/Drivers/inovelli-switch-red-series-lzw30-sn.src/inovelli-switch-red-series-lzw30-sn.groovy"
+      },
+      "sourceIdentity": {
+        "name": "Inovelli Switch Red Series LZW30-SN",
+        "namespace": "InovelliUSA"
+      }
+    },
+    {
+      "id": "definition:aed73f7d6b61756c7b6e",
+      "kind": "DRIVER",
+      "manifestIdentity": {
+        "name": "Inovelli Bulb Multi-White LZW41",
+        "namespace": "InovelliUSA"
+      },
+      "observationCounts": {
+        "HUB_ACTION": 2,
+        "NETWORK_URL_LITERAL": 2,
+        "SCHEDULING": 5,
+        "SEND_HUB_COMMAND": 3,
+        "ZWAVE_API_REFERENCE": 49
+      },
+      "packageId": "manifest:f6ec99d8234b760c1891",
+      "source": {
+        "bytes": 16182,
+        "definitionLine": 69,
+        "fetched": true,
+        "sha256": "f69aadc07c36495415bc2f0e7d9ee2cb66daa3fc2125807852bc09d6963a839a",
+        "url": "https://raw.githubusercontent.com/InovelliUSA/Hubitat/master/Drivers/inovelli-bulb-multi-white-lzw41.src/inovelli-bulb-multi-white-lzw41.groovy"
+      },
+      "sourceIdentity": {
+        "name": "Inovelli Bulb Multi-White LZW41",
+        "namespace": "InovelliUSA"
+      }
+    },
+    {
+      "id": "definition:afacaeba6d53c975e2dc",
+      "kind": "DRIVER",
+      "manifestIdentity": {
+        "name": "Inovelli 4-in-1 Sensor",
+        "namespace": "InovelliUSA"
+      },
+      "observationCounts": {
+        "HUB_ACTION": 1,
+        "NETWORK_URL_LITERAL": 2,
+        "SCHEDULING": 2,
+        "SEND_HUB_COMMAND": 1,
+        "ZWAVE_API_REFERENCE": 41
+      },
+      "packageId": "manifest:f6ec99d8234b760c1891",
+      "source": {
+        "bytes": 35066,
+        "definitionLine": 51,
+        "fetched": true,
+        "sha256": "c5a2f8597ba379b6dee699fbbaa5cf0c1fe4b480cab3abffbc102dfbaf393298",
+        "url": "https://raw.githubusercontent.com/InovelliUSA/Hubitat/master/Drivers/inovelli-4-in-1-sensor.src/inovelli-4-in-1-sensor.groovy"
+      },
+      "sourceIdentity": {
+        "name": "Inovelli 4-in-1 Sensor",
+        "namespace": "InovelliUSA"
+      }
+    },
+    {
+      "id": "definition:bafe02834e1d76a1fda3",
+      "kind": "DRIVER",
+      "manifestIdentity": {
+        "name": "Inovelli Dimmer LZW31",
+        "namespace": "InovelliUSA"
+      },
+      "observationCounts": {
+        "CHILD_DEVICE_CREATE": 1,
+        "HUB_ACTION": 2,
+        "NETWORK_URL_LITERAL": 2,
+        "SCHEDULING": 4,
+        "SEND_HUB_COMMAND": 6,
+        "ZWAVE_API_REFERENCE": 46
+      },
+      "packageId": "manifest:f6ec99d8234b760c1891",
+      "source": {
+        "bytes": 51943,
+        "definitionLine": 106,
+        "fetched": true,
+        "sha256": "2b41e5d734c6838ad17bf3c5a1cbda7103e09404fa161e81d221aabe3beb295f",
+        "url": "https://raw.githubusercontent.com/InovelliUSA/Hubitat/master/Drivers/inovelli-dimmer-lzw31.src/inovelli-dimmer-lzw31.groovy"
+      },
+      "sourceIdentity": {
+        "name": "Inovelli Dimmer LZW31",
+        "namespace": "InovelliUSA"
+      }
+    },
+    {
+      "id": "definition:ce74e1d08b6cfa47f8c2",
+      "kind": "DRIVER",
+      "manifestIdentity": {
+        "name": "Inovelli mmWave Dimmer Blue Series VZM32-SN",
+        "namespace": "InovelliUSA"
+      },
+      "observationCounts": {
+        "NETWORK_URL_LITERAL": 3,
+        "SCHEDULING": 3,
+        "SEND_HUB_COMMAND": 7,
+        "ZIGBEE_API_REFERENCE": 147
+      },
+      "packageId": "manifest:f6ec99d8234b760c1891",
+      "source": {
+        "bytes": 197859,
+        "definitionLine": 65,
+        "fetched": true,
+        "sha256": "bd703a364ae111462276bf8f0c9938a1cb3e152444914607c21d81729a5adf12",
+        "url": "https://raw.githubusercontent.com/InovelliUSA/Hubitat/refs/heads/master/Drivers/inovelli-mmwave-dimmer-blue-series-vzm32-sn.src/inovelli-mmwave-dimmer-blue-series-vzm32-sn.groovy"
+      },
+      "sourceIdentity": {
+        "name": "Inovelli mmWave Dimmer Blue Series VZM32-SN",
+        "namespace": "InovelliUSA"
+      }
+    },
+    {
+      "id": "definition:d1eeefb8ac1b5c3b1f6e",
+      "kind": "DRIVER",
+      "manifestIdentity": {
+        "name": "Inovelli Fan + Light Red Series VZW36 (Light)",
+        "namespace": "InovelliUSA"
+      },
+      "observationCounts": {
+        "NETWORK_URL_LITERAL": 1
+      },
+      "packageId": "manifest:f6ec99d8234b760c1891",
+      "source": {
+        "bytes": 1166,
+        "definitionLine": 4,
+        "fetched": true,
+        "sha256": "1135b0505cf341db0001718d6db9db660f3aa34b085a659328237960623bce4e",
+        "url": "https://raw.githubusercontent.com/InovelliUSA/Hubitat/master/Drivers/inovelli-fan-light-canopy-module-red-series-vzw36.src/VZW36_Zwave_Canopy_Light.groovy"
+      },
+      "sourceIdentity": {
+        "name": "Inovelli VZW36 Z-Wave Canopy Light",
+        "namespace": "InovelliUSA"
+      }
+    },
+    {
+      "id": "definition:d8e54d97506dca90ad80",
+      "kind": "DRIVER",
+      "manifestIdentity": {
+        "name": "Inovelli Fan + Light Blue Series VZM36",
+        "namespace": "InovelliUSA"
+      },
+      "observationCounts": {
+        "CHILD_DEVICE_ACCESS": 6,
+        "CHILD_DEVICE_CREATE": 4,
+        "HUB_ACTION": 2,
+        "NETWORK_URL_LITERAL": 4,
+        "SCHEDULING": 4,
+        "SEND_HUB_COMMAND": 12,
+        "ZIGBEE_API_REFERENCE": 143
+      },
+      "packageId": "manifest:f6ec99d8234b760c1891",
+      "source": {
+        "bytes": 187577,
+        "definitionLine": 55,
+        "fetched": true,
+        "sha256": "1185cd9a85c54f07869f96eab15e20f5f4000d19b322dfe2f1d5562232811a02",
+        "url": "https://raw.githubusercontent.com/InovelliUSA/Hubitat/master/Drivers/inovelli-fan-light-canopy-module-blue-series-vzm36.src/VZM36_Zigbee_Canopy_Main.groovy"
+      },
+      "sourceIdentity": {
+        "name": "Inovelli VZM36 Zigbee Canopy",
+        "namespace": "InovelliUSA"
+      }
+    },
+    {
+      "id": "definition:db4db0b5bc3eb88c2482",
+      "kind": "DRIVER",
+      "manifestIdentity": {
+        "name": "Inovelli Fan + Light Red Series VZW36",
+        "namespace": "InovelliUSA"
+      },
+      "observationCounts": {
+        "CHILD_DEVICE_CREATE": 2,
+        "HUB_ACTION": 2,
+        "NETWORK_URL_LITERAL": 6,
+        "SCHEDULING": 7,
+        "SEND_HUB_COMMAND": 3,
+        "ZIGBEE_API_REFERENCE": 5,
+        "ZWAVE_API_REFERENCE": 148
+      },
+      "packageId": "manifest:f6ec99d8234b760c1891",
+      "source": {
+        "bytes": 161671,
+        "definitionLine": 36,
+        "fetched": true,
+        "sha256": "38767487e50e5b934a949d20c2ff279736b518a1608fb759784d007b76d2a504",
+        "url": "https://raw.githubusercontent.com/InovelliUSA/Hubitat/master/Drivers/inovelli-fan-light-canopy-module-red-series-vzw36.src/VZW36_Zwave_Canopy_Main.groovy"
+      },
+      "sourceIdentity": {
+        "name": "Inovelli VZW36 Z-Wave Canopy",
+        "namespace": "InovelliUSA"
+      }
+    },
+    {
+      "id": "definition:ddf4e067b355c57f9127",
+      "kind": "DRIVER",
+      "manifestIdentity": {
+        "name": "Inovelli Fan Blue Series VZM35-SN",
+        "namespace": "InovelliUSA"
+      },
+      "observationCounts": {
+        "NETWORK_URL_LITERAL": 6,
+        "SCHEDULING": 3,
+        "SEND_HUB_COMMAND": 7,
+        "ZIGBEE_API_REFERENCE": 143
+      },
+      "packageId": "manifest:f6ec99d8234b760c1891",
+      "source": {
+        "bytes": 192950,
+        "definitionLine": 158,
+        "fetched": true,
+        "sha256": "1a239a7ef59979c7c75fea5e20c630b832532e55e3b0b1b089ced0fbc98b6ca0",
+        "url": "https://raw.githubusercontent.com/InovelliUSA/Hubitat/master/Drivers/inovelli-fan-blue-series-vzm35-sn.src/inovelli-fan-blue-series-vzm35-sn.groovy"
+      },
+      "sourceIdentity": {
+        "name": "Inovelli Fan Switch Blue Series VZM35-SN",
+        "namespace": "InovelliUSA"
+      }
+    },
+    {
+      "id": "definition:e62c5837570e5fbfe0eb",
+      "kind": "DRIVER",
+      "manifestIdentity": {
+        "name": "Inovelli Fan + Light LZW36",
+        "namespace": "InovelliUSA"
+      },
+      "observationCounts": {
+        "CHILD_DEVICE_ACCESS": 1,
+        "CHILD_DEVICE_CREATE": 9,
+        "HUB_ACTION": 3,
+        "NETWORK_URL_LITERAL": 2,
+        "SCHEDULING": 15,
+        "SEND_HUB_COMMAND": 3,
+        "ZWAVE_API_REFERENCE": 97
+      },
+      "packageId": "manifest:f6ec99d8234b760c1891",
+      "source": {
+        "bytes": 107226,
+        "definitionLine": 74,
+        "fetched": true,
+        "sha256": "6fc92ca1c904c0c702303edc1a8abfe8ea6f39c588e54d456d43b55fe06ab115",
+        "url": "https://raw.githubusercontent.com/InovelliUSA/Hubitat/master/Drivers/inovelli-fan-light-lzw36.src/inovelli-fan-light-lzw36.groovy"
+      },
+      "sourceIdentity": {
+        "name": "Inovelli Fan + Light LZW36",
+        "namespace": "InovelliUSA"
+      }
+    },
+    {
+      "id": "definition:f565e87c3e5a58c27e0b",
+      "kind": "DRIVER",
+      "manifestIdentity": {
+        "name": "Inovelli Dimmer Red Series LZW31-SN",
+        "namespace": "InovelliUSA"
+      },
+      "observationCounts": {
+        "CHILD_DEVICE_CREATE": 1,
+        "HUB_ACTION": 4,
+        "NETWORK_URL_LITERAL": 5,
+        "SCHEDULING": 4,
+        "SEND_HUB_COMMAND": 2,
+        "ZWAVE_API_REFERENCE": 56
+      },
+      "packageId": "manifest:f6ec99d8234b760c1891",
+      "source": {
+        "bytes": 74841,
+        "definitionLine": 128,
+        "fetched": true,
+        "sha256": "75bdec1c2bf43c5dcd931e2b046cd88856eb2f93bb670b168379e752b497472c",
+        "url": "https://raw.githubusercontent.com/InovelliUSA/Hubitat/master/Drivers/inovelli-dimmer-red-series-lzw31-sn.src/inovelli-dimmer-red-series-lzw31-sn.groovy"
+      },
+      "sourceIdentity": {
+        "name": "Inovelli Dimmer Red Series LZW31-SN",
+        "namespace": "InovelliUSA"
+      }
+    },
+    {
+      "id": "definition:f9b2fea945af9c4d7562",
+      "kind": "DRIVER",
+      "manifestIdentity": {
+        "name": "Inovelli mmWave Dimmer Red Series VZW32-SN",
+        "namespace": "InovelliUSA"
+      },
+      "observationCounts": {
+        "HUB_ACTION": 2,
+        "NETWORK_URL_LITERAL": 6,
+        "SCHEDULING": 4,
+        "SEND_HUB_COMMAND": 2,
+        "ZIGBEE_API_REFERENCE": 6,
+        "ZWAVE_API_REFERENCE": 148
+      },
+      "packageId": "manifest:f6ec99d8234b760c1891",
+      "source": {
+        "bytes": 180454,
+        "definitionLine": 56,
+        "fetched": true,
+        "sha256": "7b40f31d7169e515da8f48ac00fd9eadd7df5f04f087a3679c8c8f75ed7562d6",
+        "url": "https://raw.githubusercontent.com/InovelliUSA/Hubitat/refs/heads/master/Drivers/inovelli-mmwave-dimmer-red-series-vzw32-sn.src/inovelli-mmwave-dimmer-red-series-vzw32-sn.groovy"
+      },
+      "sourceIdentity": {
+        "name": "Inovelli mmWave Dimmer Red Series VZW32-SN",
+        "namespace": "InovelliUSA"
+      }
+    },
+    {
       "id": "definition:5cb687525d05d3a56186",
       "kind": "APP",
       "manifestIdentity": {
@@ -62294,7 +62938,7 @@
     }
   ],
   "schemaVersion": "1.0",
-  "snapshotGenerated": "2026-12-17T06:13:58Z",
+  "snapshotGenerated": "2026-12-18T05:40:46Z",
   "source": {
     "file": "hpm_package_index.json",
     "schemaVersion": "1",
