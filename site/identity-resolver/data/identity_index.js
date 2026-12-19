@@ -1557,7 +1557,7 @@ window.IDENTITY_INDEX = {
     }
   ],
   "dataset": "identity-resolver",
-  "definitionCount": 2500,
+  "definitionCount": 2510,
   "definitions": [
     {
       "id": "definition:00e3747a40065d2c0645",
@@ -8239,7 +8239,7 @@ window.IDENTITY_INDEX = {
         "communityUrl": null,
         "documentationUrl": "https://github.com/jc21/hubitat-offsite-backup",
         "id": "hpm:e6a9ef88-1002-44db-a8ef-2f60baaa3a65",
-        "manifestUrl": "https://github.com/jc21/hubitat-offsite-backup/releases/latest/download/packageManifest.json",
+        "manifestUrl": "https://raw.githubusercontent.com/jc21/hubitat-offsite-backup/main/packageManifest.json",
         "name": "Offsite Backup"
       },
       "sourceUrl": "https://raw.githubusercontent.com/jc21/hubitat-offsite-backup/main/offsite-backup.groovy"
@@ -11539,7 +11539,7 @@ window.IDENTITY_INDEX = {
         "communityUrl": null,
         "documentationUrl": "https://github.com/jc21/hubitat-istore-heat-pump",
         "id": "hpm:b537464b-4fdf-4e25-84e7-1eef3e1bc0f4",
-        "manifestUrl": "https://github.com/jc21/hubitat-istore-heat-pump/releases/latest/download/packageManifest.json",
+        "manifestUrl": "https://raw.githubusercontent.com/jc21/hubitat-istore-heat-pump/main/packageManifest.json",
         "name": "iStore Heat Pump"
       },
       "sourceUrl": "https://raw.githubusercontent.com/jc21/hubitat-istore-heat-pump/refs/tags/v1.0.0/apps/istore-heat-pump-app.groovy"
@@ -13873,6 +13873,26 @@ window.IDENTITY_INDEX = {
         "name": "Google Chromecast+"
       },
       "sourceUrl": "https://raw.githubusercontent.com/jpage4500/hubitat-drivers/master/google-chromecast-plus/google-chromecast-plus-driver.groovy"
+    },
+    {
+      "id": "definition:01a02b0538d96c84c47e",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "MQTT Switch Handler",
+          "namespace": "jc21"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Kirk Rader and Jamie Curnow",
+        "communityUrl": null,
+        "documentationUrl": "https://github.com/jc21/hubitat-mqtt-connection",
+        "id": "hpm:a98c8dbe-7592-4ba7-9a98-3e5752f9a796",
+        "manifestUrl": "https://raw.githubusercontent.com/jc21/hubitat-mqtt-connection/main/packageManifest.json",
+        "name": "Hubitat MQTT Connection (Updated)"
+      },
+      "sourceUrl": "https://raw.githubusercontent.com/jc21/hubitat-mqtt-connection/main/mqtt-switch-handler-driver.groovy"
     },
     {
       "id": "definition:01acee466cec3f1ef481",
@@ -19589,7 +19609,7 @@ window.IDENTITY_INDEX = {
         "communityUrl": "https://community.hubitat.com/t/airtouch-5-drivers-for-controller-and-zones/163437",
         "documentationUrl": "https://github.com/jc21/hubitat-airtouch5",
         "id": "hpm:7903d589-53f7-407e-9654-2a486183b412",
-        "manifestUrl": "https://github.com/jc21/hubitat-airtouch5/releases/latest/download/packageManifest.json",
+        "manifestUrl": "https://raw.githubusercontent.com/jc21/hubitat-airtouch5/main/packageManifest.json",
         "name": "AirTouch 5 Drivers"
       },
       "sourceUrl": "https://raw.githubusercontent.com/jc21/hubitat-airtouch5/refs/tags/v1.0.0/AirTouch5.groovy"
@@ -20198,6 +20218,26 @@ window.IDENTITY_INDEX = {
         "name": "Pool Controller"
       },
       "sourceUrl": "https://raw.githubusercontent.com/bsileo/hubitat_poolcontroller/master/devicetypes/bsileo/pool-controller-lightgroup.src/pool-controller-lightgroup.groovy"
+    },
+    {
+      "id": "definition:2e35945d84ff6e35ee51",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "MQTT Contact Handler",
+          "namespace": "jc21"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Kirk Rader and Jamie Curnow",
+        "communityUrl": null,
+        "documentationUrl": "https://github.com/jc21/hubitat-mqtt-connection",
+        "id": "hpm:a98c8dbe-7592-4ba7-9a98-3e5752f9a796",
+        "manifestUrl": "https://raw.githubusercontent.com/jc21/hubitat-mqtt-connection/main/packageManifest.json",
+        "name": "Hubitat MQTT Connection (Updated)"
+      },
+      "sourceUrl": "https://raw.githubusercontent.com/jc21/hubitat-mqtt-connection/main/mqtt-contact-handler-driver.groovy"
     },
     {
       "id": "definition:2e3a575ce1b95eaf4671",
@@ -21603,6 +21643,26 @@ window.IDENTITY_INDEX = {
         "name": "Moen FLO Device Manager"
       },
       "sourceUrl": "https://raw.githubusercontent.com/dacmanj/hubitat/main/MoenFloManager/drivers/MoenSmartShutoff.groovy"
+    },
+    {
+      "id": "definition:3713bac3ab571906b06f",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "MQTT Handler",
+          "namespace": "jc21"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Kirk Rader and Jamie Curnow",
+        "communityUrl": null,
+        "documentationUrl": "https://github.com/jc21/hubitat-mqtt-connection",
+        "id": "hpm:a98c8dbe-7592-4ba7-9a98-3e5752f9a796",
+        "manifestUrl": "https://raw.githubusercontent.com/jc21/hubitat-mqtt-connection/main/packageManifest.json",
+        "name": "Hubitat MQTT Connection (Updated)"
+      },
+      "sourceUrl": "https://raw.githubusercontent.com/jc21/hubitat-mqtt-connection/main/mqtt-handler-driver.groovy"
     },
     {
       "id": "definition:37487ea47282a5c1577e",
@@ -24260,6 +24320,31 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://raw.githubusercontent.com/djdizzyd/hubitat/master/Drivers/RGBGenie/zwave-touch-panel.groovy"
     },
     {
+      "id": "definition:4b3a5f6cb0da251883c4",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "Third Reality Gen 3 Dual Plug ZP1 (Custom)",
+          "namespace": "jshimota"
+        },
+        {
+          "basis": "manifestIdentity",
+          "name": "Third Reality Gen 3 Dual Plug w/ Power Meter Custom",
+          "namespace": "jshimota"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "James Shimota",
+        "communityUrl": "https://community.hubitat.com/",
+        "documentationUrl": "https://github.com/jshimota01/hubitat",
+        "id": "manifest:d6513611d38422ced953",
+        "manifestUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/third_reality_custom_drivers_packaging/packageManifest.json",
+        "name": "Third Reality Custom Drivers"
+      },
+      "sourceUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/third_reality_gen3_dual_plug_w-power-meter_custom/third_reality_gen3_dual_plug_zp1.groovy"
+    },
+    {
       "id": "definition:4b6344e52c7726a9c967",
       "identities": [
         {
@@ -25119,7 +25204,7 @@ window.IDENTITY_INDEX = {
         "communityUrl": "https://community.hubitat.com/t/bambuddy-driver-for-bambu-3d-printers/163752",
         "documentationUrl": "https://github.com/jc21/hubitat-bambuddy",
         "id": "hpm:0903d289-53f7-407a-9654-2a483183b412",
-        "manifestUrl": "https://github.com/jc21/hubitat-bambuddy/releases/latest/download/packageManifest.json",
+        "manifestUrl": "https://raw.githubusercontent.com/jc21/hubitat-bambuddy/main/packageManifest.json",
         "name": "BamBuddy/PrintBuddy Printers Driver"
       },
       "sourceUrl": "https://raw.githubusercontent.com/jc21/hubitat-bambuddy/refs/tags/v0.1.1/bambuddy.groovy"
@@ -28219,7 +28304,7 @@ window.IDENTITY_INDEX = {
         "communityUrl": "https://community.hubitat.com/t/bambuddy-driver-for-bambu-3d-printers/163752",
         "documentationUrl": "https://github.com/jc21/hubitat-bambuddy",
         "id": "hpm:0903d289-53f7-407a-9654-2a483183b412",
-        "manifestUrl": "https://github.com/jc21/hubitat-bambuddy/releases/latest/download/packageManifest.json",
+        "manifestUrl": "https://raw.githubusercontent.com/jc21/hubitat-bambuddy/main/packageManifest.json",
         "name": "BamBuddy/PrintBuddy Printers Driver"
       },
       "sourceUrl": "https://raw.githubusercontent.com/jc21/hubitat-bambuddy/refs/tags/v0.1.1/bambuddy-ams.groovy"
@@ -28718,6 +28803,26 @@ window.IDENTITY_INDEX = {
         "name": "File Manager Device"
       },
       "sourceUrl": "https://raw.githubusercontent.com/thebearmay/hubitat/main/fileMgr.groovy"
+    },
+    {
+      "id": "definition:6484f8d8b55e75d7c390",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "MQTT Presence Handler",
+          "namespace": "jc21"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Kirk Rader and Jamie Curnow",
+        "communityUrl": null,
+        "documentationUrl": "https://github.com/jc21/hubitat-mqtt-connection",
+        "id": "hpm:a98c8dbe-7592-4ba7-9a98-3e5752f9a796",
+        "manifestUrl": "https://raw.githubusercontent.com/jc21/hubitat-mqtt-connection/main/packageManifest.json",
+        "name": "Hubitat MQTT Connection (Updated)"
+      },
+      "sourceUrl": "https://raw.githubusercontent.com/jc21/hubitat-mqtt-connection/main/mqtt-presence-handler-driver.groovy"
     },
     {
       "id": "definition:64e252c0d3281f0d8c7b",
@@ -30865,6 +30970,26 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://raw.githubusercontent.com/bdwilson/hubitat/refs/heads/master/Scrypted/scrypted_connect-hub-driver.groovy"
     },
     {
+      "id": "definition:7232d6eef1b42c74f136",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "Holmes Wemo Heater",
+          "namespace": "brossow"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "brossow",
+        "communityUrl": "https://community.hubitat.com/t/release-holmes-wemo-heater-local-control-of-holmes-wemo-space-heaters-no-cloud/168207",
+        "documentationUrl": "https://github.com/brossow/hubitat-drivers/tree/main/holmes-wemo-heater",
+        "id": "hpm:2245959e-ac1c-4e16-af0a-1d4eb3b13630",
+        "manifestUrl": "https://raw.githubusercontent.com/brossow/hubitat-drivers/main/holmes-wemo-heater/packageManifest.json",
+        "name": "Holmes Wemo Heater"
+      },
+      "sourceUrl": "https://raw.githubusercontent.com/brossow/hubitat-drivers/main/holmes-wemo-heater/holmes-wemo-heater.groovy"
+    },
+    {
       "id": "definition:723a66849041a3b7d822",
       "identities": [
         {
@@ -32388,6 +32513,26 @@ window.IDENTITY_INDEX = {
         "name": "IKEA Drivers via Zigbee2MQTT from BirdsLikeWires"
       },
       "sourceUrl": "https://raw.githubusercontent.com/birdslikewires/hubitat/main/ikea/drivers/ikea_symfonisk_sound_controller.groovy"
+    },
+    {
+      "id": "definition:7da140fe37b2a5085ffa",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "MQTT Temperature Handler",
+          "namespace": "jc21"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Kirk Rader and Jamie Curnow",
+        "communityUrl": null,
+        "documentationUrl": "https://github.com/jc21/hubitat-mqtt-connection",
+        "id": "hpm:a98c8dbe-7592-4ba7-9a98-3e5752f9a796",
+        "manifestUrl": "https://raw.githubusercontent.com/jc21/hubitat-mqtt-connection/main/packageManifest.json",
+        "name": "Hubitat MQTT Connection (Updated)"
+      },
+      "sourceUrl": "https://raw.githubusercontent.com/jc21/hubitat-mqtt-connection/main/mqtt-temperature-handler-driver.groovy"
     },
     {
       "id": "definition:7dbdff09b130745d6094",
@@ -34634,7 +34779,7 @@ window.IDENTITY_INDEX = {
         "communityUrl": null,
         "documentationUrl": "https://github.com/jc21/hubitat-istore-heat-pump",
         "id": "hpm:b537464b-4fdf-4e25-84e7-1eef3e1bc0f4",
-        "manifestUrl": "https://github.com/jc21/hubitat-istore-heat-pump/releases/latest/download/packageManifest.json",
+        "manifestUrl": "https://raw.githubusercontent.com/jc21/hubitat-istore-heat-pump/main/packageManifest.json",
         "name": "iStore Heat Pump"
       },
       "sourceUrl": "https://raw.githubusercontent.com/jc21/hubitat-istore-heat-pump/refs/tags/v1.0.0/drivers/istore-heat-pump.groovy"
@@ -37223,6 +37368,26 @@ window.IDENTITY_INDEX = {
         "name": "Unifi Drivers"
       },
       "sourceUrl": "https://www.drdsnell.com/projects/hubitat/drivers/UnifiNetworkChild-USW8.groovy"
+    },
+    {
+      "id": "definition:9ddd662a0e0c18283c49",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "MQTT Connection",
+          "namespace": "jc21"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Kirk Rader and Jamie Curnow",
+        "communityUrl": null,
+        "documentationUrl": "https://github.com/jc21/hubitat-mqtt-connection",
+        "id": "hpm:a98c8dbe-7592-4ba7-9a98-3e5752f9a796",
+        "manifestUrl": "https://raw.githubusercontent.com/jc21/hubitat-mqtt-connection/main/packageManifest.json",
+        "name": "Hubitat MQTT Connection (Updated)"
+      },
+      "sourceUrl": "https://raw.githubusercontent.com/jc21/hubitat-mqtt-connection/main/mqtt-connection-driver.groovy"
     },
     {
       "id": "definition:9e0f00ec3579dee1d79f",
@@ -39933,6 +40098,26 @@ window.IDENTITY_INDEX = {
         "name": "Miele Integration"
       },
       "sourceUrl": "https://raw.githubusercontent.com/xap-code/hubitat/master/miele/drivers/Miele_Light_Child_Device.groovy"
+    },
+    {
+      "id": "definition:ade8bb2b7cb8f57e854e",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "MQTT Motion Handler",
+          "namespace": "jc21"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Kirk Rader and Jamie Curnow",
+        "communityUrl": null,
+        "documentationUrl": "https://github.com/jc21/hubitat-mqtt-connection",
+        "id": "hpm:a98c8dbe-7592-4ba7-9a98-3e5752f9a796",
+        "manifestUrl": "https://raw.githubusercontent.com/jc21/hubitat-mqtt-connection/main/packageManifest.json",
+        "name": "Hubitat MQTT Connection (Updated)"
+      },
+      "sourceUrl": "https://raw.githubusercontent.com/jc21/hubitat-mqtt-connection/main/mqtt-motion-handler-driver.groovy"
     },
     {
       "id": "definition:ade9763a3e40be8d45ef",
@@ -47289,7 +47474,7 @@ window.IDENTITY_INDEX = {
         "communityUrl": "https://community.hubitat.com/t/bambuddy-driver-for-bambu-3d-printers/163752",
         "documentationUrl": "https://github.com/jc21/hubitat-bambuddy",
         "id": "hpm:0903d289-53f7-407a-9654-2a483183b412",
-        "manifestUrl": "https://github.com/jc21/hubitat-bambuddy/releases/latest/download/packageManifest.json",
+        "manifestUrl": "https://raw.githubusercontent.com/jc21/hubitat-bambuddy/main/packageManifest.json",
         "name": "BamBuddy/PrintBuddy Printers Driver"
       },
       "sourceUrl": "https://raw.githubusercontent.com/jc21/hubitat-bambuddy/refs/tags/v0.1.1/bambuddy-printer.groovy"
@@ -49098,6 +49283,31 @@ window.IDENTITY_INDEX = {
         "name": "Sifely WiFi Lock v1 (username/password, legacy)"
       },
       "sourceUrl": "https://raw.githubusercontent.com/howarddavidp/hubitat-sifely-wifi-lock/v1.0.0/Sifely-WiFi-Lock-Driver.groovy"
+    },
+    {
+      "id": "definition:e4a86aa6f8eb821af951",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "Third Reality Plug w/Power Meter Support (Custom)",
+          "namespace": "jshimota"
+        },
+        {
+          "basis": "manifestIdentity",
+          "name": "Third Reality Gen 3 Plug w/ Power Meter Custom",
+          "namespace": "jshimota"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "James Shimota",
+        "communityUrl": "https://community.hubitat.com/",
+        "documentationUrl": "https://github.com/jshimota01/hubitat",
+        "id": "manifest:d6513611d38422ced953",
+        "manifestUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/third_reality_custom_drivers_packaging/packageManifest.json",
+        "name": "Third Reality Custom Drivers"
+      },
+      "sourceUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/third_reality_gen3_plug_w-power-meter_custom/third_reality_plug_w-power-meter_custom.groovy"
     },
     {
       "id": "definition:e4ae1fbeba0485614f1e",
@@ -52169,7 +52379,7 @@ window.IDENTITY_INDEX = {
         "communityUrl": "https://community.hubitat.com/t/airtouch-5-drivers-for-controller-and-zones/163437",
         "documentationUrl": "https://github.com/jc21/hubitat-airtouch5",
         "id": "hpm:7903d589-53f7-407e-9654-2a486183b412",
-        "manifestUrl": "https://github.com/jc21/hubitat-airtouch5/releases/latest/download/packageManifest.json",
+        "manifestUrl": "https://raw.githubusercontent.com/jc21/hubitat-airtouch5/main/packageManifest.json",
         "name": "AirTouch 5 Drivers"
       },
       "sourceUrl": "https://raw.githubusercontent.com/jc21/hubitat-airtouch5/refs/tags/v1.0.0/AirTouch5Zone.groovy"
@@ -53118,5 +53328,5 @@ window.IDENTITY_INDEX = {
     "uploadsHubInventory": false
   },
   "schemaVersion": "1.0",
-  "snapshotGenerated": "2026-12-18T05:40:46Z"
+  "snapshotGenerated": "2026-12-19T05:31:37Z"
 };

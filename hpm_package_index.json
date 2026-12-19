@@ -66,7 +66,7 @@
       "url": "https://raw.githubusercontent.com/lgkahn/hubitat/master/stg814v4.groovey"
     }
   ],
-  "packageCount": 1014,
+  "packageCount": 1016,
   "packages": [
     {
       "apps": [],
@@ -72225,7 +72225,7 @@
     {
       "apps": [
         {
-          "definitionLine": 54,
+          "definitionLine": 105,
           "definitionName": "LIFX Light Manager",
           "definitionNamespace": "Hubitat Integrations",
           "manifestName": "LIFX Light Manager",
@@ -72233,7 +72233,7 @@
           "observations": [
             {
               "evidence": "iconUrl: \"https://raw.githubusercontent.com/hubitat/HubitatPublic/master/resources/icons/blank.png\",",
-              "line": 61,
+              "line": 112,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "raw.githubusercontent.com",
@@ -72243,7 +72243,7 @@
             },
             {
               "evidence": "iconX2Url: \"https://raw.githubusercontent.com/hubitat/HubitatPublic/master/resources/icons/blank.png\",",
-              "line": 62,
+              "line": 113,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "raw.githubusercontent.com",
@@ -72253,19 +72253,49 @@
             },
             {
               "evidence": "// instead of a bare unschedule() that also wipes out unrelated jobs like status polling and the",
-              "line": 194,
+              "line": 263,
               "type": "SCHEDULING",
               "value": true
             },
             {
-              "evidence": "def uninstalled() { unschedule() }",
-              "line": 221,
+              "evidence": "unschedule()",
+              "line": 316,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "subscribe(location, \"systemStart\", \"hubRestartHandler\")",
+              "line": 346,
+              "type": "EVENT_SUBSCRIPTION",
+              "value": true
+            },
+            {
+              "evidence": "// The trace logging off-timer is a runIn() and may be lost the same way.",
+              "line": 358,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(Math.max(1L, (expiresAt - now()).intdiv(1000L) as Long) as Integer, \"traceLoggingOff\")",
+              "line": 364,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(TRACE_LOGGING_SECONDS, \"traceLoggingOff\")",
+              "line": 396,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "try { unschedule(\"traceLoggingOff\") } catch (Throwable t) { log.debug \"unschedule(traceLoggingOff) failed: ${t.message}\" }",
+              "line": 401,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "paragraph \"Go to <a href='https://cloud.lifx.com/' target='_blank'>https://cloud.lifx.com/</a>, log in using your LIFX credentials, then use the top-right account menu to acquire a Personal Access Token. Paste that token below before runnin",
-              "line": 268,
+              "line": 472,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "cloud.lifx.com",
@@ -72275,19 +72305,19 @@
             },
             {
               "evidence": "// firmware-check resend) untouched - a bare unschedule() previously wiped out every scheduled",
-              "line": 491,
+              "line": 716,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "try { unschedule(jobName) } catch (Throwable t) { log.debug \"unschedule(${jobName}) failed: ${t.message}\" }",
-              "line": 495,
+              "line": 720,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "atomicState.tokenError = \"LIFX Personal Access Token is required before Discovery can run. Go to https://cloud.lifx.com/, log in with your LIFX credentials, then use the top-right account menu to acquire a Personal Access Token.\"",
-              "line": 518,
+              "line": 745,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "cloud.lifx.com",
@@ -72297,13 +72327,13 @@
             },
             {
               "evidence": "httpGet([",
-              "line": 790,
+              "line": 1022,
               "type": "HTTP_CALL",
               "value": "httpGet"
             },
             {
               "evidence": "uri: \"https://api.lifx.com\",",
-              "line": 791,
+              "line": 1023,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "api.lifx.com",
@@ -72313,214 +72343,248 @@
             },
             {
               "evidence": "// a bare unschedule() that also cancelled the polling job - re-arm it here, matching",
-              "line": 1090,
+              "line": 1332,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "try { unschedule(\"resendFirmwareCheck\") } catch (Throwable t) { log.debug \"unschedule(resendFirmwareCheck) failed: ${t.message}\" }",
-              "line": 1120,
+              "line": 1362,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "try { unschedule(\"resendWifiCheck\") } catch (Throwable t) { log.debug \"unschedule(resendWifiCheck) failed: ${t.message}\" }",
-              "line": 1121,
+              "line": 1363,
               "type": "SCHEDULING",
               "value": true
             },
             {
+              "evidence": "try { unschedule(\"pollCloudStatus\") } catch (Throwable t) { log.debug \"unschedule(pollCloudStatus) failed: ${t.message}\" }",
+              "line": 1491,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "try { unschedule(\"pollCloudStatus\") } catch (Throwable t) { log.debug \"unschedule(pollCloudStatus) failed: ${t.message}\" }",
+              "line": 1502,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "asynchttpGet(\"cloudStatusResponse\", [",
+              "line": 1506,
+              "type": "HTTP_CALL",
+              "value": "asynchttpGet"
+            },
+            {
+              "evidence": "uri: \"https://api.lifx.com\",",
+              "line": 1507,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "api.lifx.com",
+                "scheme": "https",
+                "url": "https://api.lifx.com"
+              }
+            },
+            {
+              "evidence": "(getChildDevices() ?: []).each { child ->",
+              "line": 1563,
+              "type": "CHILD_DEVICE_ACCESS",
+              "value": true
+            },
+            {
               "evidence": "def child = addChildDevice(",
-              "line": 2101,
+              "line": 2523,
               "type": "CHILD_DEVICE_CREATE",
               "value": true
             },
             {
               "evidence": "addChildDevice(",
-              "line": 2272,
+              "line": 2694,
               "type": "CHILD_DEVICE_CREATE",
               "value": true
             },
             {
               "evidence": "return getChildDevices()",
-              "line": 2319,
+              "line": 2741,
+              "type": "CHILD_DEVICE_ACCESS",
+              "value": true
+            },
+            {
+              "evidence": "(getChildDevices() ?: []).each { child ->",
+              "line": 2826,
               "type": "CHILD_DEVICE_ACCESS",
               "value": true
             },
             {
               "evidence": "try { unschedule(\"pollManagedChildSwitchStatus\") } catch (Throwable t) { log.debug \"unschedule(...) failed: ${t.message}\" }",
-              "line": 2400,
+              "line": 2855,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "schedule(\"0 0/${minutes} * * * ?\", \"pollManagedChildSwitchStatus\")",
-              "line": 2409,
+              "line": 2864,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "try { unschedule(\"pollManagedChildSwitchStatus\") } catch (Throwable t) { log.debug \"unschedule(...) failed: ${t.message}\" }",
-              "line": 2420,
+              "line": 2877,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "// Blocks this scheduled cron job (schedule(\"0 0/N * * * ?\")) once per managed light on",
-              "line": 2438,
+              "line": 2895,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "try { unschedule(jobName) } catch (Throwable t) { log.debug \"unschedule(${jobName}) failed: ${t.message}\" }",
-              "line": 2457,
+              "line": 2915,
               "type": "SCHEDULING",
               "value": true
             },
             {
-              "evidence": "schedule(\"0 0 5 * * ?\", \"scheduledBackgroundDiscovery\")",
-              "line": 2470,
+              "evidence": "schedule(DISCOVERY_CRON, \"scheduledBackgroundDiscovery\")",
+              "line": 2928,
               "type": "SCHEDULING",
               "value": true
             },
             {
-              "evidence": "schedule(\"0 15 4 * * ?\", \"scheduledBackgroundFirmwareCheck\")",
-              "line": 2471,
+              "evidence": "schedule(WIFI_CHECK_CRON, \"scheduledBackgroundWifiCheck\")",
+              "line": 2929,
               "type": "SCHEDULING",
               "value": true
             },
             {
-              "evidence": "schedule(\"0 15 5 * * ?\", \"scheduledBackgroundWifiCheck\")",
-              "line": 2472,
+              "evidence": "schedule(FIRMWARE_CHECK_CRON, \"scheduledBackgroundFirmwareCheck\")",
+              "line": 2930,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "if (!backgroundMaintenanceEnabled()) { try { unschedule(\"scheduledBackgroundDiscovery\") } catch (Throwable t) { log.debug \"unschedule(...) failed: ${t.message}\" }; return }",
-              "line": 2482,
+              "line": 2944,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "if (!backgroundMaintenanceEnabled()) { try { unschedule(\"scheduledBackgroundFirmwareCheck\") } catch (Throwable t) { log.debug \"unschedule(...) failed: ${t.message}\" }; return }",
-              "line": 2490,
+              "line": 2955,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "if (!backgroundMaintenanceEnabled()) { try { unschedule(\"scheduledBackgroundWifiCheck\") } catch (Throwable t) { log.debug \"unschedule(...) failed: ${t.message}\" }; return }",
-              "line": 2496,
+              "line": 2964,
               "type": "SCHEDULING",
               "value": true
             },
             {
-              "evidence": "// unschedule() + runInMillis() alone is not a reliable debounce under load: live-hub testing",
-              "line": 2599,
-              "type": "SCHEDULING",
+              "evidence": "// Cost per run (1.6.13): one getChildDevices() call, one deviceNetworkId per child and one cached",
+              "line": 3076,
+              "type": "CHILD_DEVICE_ACCESS",
               "value": true
             },
             {
-              "evidence": "// to requestMasterStateReconciliation() that should have produced them - unschedule() can lose",
-              "line": 2601,
-              "type": "SCHEDULING",
+              "evidence": "List children = getChildDevices() ?: []",
+              "line": 3085,
+              "type": "CHILD_DEVICE_ACCESS",
               "value": true
             },
             {
-              "evidence": "// execution (from a timer unschedule() failed to cancel) checks its own token against the",
-              "line": 2604,
-              "type": "SCHEDULING",
-              "value": true
-            },
-            {
-              "evidence": "try { unschedule(\"reconcileMasterSwitchState\") } catch (Throwable t) { log.debug \"unschedule(...) failed: ${t.message}\" }",
-              "line": 2609,
+              "evidence": "// Before 1.6.12 this stamped a token in state and called unschedule() before scheduling - a state",
+              "line": 3134,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "sendHubCommand(new hubitat.device.HubAction(",
-              "line": 3014,
+              "line": 3559,
               "type": "HUB_ACTION",
               "value": true
             },
             {
               "evidence": "sendHubCommand(new hubitat.device.HubAction(",
-              "line": 3014,
+              "line": 3559,
               "type": "SEND_HUB_COMMAND",
               "value": true
             },
             {
               "evidence": "hubitat.device.Protocol.LAN,",
-              "line": 3016,
+              "line": 3561,
               "type": "LAN_PROTOCOL",
               "value": "Protocol.LAN"
             },
             {
               "evidence": "type: hubitat.device.HubAction.Type.LAN_TYPE_UDPCLIENT,",
-              "line": 3018,
+              "line": 3563,
               "type": "UDP_PROTOCOL",
               "value": "LAN_TYPE_UDPCLIENT"
             },
             {
-              "evidence": "sendHubCommand(new hubitat.device.HubAction(",
-              "line": 3443,
-              "type": "HUB_ACTION",
-              "value": true
-            },
-            {
-              "evidence": "sendHubCommand(new hubitat.device.HubAction(",
-              "line": 3443,
-              "type": "SEND_HUB_COMMAND",
-              "value": true
-            },
-            {
-              "evidence": "hubitat.device.Protocol.LAN,",
-              "line": 3445,
-              "type": "LAN_PROTOCOL",
-              "value": "Protocol.LAN"
-            },
-            {
               "evidence": "type: hubitat.device.HubAction.Type.LAN_TYPE_UDPCLIENT,",
-              "line": 3447,
+              "line": 4055,
               "type": "UDP_PROTOCOL",
               "value": "LAN_TYPE_UDPCLIENT"
             },
             {
+              "evidence": "sendHubCommand(new hubitat.device.HubAction(packet, hubitat.device.Protocol.LAN, [:] + options))",
+              "line": 4072,
+              "type": "HUB_ACTION",
+              "value": true
+            },
+            {
+              "evidence": "sendHubCommand(new hubitat.device.HubAction(packet, hubitat.device.Protocol.LAN, [:] + options))",
+              "line": 4072,
+              "type": "LAN_PROTOCOL",
+              "value": "Protocol.LAN"
+            },
+            {
+              "evidence": "sendHubCommand(new hubitat.device.HubAction(packet, hubitat.device.Protocol.LAN, [:] + options))",
+              "line": 4072,
+              "type": "SEND_HUB_COMMAND",
+              "value": true
+            },
+            {
               "evidence": "sendHubCommand(new hubitat.device.HubAction(",
-              "line": 4130,
+              "line": 4756,
               "type": "HUB_ACTION",
               "value": true
             },
             {
               "evidence": "sendHubCommand(new hubitat.device.HubAction(",
-              "line": 4130,
+              "line": 4756,
               "type": "SEND_HUB_COMMAND",
               "value": true
             },
             {
               "evidence": "hubitat.device.Protocol.LAN,",
-              "line": 4132,
+              "line": 4758,
               "type": "LAN_PROTOCOL",
               "value": "Protocol.LAN"
             },
             {
               "evidence": "type: hubitat.device.HubAction.Type.LAN_TYPE_UDPCLIENT,",
-              "line": 4134,
+              "line": 4760,
               "type": "UDP_PROTOCOL",
               "value": "LAN_TYPE_UDPCLIENT"
             }
           ],
-          "sourceBytes": 219815,
+          "sourceBytes": 256374,
           "sourceFetched": true,
-          "sourceSha256": "4b00f8ee280346f8aa836041a55b66c1ff4f054f2218fdfe0e3f7ac3e8710e90",
+          "sourceSha256": "c36505448aea87161475301dae603b903d97d7a3880c6e9e5a72cbe6d9cd0c1c",
           "sourceUrl": "https://raw.githubusercontent.com/GordonThelander/hubitat-LIFX-Light-Manager/main/apps/LIFX_Light_Manager.groovy"
         }
       ],
       "author": "Gordon Thelander",
       "category": "Integrations",
       "communityLink": null,
-      "dateReleased": "2026-08-23",
-      "description": "Discovers, creates and locally controls LIFX lights, combining LIFX Cloud metadata with local LAN discovery and control.",
+      "dateReleased": "2026-12-19",
+      "description": "Discovers, creates and locally controls LIFX lights, combining LIFX Cloud metadata with local LAN discovery and control, and keeps each light's state in Hubitat in step with changes made in the LIFX app.",
       "documentationLink": null,
       "drivers": [
         {
@@ -72531,33 +72595,39 @@
           "manifestNamespace": "Hubitat Integrations",
           "observations": [
             {
+              "evidence": "if (debugLogging) runIn(3600, \"debugLoggingOff\") else unschedule(\"debugLoggingOff\")",
+              "line": 39,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
               "evidence": "sendHubCommand(new hubitat.device.HubAction(",
-              "line": 87,
+              "line": 99,
               "type": "HUB_ACTION",
               "value": true
             },
             {
               "evidence": "sendHubCommand(new hubitat.device.HubAction(",
-              "line": 87,
+              "line": 99,
               "type": "SEND_HUB_COMMAND",
               "value": true
             },
             {
               "evidence": "hubitat.device.Protocol.LAN,",
-              "line": 89,
+              "line": 101,
               "type": "LAN_PROTOCOL",
               "value": "Protocol.LAN"
             },
             {
               "evidence": "type: hubitat.device.HubAction.Type.LAN_TYPE_UDPCLIENT,",
-              "line": 91,
+              "line": 103,
               "type": "UDP_PROTOCOL",
               "value": "LAN_TYPE_UDPCLIENT"
             }
           ],
-          "sourceBytes": 7671,
+          "sourceBytes": 9325,
           "sourceFetched": true,
-          "sourceSha256": "7181d1d5f2abd891f4599d81ffb55e05efa86e045b6e505675982528a46ad999",
+          "sourceSha256": "d0885c64185b4088ae03751d15acd16c76df0304ceb6559a6981e7fdcecbae48",
           "sourceUrl": "https://raw.githubusercontent.com/GordonThelander/hubitat-LIFX-Light-Manager/main/drivers/LIFX_Local_White_Mono_Driver.groovy"
         },
         {
@@ -72568,33 +72638,39 @@
           "manifestNamespace": "Hubitat Integrations",
           "observations": [
             {
+              "evidence": "if (debugLogging) runIn(3600, \"debugLoggingOff\") else unschedule(\"debugLoggingOff\")",
+              "line": 39,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
               "evidence": "sendHubCommand(new hubitat.device.HubAction(",
-              "line": 89,
+              "line": 101,
               "type": "HUB_ACTION",
               "value": true
             },
             {
               "evidence": "sendHubCommand(new hubitat.device.HubAction(",
-              "line": 89,
+              "line": 101,
               "type": "SEND_HUB_COMMAND",
               "value": true
             },
             {
               "evidence": "hubitat.device.Protocol.LAN,",
-              "line": 91,
+              "line": 103,
               "type": "LAN_PROTOCOL",
               "value": "Protocol.LAN"
             },
             {
               "evidence": "type: hubitat.device.HubAction.Type.LAN_TYPE_UDPCLIENT,",
-              "line": 93,
+              "line": 105,
               "type": "UDP_PROTOCOL",
               "value": "LAN_TYPE_UDPCLIENT"
             }
           ],
-          "sourceBytes": 8125,
+          "sourceBytes": 9886,
           "sourceFetched": true,
-          "sourceSha256": "291ca00f3801afebafbd7480fc7c7b2277250570fb907fec40b527d2859b154e",
+          "sourceSha256": "ec5e19ca87e9f023a7a3b9205e5fbc43d18db6caaba25428448c167f47176c9d",
           "sourceUrl": "https://raw.githubusercontent.com/GordonThelander/hubitat-LIFX-Light-Manager/main/drivers/LIFX_Local_Tunable_White_Driver.groovy"
         },
         {
@@ -72605,57 +72681,63 @@
           "manifestNamespace": "Hubitat Integrations",
           "observations": [
             {
+              "evidence": "if (debugLogging) runIn(3600, \"debugLoggingOff\") else unschedule(\"debugLoggingOff\")",
+              "line": 48,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
               "evidence": "sendHubCommand(new hubitat.device.HubAction(",
-              "line": 106,
+              "line": 118,
               "type": "HUB_ACTION",
               "value": true
             },
             {
               "evidence": "sendHubCommand(new hubitat.device.HubAction(",
-              "line": 106,
+              "line": 118,
               "type": "SEND_HUB_COMMAND",
               "value": true
             },
             {
               "evidence": "hubitat.device.Protocol.LAN,",
-              "line": 108,
+              "line": 120,
               "type": "LAN_PROTOCOL",
               "value": "Protocol.LAN"
             },
             {
               "evidence": "type: hubitat.device.HubAction.Type.LAN_TYPE_UDPCLIENT,",
-              "line": 110,
+              "line": 122,
               "type": "UDP_PROTOCOL",
               "value": "LAN_TYPE_UDPCLIENT"
             },
             {
               "evidence": "sendHubCommand(new hubitat.device.HubAction(",
-              "line": 134,
+              "line": 146,
               "type": "HUB_ACTION",
               "value": true
             },
             {
               "evidence": "sendHubCommand(new hubitat.device.HubAction(",
-              "line": 134,
+              "line": 146,
               "type": "SEND_HUB_COMMAND",
               "value": true
             },
             {
               "evidence": "hubitat.device.Protocol.LAN,",
-              "line": 136,
+              "line": 148,
               "type": "LAN_PROTOCOL",
               "value": "Protocol.LAN"
             },
             {
               "evidence": "type: hubitat.device.HubAction.Type.LAN_TYPE_UDPCLIENT,",
-              "line": 138,
+              "line": 150,
               "type": "UDP_PROTOCOL",
               "value": "LAN_TYPE_UDPCLIENT"
             }
           ],
-          "sourceBytes": 13119,
+          "sourceBytes": 15402,
           "sourceFetched": true,
-          "sourceSha256": "2531edcb26de5d5b801a225bbf605f1108348b32ef586ca48bb427e3c6a11e2e",
+          "sourceSha256": "a2b6dcc6d1823213e83adf6517731ea9e0c5b61c95b4d5bb122bcffe75ea8de4",
           "sourceUrl": "https://raw.githubusercontent.com/GordonThelander/hubitat-LIFX-Light-Manager/main/drivers/LIFX_Local_Colour_Driver.groovy"
         },
         {
@@ -72666,57 +72748,63 @@
           "manifestNamespace": "Hubitat Integrations",
           "observations": [
             {
+              "evidence": "if (debugLogging) runIn(3600, \"debugLoggingOff\") else unschedule(\"debugLoggingOff\")",
+              "line": 51,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
               "evidence": "sendHubCommand(new hubitat.device.HubAction(",
-              "line": 111,
+              "line": 123,
               "type": "HUB_ACTION",
               "value": true
             },
             {
               "evidence": "sendHubCommand(new hubitat.device.HubAction(",
-              "line": 111,
+              "line": 123,
               "type": "SEND_HUB_COMMAND",
               "value": true
             },
             {
               "evidence": "hubitat.device.Protocol.LAN,",
-              "line": 113,
+              "line": 125,
               "type": "LAN_PROTOCOL",
               "value": "Protocol.LAN"
             },
             {
               "evidence": "type: hubitat.device.HubAction.Type.LAN_TYPE_UDPCLIENT,",
-              "line": 115,
+              "line": 127,
               "type": "UDP_PROTOCOL",
               "value": "LAN_TYPE_UDPCLIENT"
             },
             {
               "evidence": "sendHubCommand(new hubitat.device.HubAction(",
-              "line": 139,
+              "line": 151,
               "type": "HUB_ACTION",
               "value": true
             },
             {
               "evidence": "sendHubCommand(new hubitat.device.HubAction(",
-              "line": 139,
+              "line": 151,
               "type": "SEND_HUB_COMMAND",
               "value": true
             },
             {
               "evidence": "hubitat.device.Protocol.LAN,",
-              "line": 141,
+              "line": 153,
               "type": "LAN_PROTOCOL",
               "value": "Protocol.LAN"
             },
             {
               "evidence": "type: hubitat.device.HubAction.Type.LAN_TYPE_UDPCLIENT,",
-              "line": 143,
+              "line": 155,
               "type": "UDP_PROTOCOL",
               "value": "LAN_TYPE_UDPCLIENT"
             }
           ],
-          "sourceBytes": 13780,
+          "sourceBytes": 16144,
           "sourceFetched": true,
-          "sourceSha256": "040b14230c53eb9bc8ccc219834e5ae061e4673e8b57b573ba7fac152d49f74e",
+          "sourceSha256": "af17167fb85b4fa5cd3cf41a3e843a82794ef2b9219624f74eac5ca0b71022e9",
           "sourceUrl": "https://raw.githubusercontent.com/GordonThelander/hubitat-LIFX-Light-Manager/main/drivers/LIFX_Local_Plus_Colour_Driver.groovy"
         },
         {
@@ -72725,10 +72813,17 @@
           "definitionNamespace": "Hubitat Integrations",
           "manifestName": "LIFX Master Switch",
           "manifestNamespace": "Hubitat Integrations",
-          "observations": [],
-          "sourceBytes": 5677,
+          "observations": [
+            {
+              "evidence": "if (debugLogging) runIn(3600, \"debugLoggingOff\") else unschedule(\"debugLoggingOff\")",
+              "line": 49,
+              "type": "SCHEDULING",
+              "value": true
+            }
+          ],
+          "sourceBytes": 7126,
           "sourceFetched": true,
-          "sourceSha256": "a3c49223841671adffc58bfc88df6322b1a3e7940315a62265798291cced0d38",
+          "sourceSha256": "e00d54a57096b0db28eaf1ecad01b7be5401bcd8ff8e2ed377665c65da084307",
           "sourceUrl": "https://raw.githubusercontent.com/GordonThelander/hubitat-LIFX-Light-Manager/main/drivers/LIFX_Master_Switch_Driver.groovy"
         }
       ],
@@ -72743,7 +72838,7 @@
         "Lights & Switches",
         "LAN"
       ],
-      "version": "1.6.11"
+      "version": "1.6.14"
     },
     {
       "apps": [],
@@ -92268,9 +92363,9 @@
               }
             }
           ],
-          "sourceBytes": 157531,
+          "sourceBytes": 157763,
           "sourceFetched": true,
-          "sourceSha256": "fdb7978b9ad8e53bba578c05bae1c999223df4e2c120f19f4a8bfc759cb8d136",
+          "sourceSha256": "4d817094962ee8638fab9c856ddba5027077fdc3904e6fedea260ab78440e80a",
           "sourceUrl": "https://raw.githubusercontent.com/InovelliUSA/Hubitat/master/Drivers/inovelli-fan-red-series-vzw35-sn.src/inovelli-fan-red-series-vzw35-sn.groovy"
         },
         {
@@ -95787,8 +95882,8 @@
       "author": "James Shimota",
       "category": "Control",
       "communityLink": "https://community.hubitat.com/",
-      "dateReleased": "2026-10-18",
-      "description": "A collection of production-grade custom drivers for Third Reality Zigbee devices. Select and install only the drivers you need (Contact, Motion, Night Light, Power Plug with Metering, and Temp/Humidity Display/Non-Display sensors, RGBW bulb).",
+      "dateReleased": "2026-12-18",
+      "description": "A collection of production-grade custom drivers for Third Reality Zigbee devices. Select and install only the drivers you need (Contact, Motion, Night Light, Power Plug with Metering, and Temp/Humidity Display/Non-Display sensors, RGBW bulb), and 2 Gen 3 full featured outlets (a single and a dual).",
       "documentationLink": "https://github.com/jshimota01/hubitat",
       "drivers": [
         {
@@ -95925,6 +96020,806 @@
           "sourceFetched": true,
           "sourceSha256": "d0bec19564f0ecd61e741a1ccd076a8f5de3a18806c412bca540479cc971c412",
           "sourceUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/third_reality_contact_sensor_custom/third_reality_contact_sensor_custom.groovy"
+        },
+        {
+          "definitionLine": 68,
+          "definitionName": "Third Reality Plug w/Power Meter Support (Custom)",
+          "definitionNamespace": "jshimota",
+          "manifestName": "Third Reality Gen 3 Plug w/ Power Meter Custom",
+          "manifestNamespace": "jshimota",
+          "observations": [
+            {
+              "evidence": "* http://www.apache.org/licenses/LICENSE-2.0",
+              "line": 26,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "www.apache.org",
+                "scheme": "http",
+                "url": "http://www.apache.org/licenses/LICENSE-2.0"
+              }
+            },
+            {
+              "evidence": "import hubitat.zigbee.zcl.DataType",
+              "line": 64,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "importUrl: \"https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/third_reality_plug_w-power-meter_custom/third_reality_plug_w-power-meter_custom.groovy\"",
+              "line": 72,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "raw.githubusercontent.com",
+                "scheme": "https",
+                "url": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/third_reality_plug_w-power-meter_custom/third_reality_plug_w-power-meter_custom.groovy"
+              }
+            },
+            {
+              "evidence": "cmds += zigbee.writeAttribute(zigbee.ON_OFF_CLUSTER, POWER_RESTORE_ID, DataType.ENUM8, settings.powerRestore as Integer, [:], DELAY_MS)",
+              "line": 212,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.configureReporting(zigbee.ON_OFF_CLUSTER, POWER_ON_OFF_ID, DataType.BOOLEAN, 0, 3600, null, [:], DELAY_MS)",
+              "line": 215,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(zigbee.ELECTRICAL_MEASUREMENT_CLUSTER, [",
+              "line": 219,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(zigbee.METERING_CLUSTER, [",
+              "line": 224,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "runIn(5, \"refresh\")",
+              "line": 229,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(1, \"deferredElectricalReportingConfig\", [overwrite: true])",
+              "line": 234,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(1, \"deferredMeteringReportingConfig\", [overwrite: true])",
+              "line": 238,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "sendHubCommand(new hubitat.device.HubMultiAction(cmds, hubitat.device.Protocol.ZIGBEE))",
+              "line": 245,
+              "type": "SEND_HUB_COMMAND",
+              "value": true
+            },
+            {
+              "evidence": "sendHubCommand(new hubitat.device.HubMultiAction(cmds, hubitat.device.Protocol.ZIGBEE))",
+              "line": 253,
+              "type": "SEND_HUB_COMMAND",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.configureReporting(zigbee.ELECTRICAL_MEASUREMENT_CLUSTER, ACTIVE_POWER_ID, DataType.INT16, 10, 300, rawDelta, [:], DELAY_MS)",
+              "line": 279,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.configureReporting(zigbee.ELECTRICAL_MEASUREMENT_CLUSTER, RMS_CURRENT_ID, DataType.UINT16, 10, 300, rawDelta, [:], DELAY_MS)",
+              "line": 289,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.configureReporting(zigbee.ELECTRICAL_MEASUREMENT_CLUSTER, RMS_VOLTAGE_ID, DataType.UINT16, 10, 300, rawDelta, [:], DELAY_MS)",
+              "line": 299,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.configureReporting(zigbee.ELECTRICAL_MEASUREMENT_CLUSTER, AC_FREQUENCY_ID, DataType.UINT16, 10, 300, 1, [:], DELAY_MS)",
+              "line": 303,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.configureReporting(zigbee.METERING_CLUSTER, ATTRIBUTE_READING_INFO_SET, DataType.UINT48, 10, 300, rawDelta, [:], DELAY_MS)",
+              "line": 318,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "unschedule()",
+              "line": 328,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(1800, \"disableDebugLogging\")",
+              "line": 343,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(1800, \"disableDebugLogging\", [overwrite: false])",
+              "line": 346,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "return zigbee.off()",
+              "line": 357,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "return zigbee.on()",
+              "line": 363,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "return zigbee.command(zigbee.ON_OFF_CLUSTER, 0x02, [:], 0)",
+              "line": 369,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "if (cmds) sendHubCommand(new hubitat.device.HubMultiAction(cmds, hubitat.device.Protocol.ZIGBEE))",
+              "line": 386,
+              "type": "SEND_HUB_COMMAND",
+              "value": true
+            },
+            {
+              "evidence": "return zigbee.readAttribute(zigbee.BASIC_CLUSTER, HEALTH_CHECK_ATTR_ID, [:], 0)",
+              "line": 393,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(methodToSchedule)",
+              "line": 402,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "schedule(\"0 ${m} * ? * * *\", methodToSchedule)",
+              "line": 412,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "schedule(\"0 ${m} ${h4} ? * * *\", methodToSchedule)",
+              "line": 416,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "schedule(\"0 ${m} ${h8} ? * * *\", methodToSchedule)",
+              "line": 420,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "schedule(\"0 ${m} ${h12} ? * * *\", methodToSchedule)",
+              "line": 424,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "schedule(\"0 ${m} ${h} ? * * *\", methodToSchedule)",
+              "line": 427,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "schedule(\"0 ${m} */${hours} ? * * *\", methodToSchedule)",
+              "line": 432,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "schedule(\"0 */${intervalMin} * ? * * *\", methodToSchedule)",
+              "line": 434,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(delay, \"deviceCommandTimeout\", [overwrite: true])",
+              "line": 441,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(zigbee.BASIC_CLUSTER, FIRMWARE_VERSION_ID, [:], DELAY_MS)",
+              "line": 458,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(zigbee.ON_OFF_CLUSTER, POWER_RESTORE_ID, [:], DELAY_MS)",
+              "line": 459,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(zigbee.ON_OFF_CLUSTER, POWER_ON_OFF_ID, [:], DELAY_MS)",
+              "line": 460,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(zigbee.ELECTRICAL_MEASUREMENT_CLUSTER, [",
+              "line": 464,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(zigbee.METERING_CLUSTER, [",
+              "line": 469,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(zigbee.ELECTRICAL_MEASUREMENT_CLUSTER, [",
+              "line": 473,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(zigbee.METERING_CLUSTER, ATTRIBUTE_READING_INFO_SET, [:], DELAY_MS)",
+              "line": 477,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.reportingConfiguration(zigbee.ON_OFF_CLUSTER, POWER_ON_OFF_ID, [:], DELAY_MS)",
+              "line": 483,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.reportingConfiguration(zigbee.ELECTRICAL_MEASUREMENT_CLUSTER, ACTIVE_POWER_ID, [:], DELAY_MS)",
+              "line": 486,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.reportingConfiguration(zigbee.ELECTRICAL_MEASUREMENT_CLUSTER, RMS_CURRENT_ID, [:], DELAY_MS)",
+              "line": 487,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.reportingConfiguration(zigbee.ELECTRICAL_MEASUREMENT_CLUSTER, RMS_VOLTAGE_ID, [:], DELAY_MS)",
+              "line": 488,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.reportingConfiguration(zigbee.ELECTRICAL_MEASUREMENT_CLUSTER, AC_FREQUENCY_ID, [:], DELAY_MS)",
+              "line": 489,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.reportingConfiguration(zigbee.METERING_CLUSTER, ATTRIBUTE_READING_INFO_SET, [:], DELAY_MS)",
+              "line": 490,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "return zigbee.updateFirmware()",
+              "line": 499,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "final Map descMap = zigbee.parseDescriptionAsMap(description)",
+              "line": 504,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "case zigbee.BASIC_CLUSTER:",
+              "line": 521,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "case zigbee.ELECTRICAL_MEASUREMENT_CLUSTER:",
+              "line": 525,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "case zigbee.METERING_CLUSTER:",
+              "line": 533,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "case zigbee.ON_OFF_CLUSTER:",
+              "line": 541,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(\"deviceCommandTimeout\")",
+              "line": 558,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(1, \"clearDigitalFlag\", [overwrite: true])",
+              "line": 799,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule()",
+              "line": 877,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "return zigbee.clusterLookup(cluster.toInteger()) ?: \"private cluster 0x${intToHexStr(cluster.toInteger())}\"",
+              "line": 924,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            }
+          ],
+          "sourceBytes": 49926,
+          "sourceFetched": true,
+          "sourceSha256": "e939ad9d8c44b6d12e91b35cd7fdd13d033ec11254bb2c87dc1a93ce6f2d0354",
+          "sourceUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/third_reality_gen3_plug_w-power-meter_custom/third_reality_plug_w-power-meter_custom.groovy"
+        },
+        {
+          "definitionLine": 87,
+          "definitionName": "Third Reality Gen 3 Dual Plug ZP1 (Custom)",
+          "definitionNamespace": "jshimota",
+          "manifestName": "Third Reality Gen 3 Dual Plug w/ Power Meter Custom",
+          "manifestNamespace": "jshimota",
+          "observations": [
+            {
+              "evidence": "* http://www.apache.org/licenses/LICENSE-2.0",
+              "line": 37,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "www.apache.org",
+                "scheme": "http",
+                "url": "http://www.apache.org/licenses/LICENSE-2.0"
+              }
+            },
+            {
+              "evidence": "import hubitat.zigbee.zcl.DataType",
+              "line": 83,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(zigbee.ELECTRICAL_MEASUREMENT_CLUSTER, scaleAttributes, opts, DELAY_MS)",
+              "line": 291,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(zigbee.METERING_CLUSTER, [METERING_DIVISOR_ID, METERING_UNIT_OF_MEASURE_ID, METERING_SUMMATION_FORMATTING_ID], opts, DELAY_MS)",
+              "line": 292,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(zigbee.ELECTRICAL_MEASUREMENT_CLUSTER, electricalAttributes, opts, DELAY_MS)",
+              "line": 293,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(zigbee.METERING_CLUSTER, ATTRIBUTE_READING_INFO_SET, opts, DELAY_MS)",
+              "line": 294,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.configureReporting(zigbee.ELECTRICAL_MEASUREMENT_CLUSTER, ACTIVE_POWER_ID, DataType.INT16, 10, 300, raw, opts, DELAY_MS)",
+              "line": 403,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.configureReporting(zigbee.ELECTRICAL_MEASUREMENT_CLUSTER, RMS_CURRENT_ID, DataType.UINT16, 10, 300, raw, opts, DELAY_MS)",
+              "line": 408,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.configureReporting(zigbee.ELECTRICAL_MEASUREMENT_CLUSTER, RMS_VOLTAGE_ID, DataType.UINT16, 10, 300, raw, opts, DELAY_MS)",
+              "line": 414,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.configureReporting(zigbee.ELECTRICAL_MEASUREMENT_CLUSTER, AC_FREQUENCY_ID, DataType.UINT16, 10, 300, 1, opts, DELAY_MS)",
+              "line": 416,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.configureReporting(zigbee.METERING_CLUSTER, ATTRIBUTE_READING_INFO_SET, DataType.UINT48, 10, 300, raw, endpointOptions(endpoint), DELAY_MS)",
+              "line": 426,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "runIn(5, \"refreshScheduled\")",
+              "line": 510,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(10, \"reconcileGen3Preferences\")",
+              "line": 511,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(zigbee.BASIC_CLUSTER, 0xFF01, ledOptions, DELAY_MS)",
+              "line": 551,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.writeAttribute(zigbee.BASIC_CLUSTER, 0xFF01, DataType.UINT8, led, ledOptions, DELAY_MS)",
+              "line": 556,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(zigbee.BASIC_CLUSTER, 0xFF01, ledOptions, DELAY_MS)",
+              "line": 558,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "if (current == null) cmds += zigbee.readAttribute(0xFF03, [0x0001], opts + [mfgCode: 0x1407], DELAY_MS)",
+              "line": 572,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "if (current == null) cmds += zigbee.readAttribute(0xFF03, [0x0002], opts + [mfgCode: 0x1407], DELAY_MS)",
+              "line": 580,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "if (current == null) cmds += zigbee.readAttribute(0xFF03, [0x0050], opts + [mfgCode: 0x1407], DELAY_MS)",
+              "line": 589,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "if (current == null) cmds += zigbee.readAttribute(0xFF03, [0x0040], opts + [mfgCode: 0x1407], DELAY_MS)",
+              "line": 597,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "if (current == null) cmds += zigbee.readAttribute(0xFF03, [0x0041], opts + [mfgCode: 0x1407], DELAY_MS)",
+              "line": 605,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "if (cmds) sendHubCommand(new hubitat.device.HubMultiAction(cmds, hubitat.device.Protocol.ZIGBEE))",
+              "line": 612,
+              "type": "SEND_HUB_COMMAND",
+              "value": true
+            },
+            {
+              "evidence": "if (pending) runIn(30, \"expireGen3PreferenceWrites\", [overwrite: true])",
+              "line": 613,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.writeAttribute(cluster, attr, dataType, value, options, delayMs)",
+              "line": 634,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "if (cluster == zigbee.BASIC_CLUSTER) {",
+              "line": 635,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(cluster, attr, options, delayMs)",
+              "line": 636,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(cluster, [attr], options, delayMs)",
+              "line": 638,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "if (restore != null) cmds += zigbee.writeAttribute(zigbee.ON_OFF_CLUSTER, POWER_RESTORE_ID, DataType.ENUM8, restore as Integer, endpointOptions(ep), DELAY_MS)",
+              "line": 675,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.configureReporting(zigbee.ON_OFF_CLUSTER, POWER_ON_OFF_ID, DataType.BOOLEAN, 0, 3600, null, endpointOptions(ep), DELAY_MS)",
+              "line": 678,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "runIn(1, \"deferredReportingConfig\", [overwrite: true])",
+              "line": 687,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "sendHubCommand(new hubitat.device.HubMultiAction(cmds, hubitat.device.Protocol.ZIGBEE))",
+              "line": 696,
+              "type": "SEND_HUB_COMMAND",
+              "value": true
+            },
+            {
+              "evidence": "unschedule()",
+              "line": 715,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(1800, \"disableDebugLogging\")",
+              "line": 735,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(1800, \"disableDebugLogging\", [overwrite: false])",
+              "line": 738,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "return OUTLET_ENDPOINTS.collectMany { Integer ep -> zigbee.command(zigbee.ON_OFF_CLUSTER, 0x00, endpointOptions(ep), [] as String[]) }",
+              "line": 750,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "return OUTLET_ENDPOINTS.collectMany { Integer ep -> zigbee.command(zigbee.ON_OFF_CLUSTER, 0x01, endpointOptions(ep), [] as String[]) }",
+              "line": 756,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "return OUTLET_ENDPOINTS.collectMany { Integer ep -> zigbee.command(zigbee.ON_OFF_CLUSTER, 0x02, endpointOptions(ep), [] as String[]) }",
+              "line": 762,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "return zigbee.command(zigbee.ON_OFF_CLUSTER, command, endpointOptions(endpoint), [] as String[])",
+              "line": 776,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "if (cmds) sendHubCommand(new hubitat.device.HubMultiAction(cmds, hubitat.device.Protocol.ZIGBEE))",
+              "line": 795,
+              "type": "SEND_HUB_COMMAND",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(zigbee.ON_OFF_CLUSTER, POWER_ON_OFF_ID, endpointOptions(ep), DELAY_MS)",
+              "line": 814,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(methodToSchedule)",
+              "line": 829,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "schedule(\"0 ${m} * ? * * *\", methodToSchedule)",
+              "line": 839,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "schedule(\"0 ${m} ${h4} ? * * *\", methodToSchedule)",
+              "line": 843,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "schedule(\"0 ${m} ${h8} ? * * *\", methodToSchedule)",
+              "line": 847,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "schedule(\"0 ${m} ${h12} ? * * *\", methodToSchedule)",
+              "line": 851,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "schedule(\"0 ${m} ${h} ? * * *\", methodToSchedule)",
+              "line": 854,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "schedule(\"0 ${m} */${hours} ? * * *\", methodToSchedule)",
+              "line": 859,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "schedule(\"0 */${intervalMin} * ? * * *\", methodToSchedule)",
+              "line": 861,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(\"deviceCommandTimeout\")",
+              "line": 880,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(delay, \"deviceCommandTimeout\", [overwrite: true])",
+              "line": 923,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "if (cmds) sendHubCommand(new hubitat.device.HubMultiAction(cmds, hubitat.device.Protocol.ZIGBEE))",
+              "line": 954,
+              "type": "SEND_HUB_COMMAND",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(zigbee.BASIC_CLUSTER, FIRMWARE_VERSION_ID, [:], DELAY_MS)",
+              "line": 960,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0xFF03, [0x0001, 0x0002, 0x0050], manufacturerOptions, DELAY_MS)",
+              "line": 963,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(zigbee.ON_OFF_CLUSTER, POWER_RESTORE_ID, endpointOptions(ep), DELAY_MS)",
+              "line": 964,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(zigbee.ON_OFF_CLUSTER, POWER_ON_OFF_ID, endpointOptions(ep), DELAY_MS)",
+              "line": 965,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "return zigbee.updateFirmware()",
+              "line": 976,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "final Map descMap = zigbee.parseDescriptionAsMap(description)",
+              "line": 981,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "if ((descMap.clusterInt as Integer) == zigbee.BASIC_CLUSTER && descMap.attrInt != null && descMap.value != null) {",
+              "line": 1025,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "case zigbee.ELECTRICAL_MEASUREMENT_CLUSTER:",
+              "line": 1029,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "case zigbee.METERING_CLUSTER:",
+              "line": 1033,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "case zigbee.ON_OFF_CLUSTER:",
+              "line": 1037,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "case zigbee.BASIC_CLUSTER:",
+              "line": 1052,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "case zigbee.ELECTRICAL_MEASUREMENT_CLUSTER:",
+              "line": 1056,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "case zigbee.METERING_CLUSTER:",
+              "line": 1060,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "case zigbee.ON_OFF_CLUSTER:",
+              "line": 1064,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "if (state.isDigital == true) runIn(1, \"clearDigitalFlag\", [overwrite: true])",
+              "line": 1435,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(5, \"refreshScheduled\")",
+              "line": 1495,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(10, \"reconcileGen3Preferences\")",
+              "line": 1496,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule()",
+              "line": 1520,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "return zigbee.clusterLookup(cluster.toInteger()) ?: \"private cluster 0x${intToHexStr(cluster.toInteger())}\"",
+              "line": 1577,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            }
+          ],
+          "sourceBytes": 94659,
+          "sourceFetched": true,
+          "sourceSha256": "f1d54955a4b624b382497b092a9fc8543737b42e83a775d181d3611c88c076ab",
+          "sourceUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/third_reality_gen3_dual_plug_w-power-meter_custom/third_reality_gen3_dual_plug_zp1.groovy"
         },
         {
           "definitionLine": 71,
@@ -97457,7 +98352,7 @@
         "Open/Closed",
         "Misc. Devices"
       ],
-      "version": "1.0.19"
+      "version": "1.0.21"
     },
     {
       "apps": [],
@@ -98404,7 +99299,7 @@
         }
       ],
       "manifestFetched": true,
-      "manifestUrl": "https://github.com/jc21/hubitat-airtouch5/releases/latest/download/packageManifest.json",
+      "manifestUrl": "https://raw.githubusercontent.com/jc21/hubitat-airtouch5/main/packageManifest.json",
       "packageId": "7903d589-53f7-407e-9654-2a486183b412",
       "packageName": "AirTouch 5 Drivers",
       "repoAuthor": "Jamie Curnow",
@@ -98632,7 +99527,7 @@
         }
       ],
       "manifestFetched": true,
-      "manifestUrl": "https://github.com/jc21/hubitat-bambuddy/releases/latest/download/packageManifest.json",
+      "manifestUrl": "https://raw.githubusercontent.com/jc21/hubitat-bambuddy/main/packageManifest.json",
       "packageId": "0903d289-53f7-407a-9654-2a483183b412",
       "packageName": "BamBuddy/PrintBuddy Printers Driver",
       "repoAuthor": "Jamie Curnow",
@@ -98643,6 +99538,279 @@
         "Monitoring"
       ],
       "version": "0.1.1"
+    },
+    {
+      "apps": [],
+      "author": "Kirk Rader and Jamie Curnow",
+      "category": "Integrations",
+      "communityLink": null,
+      "dateReleased": "2026-12-18",
+      "description": "MQTT 3.1.1 connection and Rule Machine handlers for Hubitat",
+      "documentationLink": "https://github.com/jc21/hubitat-mqtt-connection",
+      "drivers": [
+        {
+          "definitionLine": 13,
+          "definitionName": "MQTT Connection",
+          "definitionNamespace": "jc21",
+          "manifestName": "MQTT Connection",
+          "manifestNamespace": "jc21",
+          "observations": [
+            {
+              "evidence": "importUrl: \"https://raw.githubusercontent.com/jc21/hubitat-mqtt-connection/main/mqtt-connection-driver.groovy\"",
+              "line": 18,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "raw.githubusercontent.com",
+                "scheme": "https",
+                "url": "https://raw.githubusercontent.com/jc21/hubitat-mqtt-connection/main/mqtt-connection-driver.groovy"
+              }
+            },
+            {
+              "evidence": "unschedule()",
+              "line": 90,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "if (asBool(settings?.logEnable, false)) runIn(1800, \"logsOff\")",
+              "line": 97,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runEvery5Minutes(\"watchdog\")",
+              "line": 98,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule()",
+              "line": 176,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "child = addChildDevice(\"jc21\", driverName, id, [isComponent: true, name: handlerName, label: handlerName])",
+              "line": 234,
+              "type": "CHILD_DEVICE_CREATE",
+              "value": true
+            },
+            {
+              "evidence": "getChildDevices()?.each { child ->",
+              "line": 310,
+              "type": "CHILD_DEVICE_ACCESS",
+              "value": true
+            },
+            {
+              "evidence": "runIn(delay, \"scheduledReconnect\")",
+              "line": 418,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(\"scheduledReconnect\")",
+              "line": 423,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "getChildDevices()?.each { child ->",
+              "line": 456,
+              "type": "CHILD_DEVICE_ACCESS",
+              "value": true
+            },
+            {
+              "evidence": "interfaces.mqtt.subscribe(filter, q as int)",
+              "line": 476,
+              "type": "EVENT_SUBSCRIPTION",
+              "value": true
+            },
+            {
+              "evidence": "getChildDevices()?.each { child ->",
+              "line": 489,
+              "type": "CHILD_DEVICE_ACCESS",
+              "value": true
+            },
+            {
+              "evidence": "interfaces.mqtt.subscribe(filter, q as int)",
+              "line": 496,
+              "type": "EVENT_SUBSCRIPTION",
+              "value": true
+            },
+            {
+              "evidence": "getChildDevices()?.each { child ->",
+              "line": 509,
+              "type": "CHILD_DEVICE_ACCESS",
+              "value": true
+            },
+            {
+              "evidence": "getChildDevices()?.each { child ->",
+              "line": 674,
+              "type": "CHILD_DEVICE_ACCESS",
+              "value": true
+            },
+            {
+              "evidence": "getChildDevices()?.each { child ->",
+              "line": 685,
+              "type": "CHILD_DEVICE_ACCESS",
+              "value": true
+            }
+          ],
+          "sourceBytes": 29679,
+          "sourceFetched": true,
+          "sourceSha256": "851b6fbcb24b8ed113f466e74f0068c2e8bc0df5012e8e37c558c438d051980a",
+          "sourceUrl": "https://raw.githubusercontent.com/jc21/hubitat-mqtt-connection/main/mqtt-connection-driver.groovy"
+        },
+        {
+          "definitionLine": 5,
+          "definitionName": "MQTT Handler",
+          "definitionNamespace": "jc21",
+          "manifestName": "MQTT Handler",
+          "manifestNamespace": "jc21",
+          "observations": [
+            {
+              "evidence": "importUrl: \"https://raw.githubusercontent.com/jc21/hubitat-mqtt-connection/main/mqtt-handler-driver.groovy\"",
+              "line": 10,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "raw.githubusercontent.com",
+                "scheme": "https",
+                "url": "https://raw.githubusercontent.com/jc21/hubitat-mqtt-connection/main/mqtt-handler-driver.groovy"
+              }
+            }
+          ],
+          "sourceBytes": 1324,
+          "sourceFetched": true,
+          "sourceSha256": "73faf5598aa58283b6e6ad0b80039db31f70324ea1683c1ed380cd607722b4f0",
+          "sourceUrl": "https://raw.githubusercontent.com/jc21/hubitat-mqtt-connection/main/mqtt-handler-driver.groovy"
+        },
+        {
+          "definitionLine": 5,
+          "definitionName": "MQTT Switch Handler",
+          "definitionNamespace": "jc21",
+          "manifestName": "MQTT Switch Handler",
+          "manifestNamespace": "jc21",
+          "observations": [
+            {
+              "evidence": "importUrl: \"https://raw.githubusercontent.com/jc21/hubitat-mqtt-connection/main/mqtt-switch-handler-driver.groovy\"",
+              "line": 10,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "raw.githubusercontent.com",
+                "scheme": "https",
+                "url": "https://raw.githubusercontent.com/jc21/hubitat-mqtt-connection/main/mqtt-switch-handler-driver.groovy"
+              }
+            }
+          ],
+          "sourceBytes": 2169,
+          "sourceFetched": true,
+          "sourceSha256": "2274dbe2e50899247ee09697d338c32ba36c22b21fda1edfdd0d3f2059a94b9e",
+          "sourceUrl": "https://raw.githubusercontent.com/jc21/hubitat-mqtt-connection/main/mqtt-switch-handler-driver.groovy"
+        },
+        {
+          "definitionLine": 5,
+          "definitionName": "MQTT Contact Handler",
+          "definitionNamespace": "jc21",
+          "manifestName": "MQTT Contact Handler",
+          "manifestNamespace": "jc21",
+          "observations": [
+            {
+              "evidence": "importUrl: \"https://raw.githubusercontent.com/jc21/hubitat-mqtt-connection/main/mqtt-contact-handler-driver.groovy\"",
+              "line": 10,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "raw.githubusercontent.com",
+                "scheme": "https",
+                "url": "https://raw.githubusercontent.com/jc21/hubitat-mqtt-connection/main/mqtt-contact-handler-driver.groovy"
+              }
+            }
+          ],
+          "sourceBytes": 1704,
+          "sourceFetched": true,
+          "sourceSha256": "53e7fbff2bd4e53cf3d3cdc5996d484c29bb0de5c5ebb3134043641f6299091c",
+          "sourceUrl": "https://raw.githubusercontent.com/jc21/hubitat-mqtt-connection/main/mqtt-contact-handler-driver.groovy"
+        },
+        {
+          "definitionLine": 5,
+          "definitionName": "MQTT Motion Handler",
+          "definitionNamespace": "jc21",
+          "manifestName": "MQTT Motion Handler",
+          "manifestNamespace": "jc21",
+          "observations": [
+            {
+              "evidence": "importUrl: \"https://raw.githubusercontent.com/jc21/hubitat-mqtt-connection/main/mqtt-motion-handler-driver.groovy\"",
+              "line": 10,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "raw.githubusercontent.com",
+                "scheme": "https",
+                "url": "https://raw.githubusercontent.com/jc21/hubitat-mqtt-connection/main/mqtt-motion-handler-driver.groovy"
+              }
+            }
+          ],
+          "sourceBytes": 1666,
+          "sourceFetched": true,
+          "sourceSha256": "19d0b2da0279f40f4bff7539a07e1f2a4a855552edd3f3a7165a9a686903bc1d",
+          "sourceUrl": "https://raw.githubusercontent.com/jc21/hubitat-mqtt-connection/main/mqtt-motion-handler-driver.groovy"
+        },
+        {
+          "definitionLine": 5,
+          "definitionName": "MQTT Presence Handler",
+          "definitionNamespace": "jc21",
+          "manifestName": "MQTT Presence Handler",
+          "manifestNamespace": "jc21",
+          "observations": [
+            {
+              "evidence": "importUrl: \"https://raw.githubusercontent.com/jc21/hubitat-mqtt-connection/main/mqtt-presence-handler-driver.groovy\"",
+              "line": 10,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "raw.githubusercontent.com",
+                "scheme": "https",
+                "url": "https://raw.githubusercontent.com/jc21/hubitat-mqtt-connection/main/mqtt-presence-handler-driver.groovy"
+              }
+            }
+          ],
+          "sourceBytes": 1696,
+          "sourceFetched": true,
+          "sourceSha256": "0687683f78c344d470b81d7b57058620f00b488e5ff38e6ed9563128853dca06",
+          "sourceUrl": "https://raw.githubusercontent.com/jc21/hubitat-mqtt-connection/main/mqtt-presence-handler-driver.groovy"
+        },
+        {
+          "definitionLine": 5,
+          "definitionName": "MQTT Temperature Handler",
+          "definitionNamespace": "jc21",
+          "manifestName": "MQTT Temperature Handler",
+          "manifestNamespace": "jc21",
+          "observations": [
+            {
+              "evidence": "importUrl: \"https://raw.githubusercontent.com/jc21/hubitat-mqtt-connection/main/mqtt-temperature-handler-driver.groovy\"",
+              "line": 10,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "raw.githubusercontent.com",
+                "scheme": "https",
+                "url": "https://raw.githubusercontent.com/jc21/hubitat-mqtt-connection/main/mqtt-temperature-handler-driver.groovy"
+              }
+            }
+          ],
+          "sourceBytes": 1441,
+          "sourceFetched": true,
+          "sourceSha256": "198f2e823eaf733e866133ed1f71004d4a73cf268ca579914e1698084eeba292",
+          "sourceUrl": "https://raw.githubusercontent.com/jc21/hubitat-mqtt-connection/main/mqtt-temperature-handler-driver.groovy"
+        }
+      ],
+      "manifestFetched": true,
+      "manifestUrl": "https://raw.githubusercontent.com/jc21/hubitat-mqtt-connection/main/packageManifest.json",
+      "packageId": "a98c8dbe-7592-4ba7-9a98-3e5752f9a796",
+      "packageName": "Hubitat MQTT Connection (Updated)",
+      "repoAuthor": "Jamie Curnow",
+      "repoName": "Jamie Curnow (jc21)",
+      "repoUrl": "https://raw.githubusercontent.com/jc21/hubitat-packages/refs/heads/main/repository.json",
+      "tags": [
+        "MQTT"
+      ],
+      "version": "2.0.0"
     },
     {
       "apps": [
@@ -98782,7 +99950,7 @@
       "documentationLink": "https://github.com/jc21/hubitat-offsite-backup",
       "drivers": [],
       "manifestFetched": true,
-      "manifestUrl": "https://github.com/jc21/hubitat-offsite-backup/releases/latest/download/packageManifest.json",
+      "manifestUrl": "https://raw.githubusercontent.com/jc21/hubitat-offsite-backup/main/packageManifest.json",
       "packageId": "e6a9ef88-1002-44db-a8ef-2f60baaa3a65",
       "packageName": "Offsite Backup",
       "repoAuthor": "Jamie Curnow",
@@ -99013,7 +100181,7 @@
         }
       ],
       "manifestFetched": true,
-      "manifestUrl": "https://github.com/jc21/hubitat-istore-heat-pump/releases/latest/download/packageManifest.json",
+      "manifestUrl": "https://raw.githubusercontent.com/jc21/hubitat-istore-heat-pump/main/packageManifest.json",
       "packageId": "b537464b-4fdf-4e25-84e7-1eef3e1bc0f4",
       "packageName": "iStore Heat Pump",
       "repoAuthor": "Jamie Curnow",
@@ -140099,9 +141267,9 @@
               "value": true
             }
           ],
-          "sourceBytes": 65320,
+          "sourceBytes": 65386,
           "sourceFetched": true,
-          "sourceSha256": "cc7f02ce3cccf93d476fb6daa0a5a1572d13e415b5d5a6a1d7d5aaa203ef95c5",
+          "sourceSha256": "f7eb3bd60a3ae4d00d2f38e3ed0efa4b458e25f09cae37d6de2fc0954d238321",
           "sourceUrl": "https://raw.githubusercontent.com/KurtSanders/STAmbientWeather/master/hubitat/smartapps/kurtsanders/ambient-weather-station.src/ambient-weather-station.groovy"
         },
         {
@@ -140146,16 +141314,16 @@
               "value": true
             }
           ],
-          "sourceBytes": 24988,
+          "sourceBytes": 25054,
           "sourceFetched": true,
-          "sourceSha256": "6efb105ac21f32f5a60dc45d965048c48464847777baca8c45d8eff41effcf67",
+          "sourceSha256": "874f597cbee9a5c6c51939d86c78adf476ba781b3d9b060c77057277a066f864",
           "sourceUrl": "https://raw.githubusercontent.com/KurtSanders/STAmbientWeather/master/hubitat/smartapps/kurtsanders/ambient-weather-station-child.src/ambient-weather-station-child.groovy"
         }
       ],
       "author": "Kurt Sanders",
       "category": "Integrations",
       "communityLink": null,
-      "dateReleased": "2026-12-03",
+      "dateReleased": "2026-12-18",
       "description": "Integrates your Internet connected Ambient Weather Station system into the Hubitat environment.",
       "documentationLink": "https://github.com/KurtSanders/STAmbientWeather/blob/master/README.md",
       "drivers": [
@@ -140272,7 +141440,7 @@
         "Pools & Spas",
         "Temperature & Humidity"
       ],
-      "version": "7.1.0"
+      "version": "7.1.1"
     },
     {
       "apps": [
@@ -281312,6 +282480,303 @@
       "version": "1.6.0"
     },
     {
+      "apps": [],
+      "author": "brossow",
+      "category": "Integrations",
+      "communityLink": "https://community.hubitat.com/t/release-holmes-wemo-heater-local-control-of-holmes-wemo-space-heaters-no-cloud/168207",
+      "dateReleased": "2026-12-18",
+      "description": "Local control of Holmes space heaters with built-in Wemo (HRH7404), no cloud needed.",
+      "documentationLink": "https://github.com/brossow/hubitat-drivers/tree/main/holmes-wemo-heater",
+      "drivers": [
+        {
+          "definitionLine": 68,
+          "definitionName": "Holmes Wemo Heater",
+          "definitionNamespace": "brossow",
+          "manifestName": "Holmes Wemo Heater",
+          "manifestNamespace": "brossow",
+          "observations": [
+            {
+              "evidence": "importUrl: \"https://raw.githubusercontent.com/brossow/hubitat-drivers/main/holmes-wemo-heater/holmes-wemo-heater.groovy\",",
+              "line": 72,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "raw.githubusercontent.com",
+                "scheme": "https",
+                "url": "https://raw.githubusercontent.com/brossow/hubitat-drivers/main/holmes-wemo-heater/holmes-wemo-heater.groovy"
+              }
+            },
+            {
+              "evidence": "unschedule()",
+              "line": 142,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "if (logEnable) runIn(1800, \"logsOff\")",
+              "line": 143,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "// runEveryNMinutes, not schedule(): the Thermostat capability's setSchedule makes",
+              "line": 182,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "// `schedule` a write-only property in this script. Its own handler, so a runIn(…, \"poll\")",
+              "line": 183,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "case \"10\": runEvery10Minutes(\"pollTick\"); break",
+              "line": 187,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "case \"15\": runEvery15Minutes(\"pollTick\"); break",
+              "line": 188,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "case \"30\": runEvery30Minutes(\"pollTick\"); break",
+              "line": 189,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "default: runEvery5Minutes(\"pollTick\")",
+              "line": 190,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(5, \"subscribe\")",
+              "line": 196,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "if (useEventsOn()) runIn(3, \"subscribe\")",
+              "line": 205,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule()",
+              "line": 209,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(m * 60, \"timerDone\")",
+              "line": 307,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "if (!state.timerEndsAt) { unschedule(\"timerTick\"); return }",
+              "line": 327,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(\"timerDone\")",
+              "line": 342,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(\"timerTick\")",
+              "line": 343,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(Math.max(1L, (left / 1000L) as long), \"timerDone\")",
+              "line": 351,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "if (!q) { runIn(2, \"poll\"); return }",
+              "line": 386,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "'<s:Envelope xmlns:s=\"http://schemas.xmlsoap.org/soap/envelope/\" s:encodingStyle=\"http://schemas.xmlsoap.org/soap/encoding/\">' +",
+              "line": 399,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "schemas.xmlsoap.org",
+                "scheme": "http",
+                "url": "http://schemas.xmlsoap.org/soap/encoding/"
+              }
+            },
+            {
+              "evidence": "'<s:Envelope xmlns:s=\"http://schemas.xmlsoap.org/soap/envelope/\" s:encodingStyle=\"http://schemas.xmlsoap.org/soap/encoding/\">' +",
+              "line": 399,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "schemas.xmlsoap.org",
+                "scheme": "http",
+                "url": "http://schemas.xmlsoap.org/soap/envelope/"
+              }
+            },
+            {
+              "evidence": "Map params = [uri: \"http://${ip()}:${p}\", path: \"/upnp/control/${service}1\",",
+              "line": 401,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "${ip(",
+                "scheme": "http",
+                "url": "http://${ip("
+              }
+            },
+            {
+              "evidence": "asynchttpPost(\"soapResponse\", params, [service: service, action: action, args: args, port: p] + extra)",
+              "line": 405,
+              "type": "HTTP_CALL",
+              "value": "asynchttpPost"
+            },
+            {
+              "evidence": "if (state.missed) runIn(1, \"poll\")",
+              "line": 510,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "if (useEventsOn()) { state.remove(\"sid\"); runIn(2, \"subscribe\") }",
+              "line": 515,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "def subscribe() {",
+              "line": 556,
+              "type": "EVENT_SUBSCRIPTION",
+              "value": true
+            },
+            {
+              "evidence": "headers.CALLBACK = \"<http://${location.hub.localIP}:39501/>\"",
+              "line": 562,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "${location.hub.localip",
+                "scheme": "http",
+                "url": "http://${location.hub.localIP"
+              }
+            },
+            {
+              "evidence": "sendHubCommand(new hubitat.device.HubAction([method: \"SUBSCRIBE\", path: EVENT_PATH, headers: headers],",
+              "line": 566,
+              "type": "HUB_ACTION",
+              "value": true
+            },
+            {
+              "evidence": "sendHubCommand(new hubitat.device.HubAction([method: \"SUBSCRIBE\", path: EVENT_PATH, headers: headers],",
+              "line": 566,
+              "type": "SEND_HUB_COMMAND",
+              "value": true
+            },
+            {
+              "evidence": "runIn(SUB_SECS - 300, \"subscribe\")",
+              "line": 568,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "Map msg = parseLanMessage(resp.description)",
+              "line": 575,
+              "type": "PARSE_LAN_MESSAGE",
+              "value": true
+            },
+            {
+              "evidence": "runIn(1, \"poll\")",
+              "line": 590,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(2, \"subscribe\")",
+              "line": 591,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "sendHubCommand(new hubitat.device.HubAction([method: \"UNSUBSCRIBE\", path: EVENT_PATH,",
+              "line": 597,
+              "type": "HUB_ACTION",
+              "value": true
+            },
+            {
+              "evidence": "sendHubCommand(new hubitat.device.HubAction([method: \"UNSUBSCRIBE\", path: EVENT_PATH,",
+              "line": 597,
+              "type": "SEND_HUB_COMMAND",
+              "value": true
+            },
+            {
+              "evidence": "Map msg = parseLanMessage(description)",
+              "line": 606,
+              "type": "PARSE_LAN_MESSAGE",
+              "value": true
+            },
+            {
+              "evidence": "runIn(1, \"poll\")",
+              "line": 619,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(2, \"poll\")",
+              "line": 660,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "if (state.tempPending != null) { state.remove(\"tempPending\"); state.remove(\"tempPendingAt\"); unschedule(\"settleTemperature\") }",
+              "line": 691,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(TEMP_SETTLE_S, \"settleTemperature\")",
+              "line": 697,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(\"settleTemperature\")",
+              "line": 711,
+              "type": "SCHEDULING",
+              "value": true
+            }
+          ],
+          "sourceBytes": 49988,
+          "sourceFetched": true,
+          "sourceSha256": "157c18954fe4dc468e21f884389ac15ab30db0dc5dcf5e030cdead5142d45b40",
+          "sourceUrl": "https://raw.githubusercontent.com/brossow/hubitat-drivers/main/holmes-wemo-heater/holmes-wemo-heater.groovy"
+        }
+      ],
+      "manifestFetched": true,
+      "manifestUrl": "https://raw.githubusercontent.com/brossow/hubitat-drivers/main/holmes-wemo-heater/packageManifest.json",
+      "packageId": "2245959e-ac1c-4e16-af0a-1d4eb3b13630",
+      "packageName": "Holmes Wemo Heater",
+      "repoAuthor": "brossow",
+      "repoName": "brossow",
+      "repoUrl": "https://raw.githubusercontent.com/brossow/hubitat-drivers/main/repository.json",
+      "tags": [
+        "LAN",
+        "Climate Control",
+        "Temperature & Humidity"
+      ],
+      "version": "0.1.0"
+    },
+    {
       "apps": [
         {
           "definitionLine": 31,
@@ -281402,109 +282867,109 @@
             },
             {
               "evidence": "return !!(getChildDevices() ?: [])",
-              "line": 322,
+              "line": 329,
               "type": "CHILD_DEVICE_ACCESS",
               "value": true
             },
             {
               "evidence": "runIn(2, \"runPostAuthorizationSetup\")",
-              "line": 578,
+              "line": 590,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "httpPost(tokenRequestParams(body)) { resp ->",
-              "line": 676,
+              "line": 688,
               "type": "HTTP_CALL",
               "value": "httpPost"
             },
             {
               "evidence": "httpGet(requestParams) { resp ->",
-              "line": 745,
+              "line": 757,
               "type": "HTTP_CALL",
               "value": "httpGet"
             },
             {
               "evidence": "httpPost(requestParams) { resp ->",
-              "line": 749,
+              "line": 761,
               "type": "HTTP_CALL",
               "value": "httpPost"
             },
             {
               "evidence": "httpPut(requestParams) { resp ->",
-              "line": 753,
+              "line": 765,
               "type": "HTTP_CALL",
               "value": "httpPut"
             },
             {
               "evidence": "httpDelete(requestParams) { resp ->",
-              "line": 757,
+              "line": 769,
               "type": "HTTP_CALL",
               "value": "httpDelete"
             },
             {
               "evidence": "httpPost(tokenRequestParams(body)) { resp ->",
-              "line": 862,
+              "line": 874,
               "type": "HTTP_CALL",
               "value": "httpPost"
             },
             {
               "evidence": "unschedule(\"poll\")",
-              "line": 984,
+              "line": 996,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "addChildDevice(\"brossow\", driverName, dni, [",
-              "line": 1158,
+              "line": 1170,
               "type": "CHILD_DEVICE_CREATE",
               "value": true
             },
             {
               "evidence": "runIn(((at - current) / 1000L) as Integer, \"webhookRefresh\")",
-              "line": 2190,
+              "line": 2305,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runEvery5Minutes(\"poll\")",
-              "line": 2294,
+              "line": 2409,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runEvery10Minutes(\"poll\")",
-              "line": 2297,
+              "line": 2412,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runEvery15Minutes(\"poll\")",
-              "line": 2300,
+              "line": 2415,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runEvery30Minutes(\"poll\")",
-              "line": 2303,
+              "line": 2418,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule(\"poll\")",
-              "line": 2331,
+              "line": 2446,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "state.hubitatEndpointAccessToken = createAccessToken()",
-              "line": 2419,
+              "line": 2534,
               "type": "OAUTH_ACCESS_TOKEN",
               "value": true
             },
             {
               "evidence": "\"Sign in at https://dev.netatmo.com/apps/, open the application whose Client ID you entered in Hubitat, \" +",
-              "line": 2638,
+              "line": 2753,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "dev.netatmo.com",
@@ -281514,7 +282979,7 @@
             },
             {
               "evidence": "\"https://dev.netatmo.com/apps/ and paste them into Hubitat again, making sure no extra spaces are included.\"",
-              "line": 2646,
+              "line": 2761,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "dev.netatmo.com",
@@ -281523,16 +282988,16 @@
               }
             }
           ],
-          "sourceBytes": 103602,
+          "sourceBytes": 109116,
           "sourceFetched": true,
-          "sourceSha256": "05e677a7925a988fcb87bdb7c884706d31069bd0b7dbf718bd16a91d069331e8",
+          "sourceSha256": "a63dc8452be9c0e1023b960158632b8fa99c7e577b9857754681d4064dbf6557",
           "sourceUrl": "https://raw.githubusercontent.com/brossow/hubitat-drivers/main/netatmo-weather-station/NetatmoWeatherStationConnect.groovy"
         }
       ],
       "author": "Brent Rossow",
       "category": "Integrations",
       "communityLink": "https://community.hubitat.com/t/release-new-netatmo-weather-station-integration/163479",
-      "dateReleased": "2026-12-05",
+      "dateReleased": "2026-12-18",
       "description": "A Hubitat integration for Netatmo Weather Station base stations and modules, including outdoor, indoor, rain, and wind modules.",
       "documentationLink": "https://github.com/brossow/hubitat-drivers/tree/main/netatmo-weather-station",
       "drivers": [
@@ -281556,7 +283021,7 @@
           ],
           "sourceBytes": 6531,
           "sourceFetched": true,
-          "sourceSha256": "c8c5f53384d74651617c9a520e283366c2533c33ee394c3320bbd2cd7c40c56f",
+          "sourceSha256": "5f16649748d0bea02719ca240641f5cd9cd06269cf3170a99d244ad5ab04823c",
           "sourceUrl": "https://raw.githubusercontent.com/brossow/hubitat-drivers/main/netatmo-weather-station/NetatmoWeatherBaseStation.groovy"
         },
         {
@@ -281579,7 +283044,7 @@
           ],
           "sourceBytes": 5676,
           "sourceFetched": true,
-          "sourceSha256": "006f04e2942b131f8ba637fe52785d1a8ff0c286ad566a209798f6c2aa9b295b",
+          "sourceSha256": "65bb2212d7dd19e854d79988cd3eed45ccb99d82e0e946d7982429f396c3940e",
           "sourceUrl": "https://raw.githubusercontent.com/brossow/hubitat-drivers/main/netatmo-weather-station/NetatmoWeatherOutdoorModule.groovy"
         },
         {
@@ -281602,7 +283067,7 @@
           ],
           "sourceBytes": 5786,
           "sourceFetched": true,
-          "sourceSha256": "431079800e0844782b33532d79e08c6179bc41931d65f073463dbb2443c85f35",
+          "sourceSha256": "997fc99028f2ea1e4a8d291c8868e746d4da2fe3ebfb6fde05c148a88716511a",
           "sourceUrl": "https://raw.githubusercontent.com/brossow/hubitat-drivers/main/netatmo-weather-station/NetatmoWeatherIndoorModule.groovy"
         },
         {
@@ -281625,7 +283090,7 @@
           ],
           "sourceBytes": 4882,
           "sourceFetched": true,
-          "sourceSha256": "b0ae8f3387382eda24b5839161aedff747bf3553fe489a08a5467df175331794",
+          "sourceSha256": "292367eeba09f391e78625f9da6f02730f77bbd6699f24532e9b5eaf1cf95a27",
           "sourceUrl": "https://raw.githubusercontent.com/brossow/hubitat-drivers/main/netatmo-weather-station/NetatmoWeatherRainGauge.groovy"
         },
         {
@@ -281648,7 +283113,7 @@
           ],
           "sourceBytes": 5726,
           "sourceFetched": true,
-          "sourceSha256": "0a77f41b3432788208f7e7fc8c1dd9b38c01c6b2452a7a67862a7f3495add2bb",
+          "sourceSha256": "4484d512413e124cd84bd3cb4312282f239d83bd7be5d5941657de3bad99ea73",
           "sourceUrl": "https://raw.githubusercontent.com/brossow/hubitat-drivers/main/netatmo-weather-station/NetatmoWeatherWindGauge.groovy"
         }
       ],
@@ -281664,7 +283129,7 @@
         "Weather",
         "Temperature & Humidity"
       ],
-      "version": "0.6.5"
+      "version": "0.6.6"
     },
     {
       "apps": [],
@@ -307957,7 +309422,7 @@
     {
       "apps": [
         {
-          "definitionLine": 388,
+          "definitionLine": 404,
           "definitionName": "Hub Inspector",
           "definitionNamespace": "hubitrep",
           "manifestName": "Hub Inspector",
@@ -307975,7 +309440,7 @@
             },
             {
               "evidence": "@Field static final String DIAG_TOOL_BASE = \"http://127.0.0.1:8081\"",
-              "line": 62,
+              "line": 78,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "127.0.0.1",
@@ -307985,7 +309450,7 @@
             },
             {
               "evidence": "@Field static final String IMPORT_URL_APP = \"https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/HubInspector/HubInspector.groovy\"",
-              "line": 365,
+              "line": 381,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "raw.githubusercontent.com",
@@ -307995,7 +309460,7 @@
             },
             {
               "evidence": "@Field static final String IMPORT_URL_WEB = \"https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/HubInspector/hub_inspector_ui.html\"",
-              "line": 366,
+              "line": 382,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "raw.githubusercontent.com",
@@ -308005,7 +309470,7 @@
             },
             {
               "evidence": "documentationLink: \"https://github.com/hubitrep/hubitat/tree/main/HubInspector\",",
-              "line": 397,
+              "line": 413,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "github.com",
@@ -308015,19 +309480,19 @@
             },
             {
               "evidence": "oauth: true,",
-              "line": 398,
+              "line": 414,
               "type": "OAUTH_ENABLED",
               "value": true
             },
             {
               "evidence": "mappings {",
-              "line": 411,
+              "line": 427,
               "type": "OAUTH_API_MAPPINGS",
               "value": true
             },
             {
               "evidence": "href url: \"https://github.com/hubitrep/hubitat/tree/main/HubInspector\", title: \"Documentation & README\",",
-              "line": 550,
+              "line": 570,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "github.com",
@@ -308037,19 +309502,19 @@
             },
             {
               "evidence": "input \"snapshotTriggerSwitch\", \"capability.switch\", title: \"On-demand trigger switch (optional)\",",
-              "line": 582,
+              "line": 602,
               "type": "CAPABILITY_REFERENCE",
               "value": "switch"
             },
             {
               "evidence": "input \"checkpointTriggerSwitch\", \"capability.switch\", title: \"On-demand trigger switch (optional)\",",
-              "line": 595,
+              "line": 615,
               "type": "CAPABILITY_REFERENCE",
               "value": "switch"
             },
             {
               "evidence": "\"<a href='https://github.com/hubitrep/hubitat/blob/main/HubInspector/README.md#customizing-classification-with-the-override-file' target='_blank'>README</a>.\"",
-              "line": 639,
+              "line": 659,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "github.com",
@@ -308059,157 +309524,157 @@
             },
             {
               "evidence": "asynchttpGet('githubVersionCallback', [uri: IMPORT_URL_APP, contentType: \"text/plain\", timeout: 10])",
-              "line": 702,
+              "line": 722,
               "type": "HTTP_CALL",
               "value": "asynchttpGet"
             },
             {
               "evidence": "runIn(2, 'updated')",
-              "line": 793,
+              "line": 813,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "zigbee: snapNet.zigbee && !snapNet.zigbee.error ? [enabled: snapNet.zigbee.enabled, channel: snapNet.zigbee.channel] : null,",
-              "line": 1119,
+              "line": 1271,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "zwave: snapNet.zwave && !snapNet.zwave.error ? [enabled: snapNet.zwave.enabled, region: snapNet.zwave.region, nodeCount: (snapNet.zwave.zwDevices ?: [:]).size(), zwaveJSVersion: snapNet.zwave.zwaveJSVersion] : null,",
-              "line": 1120,
+              "line": 1272,
               "type": "ZWAVE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "matter: snapNet.matter && !snapNet.matter.error ? [enabled: snapNet.matter.enabled, installed: snapNet.matter.installed] : null,",
-              "line": 1121,
+              "line": 1273,
               "type": "MATTER_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "if (reschedule) { unsubscribe(); unschedule(); initialize() }",
-              "line": 1319,
+              "line": 1471,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "if (dbg || settings.traceEnable) runIn(1800, 'logsOff')",
-              "line": 1322,
+              "line": 1474,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "enabled: networkData.zwave.enabled, healthy: networkData.zwave.healthy,",
-              "line": 1477,
+              "line": 1629,
               "type": "ZWAVE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "region: networkData.zwave.region, nodeCount: (networkData.zwave.zwDevices ?: [:]).size(),",
-              "line": 1478,
+              "line": 1630,
               "type": "ZWAVE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "isRadioUpdateNeeded: networkData.zwave.isRadioUpdateNeeded,",
-              "line": 1479,
+              "line": 1631,
               "type": "ZWAVE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "zwaveJS: networkData.zwave.zwaveJS,",
-              "line": 1480,
+              "line": 1632,
               "type": "ZWAVE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "zwaveJSAvailable: networkData.zwave.enabled && !networkData.zwave.zwaveJS && hubGeneration != null && hubGeneration >= 5,",
-              "line": 1481,
+              "line": 1633,
               "type": "ZWAVE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "zwaveJSDownloaded: networkData.zwave.zwaveJSInstallationValid,",
-              "line": 1482,
+              "line": 1634,
               "type": "ZWAVE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "version: zwaveVersion, zwaveJSVersion: networkData.zwave.zwaveJSVersion,",
-              "line": 1483,
+              "line": 1635,
               "type": "ZWAVE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "asynchttpGet('onRuntimeStatsWarm', [uri: HUB_BASE, path: RUNTIME_STATS_PATH,",
-              "line": 1796,
+              "line": 1948,
               "type": "HTTP_CALL",
               "value": "asynchttpGet"
             },
             {
               "evidence": "httpGet(params) { resp ->",
-              "line": 1843,
+              "line": 1995,
               "type": "HTTP_CALL",
               "value": "httpGet"
             },
             {
               "evidence": "schedule(\"${installOffset('tempSampleOffsetSec', 60)} 0/5 * * * ?\", \"sampleTemperature\")",
-              "line": 2042,
+              "line": 2194,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "asynchttpGet('onTempSample', [uri: HUB_BASE, path: INTERNAL_TEMP_PATH, contentType: \"text/plain\", timeout: 5])",
-              "line": 2072,
+              "line": 2224,
               "type": "HTTP_CALL",
               "value": "asynchttpGet"
             },
             {
               "evidence": "asynchttpGet('onHourlyDbSize', [uri: HUB_BASE, path: DATABASE_SIZE_PATH, contentType: \"text/plain\", timeout: 10], [rows: rows, doneMs: lastHour])",
-              "line": 2135,
+              "line": 2287,
               "type": "HTTP_CALL",
               "value": "asynchttpGet"
             },
             {
               "evidence": "httpPost([uri: DIAG_TOOL_BASE, path: path, contentType: \"application/json\", timeout: 5]) { resp ->",
-              "line": 2456,
+              "line": 2608,
               "type": "HTTP_CALL",
               "value": "httpPost"
             },
             {
               "evidence": "runIn(jitterDelaySec(), \"scheduledCheckpoint\")",
-              "line": 3894,
+              "line": 4046,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "asynchttpGet(\"asyncOnRuntimeStats\", params, null)",
-              "line": 3924,
+              "line": 4076,
               "type": "HTTP_CALL",
               "value": "asynchttpGet"
             },
             {
               "evidence": "runIn(RUNTIME_STATS_RETRY_S, \"retryRuntimeStatsFetch\")",
-              "line": 3948,
+              "line": 4100,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "asynchttpGet(cbName, params, null)",
-              "line": 3983,
+              "line": 4135,
               "type": "HTTP_CALL",
               "value": "asynchttpGet"
             },
             {
               "evidence": "runIn(jitterDelaySec(), \"createScheduledSnapshot\")",
-              "line": 4146,
+              "line": 4298,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "String base = \"http://127.0.0.1:8080\"",
-              "line": 4412,
+              "line": 4564,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "127.0.0.1",
@@ -308219,171 +309684,171 @@
             },
             {
               "evidence": "httpGet([uri: base, path: \"/app/ajax/code\", query: [id: typeId], timeout: 15]) { resp ->",
-              "line": 4417,
+              "line": 4569,
               "type": "HTTP_CALL",
               "value": "httpGet"
             },
             {
               "evidence": "httpPost([uri: base, path: \"/app/edit/update\", requestContentType: \"application/x-www-form-urlencoded\",",
-              "line": 4427,
+              "line": 4579,
               "type": "HTTP_CALL",
               "value": "httpPost"
             },
             {
               "evidence": "asynchttpGet('fullJsonCb', params, [scanId: scanId, deviceId: deviceId, attemptToken: attemptToken])",
-              "line": 4922,
+              "line": 5074,
               "type": "HTTP_CALL",
               "value": "asynchttpGet"
             },
             {
               "evidence": "runIn(AUDIT_REAP_INTERVAL_SEC, 'auditClaimReaper', [data: [scanId: scanId]])",
-              "line": 5077,
+              "line": 5229,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule('auditClaimReaper')",
-              "line": 5092,
+              "line": 5244,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "* Watchdog: runIn(AUDIT_WATCHDOG_SEC, 'auditWatchdog') is scheduled at scan start.",
-              "line": 5225,
+              "line": 5377,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule('auditClaimReaper')",
-              "line": 5239,
+              "line": 5391,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "// Schedule the watchdog and the missing-callback reaper. runIn() replaces rather than",
-              "line": 5318,
+              "line": 5470,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(AUDIT_WATCHDOG_SEC, 'auditWatchdog', [data: [scanId: scanId]])",
-              "line": 5320,
+              "line": 5472,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(AUDIT_REAP_INTERVAL_SEC, 'auditClaimReaper', [data: [scanId: scanId]])",
-              "line": 5321,
+              "line": 5473,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(1, 'syncUIForced')",
-              "line": 5397,
+              "line": 5549,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule()",
-              "line": 5411,
+              "line": 5563,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "if (settings.debugLogging || settings.traceEnable) runIn(1800, 'logsOff')",
-              "line": 5428,
+              "line": 5580,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(1, 'syncUIForced')",
-              "line": 5429,
+              "line": 5581,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule()",
-              "line": 5441,
+              "line": 5593,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "createAccessToken()",
-              "line": 5453,
+              "line": 5605,
               "type": "OAUTH_ACCESS_TOKEN",
               "value": true
             },
             {
               "evidence": "createAccessToken()",
-              "line": 5459,
+              "line": 5611,
               "type": "OAUTH_ACCESS_TOKEN",
               "value": true
             },
             {
               "evidence": "asynchttpGet('syncUICallback', [uri: IMPORT_URL_WEB, contentType: \"text/plain\", timeout: 30])",
-              "line": 5523,
+              "line": 5675,
               "type": "HTTP_CALL",
               "value": "asynchttpGet"
             },
             {
               "evidence": "httpGet([uri: IMPORT_URL_WEB, contentType: \"text/plain\", timeout: 30]) { resp ->",
-              "line": 5540,
+              "line": 5692,
               "type": "HTTP_CALL",
               "value": "httpGet"
             },
             {
               "evidence": "runIn(1, \"updated\", [misfire: \"ignore\"])",
-              "line": 5579,
+              "line": 5731,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "schedule(\"0 ${SNAPSHOT_BASE_MIN} 0 * * ?\", \"scheduledSnapshot\")",
-              "line": 5595,
+              "line": 5747,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "schedule(cron, \"checkpointTick\")",
-              "line": 5608,
+              "line": 5760,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "schedule(\"${ghMin} 3 * * ?\", \"scheduledUISync\") // also re-arms temperature sampling; downloads nothing with GitHub off",
-              "line": 5620,
+              "line": 5772,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "schedule(\"${ghMin} 4 * * ?\", \"scheduledVersionCheck\")",
-              "line": 5622,
+              "line": 5774,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "subscribe(settings.snapshotTriggerSwitch, \"switch.on\", \"snapshotSwitchHandler\")",
-              "line": 5630,
+              "line": 5782,
               "type": "EVENT_SUBSCRIPTION",
               "value": true
             },
             {
               "evidence": "subscribe(settings.checkpointTriggerSwitch, \"switch.on\", \"checkpointSwitchHandler\")",
-              "line": 5634,
+              "line": 5786,
               "type": "EVENT_SUBSCRIPTION",
               "value": true
             }
           ],
-          "sourceBytes": 275473,
+          "sourceBytes": 283923,
           "sourceFetched": true,
-          "sourceSha256": "43592a9986503e8363038dde21e0083db7544e1e9f42b73336220181158769fe",
+          "sourceSha256": "19f72283bae074c307b5cf47335a6f16e255c52cbb3eb4f3ef3230ee64c391c6",
           "sourceUrl": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/HubInspector/HubInspector.groovy"
         }
       ],
       "author": "hubitrep",
       "category": "Utility",
       "communityLink": "https://community.hubitat.com/t/beta-hub-inspector-a-diagnostics-dashboard-that-runs-on-your-hub/166689",
-      "dateReleased": "2026-12-16",
+      "dateReleased": "2026-12-18",
       "description": "A diagnostics dashboard that runs on your hub: resources, app and device CPU use, configuration snapshots you can compare, device usage, and Zigbee, Z-Wave and Matter activity.",
       "documentationLink": "https://github.com/hubitrep/hubitat/tree/main/HubInspector",
       "drivers": [],
@@ -308398,7 +309863,7 @@
         "Tools & Utilities",
         "Monitoring"
       ],
-      "version": "6.4.7"
+      "version": "6.5.0"
     },
     {
       "apps": [],
@@ -317237,7 +318702,7 @@
       "author": "Jeff Lupien",
       "category": "Integrations",
       "communityLink": null,
-      "dateReleased": "2026-12-15",
+      "dateReleased": "2026-12-18",
       "description": "Control GE Cync Wi-Fi lights through the Cync cloud",
       "documentationLink": "https://github.com/jlupien/hubitat-drivers/tree/master/cync#readme",
       "drivers": [
@@ -317484,9 +318949,9 @@
               "value": true
             }
           ],
-          "sourceBytes": 18967,
+          "sourceBytes": 19231,
           "sourceFetched": true,
-          "sourceSha256": "ef330380dbf8a9dcec604afbeec007699defcccb74313b852d913804009bf86a",
+          "sourceSha256": "b228b8a22d02b09650487c374c931eab36d4fb7ab8c7a748e3d2d7e78ecf1968",
           "sourceUrl": "https://raw.githubusercontent.com/jlupien/hubitat-drivers/master/cync/drivers/cync-light.groovy"
         }
       ],
@@ -317505,7 +318970,7 @@
         "Neon",
         "RGBW"
       ],
-      "version": "1.2.1"
+      "version": "1.2.2"
     },
     {
       "apps": [
@@ -317672,7 +319137,7 @@
       "author": "Jeff Lupien",
       "category": "Integrations",
       "communityLink": null,
-      "dateReleased": "2026-03-14",
+      "dateReleased": "2026-12-18",
       "description": "Control Hatch Rest+ devices - light, sound, and favorites",
       "documentationLink": "https://github.com/jlupien/hubitat-drivers/tree/master/hatch#readme",
       "drivers": [
@@ -317731,61 +319196,55 @@
             },
             {
               "evidence": "runEvery5Minutes(\"poll\")",
-              "line": 162,
+              "line": 163,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runEvery15Minutes(\"poll\")",
-              "line": 165,
+              "line": 166,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runEvery30Minutes(\"poll\")",
-              "line": 168,
+              "line": 169,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(2, \"poll\")",
-              "line": 182,
+              "line": 183,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(1800, \"logsOff\")",
-              "line": 186,
+              "line": 187,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule()",
-              "line": 198,
+              "line": 199,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(3, \"sendPendingUpdate\")",
-              "line": 594,
+              "line": 600,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(60, \"mqttGraceExpired\")",
+              "line": 746,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "interfaces.webSocket.connect(wsUrl, headers: [\"Sec-WebSocket-Protocol\": \"mqtt\"], byteInterface: true)",
-              "line": 755,
-              "type": "WEBSOCKET_INTERFACE",
-              "value": true
-            },
-            {
-              "evidence": "unschedule(\"mqttPing\")",
-              "line": 768,
-              "type": "SCHEDULING",
-              "value": true
-            },
-            {
-              "evidence": "interfaces.webSocket.close()",
-              "line": 779,
+              "line": 777,
               "type": "WEBSOCKET_INTERFACE",
               "value": true
             },
@@ -317797,56 +319256,80 @@
             },
             {
               "evidence": "interfaces.webSocket.close()",
-              "line": 791,
+              "line": 801,
+              "type": "WEBSOCKET_INTERFACE",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(\"mqttGraceExpired\")",
+              "line": 807,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(\"mqttPing\")",
+              "line": 815,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "interfaces.webSocket.close()",
+              "line": 816,
               "type": "WEBSOCKET_INTERFACE",
               "value": true
             },
             {
               "evidence": "runIn(1, \"connectMqtt\")",
-              "line": 798,
+              "line": 823,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule(\"mqttPing\")",
-              "line": 804,
+              "line": 829,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule(\"mqttPing\")",
-              "line": 832,
+              "line": 857,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule(\"mqttPing\")",
-              "line": 837,
+              "line": 861,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(\"mqttGraceExpired\")",
+              "line": 967,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(2, \"requestShadow\")",
-              "line": 982,
+              "line": 1007,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(10, \"checkShadowResponse\")",
-              "line": 1027,
+              "line": 1052,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "interfaces.webSocket.sendMessage(hex)",
-              "line": 1163,
+              "line": 1188,
               "type": "WEBSOCKET_INTERFACE",
               "value": true
             }
           ],
-          "sourceBytes": 37031,
+          "sourceBytes": 37612,
           "sourceFetched": true,
-          "sourceSha256": "d2ea67c0eae9b1935601cab74bac6af66974e3160aa2e2c7b56e9aeec94da080",
+          "sourceSha256": "31f64b2a859b61ac2b2c700a64c7d0597a5320faceb8b95d1a3817cc76f5e0fd",
           "sourceUrl": "https://raw.githubusercontent.com/jlupien/hubitat-drivers/master/hatch/drivers/hatch-rest-plus.groovy"
         }
       ],
@@ -317867,14 +319350,14 @@
         "Night Light",
         "Sleep"
       ],
-      "version": "1.3.1"
+      "version": "1.3.2"
     },
     {
       "apps": [],
       "author": "Jeff Lupien",
       "category": "Integrations",
       "communityLink": null,
-      "dateReleased": "2026-11-17",
+      "dateReleased": "2026-12-18",
       "description": "Control Mitsubishi mini-splits through the Comfort app's Kumo Cloud v3 API",
       "documentationLink": "https://github.com/jlupien/hubitat-drivers/tree/master/mitsubishi-comfort#readme",
       "drivers": [
@@ -318019,49 +319502,49 @@
             },
             {
               "evidence": "return getChildDevices()?.find { it.deviceNetworkId == deriveChildDNI(serial) }",
-              "line": 363,
+              "line": 368,
               "type": "CHILD_DEVICE_ACCESS",
               "value": true
             },
             {
               "evidence": "child = addChildDevice(\"jlupien\", \"Mitsubishi Comfort Unit\", deriveChildDNI(serial),",
-              "line": 369,
+              "line": 374,
               "type": "CHILD_DEVICE_CREATE",
               "value": true
             },
             {
               "evidence": "runIn(30, \"initializeChildDevices\", [overwrite: true])",
-              "line": 374,
+              "line": 379,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "getChildDevices()?.each { it.initialize() }",
-              "line": 381,
+              "line": 386,
               "type": "CHILD_DEVICE_ACCESS",
               "value": true
             },
             {
               "evidence": "runIn(5, \"poll\", [overwrite: true])",
-              "line": 404,
+              "line": 409,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(60, \"poll\", [overwrite: true])",
-              "line": 429,
+              "line": 434,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "httpPut([",
-              "line": 642,
+              "line": 647,
               "type": "HTTP_CALL",
               "value": "httpPut"
             },
             {
               "evidence": "uri: \"http://${creds.address}/api?m=${token}\",",
-              "line": 643,
+              "line": 648,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "${creds.address",
@@ -318071,74 +319554,74 @@
             },
             {
               "evidence": "runIn(12, \"socketIoWatchdog\", [overwrite: true])",
-              "line": 955,
+              "line": 960,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "if (method == \"POST\") asynchttpPost(\"socketIoAsyncCallback\", params, data)",
-              "line": 1010,
+              "line": 1015,
               "type": "HTTP_CALL",
               "value": "asynchttpPost"
             },
             {
               "evidence": "else asynchttpGet(\"socketIoAsyncCallback\", params, data)",
-              "line": 1011,
+              "line": 1016,
               "type": "HTTP_CALL",
               "value": "asynchttpGet"
             },
             {
               "evidence": "runIn(1, \"socketIoPoll\", [overwrite: true])",
-              "line": 1167,
+              "line": 1172,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(12, \"socketIoWatchdog\", [overwrite: true])",
-              "line": 1387,
+              "line": 1392,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule(\"socketIoWatchdog\")",
-              "line": 1645,
+              "line": 1650,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule(\"socketIoPoll\")",
-              "line": 1646,
+              "line": 1651,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(1, \"commitFetchedDeviceKeys\", [overwrite: true])",
-              "line": 1658,
+              "line": 1663,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "httpPost(params) { response -> loginResp = response }",
-              "line": 1815,
+              "line": 1820,
               "type": "HTTP_CALL",
               "value": "httpPost"
             },
             {
               "evidence": "httpPost(params) { resp ->",
-              "line": 2135,
+              "line": 2140,
               "type": "HTTP_CALL",
               "value": "httpPost"
             },
             {
               "evidence": "httpGet(params) { resp ->",
-              "line": 2139,
+              "line": 2144,
               "type": "HTTP_CALL",
               "value": "httpGet"
             }
           ],
-          "sourceBytes": 83227,
+          "sourceBytes": 83476,
           "sourceFetched": true,
-          "sourceSha256": "08b7c29131d5f332a1a5950fbe5a9030fa9dd9e9314f0de9d443331205c16369",
+          "sourceSha256": "fe926f67f2fbb93fd6c66f3cadb9752286d2fb388cf3ce90e4c3425627e38972",
           "sourceUrl": "https://raw.githubusercontent.com/jlupien/hubitat-drivers/master/mitsubishi-comfort/drivers/mitsubishi-comfort.groovy"
         },
         {
@@ -318190,7 +319673,7 @@
         "Thermostat",
         "HVAC"
       ],
-      "version": "1.1.2"
+      "version": "1.1.3"
     },
     {
       "apps": [],
@@ -318471,12 +319954,12 @@
       "author": "Jeff Lupien",
       "category": "Integrations",
       "communityLink": null,
-      "dateReleased": "2025-02-11",
+      "dateReleased": "2026-12-18",
       "description": "Real-time Rivian vehicle integration with 70+ attributes",
       "documentationLink": "https://github.com/jlupien/hubitat-drivers/tree/master/rivian-connect#readme",
       "drivers": [
         {
-          "definitionLine": 44,
+          "definitionLine": 50,
           "definitionName": "Rivian Vehicle",
           "definitionNamespace": "jlupien",
           "manifestName": "Rivian Vehicle",
@@ -318504,7 +319987,7 @@
             },
             {
               "evidence": "importUrl: \"https://raw.githubusercontent.com/jlupien/hubitat-drivers/master/rivian-connect/drivers/rivian-vehicle.groovy\"",
-              "line": 48,
+              "line": 54,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "raw.githubusercontent.com",
@@ -318514,140 +319997,218 @@
             },
             {
               "evidence": "unschedule()",
-              "line": 243,
+              "line": 249,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(WS_DISCONNECT_GRACE_SECONDS, \"websocketGraceExpired\")",
+              "line": 274,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(5, \"connectWebSocket\")",
-              "line": 269,
+              "line": 283,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "case \"5\": runEvery5Minutes(\"watchdog\"); break",
-              "line": 277,
+              "line": 291,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "case \"15\": runEvery15Minutes(\"watchdog\"); break",
-              "line": 278,
+              "line": 292,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "case \"30\": runEvery30Minutes(\"watchdog\"); break",
-              "line": 279,
+              "line": 293,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(1800, \"logsOff\")",
-              "line": 284,
+              "line": 298,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule()",
-              "line": 294,
+              "line": 308,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule(\"connectWebSocket\")",
-              "line": 314,
+              "line": 331,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "interfaces.webSocket.connect([",
-              "line": 349,
+              "line": 368,
               "type": "WEBSOCKET_INTERFACE",
               "value": true
             },
             {
+              "evidence": "runIn(WS_DISCONNECT_GRACE_SECONDS, \"websocketGraceExpired\")",
+              "line": 386,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
               "evidence": "interfaces.webSocket.sendMessage(completeMsg)",
-              "line": 372,
+              "line": 407,
               "type": "WEBSOCKET_INTERFACE",
               "value": true
             },
             {
               "evidence": "interfaces.webSocket.close()",
-              "line": 375,
+              "line": 410,
               "type": "WEBSOCKET_INTERFACE",
               "value": true
             },
             {
-              "evidence": "runIn(2, \"connectWebSocket\")",
-              "line": 387,
+              "evidence": "unschedule(\"subscriptionHealthCheck\")",
+              "line": 416,
               "type": "SCHEDULING",
               "value": true
             },
             {
-              "evidence": "unschedule(\"sendVehicleSubscription\")",
-              "line": 408,
+              "evidence": "unschedule(\"sendWebSocketPing\")",
+              "line": 417,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(\"websocketGraceExpired\")",
+              "line": 418,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(2, \"connectWebSocket\")",
+              "line": 429,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(\"websocketGraceExpired\")",
+              "line": 445,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(\"subscriptionHealthCheck\")",
+              "line": 460,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(\"sendWebSocketPing\")",
+              "line": 461,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(\"subscriptionHealthCheck\")",
+              "line": 495,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(\"sendWebSocketPing\")",
+              "line": 496,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "interfaces.webSocket.sendMessage(initMsg)",
-              "line": 466,
-              "type": "WEBSOCKET_INTERFACE",
-              "value": true
-            },
-            {
-              "evidence": "unschedule(\"sendVehicleSubscription\")",
-              "line": 478,
-              "type": "SCHEDULING",
-              "value": true
-            },
-            {
-              "evidence": "interfaces.webSocket.sendMessage(completeMsg)",
-              "line": 495,
+              "line": 525,
               "type": "WEBSOCKET_INTERFACE",
               "value": true
             },
             {
               "evidence": "interfaces.webSocket.sendMessage(subscribeMsg)",
-              "line": 520,
+              "line": 566,
+              "type": "WEBSOCKET_INTERFACE",
+              "value": true
+            },
+            {
+              "evidence": "interfaces.webSocket.sendMessage(JsonOutput.toJson([type: \"ping\"]))",
+              "line": 580,
+              "type": "WEBSOCKET_INTERFACE",
+              "value": true
+            },
+            {
+              "evidence": "runIn(30, \"sendWebSocketPing\")",
+              "line": 585,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "interfaces.webSocket.sendMessage(subscribeMsg)",
+              "line": 614,
               "type": "WEBSOCKET_INTERFACE",
               "value": true
             },
             {
               "evidence": "unschedule(\"connectWebSocket\")",
-              "line": 648,
+              "line": 741,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(state.reconnectDelay, \"connectWebSocket\")",
-              "line": 655,
+              "line": 748,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "interfaces.webSocket.close()",
-              "line": 687,
+              "line": 779,
               "type": "WEBSOCKET_INTERFACE",
               "value": true
             },
             {
+              "evidence": "runIn(55, \"subscriptionHealthCheck\")",
+              "line": 811,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(30, \"sendWebSocketPing\")",
+              "line": 825,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(55, \"subscriptionHealthCheck\")",
+              "line": 826,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
               "evidence": "interfaces.webSocket.sendMessage(JsonOutput.toJson([type: \"pong\"]))",
-              "line": 754,
+              "line": 856,
               "type": "WEBSOCKET_INTERFACE",
               "value": true
             },
             {
               "evidence": "runIn(2, \"connectWebSocket\")",
-              "line": 1284,
+              "line": 1410,
               "type": "SCHEDULING",
               "value": true
             }
           ],
-          "sourceBytes": 52712,
+          "sourceBytes": 58998,
           "sourceFetched": true,
-          "sourceSha256": "a6dc02956c5a7230b7c7664a395da3add5a8109cd0b3601fd3333e1afe7b7978",
+          "sourceSha256": "cc0544c58d7dd634a1b58ffeb2e7253cdc16554e6f8f58dd3446059aa98faa8d",
           "sourceUrl": "https://raw.githubusercontent.com/jlupien/hubitat-drivers/master/rivian-connect/drivers/rivian-vehicle.groovy"
         }
       ],
@@ -318667,7 +320228,7 @@
         "R1S",
         "R1T"
       ],
-      "version": "1.1.4"
+      "version": "1.2.0"
     },
     {
       "apps": [],
@@ -320836,7 +322397,7 @@
       "author": "kingpanther13",
       "category": "Integrations",
       "communityLink": "",
-      "dateReleased": "2026-12-17",
+      "dateReleased": "2026-12-19",
       "description": "Native MCP server for Hubitat with built-in rule engine. Control devices and create automations via Claude AI or other MCP clients.",
       "documentationLink": "https://github.com/kingpanther13/Hubitat-local-MCP-server/blob/main/README.md",
       "drivers": [],
@@ -320848,7 +322409,7 @@
       "repoName": "kingpanther13",
       "repoUrl": "https://raw.githubusercontent.com/kingpanther13/Hubitat-local-MCP-server/main/repository.json",
       "tags": [],
-      "version": "5.4.8"
+      "version": "6.0.1"
     },
     {
       "apps": [],
@@ -384893,18 +386454,18 @@
   "repositoriesFetched": 232,
   "repositoryCount": 233,
   "schemaVersion": "1",
-  "snapshotGenerated": "2026-12-18T05:40:46Z",
+  "snapshotGenerated": "2026-12-19T05:31:37Z",
   "source": "https://raw.githubusercontent.com/HubitatCommunity/hubitat-packagerepositories/master/repositories.json",
   "sourceAnalysisVersion": "1",
   "sourcePassCompleted": true,
   "sourceStats": {
-    "componentsAttempted": 2500,
+    "componentsAttempted": 2510,
     "componentsFailed": 10,
-    "componentsFetched": 2490,
-    "componentsWithObservations": 2347,
-    "definitionsVerified": 2479,
-    "distinctSourceUrls": 2484,
+    "componentsFetched": 2500,
+    "componentsWithObservations": 2358,
+    "definitionsVerified": 2489,
+    "distinctSourceUrls": 2494,
     "sourceUrlsFailed": 10,
-    "sourceUrlsFetched": 2474
+    "sourceUrlsFetched": 2484
   }
 }

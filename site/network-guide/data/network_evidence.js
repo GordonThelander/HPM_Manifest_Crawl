@@ -1,8 +1,8 @@
 window.NETWORK_EVIDENCE = {
   "counts": {
-    "BOTH": 188,
+    "BOTH": 189,
     "CLOUD": 282,
-    "INSUFFICIENT": 327,
+    "INSUFFICIENT": 328,
     "LAN": 217
   },
   "dataset": "network-evidence-guide",
@@ -13,7 +13,7 @@ window.NETWORK_EVIDENCE = {
     "observed": "literal external hosts after a source definition and Hubitat LAN primitives found by bounded static analysis",
     "reviewed": "Automation Map dependency conclusions matched using its reviewed rules"
   },
-  "packageCount": 1014,
+  "packageCount": 1016,
   "packages": [
     {
       "author": "Jo Rhett",
@@ -1133,7 +1133,7 @@ window.NETWORK_EVIDENCE = {
       "description": "Monitoring and controlling your Airtouch 5 AC Controller directly from your home automation platform",
       "documentationUrl": "https://github.com/jc21/hubitat-airtouch5",
       "id": "hpm:7903d589-53f7-407e-9654-2a486183b412",
-      "manifestUrl": "https://github.com/jc21/hubitat-airtouch5/releases/latest/download/packageManifest.json",
+      "manifestUrl": "https://raw.githubusercontent.com/jc21/hubitat-airtouch5/main/packageManifest.json",
       "name": "AirTouch 5 Drivers",
       "observed": {
         "externalHosts": [],
@@ -2742,7 +2742,7 @@ window.NETWORK_EVIDENCE = {
       "description": "For monitoring and controlling your Bambu 3D printers through BamBuddy directly from your home automation platform",
       "documentationUrl": "https://github.com/jc21/hubitat-bambuddy",
       "id": "hpm:0903d289-53f7-407a-9654-2a483183b412",
-      "manifestUrl": "https://github.com/jc21/hubitat-bambuddy/releases/latest/download/packageManifest.json",
+      "manifestUrl": "https://raw.githubusercontent.com/jc21/hubitat-bambuddy/main/packageManifest.json",
       "name": "BamBuddy/PrintBuddy Printers Driver",
       "observed": {
         "externalHosts": [
@@ -9351,6 +9351,39 @@ window.NETWORK_EVIDENCE = {
       ]
     },
     {
+      "author": "brossow",
+      "category": "Integrations",
+      "classification": "BOTH",
+      "communityUrl": "https://community.hubitat.com/t/release-holmes-wemo-heater-local-control-of-holmes-wemo-space-heaters-no-cloud/168207",
+      "declared": {
+        "cloudTag": false,
+        "lanTag": true
+      },
+      "description": "Local control of Holmes space heaters with built-in Wemo (HRH7404), no cloud needed.",
+      "documentationUrl": "https://github.com/brossow/hubitat-drivers/tree/main/holmes-wemo-heater",
+      "id": "hpm:2245959e-ac1c-4e16-af0a-1d4eb3b13630",
+      "manifestUrl": "https://raw.githubusercontent.com/brossow/hubitat-drivers/main/holmes-wemo-heater/packageManifest.json",
+      "name": "Holmes Wemo Heater",
+      "observed": {
+        "externalHosts": [
+          "schemas.xmlsoap.org"
+        ],
+        "lanPrimitives": [
+          "HUB_ACTION",
+          "PARSE_LAN_MESSAGE",
+          "SEND_HUB_COMMAND"
+        ],
+        "sourceFilesAnalysed": 1,
+        "urlLiteralCount": 5
+      },
+      "reviewed": [],
+      "tags": [
+        "Climate Control",
+        "LAN",
+        "Temperature & Humidity"
+      ]
+    },
+    {
       "author": "ymerj",
       "category": "Integrations",
       "classification": "CLOUD",
@@ -10890,6 +10923,31 @@ window.NETWORK_EVIDENCE = {
       "reviewed": [],
       "tags": [
         "Dashboards"
+      ]
+    },
+    {
+      "author": "Kirk Rader and Jamie Curnow",
+      "category": "Integrations",
+      "classification": "INSUFFICIENT",
+      "communityUrl": null,
+      "declared": {
+        "cloudTag": false,
+        "lanTag": false
+      },
+      "description": "MQTT 3.1.1 connection and Rule Machine handlers for Hubitat",
+      "documentationUrl": "https://github.com/jc21/hubitat-mqtt-connection",
+      "id": "hpm:a98c8dbe-7592-4ba7-9a98-3e5752f9a796",
+      "manifestUrl": "https://raw.githubusercontent.com/jc21/hubitat-mqtt-connection/main/packageManifest.json",
+      "name": "Hubitat MQTT Connection (Updated)",
+      "observed": {
+        "externalHosts": [],
+        "lanPrimitives": [],
+        "sourceFilesAnalysed": 7,
+        "urlLiteralCount": 7
+      },
+      "reviewed": [],
+      "tags": [
+        "MQTT"
       ]
     },
     {
@@ -13429,7 +13487,7 @@ window.NETWORK_EVIDENCE = {
       "description": "Monitoring and controlling your iStore R290 hot water heat pump via the UNIVERS / iStore cloud directly from your home automation platform",
       "documentationUrl": "https://github.com/jc21/hubitat-istore-heat-pump",
       "id": "hpm:b537464b-4fdf-4e25-84e7-1eef3e1bc0f4",
-      "manifestUrl": "https://github.com/jc21/hubitat-istore-heat-pump/releases/latest/download/packageManifest.json",
+      "manifestUrl": "https://raw.githubusercontent.com/jc21/hubitat-istore-heat-pump/main/packageManifest.json",
       "name": "iStore Heat Pump",
       "observed": {
         "externalHosts": [
@@ -14316,7 +14374,7 @@ window.NETWORK_EVIDENCE = {
         "cloudTag": false,
         "lanTag": true
       },
-      "description": "Discovers, creates and locally controls LIFX lights, combining LIFX Cloud metadata with local LAN discovery and control.",
+      "description": "Discovers, creates and locally controls LIFX lights, combining LIFX Cloud metadata with local LAN discovery and control, and keeps each light's state in Hubitat in step with changes made in the LIFX app.",
       "documentationUrl": null,
       "id": "manifest:39dad940d5c0acdc5e19",
       "manifestUrl": "https://raw.githubusercontent.com/GordonThelander/hubitat-LIFX-Light-Manager/main/packageManifest.json",
@@ -14333,7 +14391,7 @@ window.NETWORK_EVIDENCE = {
           "UDP_PROTOCOL"
         ],
         "sourceFilesAnalysed": 6,
-        "urlLiteralCount": 5
+        "urlLiteralCount": 6
       },
       "reviewed": [
         {
@@ -17740,7 +17798,7 @@ window.NETWORK_EVIDENCE = {
       "description": "Periodically creates a full hub backup and pushes it to a GitHub repo and/or an HTTP endpoint.",
       "documentationUrl": "https://github.com/jc21/hubitat-offsite-backup",
       "id": "hpm:e6a9ef88-1002-44db-a8ef-2f60baaa3a65",
-      "manifestUrl": "https://github.com/jc21/hubitat-offsite-backup/releases/latest/download/packageManifest.json",
+      "manifestUrl": "https://raw.githubusercontent.com/jc21/hubitat-offsite-backup/main/packageManifest.json",
       "name": "Offsite Backup",
       "observed": {
         "externalHosts": [
@@ -25147,7 +25205,7 @@ window.NETWORK_EVIDENCE = {
         "cloudTag": false,
         "lanTag": false
       },
-      "description": "A collection of production-grade custom drivers for Third Reality Zigbee devices. Select and install only the drivers you need (Contact, Motion, Night Light, Power Plug with Metering, and Temp/Humidity Display/Non-Display sensors, RGBW bulb).",
+      "description": "A collection of production-grade custom drivers for Third Reality Zigbee devices. Select and install only the drivers you need (Contact, Motion, Night Light, Power Plug with Metering, and Temp/Humidity Display/Non-Display sensors, RGBW bulb), and 2 Gen 3 full featured outlets (a single and a dual).",
       "documentationUrl": "https://github.com/jshimota01/hubitat",
       "id": "manifest:d6513611d38422ced953",
       "manifestUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/third_reality_custom_drivers_packaging/packageManifest.json",
@@ -25157,8 +25215,8 @@ window.NETWORK_EVIDENCE = {
         "lanPrimitives": [
           "SEND_HUB_COMMAND"
         ],
-        "sourceFilesAnalysed": 7,
-        "urlLiteralCount": 14
+        "sourceFilesAnalysed": 9,
+        "urlLiteralCount": 17
       },
       "reviewed": [],
       "tags": [
@@ -30566,5 +30624,5 @@ window.NETWORK_EVIDENCE = {
     }
   ],
   "schemaVersion": "1.0",
-  "snapshotGenerated": "2026-12-18T05:40:46Z"
+  "snapshotGenerated": "2026-12-19T05:31:37Z"
 };

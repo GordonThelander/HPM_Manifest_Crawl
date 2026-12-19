@@ -1,9 +1,25 @@
 # HPM package changes - weekly digest
 
-Latest observation: `2026-12-18T05:40:46Z`.
+Latest observation: `2026-12-19T05:31:37Z`.
 
-**71 package change(s):** added 14, broken 2, declared definitions changed 12, restored 2, source location changed 7, updated 49
+**84 package change(s):** added 15, broken 2, declared definitions changed 13, manifest changed 4, restored 2, source location changed 8, updated 57
 
+- [iStore Heat Pump: changed manifest location.](https://raw.githubusercontent.com/jc21/hubitat-istore-heat-pump/main/packageManifest.json)
+- [Third Reality Custom Drivers: updated, changed source location, changed declared definitions.](https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/third_reality_custom_drivers_packaging/packageManifest.json)
+- [Rivian Connect: updated.](https://raw.githubusercontent.com/jlupien/hubitat-drivers/master/rivian-connect/packageManifest.json)
+- [Offsite Backup: changed manifest location.](https://raw.githubusercontent.com/jc21/hubitat-offsite-backup/main/packageManifest.json)
+- [Netatmo Weather Station: updated.](https://raw.githubusercontent.com/brossow/hubitat-drivers/main/netatmo-weather-station/packageManifest.json)
+- [Mitsubishi Comfort: updated.](https://raw.githubusercontent.com/jlupien/hubitat-drivers/master/mitsubishi-comfort/packageManifest.json)
+- [MCP Rule Server: updated.](https://raw.githubusercontent.com/kingpanther13/Hubitat-local-MCP-server/main/packageManifest.json)
+- [LIFX Light Manager: updated.](https://raw.githubusercontent.com/GordonThelander/hubitat-LIFX-Light-Manager/main/packageManifest.json)
+- [Hubitat MQTT Connection (Updated): added.](https://raw.githubusercontent.com/jc21/hubitat-mqtt-connection/main/packageManifest.json)
+- [Hub Inspector: updated.](https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/HubInspector/packageManifest.json)
+- [Holmes Wemo Heater: added.](https://raw.githubusercontent.com/brossow/hubitat-drivers/main/holmes-wemo-heater/packageManifest.json)
+- [Hatch Connect: updated.](https://raw.githubusercontent.com/jlupien/hubitat-drivers/master/hatch/packageManifest.json)
+- [Cync: updated.](https://raw.githubusercontent.com/jlupien/hubitat-drivers/master/cync/packageManifest.json)
+- [BamBuddy/PrintBuddy Printers Driver: changed manifest location.](https://raw.githubusercontent.com/jc21/hubitat-bambuddy/main/packageManifest.json)
+- [Ambient Weather Station: updated.](https://raw.githubusercontent.com/KurtSanders/STAmbientWeather/master/hubitat/packageManifest.json)
+- [AirTouch 5 Drivers: changed manifest location.](https://raw.githubusercontent.com/jc21/hubitat-airtouch5/main/packageManifest.json)
 - [WeatherFlow: changed declared definitions.](https://www.drdsnell.com/projects/hubitat/drivers/WeatherFlow.json)
 - [WSM4Hubitat: changed declared definitions.](https://www.drdsnell.com/projects/hubitat/drivers/WSM4Hubitat.json)
 - [Third Reality Custom Drivers: updated.](https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/third_reality_custom_drivers_packaging/packageManifest.json)
@@ -72,8 +88,5 @@ Latest observation: `2026-12-18T05:40:46Z`.
 - [Bambu Lab Integration: updated.](https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Bambu%20Lab%20Integration/packagemanifest.json)
 - [Automatic Timer: updated, changed source location.](https://raw.githubusercontent.com/evcallia/hubitat/refs/heads/main/apps/automatic-timer/hpm-packageManifest.json)
 - [Aqara Radiator Thermostat E1: updated.](https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/drivers/aqara/radiator-thermostat-e1/packageManifest.json)
-- [Zooz Switches Advanced Drivers: updated.](https://raw.githubusercontent.com/jtp10181/Hubitat/main/packageManifest/zooz-zen-switch-dimmer.json)
-- [MCP Rule Server: updated.](https://raw.githubusercontent.com/kingpanther13/Hubitat-local-MCP-server/main/packageManifest.json)
-- [Bambu Lab Integration: added.](https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Bambu%20Lab%20Integration/packagemanifest.json)
 
 [Browse the complete changelog](https://github.com/GordonThelander/HPM_Manifest_Crawl/tree/main/site/package-feed)

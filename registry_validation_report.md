@@ -1,9 +1,9 @@
 # Registry validation report
 
-- Snapshot: `2026-12-18T05:40:46Z`
+- Snapshot: `2026-12-19T05:31:37Z`
 - HPM repositories in master list: **233**
 - Repositories fetched successfully: **232**
-- Packages indexed: **1014**
+- Packages indexed: **1016**
 - Source-definition pass completed: **true**
 - Cache used: No - first/network run; 0 network fetches and zero cache hits.
 - Recorded fetch/parse errors: **13**
@@ -197,7 +197,7 @@ Maker API three-entry false-collision canary: **PASS** if neither `home-assistan
 
 ## G. Unrepresented packages
 
-Total packages not matched by any registry entry: **908**
+Total packages not matched by any registry entry: **910**
 
 Candidate subset below is limited to category `Integrations` or tags containing `LAN` or `Cloud`, as specified.
 
@@ -268,6 +268,7 @@ Candidate subset below is limited to category `Integrations` or tags containing 
 | Hugo Haas | Samsung Tizen TV Control | Integrations | LAN | https://raw.githubusercontent.com/hugoh/samsung-tizen-tv-control/main/hubitat/packageManifest.json |
 | Hugo Haas | T-Mobile Home Internet Gateway Driver | Integrations | Misc. Devices, LAN | https://raw.githubusercontent.com/hugoh/hubitat-tmo-gateway/master/packageManifest.json |
 | Jaime Botero | Flair Vents | Integrations |  | https://raw.githubusercontent.com/ljbotero/hubitat-flair-vents/main/packageManifest.json |
+| Jamie Curnow (jc21) | Hubitat MQTT Connection (Updated) | Integrations | MQTT | https://raw.githubusercontent.com/jc21/hubitat-mqtt-connection/main/packageManifest.json |
 | Jdthomas24 | Apple TV Integration | Integrations | Audio & Video, Entertainment, Remotes & Buttons | https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Apple%20TV%20Integration/packagemanifest.json |
 | Jdthomas24 | Bambu Lab Integration | Integrations | 3D Printing, Monitoring | https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Bambu%20Lab%20Integration/packagemanifest.json |
 | Jdthomas24 | Device Health Monitor | Utility | ZWave, Zigbee, Matter, LAN | https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Device%20Health%20Monitor/packageManifest.json |
@@ -482,6 +483,7 @@ Candidate subset below is limited to category `Integrations` or tags containing 
 | bcopeland | Zooz Zen26 Switch | Integrations |  | https://raw.githubusercontent.com/djdizzyd/hubitat/master/packages/zoozZen26.json |
 | bcopeland | Zooz Zen27 Dimmer | Integrations |  | https://raw.githubusercontent.com/djdizzyd/hubitat/master/packages/zoozZen27.json |
 | brossow | BirdWeather PUC | Integrations | Pets & Animals, Cloud, Monitoring | https://raw.githubusercontent.com/brossow/hubitat-drivers/main/birdweather/packageManifest.json |
+| brossow | Holmes Wemo Heater | Integrations | LAN, Climate Control, Temperature & Humidity | https://raw.githubusercontent.com/brossow/hubitat-drivers/main/holmes-wemo-heater/packageManifest.json |
 | brossow | Netatmo Weather Station | Integrations | Cloud, Weather, Temperature & Humidity | https://raw.githubusercontent.com/brossow/hubitat-drivers/main/netatmo-weather-station/packageManifest.json |
 | brossow | ReBLLED LED Controller | Integrations | LAN, Lights & Switches, Monitoring | https://raw.githubusercontent.com/brossow/hubitat-drivers/main/reblled/packageManifest.json |
 | brossow | Rheem EcoNet | Integrations | Cloud, Climate Control, Temperature & Humidity, Water Heater | https://raw.githubusercontent.com/brossow/hubitat-drivers/main/rheem-econet/packageManifest.json |
@@ -637,8 +639,8 @@ Candidate subset below is limited to category `Integrations` or tags containing 
 | E. Schema defects | 0 |
 | F1. Duplicate identifiers | 0 |
 | F2. Genuine overlap pairs | 6 |
-| G. Unrepresented packages | 908 |
-| G candidate subset | 404 |
+| G. Unrepresented packages | 910 |
+| G candidate subset | 406 |
 
 ## H. Enrichment summary
 
@@ -648,13 +650,13 @@ The source pass is static and non-executing. Observations are implementation fac
 
 | Measure | Count |
 | --- | --- |
-| Distinct source URLs | 2484 |
-| Source URLs fetched | 2474 |
+| Distinct source URLs | 2494 |
+| Source URLs fetched | 2484 |
 | Source URLs failed | 10 |
-| Components attempted | 2500 |
-| Components fetched | 2490 |
-| Literal definitions verified | 2479 |
-| Components with observations | 2347 |
+| Components attempted | 2510 |
+| Components fetched | 2500 |
+| Literal definitions verified | 2489 |
+| Components with observations | 2358 |
 
 ### Official Hubitat documentation pass
 

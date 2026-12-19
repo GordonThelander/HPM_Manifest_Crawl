@@ -2,7 +2,7 @@
   "counts": {
     "COMMUNITY_APP": 80,
     "COMMUNITY_DRIVER": 536,
-    "HPM_PACKAGE": 1014,
+    "HPM_PACKAGE": 1016,
     "OFFICIAL_DEVICE": 1089
   },
   "dataset": "package-explorer",
@@ -11,7 +11,7 @@
     "claimBoundaries": "Official, community, HPM, source and network evidence remain separately labelled.",
     "remoteContentRenderedAsText": true
   },
-  "recordCount": 2719,
+  "recordCount": 2721,
   "records": [
     {
       "category": "Button Controller Apps",
@@ -21256,7 +21256,7 @@
       "links": {
         "community": "https://community.hubitat.com/t/airtouch-5-drivers-for-controller-and-zones/163437",
         "documentation": "https://github.com/jc21/hubitat-airtouch5",
-        "manifest": "https://github.com/jc21/hubitat-airtouch5/releases/latest/download/packageManifest.json",
+        "manifest": "https://raw.githubusercontent.com/jc21/hubitat-airtouch5/main/packageManifest.json",
         "repository": "https://github.com/jc21/hubitat-airtouch5"
       },
       "name": "AirTouch 5 Drivers",
@@ -22445,7 +22445,7 @@
       "author": "Kurt Sanders",
       "category": "Integrations",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-12-03",
+      "dateReleased": "2026-12-18",
       "definitions": [
         {
           "id": "definition:352835a284ce77b3427d",
@@ -22576,7 +22576,7 @@
         "Temperature & Humidity",
         "Weather"
       ],
-      "version": "7.1.0"
+      "version": "7.1.1"
     },
     {
       "author": "David LaPorte",
@@ -26360,7 +26360,7 @@
       "links": {
         "community": "https://community.hubitat.com/t/bambuddy-driver-for-bambu-3d-printers/163752",
         "documentation": "https://github.com/jc21/hubitat-bambuddy",
-        "manifest": "https://github.com/jc21/hubitat-bambuddy/releases/latest/download/packageManifest.json",
+        "manifest": "https://raw.githubusercontent.com/jc21/hubitat-bambuddy/main/packageManifest.json",
         "repository": "https://github.com/jc21/hubitat-bambuddy"
       },
       "name": "BamBuddy/PrintBuddy Printers Driver",
@@ -30930,7 +30930,7 @@
       "author": "Jeff Lupien",
       "category": "Integrations",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-12-15",
+      "dateReleased": "2026-12-18",
       "definitions": [
         {
           "id": "definition:5127365784d9e36c11bd",
@@ -31019,7 +31019,7 @@
         "Neon",
         "RGBW"
       ],
-      "version": "1.2.1"
+      "version": "1.2.2"
     },
     {
       "author": "mclass",
@@ -45231,7 +45231,7 @@
       "author": "Jeff Lupien",
       "category": "Integrations",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-03-14",
+      "dateReleased": "2026-12-18",
       "definitions": [
         {
           "id": "definition:43dd8955c759a2bb77ac",
@@ -45323,7 +45323,7 @@
         "Sleep",
         "Sound Machine"
       ],
-      "version": "1.3.1"
+      "version": "1.3.2"
     },
     {
       "author": "Joe Page",
@@ -47255,6 +47255,92 @@
         "Cloud"
       ],
       "version": "1.1.0"
+    },
+    {
+      "author": "brossow",
+      "category": "Integrations",
+      "classification": "HPM_PACKAGE_AVAILABLE",
+      "dateReleased": "2026-12-18",
+      "definitions": [
+        {
+          "id": "definition:7232d6eef1b42c74f136",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": "Holmes Wemo Heater",
+          "namespace": "brossow",
+          "sourceUrl": "https://raw.githubusercontent.com/brossow/hubitat-drivers/main/holmes-wemo-heater/holmes-wemo-heater.groovy"
+        }
+      ],
+      "description": "Local control of Holmes space heaters with built-in Wemo (HRH7404), no cloud needed.",
+      "evidence": [
+        {
+          "classification": "HPM_PACKAGE_AVAILABLE",
+          "label": "HPM metadata"
+        },
+        {
+          "classification": "SOURCE_IDENTITY_MATCH",
+          "label": "Source identity"
+        }
+      ],
+      "hasDocumentation": true,
+      "health": {
+        "checks": [
+          {
+            "name": "communityLink",
+            "status": "PRESENT"
+          },
+          {
+            "name": "definitionIdentity",
+            "status": "MATCH"
+          },
+          {
+            "name": "documentationLink",
+            "status": "PRESENT"
+          },
+          {
+            "name": "httpsTransport",
+            "status": "PASS"
+          },
+          {
+            "name": "manifestFetch",
+            "status": "PASS"
+          },
+          {
+            "name": "sourceFetch",
+            "status": "PASS"
+          }
+        ],
+        "classification": "PASS"
+      },
+      "id": "hpm:2245959e-ac1c-4e16-af0a-1d4eb3b13630",
+      "kinds": [
+        "DRIVER"
+      ],
+      "links": {
+        "community": "https://community.hubitat.com/t/release-holmes-wemo-heater-local-control-of-holmes-wemo-space-heaters-no-cloud/168207",
+        "documentation": "https://github.com/brossow/hubitat-drivers/tree/main/holmes-wemo-heater",
+        "manifest": "https://raw.githubusercontent.com/brossow/hubitat-drivers/main/holmes-wemo-heater/packageManifest.json",
+        "repository": "https://github.com/brossow/hubitat-drivers"
+      },
+      "name": "Holmes Wemo Heater",
+      "network": {
+        "classification": "BOTH",
+        "declared": {
+          "cloudTag": false,
+          "lanTag": true
+        },
+        "externalHosts": [
+          "schemas.xmlsoap.org"
+        ],
+        "reviewed": []
+      },
+      "recordType": "HPM_PACKAGE",
+      "tags": [
+        "Climate Control",
+        "LAN",
+        "Temperature & Humidity"
+      ],
+      "version": "0.1.0"
     },
     {
       "author": "ymerj",
@@ -50657,7 +50743,7 @@
       "author": "hubitrep",
       "category": "Utility",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-12-16",
+      "dateReleased": "2026-12-18",
       "definitions": [
         {
           "id": "definition:ffdf6e2418345b7f15d7",
@@ -50734,7 +50820,7 @@
         "Monitoring",
         "Tools & Utilities"
       ],
-      "version": "6.4.7"
+      "version": "6.5.0"
     },
     {
       "author": "Rasmus Christiansen",
@@ -52811,6 +52897,136 @@
         "Dashboards"
       ],
       "version": "1.0.4"
+    },
+    {
+      "author": "Kirk Rader and Jamie Curnow",
+      "category": "Integrations",
+      "classification": "HPM_PACKAGE_AVAILABLE",
+      "dateReleased": "2026-12-18",
+      "definitions": [
+        {
+          "id": "definition:9ddd662a0e0c18283c49",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": "MQTT Connection",
+          "namespace": "jc21",
+          "sourceUrl": "https://raw.githubusercontent.com/jc21/hubitat-mqtt-connection/main/mqtt-connection-driver.groovy"
+        },
+        {
+          "id": "definition:2e35945d84ff6e35ee51",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": "MQTT Contact Handler",
+          "namespace": "jc21",
+          "sourceUrl": "https://raw.githubusercontent.com/jc21/hubitat-mqtt-connection/main/mqtt-contact-handler-driver.groovy"
+        },
+        {
+          "id": "definition:3713bac3ab571906b06f",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": "MQTT Handler",
+          "namespace": "jc21",
+          "sourceUrl": "https://raw.githubusercontent.com/jc21/hubitat-mqtt-connection/main/mqtt-handler-driver.groovy"
+        },
+        {
+          "id": "definition:ade8bb2b7cb8f57e854e",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": "MQTT Motion Handler",
+          "namespace": "jc21",
+          "sourceUrl": "https://raw.githubusercontent.com/jc21/hubitat-mqtt-connection/main/mqtt-motion-handler-driver.groovy"
+        },
+        {
+          "id": "definition:6484f8d8b55e75d7c390",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": "MQTT Presence Handler",
+          "namespace": "jc21",
+          "sourceUrl": "https://raw.githubusercontent.com/jc21/hubitat-mqtt-connection/main/mqtt-presence-handler-driver.groovy"
+        },
+        {
+          "id": "definition:01a02b0538d96c84c47e",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": "MQTT Switch Handler",
+          "namespace": "jc21",
+          "sourceUrl": "https://raw.githubusercontent.com/jc21/hubitat-mqtt-connection/main/mqtt-switch-handler-driver.groovy"
+        },
+        {
+          "id": "definition:7da140fe37b2a5085ffa",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": "MQTT Temperature Handler",
+          "namespace": "jc21",
+          "sourceUrl": "https://raw.githubusercontent.com/jc21/hubitat-mqtt-connection/main/mqtt-temperature-handler-driver.groovy"
+        }
+      ],
+      "description": "MQTT 3.1.1 connection and Rule Machine handlers for Hubitat",
+      "evidence": [
+        {
+          "classification": "HPM_PACKAGE_AVAILABLE",
+          "label": "HPM metadata"
+        },
+        {
+          "classification": "SOURCE_IDENTITY_MATCH",
+          "label": "Source identity"
+        }
+      ],
+      "hasDocumentation": true,
+      "health": {
+        "checks": [
+          {
+            "name": "communityLink",
+            "status": "MISSING"
+          },
+          {
+            "name": "definitionIdentity",
+            "status": "MATCH"
+          },
+          {
+            "name": "documentationLink",
+            "status": "PRESENT"
+          },
+          {
+            "name": "httpsTransport",
+            "status": "PASS"
+          },
+          {
+            "name": "manifestFetch",
+            "status": "PASS"
+          },
+          {
+            "name": "sourceFetch",
+            "status": "PASS"
+          }
+        ],
+        "classification": "PASS"
+      },
+      "id": "hpm:a98c8dbe-7592-4ba7-9a98-3e5752f9a796",
+      "kinds": [
+        "DRIVER"
+      ],
+      "links": {
+        "community": null,
+        "documentation": "https://github.com/jc21/hubitat-mqtt-connection",
+        "manifest": "https://raw.githubusercontent.com/jc21/hubitat-mqtt-connection/main/packageManifest.json",
+        "repository": "https://github.com/jc21/hubitat-mqtt-connection"
+      },
+      "name": "Hubitat MQTT Connection (Updated)",
+      "network": {
+        "classification": "INSUFFICIENT",
+        "declared": {
+          "cloudTag": false,
+          "lanTag": false
+        },
+        "externalHosts": [],
+        "reviewed": []
+      },
+      "recordType": "HPM_PACKAGE",
+      "tags": [
+        "MQTT"
+      ],
+      "version": "2.0.0"
     },
     {
       "author": "Larry Kahn",
@@ -61230,7 +61446,7 @@
       "links": {
         "community": null,
         "documentation": "https://github.com/jc21/hubitat-istore-heat-pump",
-        "manifest": "https://github.com/jc21/hubitat-istore-heat-pump/releases/latest/download/packageManifest.json",
+        "manifest": "https://raw.githubusercontent.com/jc21/hubitat-istore-heat-pump/main/packageManifest.json",
         "repository": "https://github.com/jc21/hubitat-istore-heat-pump"
       },
       "name": "iStore Heat Pump",
@@ -64273,7 +64489,7 @@
       "author": "Gordon Thelander",
       "category": "Integrations",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-08-23",
+      "dateReleased": "2026-12-19",
       "definitions": [
         {
           "id": "definition:2bfa8f90bd34e0bb7477",
@@ -64324,7 +64540,7 @@
           "sourceUrl": "https://raw.githubusercontent.com/GordonThelander/hubitat-LIFX-Light-Manager/main/drivers/LIFX_Master_Switch_Driver.groovy"
         }
       ],
-      "description": "Discovers, creates and locally controls LIFX lights, combining LIFX Cloud metadata with local LAN discovery and control.",
+      "description": "Discovers, creates and locally controls LIFX lights, combining LIFX Cloud metadata with local LAN discovery and control, and keeps each light's state in Hubitat in step with changes made in the LIFX app.",
       "evidence": [
         {
           "classification": "HPM_PACKAGE_AVAILABLE",
@@ -64415,7 +64631,7 @@
         "LAN",
         "Lights & Switches"
       ],
-      "version": "1.6.11"
+      "version": "1.6.14"
     },
     {
       "author": "Robert Alan Heyes",
@@ -67651,7 +67867,7 @@
       "author": "kingpanther13",
       "category": "Integrations",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-12-17",
+      "dateReleased": "2026-12-19",
       "definitions": [
         {
           "id": "definition:d758132dcd74db160242",
@@ -67733,7 +67949,7 @@
       },
       "recordType": "HPM_PACKAGE",
       "tags": [],
-      "version": "5.4.8"
+      "version": "6.0.1"
     },
     {
       "author": "Justin Leonard",
@@ -68843,7 +69059,7 @@
       "author": "Jeff Lupien",
       "category": "Integrations",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-11-17",
+      "dateReleased": "2026-12-18",
       "definitions": [
         {
           "id": "definition:1918c683b2d0b09d9645",
@@ -68932,7 +69148,7 @@
         "Mitsubishi",
         "Thermostat"
       ],
-      "version": "1.1.2"
+      "version": "1.1.3"
     },
     {
       "author": "evdev",
@@ -73892,7 +74108,7 @@
       "author": "Brent Rossow",
       "category": "Integrations",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-12-05",
+      "dateReleased": "2026-12-18",
       "definitions": [
         {
           "id": "definition:ac2ae9d2c54b03ffbde4",
@@ -74015,7 +74231,7 @@
         "Temperature & Humidity",
         "Weather"
       ],
-      "version": "0.6.5"
+      "version": "0.6.6"
     },
     {
       "author": "RamSet",
@@ -75717,7 +75933,7 @@
       "links": {
         "community": null,
         "documentation": "https://github.com/jc21/hubitat-offsite-backup",
-        "manifest": "https://github.com/jc21/hubitat-offsite-backup/releases/latest/download/packageManifest.json",
+        "manifest": "https://raw.githubusercontent.com/jc21/hubitat-offsite-backup/main/packageManifest.json",
         "repository": "https://github.com/jc21/hubitat-offsite-backup"
       },
       "name": "Offsite Backup",
@@ -85000,7 +85216,7 @@
       "author": "Jeff Lupien",
       "category": "Integrations",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2025-02-11",
+      "dateReleased": "2026-12-18",
       "definitions": [
         {
           "id": "definition:2b9032527132a0f60a6b",
@@ -85091,7 +85307,7 @@
         "Rivian",
         "Vehicle"
       ],
-      "version": "1.1.4"
+      "version": "1.2.0"
     },
     {
       "author": "jdthomas24",
@@ -99612,7 +99828,7 @@
       "author": "James Shimota",
       "category": "Control",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-10-18",
+      "dateReleased": "2026-12-18",
       "definitions": [
         {
           "id": "definition:4bb3fdc0eddf14cd7a69",
@@ -99621,6 +99837,14 @@
           "name": "Third Reality Contact Sensor (Custom)",
           "namespace": "jshimota",
           "sourceUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/third_reality_contact_sensor_custom/third_reality_contact_sensor_custom.groovy"
+        },
+        {
+          "id": "definition:4b3a5f6cb0da251883c4",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": "Third Reality Gen 3 Dual Plug ZP1 (Custom)",
+          "namespace": "jshimota",
+          "sourceUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/third_reality_gen3_dual_plug_w-power-meter_custom/third_reality_gen3_dual_plug_zp1.groovy"
         },
         {
           "id": "definition:ee3ec2cf5b13e1095ee7",
@@ -99647,6 +99871,14 @@
           "sourceUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/third_reality_plug_w-power-meter_custom/third_reality_plug_w-power-meter_custom.groovy"
         },
         {
+          "id": "definition:e4a86aa6f8eb821af951",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": "Third Reality Plug w/Power Meter Support (Custom)",
+          "namespace": "jshimota",
+          "sourceUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/third_reality_gen3_plug_w-power-meter_custom/third_reality_plug_w-power-meter_custom.groovy"
+        },
+        {
           "id": "definition:888e9c2bff52f36332a8",
           "identityEvidence": "SOURCE_IDENTITY",
           "kind": "DRIVER",
@@ -99671,7 +99903,7 @@
           "sourceUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/third_reality_temp-humidity_sensor_wo-display_custom/third_reality_temp-humidity_sensor_wo-display_custom.groovy"
         }
       ],
-      "description": "A collection of production-grade custom drivers for Third Reality Zigbee devices. Select and install only the drivers you need (Contact, Motion, Night Light, Power Plug with Metering, and Temp/Humidity Display/Non-Display sensors, RGBW bulb).",
+      "description": "A collection of production-grade custom drivers for Third Reality Zigbee devices. Select and install only the drivers you need (Contact, Motion, Night Light, Power Plug with Metering, and Temp/Humidity Display/Non-Display sensors, RGBW bulb), and 2 Gen 3 full featured outlets (a single and a dual).",
       "evidence": [
         {
           "classification": "HPM_PACKAGE_AVAILABLE",
@@ -99744,7 +99976,7 @@
         "Temperature & Humidity",
         "Zigbee"
       ],
-      "version": "1.0.19"
+      "version": "1.0.21"
     },
     {
       "author": "TheMaster",
@@ -142147,5 +142379,5 @@
     }
   ],
   "schemaVersion": "1.0",
-  "snapshotGenerated": "2026-12-18T05:40:46Z"
+  "snapshotGenerated": "2026-12-19T05:31:37Z"
 }

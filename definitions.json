@@ -1,6 +1,6 @@
 {
   "dataset": "definitions",
-  "definitionCount": 2500,
+  "definitionCount": 2510,
   "definitions": [
     {
       "id": "definition:706834b0d3ee09dcb183",
@@ -4463,6 +4463,35 @@
       },
       "sourceIdentity": {
         "name": "Aeotec Heavy Duty Smart Switch",
+        "namespace": "brossow"
+      }
+    },
+    {
+      "id": "definition:7232d6eef1b42c74f136",
+      "kind": "DRIVER",
+      "manifestIdentity": {
+        "name": "Holmes Wemo Heater",
+        "namespace": "brossow"
+      },
+      "observationCounts": {
+        "EVENT_SUBSCRIPTION": 1,
+        "HTTP_CALL": 1,
+        "HUB_ACTION": 2,
+        "NETWORK_URL_LITERAL": 5,
+        "PARSE_LAN_MESSAGE": 2,
+        "SCHEDULING": 27,
+        "SEND_HUB_COMMAND": 2
+      },
+      "packageId": "hpm:2245959e-ac1c-4e16-af0a-1d4eb3b13630",
+      "source": {
+        "bytes": 49988,
+        "definitionLine": 68,
+        "fetched": true,
+        "sha256": "157c18954fe4dc468e21f884389ac15ab30db0dc5dcf5e030cdead5142d45b40",
+        "url": "https://raw.githubusercontent.com/brossow/hubitat-drivers/main/holmes-wemo-heater/holmes-wemo-heater.groovy"
+      },
+      "sourceIdentity": {
+        "name": "Holmes Wemo Heater",
         "namespace": "brossow"
       }
     },
@@ -21083,10 +21112,10 @@
       },
       "packageId": "hpm:a1144b49-00b4-44e4-8987-b4bc4e035dfb",
       "source": {
-        "bytes": 103602,
+        "bytes": 109116,
         "definitionLine": 31,
         "fetched": true,
-        "sha256": "05e677a7925a988fcb87bdb7c884706d31069bd0b7dbf718bd16a91d069331e8",
+        "sha256": "a63dc8452be9c0e1023b960158632b8fa99c7e577b9857754681d4064dbf6557",
         "url": "https://raw.githubusercontent.com/brossow/hubitat-drivers/main/netatmo-weather-station/NetatmoWeatherStationConnect.groovy"
       },
       "sourceIdentity": {
@@ -21109,7 +21138,7 @@
         "bytes": 5676,
         "definitionLine": 12,
         "fetched": true,
-        "sha256": "006f04e2942b131f8ba637fe52785d1a8ff0c286ad566a209798f6c2aa9b295b",
+        "sha256": "65bb2212d7dd19e854d79988cd3eed45ccb99d82e0e946d7982429f396c3940e",
         "url": "https://raw.githubusercontent.com/brossow/hubitat-drivers/main/netatmo-weather-station/NetatmoWeatherOutdoorModule.groovy"
       },
       "sourceIdentity": {
@@ -21132,7 +21161,7 @@
         "bytes": 6531,
         "definitionLine": 12,
         "fetched": true,
-        "sha256": "c8c5f53384d74651617c9a520e283366c2533c33ee394c3320bbd2cd7c40c56f",
+        "sha256": "5f16649748d0bea02719ca240641f5cd9cd06269cf3170a99d244ad5ab04823c",
         "url": "https://raw.githubusercontent.com/brossow/hubitat-drivers/main/netatmo-weather-station/NetatmoWeatherBaseStation.groovy"
       },
       "sourceIdentity": {
@@ -21155,7 +21184,7 @@
         "bytes": 5786,
         "definitionLine": 12,
         "fetched": true,
-        "sha256": "431079800e0844782b33532d79e08c6179bc41931d65f073463dbb2443c85f35",
+        "sha256": "997fc99028f2ea1e4a8d291c8868e746d4da2fe3ebfb6fde05c148a88716511a",
         "url": "https://raw.githubusercontent.com/brossow/hubitat-drivers/main/netatmo-weather-station/NetatmoWeatherIndoorModule.groovy"
       },
       "sourceIdentity": {
@@ -21178,7 +21207,7 @@
         "bytes": 5726,
         "definitionLine": 12,
         "fetched": true,
-        "sha256": "0a77f41b3432788208f7e7fc8c1dd9b38c01c6b2452a7a67862a7f3495add2bb",
+        "sha256": "4484d512413e124cd84bd3cb4312282f239d83bd7be5d5941657de3bad99ea73",
         "url": "https://raw.githubusercontent.com/brossow/hubitat-drivers/main/netatmo-weather-station/NetatmoWeatherWindGauge.groovy"
       },
       "sourceIdentity": {
@@ -21201,7 +21230,7 @@
         "bytes": 4882,
         "definitionLine": 12,
         "fetched": true,
-        "sha256": "b0ae8f3387382eda24b5839161aedff747bf3553fe489a08a5467df175331794",
+        "sha256": "292367eeba09f391e78625f9da6f02730f77bbd6699f24532e9b5eaf1cf95a27",
         "url": "https://raw.githubusercontent.com/brossow/hubitat-drivers/main/netatmo-weather-station/NetatmoWeatherRainGauge.groovy"
       },
       "sourceIdentity": {
@@ -24472,6 +24501,171 @@
       "sourceIdentity": {
         "name": "Mailbox Watcher Child",
         "namespace": "kurtsanders"
+      }
+    },
+    {
+      "id": "definition:01a02b0538d96c84c47e",
+      "kind": "DRIVER",
+      "manifestIdentity": {
+        "name": "MQTT Switch Handler",
+        "namespace": "jc21"
+      },
+      "observationCounts": {
+        "NETWORK_URL_LITERAL": 1
+      },
+      "packageId": "hpm:a98c8dbe-7592-4ba7-9a98-3e5752f9a796",
+      "source": {
+        "bytes": 2169,
+        "definitionLine": 5,
+        "fetched": true,
+        "sha256": "2274dbe2e50899247ee09697d338c32ba36c22b21fda1edfdd0d3f2059a94b9e",
+        "url": "https://raw.githubusercontent.com/jc21/hubitat-mqtt-connection/main/mqtt-switch-handler-driver.groovy"
+      },
+      "sourceIdentity": {
+        "name": "MQTT Switch Handler",
+        "namespace": "jc21"
+      }
+    },
+    {
+      "id": "definition:2e35945d84ff6e35ee51",
+      "kind": "DRIVER",
+      "manifestIdentity": {
+        "name": "MQTT Contact Handler",
+        "namespace": "jc21"
+      },
+      "observationCounts": {
+        "NETWORK_URL_LITERAL": 1
+      },
+      "packageId": "hpm:a98c8dbe-7592-4ba7-9a98-3e5752f9a796",
+      "source": {
+        "bytes": 1704,
+        "definitionLine": 5,
+        "fetched": true,
+        "sha256": "53e7fbff2bd4e53cf3d3cdc5996d484c29bb0de5c5ebb3134043641f6299091c",
+        "url": "https://raw.githubusercontent.com/jc21/hubitat-mqtt-connection/main/mqtt-contact-handler-driver.groovy"
+      },
+      "sourceIdentity": {
+        "name": "MQTT Contact Handler",
+        "namespace": "jc21"
+      }
+    },
+    {
+      "id": "definition:3713bac3ab571906b06f",
+      "kind": "DRIVER",
+      "manifestIdentity": {
+        "name": "MQTT Handler",
+        "namespace": "jc21"
+      },
+      "observationCounts": {
+        "NETWORK_URL_LITERAL": 1
+      },
+      "packageId": "hpm:a98c8dbe-7592-4ba7-9a98-3e5752f9a796",
+      "source": {
+        "bytes": 1324,
+        "definitionLine": 5,
+        "fetched": true,
+        "sha256": "73faf5598aa58283b6e6ad0b80039db31f70324ea1683c1ed380cd607722b4f0",
+        "url": "https://raw.githubusercontent.com/jc21/hubitat-mqtt-connection/main/mqtt-handler-driver.groovy"
+      },
+      "sourceIdentity": {
+        "name": "MQTT Handler",
+        "namespace": "jc21"
+      }
+    },
+    {
+      "id": "definition:6484f8d8b55e75d7c390",
+      "kind": "DRIVER",
+      "manifestIdentity": {
+        "name": "MQTT Presence Handler",
+        "namespace": "jc21"
+      },
+      "observationCounts": {
+        "NETWORK_URL_LITERAL": 1
+      },
+      "packageId": "hpm:a98c8dbe-7592-4ba7-9a98-3e5752f9a796",
+      "source": {
+        "bytes": 1696,
+        "definitionLine": 5,
+        "fetched": true,
+        "sha256": "0687683f78c344d470b81d7b57058620f00b488e5ff38e6ed9563128853dca06",
+        "url": "https://raw.githubusercontent.com/jc21/hubitat-mqtt-connection/main/mqtt-presence-handler-driver.groovy"
+      },
+      "sourceIdentity": {
+        "name": "MQTT Presence Handler",
+        "namespace": "jc21"
+      }
+    },
+    {
+      "id": "definition:7da140fe37b2a5085ffa",
+      "kind": "DRIVER",
+      "manifestIdentity": {
+        "name": "MQTT Temperature Handler",
+        "namespace": "jc21"
+      },
+      "observationCounts": {
+        "NETWORK_URL_LITERAL": 1
+      },
+      "packageId": "hpm:a98c8dbe-7592-4ba7-9a98-3e5752f9a796",
+      "source": {
+        "bytes": 1441,
+        "definitionLine": 5,
+        "fetched": true,
+        "sha256": "198f2e823eaf733e866133ed1f71004d4a73cf268ca579914e1698084eeba292",
+        "url": "https://raw.githubusercontent.com/jc21/hubitat-mqtt-connection/main/mqtt-temperature-handler-driver.groovy"
+      },
+      "sourceIdentity": {
+        "name": "MQTT Temperature Handler",
+        "namespace": "jc21"
+      }
+    },
+    {
+      "id": "definition:9ddd662a0e0c18283c49",
+      "kind": "DRIVER",
+      "manifestIdentity": {
+        "name": "MQTT Connection",
+        "namespace": "jc21"
+      },
+      "observationCounts": {
+        "CHILD_DEVICE_ACCESS": 6,
+        "CHILD_DEVICE_CREATE": 1,
+        "EVENT_SUBSCRIPTION": 2,
+        "NETWORK_URL_LITERAL": 1,
+        "SCHEDULING": 6
+      },
+      "packageId": "hpm:a98c8dbe-7592-4ba7-9a98-3e5752f9a796",
+      "source": {
+        "bytes": 29679,
+        "definitionLine": 13,
+        "fetched": true,
+        "sha256": "851b6fbcb24b8ed113f466e74f0068c2e8bc0df5012e8e37c558c438d051980a",
+        "url": "https://raw.githubusercontent.com/jc21/hubitat-mqtt-connection/main/mqtt-connection-driver.groovy"
+      },
+      "sourceIdentity": {
+        "name": "MQTT Connection",
+        "namespace": "jc21"
+      }
+    },
+    {
+      "id": "definition:ade8bb2b7cb8f57e854e",
+      "kind": "DRIVER",
+      "manifestIdentity": {
+        "name": "MQTT Motion Handler",
+        "namespace": "jc21"
+      },
+      "observationCounts": {
+        "NETWORK_URL_LITERAL": 1
+      },
+      "packageId": "hpm:a98c8dbe-7592-4ba7-9a98-3e5752f9a796",
+      "source": {
+        "bytes": 1666,
+        "definitionLine": 5,
+        "fetched": true,
+        "sha256": "19d0b2da0279f40f4bff7539a07e1f2a4a855552edd3f3a7165a9a686903bc1d",
+        "url": "https://raw.githubusercontent.com/jc21/hubitat-mqtt-connection/main/mqtt-motion-handler-driver.groovy"
+      },
+      "sourceIdentity": {
+        "name": "MQTT Motion Handler",
+        "namespace": "jc21"
       }
     },
     {
@@ -29987,10 +30181,10 @@
       },
       "packageId": "hpm:c9f26998-9303-409e-987c-72b43c6d9d0c",
       "source": {
-        "bytes": 275473,
-        "definitionLine": 388,
+        "bytes": 283923,
+        "definitionLine": 404,
         "fetched": true,
-        "sha256": "43592a9986503e8363038dde21e0083db7544e1e9f42b73336220181158769fe",
+        "sha256": "19f72283bae074c307b5cf47335a6f16e255c52cbb3eb4f3ef3230ee64c391c6",
         "url": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/HubInspector/HubInspector.groovy"
       },
       "sourceIdentity": {
@@ -33367,10 +33561,10 @@
       },
       "packageId": "hpm:e2e6903b-cfa3-463c-901f-ed9364212df2",
       "source": {
-        "bytes": 65320,
+        "bytes": 65386,
         "definitionLine": 115,
         "fetched": true,
-        "sha256": "cc7f02ce3cccf93d476fb6daa0a5a1572d13e415b5d5a6a1d7d5aaa203ef95c5",
+        "sha256": "f7eb3bd60a3ae4d00d2f38e3ed0efa4b458e25f09cae37d6de2fc0954d238321",
         "url": "https://raw.githubusercontent.com/KurtSanders/STAmbientWeather/master/hubitat/smartapps/kurtsanders/ambient-weather-station.src/ambient-weather-station.groovy"
       },
       "sourceIdentity": {
@@ -33392,10 +33586,10 @@
       },
       "packageId": "hpm:e2e6903b-cfa3-463c-901f-ed9364212df2",
       "source": {
-        "bytes": 24988,
+        "bytes": 25054,
         "definitionLine": 30,
         "fetched": true,
-        "sha256": "6efb105ac21f32f5a60dc45d965048c48464847777baca8c45d8eff41effcf67",
+        "sha256": "874f597cbee9a5c6c51939d86c78adf476ba781b3d9b060c77057277a066f864",
         "url": "https://raw.githubusercontent.com/KurtSanders/STAmbientWeather/master/hubitat/smartapps/kurtsanders/ambient-weather-station-child.src/ambient-weather-station-child.groovy"
       },
       "sourceIdentity": {
@@ -42255,22 +42449,23 @@
         "namespace": "Hubitat Integrations"
       },
       "observationCounts": {
-        "CHILD_DEVICE_ACCESS": 1,
+        "CHILD_DEVICE_ACCESS": 5,
         "CHILD_DEVICE_CREATE": 2,
-        "HTTP_CALL": 1,
+        "EVENT_SUBSCRIPTION": 1,
+        "HTTP_CALL": 2,
         "HUB_ACTION": 3,
         "LAN_PROTOCOL": 3,
-        "NETWORK_URL_LITERAL": 5,
-        "SCHEDULING": 22,
+        "NETWORK_URL_LITERAL": 6,
+        "SCHEDULING": 25,
         "SEND_HUB_COMMAND": 3,
         "UDP_PROTOCOL": 3
       },
       "packageId": "manifest:39dad940d5c0acdc5e19",
       "source": {
-        "bytes": 219815,
-        "definitionLine": 54,
+        "bytes": 256374,
+        "definitionLine": 105,
         "fetched": true,
-        "sha256": "4b00f8ee280346f8aa836041a55b66c1ff4f054f2218fdfe0e3f7ac3e8710e90",
+        "sha256": "c36505448aea87161475301dae603b903d97d7a3880c6e9e5a72cbe6d9cd0c1c",
         "url": "https://raw.githubusercontent.com/GordonThelander/hubitat-LIFX-Light-Manager/main/apps/LIFX_Light_Manager.groovy"
       },
       "sourceIdentity": {
@@ -42288,15 +42483,16 @@
       "observationCounts": {
         "HUB_ACTION": 1,
         "LAN_PROTOCOL": 1,
+        "SCHEDULING": 1,
         "SEND_HUB_COMMAND": 1,
         "UDP_PROTOCOL": 1
       },
       "packageId": "manifest:39dad940d5c0acdc5e19",
       "source": {
-        "bytes": 7671,
+        "bytes": 9325,
         "definitionLine": 14,
         "fetched": true,
-        "sha256": "7181d1d5f2abd891f4599d81ffb55e05efa86e045b6e505675982528a46ad999",
+        "sha256": "d0885c64185b4088ae03751d15acd16c76df0304ceb6559a6981e7fdcecbae48",
         "url": "https://raw.githubusercontent.com/GordonThelander/hubitat-LIFX-Light-Manager/main/drivers/LIFX_Local_White_Mono_Driver.groovy"
       },
       "sourceIdentity": {
@@ -42314,15 +42510,16 @@
       "observationCounts": {
         "HUB_ACTION": 2,
         "LAN_PROTOCOL": 2,
+        "SCHEDULING": 1,
         "SEND_HUB_COMMAND": 2,
         "UDP_PROTOCOL": 2
       },
       "packageId": "manifest:39dad940d5c0acdc5e19",
       "source": {
-        "bytes": 13780,
+        "bytes": 16144,
         "definitionLine": 12,
         "fetched": true,
-        "sha256": "040b14230c53eb9bc8ccc219834e5ae061e4673e8b57b573ba7fac152d49f74e",
+        "sha256": "af17167fb85b4fa5cd3cf41a3e843a82794ef2b9219624f74eac5ca0b71022e9",
         "url": "https://raw.githubusercontent.com/GordonThelander/hubitat-LIFX-Light-Manager/main/drivers/LIFX_Local_Plus_Colour_Driver.groovy"
       },
       "sourceIdentity": {
@@ -42337,13 +42534,15 @@
         "name": "LIFX Master Switch",
         "namespace": "Hubitat Integrations"
       },
-      "observationCounts": {},
+      "observationCounts": {
+        "SCHEDULING": 1
+      },
       "packageId": "manifest:39dad940d5c0acdc5e19",
       "source": {
-        "bytes": 5677,
+        "bytes": 7126,
         "definitionLine": 16,
         "fetched": true,
-        "sha256": "a3c49223841671adffc58bfc88df6322b1a3e7940315a62265798291cced0d38",
+        "sha256": "e00d54a57096b0db28eaf1ecad01b7be5401bcd8ff8e2ed377665c65da084307",
         "url": "https://raw.githubusercontent.com/GordonThelander/hubitat-LIFX-Light-Manager/main/drivers/LIFX_Master_Switch_Driver.groovy"
       },
       "sourceIdentity": {
@@ -42361,15 +42560,16 @@
       "observationCounts": {
         "HUB_ACTION": 2,
         "LAN_PROTOCOL": 2,
+        "SCHEDULING": 1,
         "SEND_HUB_COMMAND": 2,
         "UDP_PROTOCOL": 2
       },
       "packageId": "manifest:39dad940d5c0acdc5e19",
       "source": {
-        "bytes": 13119,
+        "bytes": 15402,
         "definitionLine": 12,
         "fetched": true,
-        "sha256": "2531edcb26de5d5b801a225bbf605f1108348b32ef586ca48bb427e3c6a11e2e",
+        "sha256": "a2b6dcc6d1823213e83adf6517731ea9e0c5b61c95b4d5bb122bcffe75ea8de4",
         "url": "https://raw.githubusercontent.com/GordonThelander/hubitat-LIFX-Light-Manager/main/drivers/LIFX_Local_Colour_Driver.groovy"
       },
       "sourceIdentity": {
@@ -42387,15 +42587,16 @@
       "observationCounts": {
         "HUB_ACTION": 1,
         "LAN_PROTOCOL": 1,
+        "SCHEDULING": 1,
         "SEND_HUB_COMMAND": 1,
         "UDP_PROTOCOL": 1
       },
       "packageId": "manifest:39dad940d5c0acdc5e19",
       "source": {
-        "bytes": 8125,
+        "bytes": 9886,
         "definitionLine": 12,
         "fetched": true,
-        "sha256": "291ca00f3801afebafbd7480fc7c7b2277250570fb907fec40b527d2859b154e",
+        "sha256": "ec5e19ca87e9f023a7a3b9205e5fbc43d18db6caaba25428448c167f47176c9d",
         "url": "https://raw.githubusercontent.com/GordonThelander/hubitat-LIFX-Light-Manager/main/drivers/LIFX_Local_Tunable_White_Driver.groovy"
       },
       "sourceIdentity": {
@@ -45898,15 +46099,15 @@
       },
       "observationCounts": {
         "NETWORK_URL_LITERAL": 4,
-        "SCHEDULING": 16,
+        "SCHEDULING": 19,
         "WEBSOCKET_INTERFACE": 4
       },
       "packageId": "manifest:63ab0e07867ceca918a0",
       "source": {
-        "bytes": 37031,
+        "bytes": 37612,
         "definitionLine": 78,
         "fetched": true,
-        "sha256": "d2ea67c0eae9b1935601cab74bac6af66974e3160aa2e2c7b56e9aeec94da080",
+        "sha256": "31f64b2a859b61ac2b2c700a64c7d0597a5320faceb8b95d1a3817cc76f5e0fd",
         "url": "https://raw.githubusercontent.com/jlupien/hubitat-drivers/master/hatch/drivers/hatch-rest-plus.groovy"
       },
       "sourceIdentity": {
@@ -48090,10 +48291,10 @@
       },
       "packageId": "manifest:75342398988060a11f59",
       "source": {
-        "bytes": 83227,
+        "bytes": 83476,
         "definitionLine": 143,
         "fetched": true,
-        "sha256": "08b7c29131d5f332a1a5950fbe5a9030fa9dd9e9314f0de9d443331205c16369",
+        "sha256": "fe926f67f2fbb93fd6c66f3cadb9752286d2fb388cf3ce90e4c3425627e38972",
         "url": "https://raw.githubusercontent.com/jlupien/hubitat-drivers/master/mitsubishi-comfort/drivers/mitsubishi-comfort.groovy"
       },
       "sourceIdentity": {
@@ -58373,6 +58574,32 @@
       }
     },
     {
+      "id": "definition:4b3a5f6cb0da251883c4",
+      "kind": "DRIVER",
+      "manifestIdentity": {
+        "name": "Third Reality Gen 3 Dual Plug w/ Power Meter Custom",
+        "namespace": "jshimota"
+      },
+      "observationCounts": {
+        "NETWORK_URL_LITERAL": 1,
+        "SCHEDULING": 21,
+        "SEND_HUB_COMMAND": 4,
+        "ZIGBEE_API_REFERENCE": 44
+      },
+      "packageId": "manifest:d6513611d38422ced953",
+      "source": {
+        "bytes": 94659,
+        "definitionLine": 87,
+        "fetched": true,
+        "sha256": "f1d54955a4b624b382497b092a9fc8543737b42e83a775d181d3611c88c076ab",
+        "url": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/third_reality_gen3_dual_plug_w-power-meter_custom/third_reality_gen3_dual_plug_zp1.groovy"
+      },
+      "sourceIdentity": {
+        "name": "Third Reality Gen 3 Dual Plug ZP1 (Custom)",
+        "namespace": "jshimota"
+      }
+    },
+    {
       "id": "definition:4bb3fdc0eddf14cd7a69",
       "kind": "DRIVER",
       "manifestIdentity": {
@@ -58498,6 +58725,32 @@
       },
       "sourceIdentity": {
         "name": "Third Reality Temperature & Humidity Sensor wo/Display (Custom)",
+        "namespace": "jshimota"
+      }
+    },
+    {
+      "id": "definition:e4a86aa6f8eb821af951",
+      "kind": "DRIVER",
+      "manifestIdentity": {
+        "name": "Third Reality Gen 3 Plug w/ Power Meter Custom",
+        "namespace": "jshimota"
+      },
+      "observationCounts": {
+        "NETWORK_URL_LITERAL": 2,
+        "SCHEDULING": 18,
+        "SEND_HUB_COMMAND": 3,
+        "ZIGBEE_API_REFERENCE": 34
+      },
+      "packageId": "manifest:d6513611d38422ced953",
+      "source": {
+        "bytes": 49926,
+        "definitionLine": 68,
+        "fetched": true,
+        "sha256": "e939ad9d8c44b6d12e91b35cd7fdd13d033ec11254bb2c87dc1a93ce6f2d0354",
+        "url": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/third_reality_gen3_plug_w-power-meter_custom/third_reality_plug_w-power-meter_custom.groovy"
+      },
+      "sourceIdentity": {
+        "name": "Third Reality Plug w/Power Meter Support (Custom)",
         "namespace": "jshimota"
       }
     },
@@ -59646,10 +59899,10 @@
       },
       "packageId": "manifest:e6b900966fb81ac4c3a6",
       "source": {
-        "bytes": 18967,
+        "bytes": 19231,
         "definitionLine": 80,
         "fetched": true,
-        "sha256": "ef330380dbf8a9dcec604afbeec007699defcccb74313b852d913804009bf86a",
+        "sha256": "b228b8a22d02b09650487c374c931eab36d4fb7ab8c7a748e3d2d7e78ecf1968",
         "url": "https://raw.githubusercontent.com/jlupien/hubitat-drivers/master/cync/drivers/cync-light.groovy"
       },
       "sourceIdentity": {
@@ -61533,10 +61786,10 @@
       },
       "packageId": "manifest:f6ec99d8234b760c1891",
       "source": {
-        "bytes": 157531,
+        "bytes": 157763,
         "definitionLine": 36,
         "fetched": true,
-        "sha256": "fdb7978b9ad8e53bba578c05bae1c999223df4e2c120f19f4a8bfc759cb8d136",
+        "sha256": "4d817094962ee8638fab9c856ddba5027077fdc3904e6fedea260ab78440e80a",
         "url": "https://raw.githubusercontent.com/InovelliUSA/Hubitat/master/Drivers/inovelli-fan-red-series-vzw35-sn.src/inovelli-fan-red-series-vzw35-sn.groovy"
       },
       "sourceIdentity": {
@@ -62633,15 +62886,15 @@
       },
       "observationCounts": {
         "NETWORK_URL_LITERAL": 3,
-        "SCHEDULING": 14,
-        "WEBSOCKET_INTERFACE": 8
+        "SCHEDULING": 26,
+        "WEBSOCKET_INTERFACE": 9
       },
       "packageId": "manifest:fb778c8e9ec5e6457aa8",
       "source": {
-        "bytes": 52712,
-        "definitionLine": 44,
+        "bytes": 58998,
+        "definitionLine": 50,
         "fetched": true,
-        "sha256": "a6dc02956c5a7230b7c7664a395da3add5a8109cd0b3601fd3333e1afe7b7978",
+        "sha256": "cc0544c58d7dd634a1b58ffeb2e7253cdc16554e6f8f58dd3446059aa98faa8d",
         "url": "https://raw.githubusercontent.com/jlupien/hubitat-drivers/master/rivian-connect/drivers/rivian-vehicle.groovy"
       },
       "sourceIdentity": {
@@ -62938,7 +63191,7 @@
     }
   ],
   "schemaVersion": "1.0",
-  "snapshotGenerated": "2026-12-18T05:40:46Z",
+  "snapshotGenerated": "2026-12-19T05:31:37Z",
   "source": {
     "file": "hpm_package_index.json",
     "schemaVersion": "1",
