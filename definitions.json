@@ -1,6 +1,6 @@
 {
   "dataset": "definitions",
-  "definitionCount": 2510,
+  "definitionCount": 2516,
   "definitions": [
     {
       "id": "definition:706834b0d3ee09dcb183",
@@ -2354,6 +2354,34 @@
       "sourceIdentity": {
         "name": "Universal Electronics / Visonic / Xfinity Contact Sensor",
         "namespace": "hubitrep"
+      }
+    },
+    {
+      "id": "definition:d3564c8cf87fad29406f",
+      "kind": "APP",
+      "manifestIdentity": {
+        "name": "Holiday Lighting Plus",
+        "namespace": "jdthomas24"
+      },
+      "observationCounts": {
+        "CAPABILITY_REFERENCE": 12,
+        "CHILD_DEVICE_ACCESS": 1,
+        "CHILD_DEVICE_CREATE": 2,
+        "EVENT_SUBSCRIPTION": 12,
+        "NETWORK_URL_LITERAL": 6,
+        "SCHEDULING": 32
+      },
+      "packageId": "hpm:121dd517-b891-4460-9a38-4c59d163ecb5",
+      "source": {
+        "bytes": 135896,
+        "definitionLine": 21,
+        "fetched": true,
+        "sha256": "316dcc659f14eef5b361a450324e3badb25b952e25de557b87338b6f65cbcf2d",
+        "url": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/main/Holiday%20Lighting%20Plus/ParentApp.groovy"
+      },
+      "sourceIdentity": {
+        "name": "Holiday Lighting Plus",
+        "namespace": "jdthomas24"
       }
     },
     {
@@ -4842,10 +4870,10 @@
       },
       "packageId": "hpm:236c1937-ef40-4afb-a571-3cb54bce5723",
       "source": {
-        "bytes": 104901,
+        "bytes": 105652,
         "definitionLine": 33,
         "fetched": true,
-        "sha256": "2e3d135e8f598d992b9f274326a654ccac68cf179c7079e966b324d818f33e2c",
+        "sha256": "c8f7fe00df01a428525a7016819396762a7e7232540c7bd2eeee9af0db82db1a",
         "url": "https://raw.githubusercontent.com/apwelsh/hubitat/master/hue/app/hue-bridge-integration.groovy"
       },
       "sourceIdentity": {
@@ -30181,10 +30209,10 @@
       },
       "packageId": "hpm:c9f26998-9303-409e-987c-72b43c6d9d0c",
       "source": {
-        "bytes": 283923,
-        "definitionLine": 404,
+        "bytes": 284412,
+        "definitionLine": 407,
         "fetched": true,
-        "sha256": "19f72283bae074c307b5cf47335a6f16e255c52cbb3eb4f3ef3230ee64c391c6",
+        "sha256": "9b7bc7a5fe74a18be07dd7f42e1480f3b9cf11c063ba148d3911270519226126",
         "url": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/HubInspector/HubInspector.groovy"
       },
       "sourceIdentity": {
@@ -39395,6 +39423,128 @@
       }
     },
     {
+      "id": "definition:09b80ab2d196d0a89f45",
+      "kind": "DRIVER",
+      "manifestIdentity": {
+        "name": "iAqualink",
+        "namespace": "iAqualink"
+      },
+      "observationCounts": {
+        "CHILD_DEVICE_CREATE": 4,
+        "HTTP_CALL": 4,
+        "NETWORK_URL_LITERAL": 5,
+        "SCHEDULING": 4
+      },
+      "packageId": "manifest:1ef34fbf06d2155835fd",
+      "source": {
+        "bytes": 37307,
+        "definitionLine": 2,
+        "fetched": true,
+        "sha256": "321cb75cecefbd9736e27ca1e362c99d3a24cdc4945b7f2c547b14ff17409961",
+        "url": "https://raw.githubusercontent.com/thaeropath/iaqualink-hubitat-integration/main/driver_iAqualink.groovy"
+      },
+      "sourceIdentity": {
+        "name": "iAqualink",
+        "namespace": "iAqualink"
+      }
+    },
+    {
+      "id": "definition:517c31abb6204b25e323",
+      "kind": "DRIVER",
+      "manifestIdentity": {
+        "name": "iAqualink TempSensor",
+        "namespace": "iAqualink"
+      },
+      "observationCounts": {
+        "NETWORK_URL_LITERAL": 1,
+        "SCHEDULING": 3
+      },
+      "packageId": "manifest:1ef34fbf06d2155835fd",
+      "source": {
+        "bytes": 3209,
+        "definitionLine": 2,
+        "fetched": true,
+        "sha256": "6fb7b158cd150629dd8207ef535f0846f9cb9c1aa9bbff197bc9f3eab6233430",
+        "url": "https://raw.githubusercontent.com/thaeropath/iaqualink-hubitat-integration/main/iAqualink-TempSensor.groovy"
+      },
+      "sourceIdentity": {
+        "name": "iAqualink TempSensor",
+        "namespace": "iAqualink"
+      }
+    },
+    {
+      "id": "definition:52604f474a4fcf76f483",
+      "kind": "DRIVER",
+      "manifestIdentity": {
+        "name": "iAqualink ColorLight",
+        "namespace": "iAqualink"
+      },
+      "observationCounts": {
+        "NETWORK_URL_LITERAL": 1,
+        "SCHEDULING": 3
+      },
+      "packageId": "manifest:1ef34fbf06d2155835fd",
+      "source": {
+        "bytes": 5057,
+        "definitionLine": 2,
+        "fetched": true,
+        "sha256": "662e58903e7551221d528c04b1f28c6f4f5ec5c989b8391d8f34a921ed298a9f",
+        "url": "https://raw.githubusercontent.com/thaeropath/iaqualink-hubitat-integration/main/iAqualink-ColorLight.groovy"
+      },
+      "sourceIdentity": {
+        "name": "iAqualink ColorLight",
+        "namespace": "iAqualink"
+      }
+    },
+    {
+      "id": "definition:88c239948f7eb807b6ae",
+      "kind": "DRIVER",
+      "manifestIdentity": {
+        "name": "iAqualink Heater",
+        "namespace": "iAqualink"
+      },
+      "observationCounts": {
+        "NETWORK_URL_LITERAL": 1,
+        "SCHEDULING": 3
+      },
+      "packageId": "manifest:1ef34fbf06d2155835fd",
+      "source": {
+        "bytes": 7115,
+        "definitionLine": 2,
+        "fetched": true,
+        "sha256": "c0dddc33cf7cca3bd949bddd473f14dabc45d3c9abe3ff6370e445ba0557de4a",
+        "url": "https://raw.githubusercontent.com/thaeropath/iaqualink-hubitat-integration/main/iAqualink-Heater.groovy"
+      },
+      "sourceIdentity": {
+        "name": "iAqualink Heater",
+        "namespace": "iAqualink"
+      }
+    },
+    {
+      "id": "definition:df542c69bf5328aca7e2",
+      "kind": "DRIVER",
+      "manifestIdentity": {
+        "name": "iAqualink ToggleDevice",
+        "namespace": "iAqualink"
+      },
+      "observationCounts": {
+        "NETWORK_URL_LITERAL": 1,
+        "SCHEDULING": 3
+      },
+      "packageId": "manifest:1ef34fbf06d2155835fd",
+      "source": {
+        "bytes": 4055,
+        "definitionLine": 2,
+        "fetched": true,
+        "sha256": "07b206f96346e88943d108cb9a3b46fbcfd6e500b073ba9688166917b89a0c6c",
+        "url": "https://raw.githubusercontent.com/thaeropath/iaqualink-hubitat-integration/main/iAqualink-ToggleDevice.groovy"
+      },
+      "sourceIdentity": {
+        "name": "iAqualink ToggleDevice",
+        "namespace": "iAqualink"
+      }
+    },
+    {
       "id": "definition:eff50c9724d7ddc97d85",
       "kind": "APP",
       "manifestIdentity": {
@@ -39966,6 +40116,32 @@
       }
     },
     {
+      "id": "definition:13148a8a0b6da53ac67a",
+      "kind": "DRIVER",
+      "manifestIdentity": {
+        "name": "Thermostat TH112xZB with energy meter",
+        "namespace": "sacua"
+      },
+      "observationCounts": {
+        "NETWORK_URL_LITERAL": 9,
+        "SCHEDULING": 39,
+        "SEND_HUB_COMMAND": 1,
+        "ZIGBEE_API_REFERENCE": 52
+      },
+      "packageId": "manifest:29eccf24a970f806ce9d",
+      "source": {
+        "bytes": 55049,
+        "definitionLine": 43,
+        "fetched": true,
+        "sha256": "db836100963f47ec947a9908d05887cf51ef3f455aa9d6ce230adba3641d8286",
+        "url": "https://raw.githubusercontent.com/sacua/SinopeDriverHubitat/main/drivers/mergeDrivers/TH112xZB_Sinope_Hubitat.groovy"
+      },
+      "sourceIdentity": {
+        "name": "Sinope Thermostat TH112xZB with energy meter",
+        "namespace": "sacua"
+      }
+    },
+    {
       "id": "definition:28e5f112b56c1620893c",
       "kind": "DRIVER",
       "manifestIdentity": {
@@ -39974,16 +40150,16 @@
       },
       "observationCounts": {
         "NETWORK_URL_LITERAL": 6,
-        "SCHEDULING": 31,
+        "SCHEDULING": 33,
         "SEND_HUB_COMMAND": 1,
         "ZIGBEE_API_REFERENCE": 30
       },
       "packageId": "manifest:29eccf24a970f806ce9d",
       "source": {
-        "bytes": 40935,
-        "definitionLine": 26,
+        "bytes": 46424,
+        "definitionLine": 27,
         "fetched": true,
-        "sha256": "bcb40e9ee4c52bd626c383150848bed4a649236b631e996881db7b61bbf7c31a",
+        "sha256": "a621cc678a35ecb790608178173703818173ef7fdadfb7047eb01eb1aea1dc81",
         "url": "https://raw.githubusercontent.com/sacua/SinopeDriverHubitat/main/drivers/mergeDrivers/RM3250ZB_Sinope_Hubitat.groovy"
       },
       "sourceIdentity": {
@@ -40000,16 +40176,16 @@
       },
       "observationCounts": {
         "NETWORK_URL_LITERAL": 7,
-        "SCHEDULING": 35,
+        "SCHEDULING": 37,
         "SEND_HUB_COMMAND": 1,
         "ZIGBEE_API_REFERENCE": 62
       },
       "packageId": "manifest:29eccf24a970f806ce9d",
       "source": {
-        "bytes": 48994,
-        "definitionLine": 33,
+        "bytes": 54689,
+        "definitionLine": 37,
         "fetched": true,
-        "sha256": "9434dad7dcce89880e761a045784d451fd2f18f085fec494cbe2c9d632ba4dd4",
+        "sha256": "8a33daf32f300b75903257ee060ca05d33f843fec8743edda20c368002407185",
         "url": "https://raw.githubusercontent.com/sacua/SinopeDriverHubitat/main/drivers/mergeDrivers/TH1400ZB_Sinope_Hubitat.groovy"
       },
       "sourceIdentity": {
@@ -40026,46 +40202,20 @@
       },
       "observationCounts": {
         "NETWORK_URL_LITERAL": 6,
-        "SCHEDULING": 31,
+        "SCHEDULING": 33,
         "SEND_HUB_COMMAND": 1,
         "ZIGBEE_API_REFERENCE": 32
       },
       "packageId": "manifest:29eccf24a970f806ce9d",
       "source": {
-        "bytes": 41749,
-        "definitionLine": 26,
+        "bytes": 47239,
+        "definitionLine": 27,
         "fetched": true,
-        "sha256": "146aca7a25e7cd2e9b0b3d8bdbe8b4f32b22b3cdb5f4db2c0afccf2e6b94e7b4",
+        "sha256": "ed23c941474808d7ac10124b3eec381f991189b85c1145c83e269770cc31942c",
         "url": "https://raw.githubusercontent.com/sacua/SinopeDriverHubitat/main/drivers/mergeDrivers/SP2600ZB_Sinope_Hubitat.groovy"
       },
       "sourceIdentity": {
         "name": "Switch SP2600ZB with energy meter",
-        "namespace": "sacua"
-      }
-    },
-    {
-      "id": "definition:a76dbbe836b280177219",
-      "kind": "DRIVER",
-      "manifestIdentity": {
-        "name": "Thermostat TH112xZB with energy meter",
-        "namespace": "sacua"
-      },
-      "observationCounts": {
-        "NETWORK_URL_LITERAL": 9,
-        "SCHEDULING": 37,
-        "SEND_HUB_COMMAND": 1,
-        "ZIGBEE_API_REFERENCE": 50
-      },
-      "packageId": "manifest:29eccf24a970f806ce9d",
-      "source": {
-        "bytes": 49129,
-        "definitionLine": 39,
-        "fetched": true,
-        "sha256": "654c905c560f76e3a7a5540e2d801078395a8a36e1743fd600e03a4d2e0aa26d",
-        "url": "https://raw.githubusercontent.com/sacua/SinopeDriverHubitat/main/drivers/mergeDrivers/TH112xZB_Sinope_Hubitat.groovy"
-      },
-      "sourceIdentity": {
-        "name": "Thermostat TH112xZB with energy meter",
         "namespace": "sacua"
       }
     },
@@ -40078,16 +40228,16 @@
       },
       "observationCounts": {
         "NETWORK_URL_LITERAL": 9,
-        "SCHEDULING": 36,
+        "SCHEDULING": 38,
         "SEND_HUB_COMMAND": 1,
         "ZIGBEE_API_REFERENCE": 62
       },
       "packageId": "manifest:29eccf24a970f806ce9d",
       "source": {
-        "bytes": 52949,
-        "definitionLine": 40,
+        "bytes": 58644,
+        "definitionLine": 44,
         "fetched": true,
-        "sha256": "313b6e02a2d25245861474371a100d0437b9ba78666388d12e8f51f8bf54d97d",
+        "sha256": "dbc2d9e15f379fdfae116dd688e23e091d7f7ee1370b92c7ee96225b6720913d",
         "url": "https://raw.githubusercontent.com/sacua/SinopeDriverHubitat/main/drivers/mergeDrivers/TH1300ZB_Sinope_Hubitat.groovy"
       },
       "sourceIdentity": {
@@ -40104,16 +40254,16 @@
       },
       "observationCounts": {
         "NETWORK_URL_LITERAL": 6,
-        "SCHEDULING": 31,
+        "SCHEDULING": 33,
         "SEND_HUB_COMMAND": 1,
         "ZIGBEE_API_REFERENCE": 38
       },
       "packageId": "manifest:29eccf24a970f806ce9d",
       "source": {
-        "bytes": 44130,
-        "definitionLine": 25,
+        "bytes": 49620,
+        "definitionLine": 26,
         "fetched": true,
-        "sha256": "92ec40c5a0f08128b68ecbff238debe4084c9e96b4931983e709eab3ee11c5eb",
+        "sha256": "6976ff86ee00123a487a0f399f1e463f3f9ba9ec187cffc5a5ab464305551ccb",
         "url": "https://raw.githubusercontent.com/sacua/SinopeDriverHubitat/main/drivers/mergeDrivers/RM3500ZB_Sinope_Hubitat.groovy"
       },
       "sourceIdentity": {
@@ -58574,28 +58724,54 @@
       }
     },
     {
-      "id": "definition:4b3a5f6cb0da251883c4",
+      "id": "definition:1c0fd5ece2d6c1c4bcab",
       "kind": "DRIVER",
       "manifestIdentity": {
-        "name": "Third Reality Gen 3 Dual Plug w/ Power Meter Custom",
+        "name": "Third Reality Gen 3 Single Plug (Custom)",
         "namespace": "jshimota"
       },
       "observationCounts": {
         "NETWORK_URL_LITERAL": 1,
         "SCHEDULING": 21,
         "SEND_HUB_COMMAND": 4,
-        "ZIGBEE_API_REFERENCE": 44
+        "ZIGBEE_API_REFERENCE": 46
       },
       "packageId": "manifest:d6513611d38422ced953",
       "source": {
-        "bytes": 94659,
-        "definitionLine": 87,
+        "bytes": 74599,
+        "definitionLine": 61,
         "fetched": true,
-        "sha256": "f1d54955a4b624b382497b092a9fc8543737b42e83a775d181d3611c88c076ab",
-        "url": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/third_reality_gen3_dual_plug_w-power-meter_custom/third_reality_gen3_dual_plug_zp1.groovy"
+        "sha256": "d3232eab1059880058e9bd269e5b81ce43bfe63b2b73587dee2caca5d5d26960",
+        "url": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/third_reality_gen3_plug_w-power-meter_custom/third_reality_gen3_single_plug_custom.groovy"
       },
       "sourceIdentity": {
-        "name": "Third Reality Gen 3 Dual Plug ZP1 (Custom)",
+        "name": "Third Reality Gen 3 Single Plug (Custom)",
+        "namespace": "jshimota"
+      }
+    },
+    {
+      "id": "definition:3f8fb8e6ca2fef77c0c4",
+      "kind": "DRIVER",
+      "manifestIdentity": {
+        "name": "Third Reality Multifunction Night Light Custom",
+        "namespace": "jshimota"
+      },
+      "observationCounts": {
+        "NETWORK_URL_LITERAL": 2,
+        "SCHEDULING": 17,
+        "SEND_HUB_COMMAND": 3,
+        "ZIGBEE_API_REFERENCE": 23
+      },
+      "packageId": "manifest:d6513611d38422ced953",
+      "source": {
+        "bytes": 37209,
+        "definitionLine": 70,
+        "fetched": true,
+        "sha256": "07a6d26e3662f26ad36eec609520cf510299f6b96a67ecd4441ec3b3d5cfc6bd",
+        "url": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/third_reality_multifunction_night_light_custom/third_reality_night_light_custom.groovy"
+      },
+      "sourceIdentity": {
+        "name": "Third Reality Night Light (Custom)",
         "namespace": "jshimota"
       }
     },
@@ -58614,10 +58790,10 @@
       },
       "packageId": "manifest:d6513611d38422ced953",
       "source": {
-        "bytes": 16914,
-        "definitionLine": 71,
+        "bytes": 17089,
+        "definitionLine": 72,
         "fetched": true,
-        "sha256": "d0bec19564f0ecd61e741a1ccd076a8f5de3a18806c412bca540479cc971c412",
+        "sha256": "1eda1a628b1da937f1e1ee6486b3275fd481ddec1963a9e6fbc382d97e3647f4",
         "url": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/third_reality_contact_sensor_custom/third_reality_contact_sensor_custom.groovy"
       },
       "sourceIdentity": {
@@ -58626,28 +58802,28 @@
       }
     },
     {
-      "id": "definition:863ffb28a85c2b8af540",
+      "id": "definition:6ef5b93f0714e009e5f1",
       "kind": "DRIVER",
       "manifestIdentity": {
-        "name": "Third Reality Multifunction Night Light Custom",
+        "name": "Third Reality Gen 3 Dual Plug ZP1 (Custom)",
         "namespace": "jshimota"
       },
       "observationCounts": {
-        "NETWORK_URL_LITERAL": 2,
-        "SCHEDULING": 17,
-        "SEND_HUB_COMMAND": 3,
-        "ZIGBEE_API_REFERENCE": 23
+        "NETWORK_URL_LITERAL": 1,
+        "SCHEDULING": 21,
+        "SEND_HUB_COMMAND": 4,
+        "ZIGBEE_API_REFERENCE": 44
       },
       "packageId": "manifest:d6513611d38422ced953",
       "source": {
-        "bytes": 37154,
-        "definitionLine": 69,
+        "bytes": 98575,
+        "definitionLine": 89,
         "fetched": true,
-        "sha256": "300c6d8b9b0f071269b7aa15c6dc56aeb41907951c09c6043fcca3020a19b131",
-        "url": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/third_reality_multifunction_night_light_custom/third_reality_multifunction_night_light_custom.groovy"
+        "sha256": "8bc56a3a49375182e935ce1a75ce8027dd13f8d1da05eaafbae8dd76073cba33",
+        "url": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/third_reality_gen3_dual_plug_w-power-meter_custom/third_reality_gen3_dual_plug_zp1_custom.groovy"
       },
       "sourceIdentity": {
-        "name": "Third Reality Night Light (Custom)",
+        "name": "Third Reality Gen 3 Dual Plug ZP1 (Custom)",
         "namespace": "jshimota"
       }
     },
@@ -58666,10 +58842,10 @@
       },
       "packageId": "manifest:d6513611d38422ced953",
       "source": {
-        "bytes": 30991,
-        "definitionLine": 50,
+        "bytes": 31148,
+        "definitionLine": 51,
         "fetched": true,
-        "sha256": "3ce74dfdbf0652fe4c6aadda05a5e4d50a501f44ae6b3cdf51cb771c55e36bf3",
+        "sha256": "93a2926cc7e7817668fb9618d8db329d519a1535f103b874815d4ab878204852",
         "url": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/third_reality_rgbw_bulb_custom/third_reality_rgbw_bulb_custom.groovy"
       },
       "sourceIdentity": {
@@ -58678,7 +58854,7 @@
       }
     },
     {
-      "id": "definition:9396141331f0e4538188",
+      "id": "definition:a5f59fd0d66d9643b61c",
       "kind": "DRIVER",
       "manifestIdentity": {
         "name": "Third Reality Plug w/ Power Meter Custom",
@@ -58692,11 +58868,11 @@
       },
       "packageId": "manifest:d6513611d38422ced953",
       "source": {
-        "bytes": 49926,
-        "definitionLine": 68,
+        "bytes": 51587,
+        "definitionLine": 69,
         "fetched": true,
-        "sha256": "e939ad9d8c44b6d12e91b35cd7fdd13d033ec11254bb2c87dc1a93ce6f2d0354",
-        "url": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/third_reality_plug_w-power-meter_custom/third_reality_plug_w-power-meter_custom.groovy"
+        "sha256": "508f579b8ba05f2cb938935e9ed699311a0f6498460a11a74fa1bd61b4b25ad8",
+        "url": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/third_reality_plug_w-power-meter_custom/third_reality_plug_w_power_meter_custom.groovy"
       },
       "sourceIdentity": {
         "name": "Third Reality Plug w/Power Meter Support (Custom)",
@@ -58704,7 +58880,7 @@
       }
     },
     {
-      "id": "definition:a2c16eb717b690f3dcf6",
+      "id": "definition:adade2dba7ae7ec52fb5",
       "kind": "DRIVER",
       "manifestIdentity": {
         "name": "Third Reality Temp & Humidity Sensor w/o Display Custom",
@@ -58717,11 +58893,11 @@
       },
       "packageId": "manifest:d6513611d38422ced953",
       "source": {
-        "bytes": 23615,
-        "definitionLine": 61,
+        "bytes": 23767,
+        "definitionLine": 62,
         "fetched": true,
-        "sha256": "1ebe9c513cf9dd4c4036bfa4889ab7a7d9b9a8775e3706f5645db9f5ee4d0a5d",
-        "url": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/third_reality_temp-humidity_sensor_wo-display_custom/third_reality_temp-humidity_sensor_wo-display_custom.groovy"
+        "sha256": "8d68d95cee305972ae92c6db927d91b8ad4475b7a4a8d4e026ffa388ecc28609",
+        "url": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/third_reality_temp-humidity_sensor_wo-display_custom/third_reality_temp_humidity_no_display_custom.groovy"
       },
       "sourceIdentity": {
         "name": "Third Reality Temperature & Humidity Sensor wo/Display (Custom)",
@@ -58729,33 +58905,7 @@
       }
     },
     {
-      "id": "definition:e4a86aa6f8eb821af951",
-      "kind": "DRIVER",
-      "manifestIdentity": {
-        "name": "Third Reality Gen 3 Plug w/ Power Meter Custom",
-        "namespace": "jshimota"
-      },
-      "observationCounts": {
-        "NETWORK_URL_LITERAL": 2,
-        "SCHEDULING": 18,
-        "SEND_HUB_COMMAND": 3,
-        "ZIGBEE_API_REFERENCE": 34
-      },
-      "packageId": "manifest:d6513611d38422ced953",
-      "source": {
-        "bytes": 49926,
-        "definitionLine": 68,
-        "fetched": true,
-        "sha256": "e939ad9d8c44b6d12e91b35cd7fdd13d033ec11254bb2c87dc1a93ce6f2d0354",
-        "url": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/third_reality_gen3_plug_w-power-meter_custom/third_reality_plug_w-power-meter_custom.groovy"
-      },
-      "sourceIdentity": {
-        "name": "Third Reality Plug w/Power Meter Support (Custom)",
-        "namespace": "jshimota"
-      }
-    },
-    {
-      "id": "definition:e6963a62a1d40aa31f2e",
+      "id": "definition:bd5a96fd7cc95be35963",
       "kind": "DRIVER",
       "manifestIdentity": {
         "name": "Third Reality Temp & Humidity Sensor w/ Display Custom",
@@ -58769,11 +58919,11 @@
       },
       "packageId": "manifest:d6513611d38422ced953",
       "source": {
-        "bytes": 27326,
-        "definitionLine": 56,
+        "bytes": 27478,
+        "definitionLine": 57,
         "fetched": true,
-        "sha256": "57db4bdacef234909819c554e674ee4816064b2043eb9511ce05f00321502d43",
-        "url": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/third_reality_temp-humidity_sensor_w-display_custom/third_reality_temp-humidity_sensor_w-display_custom.groovy"
+        "sha256": "3a104ba3c21a0059be06684b2618f513ee6657e191ac82a2c5dffa5326515714",
+        "url": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/third_reality_temp-humidity_sensor_w-display_custom/third_reality_temp_humidity_display_custom.groovy"
       },
       "sourceIdentity": {
         "name": "Third Reality Temperature & Humidity Sensor w/Display (Custom)",
@@ -58781,7 +58931,7 @@
       }
     },
     {
-      "id": "definition:ee3ec2cf5b13e1095ee7",
+      "id": "definition:de2440d7c21a0796d4f7",
       "kind": "DRIVER",
       "manifestIdentity": {
         "name": "Third Reality Motion Sensor Custom",
@@ -58795,11 +58945,11 @@
       },
       "packageId": "manifest:d6513611d38422ced953",
       "source": {
-        "bytes": 19125,
-        "definitionLine": 71,
+        "bytes": 19295,
+        "definitionLine": 72,
         "fetched": true,
-        "sha256": "6a25584d45b52dd70268f3ef573abf6687c03660363b541eef4489222fdafb3f",
-        "url": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/third_reality_motion_sensor_custom/third_reality_motion_driver-custom.groovy"
+        "sha256": "176f3b30eefbbe22a271e9a435c5516bf323c05b297342be746581af262b12ac",
+        "url": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/third_reality_motion_sensor_custom/third_reality_motion_sensor_custom.groovy"
       },
       "sourceIdentity": {
         "name": "Third Reality Motion Sensor (Custom)",
@@ -63191,7 +63341,7 @@
     }
   ],
   "schemaVersion": "1.0",
-  "snapshotGenerated": "2026-12-19T05:31:37Z",
+  "snapshotGenerated": "2026-12-20T05:23:06Z",
   "source": {
     "file": "hpm_package_index.json",
     "schemaVersion": "1",

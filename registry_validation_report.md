@@ -1,9 +1,9 @@
 # Registry validation report
 
-- Snapshot: `2026-12-19T05:31:37Z`
+- Snapshot: `2026-12-20T05:23:06Z`
 - HPM repositories in master list: **233**
 - Repositories fetched successfully: **232**
-- Packages indexed: **1016**
+- Packages indexed: **1018**
 - Source-definition pass completed: **true**
 - Cache used: No - first/network run; 0 network fetches and zero cache hits.
 - Recorded fetch/parse errors: **13**
@@ -197,7 +197,7 @@ Maker API three-entry false-collision canary: **PASS** if neither `home-assistan
 
 ## G. Unrepresented packages
 
-Total packages not matched by any registry entry: **910**
+Total packages not matched by any registry entry: **912**
 
 Candidate subset below is limited to category `Integrations` or tags containing `LAN` or `Cloud`, as specified.
 
@@ -591,6 +591,7 @@ Candidate subset below is limited to category `Integrations` or tags containing 
 | spinrag | SignalBricks Telemetry | Integrations | Cloud, Locks, Doors & Windows, Temperature & Humidity, Monitoring | https://raw.githubusercontent.com/spinrag/hubitat/main/signalbricksTelemetry/packageManifest.json |
 | storageaanarchy (SANdood) | MeteoBridge Weather Station | Integrations |  | https://raw.githubusercontent.com/SANdood/MeteoWeather/master/packageManifest.json |
 | storageaanarchy (SANdood) | PurpleAir Air Quality Station | Integrations |  | https://raw.githubusercontent.com/SANdood/PurpleAirStation/master/packageManifest.json |
+| thaeropath | iAqualink Enhanced (Thaeropath) | Integrations | Pools & Spas, Cloud | https://raw.githubusercontent.com/thaeropath/iaqualink-hubitat-integration/main/packageManifest.json |
 | tinkorswim | Neptune Apex Bridge (A3 Series) | Integrations | Pets & Animals | https://raw.githubusercontent.com/tinkorswim/hubitat-neptuneapex/main/hpmManifest.json |
 | tomw | hubitat_boseSoundTouch | Integrations | Speakers | https://raw.githubusercontent.com/tomwpublic/hubitat_boseSoundTouch/master/packageManifest.json |
 | tomw | hubitat_flume | Integrations | Water | https://raw.githubusercontent.com/tomwpublic/hubitat_flume/main/packageManifest.json |
@@ -639,8 +640,8 @@ Candidate subset below is limited to category `Integrations` or tags containing 
 | E. Schema defects | 0 |
 | F1. Duplicate identifiers | 0 |
 | F2. Genuine overlap pairs | 6 |
-| G. Unrepresented packages | 910 |
-| G candidate subset | 406 |
+| G. Unrepresented packages | 912 |
+| G candidate subset | 407 |
 
 ## H. Enrichment summary
 
@@ -650,13 +651,13 @@ The source pass is static and non-executing. Observations are implementation fac
 
 | Measure | Count |
 | --- | --- |
-| Distinct source URLs | 2494 |
-| Source URLs fetched | 2484 |
+| Distinct source URLs | 2500 |
+| Source URLs fetched | 2490 |
 | Source URLs failed | 10 |
-| Components attempted | 2510 |
-| Components fetched | 2500 |
-| Literal definitions verified | 2489 |
-| Components with observations | 2358 |
+| Components attempted | 2516 |
+| Components fetched | 2506 |
+| Literal definitions verified | 2495 |
+| Components with observations | 2364 |
 
 ### Official Hubitat documentation pass
 

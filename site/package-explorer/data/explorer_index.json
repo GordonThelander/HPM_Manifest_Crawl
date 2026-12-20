@@ -2,7 +2,7 @@
   "counts": {
     "COMMUNITY_APP": 80,
     "COMMUNITY_DRIVER": 536,
-    "HPM_PACKAGE": 1016,
+    "HPM_PACKAGE": 1018,
     "OFFICIAL_DEVICE": 1089
   },
   "dataset": "package-explorer",
@@ -11,7 +11,7 @@
     "claimBoundaries": "Official, community, HPM, source and network evidence remain separately labelled.",
     "remoteContentRenderedAsText": true
   },
-  "recordCount": 2721,
+  "recordCount": 2723,
   "records": [
     {
       "category": "Button Controller Apps",
@@ -18920,7 +18920,7 @@
         "LAN",
         "Lights & Switches"
       ],
-      "version": "1.10.29"
+      "version": "1.10.30"
     },
     {
       "author": "Nelson Clark",
@@ -47169,6 +47169,94 @@
       "version": "1.5.8"
     },
     {
+      "author": "jdthomas24",
+      "category": "Lighting",
+      "classification": "HPM_PACKAGE_AVAILABLE",
+      "dateReleased": "2026-12-16",
+      "definitions": [
+        {
+          "id": "definition:d3564c8cf87fad29406f",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "APP",
+          "name": "Holiday Lighting Plus",
+          "namespace": "jdthomas24",
+          "sourceUrl": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/main/Holiday%20Lighting%20Plus/ParentApp.groovy"
+        }
+      ],
+      "description": "Themed light shows on RGB lights for 31 built-in holidays or your own dates: per-holiday times, colors, lights and switches, smooth color fades, a Test button and light restore. Built on Mike Bishop's Holiday Lighting.",
+      "evidence": [
+        {
+          "classification": "HPM_PACKAGE_AVAILABLE",
+          "label": "HPM metadata"
+        },
+        {
+          "classification": "SOURCE_IDENTITY_MATCH",
+          "label": "Source identity"
+        }
+      ],
+      "hasDocumentation": true,
+      "health": {
+        "checks": [
+          {
+            "name": "communityLink",
+            "status": "MISSING"
+          },
+          {
+            "name": "definitionIdentity",
+            "status": "MATCH"
+          },
+          {
+            "name": "documentationLink",
+            "status": "PRESENT"
+          },
+          {
+            "name": "httpsTransport",
+            "status": "PASS"
+          },
+          {
+            "name": "manifestFetch",
+            "status": "PASS"
+          },
+          {
+            "name": "sourceFetch",
+            "status": "PASS"
+          }
+        ],
+        "classification": "PASS"
+      },
+      "id": "hpm:121dd517-b891-4460-9a38-4c59d163ecb5",
+      "kinds": [
+        "APP"
+      ],
+      "links": {
+        "community": null,
+        "documentation": "https://github.com/jdthomas24/Hubitat-Apps-Drivers/tree/main/Holiday%20Lighting%20Plus",
+        "manifest": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Holiday%20Lighting%20Plus/packageManifest.json",
+        "repository": "https://github.com/jdthomas24/Hubitat-Apps-Drivers"
+      },
+      "name": "Holiday Lighting Plus",
+      "network": {
+        "classification": "CLOUD",
+        "declared": {
+          "cloudTag": false,
+          "lanTag": false
+        },
+        "externalHosts": [
+          "quasar.as.utexas.edu",
+          "webspace.science.uu.nl",
+          "www.geeksforgeeks.org",
+          "www.paypal.com"
+        ],
+        "reviewed": []
+      },
+      "recordType": "HPM_PACKAGE",
+      "tags": [
+        "Holiday",
+        "Lights & Switches"
+      ],
+      "version": "1.1.1"
+    },
+    {
       "author": "Dominick Meglio",
       "category": "Utility",
       "classification": "HPM_PACKAGE_AVAILABLE",
@@ -50743,7 +50831,7 @@
       "author": "hubitrep",
       "category": "Utility",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-12-18",
+      "dateReleased": "2026-12-19",
       "definitions": [
         {
           "id": "definition:ffdf6e2418345b7f15d7",
@@ -50820,7 +50908,7 @@
         "Monitoring",
         "Tools & Utilities"
       ],
-      "version": "6.5.0"
+      "version": "6.5.2"
     },
     {
       "author": "Rasmus Christiansen",
@@ -56764,6 +56852,126 @@
         "Pools & Spas"
       ],
       "version": "1.0.1"
+    },
+    {
+      "author": "Thaeropath (based on Vyrolan's iAqualink-Hubitat)",
+      "category": "Integrations",
+      "classification": "HPM_PACKAGE_AVAILABLE",
+      "dateReleased": "2026-12-19",
+      "definitions": [
+        {
+          "id": "definition:09b80ab2d196d0a89f45",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": "iAqualink",
+          "namespace": "iAqualink",
+          "sourceUrl": "https://raw.githubusercontent.com/thaeropath/iaqualink-hubitat-integration/main/driver_iAqualink.groovy"
+        },
+        {
+          "id": "definition:52604f474a4fcf76f483",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": "iAqualink ColorLight",
+          "namespace": "iAqualink",
+          "sourceUrl": "https://raw.githubusercontent.com/thaeropath/iaqualink-hubitat-integration/main/iAqualink-ColorLight.groovy"
+        },
+        {
+          "id": "definition:88c239948f7eb807b6ae",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": "iAqualink Heater",
+          "namespace": "iAqualink",
+          "sourceUrl": "https://raw.githubusercontent.com/thaeropath/iaqualink-hubitat-integration/main/iAqualink-Heater.groovy"
+        },
+        {
+          "id": "definition:517c31abb6204b25e323",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": "iAqualink TempSensor",
+          "namespace": "iAqualink",
+          "sourceUrl": "https://raw.githubusercontent.com/thaeropath/iaqualink-hubitat-integration/main/iAqualink-TempSensor.groovy"
+        },
+        {
+          "id": "definition:df542c69bf5328aca7e2",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": "iAqualink ToggleDevice",
+          "namespace": "iAqualink",
+          "sourceUrl": "https://raw.githubusercontent.com/thaeropath/iaqualink-hubitat-integration/main/iAqualink-ToggleDevice.groovy"
+        }
+      ],
+      "description": "Controls Jandy iAqualink pool and spa systems from Hubitat: filter pump, spa mode, heaters, aux circuits, color lights, OneTouch scenes and temperature sensors, with optional salt cell output automation and Google Sheets temperature logging.",
+      "evidence": [
+        {
+          "classification": "HPM_PACKAGE_AVAILABLE",
+          "label": "HPM metadata"
+        },
+        {
+          "classification": "SOURCE_IDENTITY_MATCH",
+          "label": "Source identity"
+        }
+      ],
+      "hasDocumentation": true,
+      "health": {
+        "checks": [
+          {
+            "name": "communityLink",
+            "status": "MISSING"
+          },
+          {
+            "name": "definitionIdentity",
+            "status": "MATCH"
+          },
+          {
+            "name": "documentationLink",
+            "status": "PRESENT"
+          },
+          {
+            "name": "httpsTransport",
+            "status": "PASS"
+          },
+          {
+            "name": "manifestFetch",
+            "status": "PASS"
+          },
+          {
+            "name": "sourceFetch",
+            "status": "PASS"
+          }
+        ],
+        "classification": "PASS"
+      },
+      "id": "manifest:1ef34fbf06d2155835fd",
+      "kinds": [
+        "DRIVER"
+      ],
+      "links": {
+        "community": null,
+        "documentation": "https://github.com/thaeropath/iaqualink-hubitat-integration#readme",
+        "manifest": "https://raw.githubusercontent.com/thaeropath/iaqualink-hubitat-integration/main/packageManifest.json",
+        "repository": "https://github.com/thaeropath/iaqualink-hubitat-integration"
+      },
+      "name": "iAqualink Enhanced (Thaeropath)",
+      "network": {
+        "classification": "CLOUD",
+        "declared": {
+          "cloudTag": true,
+          "lanTag": false
+        },
+        "externalHosts": [
+          "api.open-meteo.com",
+          "p-api.iaqualink.net",
+          "prod.zodiac-io.com",
+          "r-api.iaqualink.net"
+        ],
+        "reviewed": []
+      },
+      "recordType": "HPM_PACKAGE",
+      "tags": [
+        "Cloud",
+        "Pools & Spas"
+      ],
+      "version": "1.0.0"
     },
     {
       "author": "Mike Bishop",
@@ -99828,7 +100036,7 @@
       "author": "James Shimota",
       "category": "Control",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-12-18",
+      "dateReleased": "2026-12-19",
       "definitions": [
         {
           "id": "definition:4bb3fdc0eddf14cd7a69",
@@ -99839,44 +100047,44 @@
           "sourceUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/third_reality_contact_sensor_custom/third_reality_contact_sensor_custom.groovy"
         },
         {
-          "id": "definition:4b3a5f6cb0da251883c4",
+          "id": "definition:6ef5b93f0714e009e5f1",
           "identityEvidence": "SOURCE_IDENTITY",
           "kind": "DRIVER",
           "name": "Third Reality Gen 3 Dual Plug ZP1 (Custom)",
           "namespace": "jshimota",
-          "sourceUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/third_reality_gen3_dual_plug_w-power-meter_custom/third_reality_gen3_dual_plug_zp1.groovy"
+          "sourceUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/third_reality_gen3_dual_plug_w-power-meter_custom/third_reality_gen3_dual_plug_zp1_custom.groovy"
         },
         {
-          "id": "definition:ee3ec2cf5b13e1095ee7",
+          "id": "definition:1c0fd5ece2d6c1c4bcab",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": "Third Reality Gen 3 Single Plug (Custom)",
+          "namespace": "jshimota",
+          "sourceUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/third_reality_gen3_plug_w-power-meter_custom/third_reality_gen3_single_plug_custom.groovy"
+        },
+        {
+          "id": "definition:de2440d7c21a0796d4f7",
           "identityEvidence": "SOURCE_IDENTITY",
           "kind": "DRIVER",
           "name": "Third Reality Motion Sensor (Custom)",
           "namespace": "jshimota",
-          "sourceUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/third_reality_motion_sensor_custom/third_reality_motion_driver-custom.groovy"
+          "sourceUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/third_reality_motion_sensor_custom/third_reality_motion_sensor_custom.groovy"
         },
         {
-          "id": "definition:863ffb28a85c2b8af540",
+          "id": "definition:3f8fb8e6ca2fef77c0c4",
           "identityEvidence": "SOURCE_IDENTITY",
           "kind": "DRIVER",
           "name": "Third Reality Night Light (Custom)",
           "namespace": "jshimota",
-          "sourceUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/third_reality_multifunction_night_light_custom/third_reality_multifunction_night_light_custom.groovy"
+          "sourceUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/third_reality_multifunction_night_light_custom/third_reality_night_light_custom.groovy"
         },
         {
-          "id": "definition:9396141331f0e4538188",
+          "id": "definition:a5f59fd0d66d9643b61c",
           "identityEvidence": "SOURCE_IDENTITY",
           "kind": "DRIVER",
           "name": "Third Reality Plug w/Power Meter Support (Custom)",
           "namespace": "jshimota",
-          "sourceUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/third_reality_plug_w-power-meter_custom/third_reality_plug_w-power-meter_custom.groovy"
-        },
-        {
-          "id": "definition:e4a86aa6f8eb821af951",
-          "identityEvidence": "SOURCE_IDENTITY",
-          "kind": "DRIVER",
-          "name": "Third Reality Plug w/Power Meter Support (Custom)",
-          "namespace": "jshimota",
-          "sourceUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/third_reality_gen3_plug_w-power-meter_custom/third_reality_plug_w-power-meter_custom.groovy"
+          "sourceUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/third_reality_plug_w-power-meter_custom/third_reality_plug_w_power_meter_custom.groovy"
         },
         {
           "id": "definition:888e9c2bff52f36332a8",
@@ -99887,20 +100095,20 @@
           "sourceUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/third_reality_rgbw_bulb_custom/third_reality_rgbw_bulb_custom.groovy"
         },
         {
-          "id": "definition:e6963a62a1d40aa31f2e",
+          "id": "definition:bd5a96fd7cc95be35963",
           "identityEvidence": "SOURCE_IDENTITY",
           "kind": "DRIVER",
           "name": "Third Reality Temperature & Humidity Sensor w/Display (Custom)",
           "namespace": "jshimota",
-          "sourceUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/third_reality_temp-humidity_sensor_w-display_custom/third_reality_temp-humidity_sensor_w-display_custom.groovy"
+          "sourceUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/third_reality_temp-humidity_sensor_w-display_custom/third_reality_temp_humidity_display_custom.groovy"
         },
         {
-          "id": "definition:a2c16eb717b690f3dcf6",
+          "id": "definition:adade2dba7ae7ec52fb5",
           "identityEvidence": "SOURCE_IDENTITY",
           "kind": "DRIVER",
           "name": "Third Reality Temperature & Humidity Sensor wo/Display (Custom)",
           "namespace": "jshimota",
-          "sourceUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/third_reality_temp-humidity_sensor_wo-display_custom/third_reality_temp-humidity_sensor_wo-display_custom.groovy"
+          "sourceUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/third_reality_temp-humidity_sensor_wo-display_custom/third_reality_temp_humidity_no_display_custom.groovy"
         }
       ],
       "description": "A collection of production-grade custom drivers for Third Reality Zigbee devices. Select and install only the drivers you need (Contact, Motion, Night Light, Power Plug with Metering, and Temp/Humidity Display/Non-Display sensors, RGBW bulb), and 2 Gen 3 full featured outlets (a single and a dual).",
@@ -99976,7 +100184,7 @@
         "Temperature & Humidity",
         "Zigbee"
       ],
-      "version": "1.0.21"
+      "version": "1.0.22"
     },
     {
       "author": "TheMaster",
@@ -113934,20 +114142,20 @@
           "sourceUrl": "https://raw.githubusercontent.com/sacua/SinopeDriverHubitat/main/drivers/mergeDrivers/RM3250ZB_Sinope_Hubitat.groovy"
         },
         {
+          "id": "definition:13148a8a0b6da53ac67a",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": "Sinope Thermostat TH112xZB with energy meter",
+          "namespace": "sacua",
+          "sourceUrl": "https://raw.githubusercontent.com/sacua/SinopeDriverHubitat/main/drivers/mergeDrivers/TH112xZB_Sinope_Hubitat.groovy"
+        },
+        {
           "id": "definition:4f17ed8741c557913804",
           "identityEvidence": "SOURCE_IDENTITY",
           "kind": "DRIVER",
           "name": "Switch SP2600ZB with energy meter",
           "namespace": "sacua",
           "sourceUrl": "https://raw.githubusercontent.com/sacua/SinopeDriverHubitat/main/drivers/mergeDrivers/SP2600ZB_Sinope_Hubitat.groovy"
-        },
-        {
-          "id": "definition:a76dbbe836b280177219",
-          "identityEvidence": "SOURCE_IDENTITY",
-          "kind": "DRIVER",
-          "name": "Thermostat TH112xZB with energy meter",
-          "namespace": "sacua",
-          "sourceUrl": "https://raw.githubusercontent.com/sacua/SinopeDriverHubitat/main/drivers/mergeDrivers/TH112xZB_Sinope_Hubitat.groovy"
         },
         {
           "id": "definition:db7bb138b0351f79f2a8",
@@ -113994,7 +114202,7 @@
           },
           {
             "name": "definitionIdentity",
-            "status": "MATCH"
+            "status": "MISMATCH"
           },
           {
             "name": "documentationLink",
@@ -114013,7 +114221,7 @@
             "status": "PASS"
           }
         ],
-        "classification": "PASS"
+        "classification": "ATTENTION"
       },
       "id": "manifest:29eccf24a970f806ce9d",
       "kinds": [
@@ -142379,5 +142587,5 @@
     }
   ],
   "schemaVersion": "1.0",
-  "snapshotGenerated": "2026-12-19T05:31:37Z"
+  "snapshotGenerated": "2026-12-20T05:23:06Z"
 }

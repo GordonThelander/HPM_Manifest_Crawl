@@ -1,9 +1,15 @@
 # HPM package changes - weekly digest
 
-Latest observation: `2026-12-19T05:31:37Z`.
+Latest observation: `2026-12-20T05:23:06Z`.
 
-**84 package change(s):** added 15, broken 2, declared definitions changed 13, manifest changed 4, restored 2, source location changed 8, updated 57
+**82 package change(s):** added 17, broken 2, declared definitions changed 15, manifest changed 4, restored 2, source location changed 7, updated 52
 
+- [iAqualink Enhanced (Thaeropath): added.](https://raw.githubusercontent.com/thaeropath/iaqualink-hubitat-integration/main/packageManifest.json)
+- [Zigbee Driver for Sinope device: changed declared definitions.](https://raw.githubusercontent.com/sacua/SinopeDriverHubitat/main/drivers/packageManifest.json)
+- [Third Reality Custom Drivers: updated, changed source location, changed declared definitions.](https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/third_reality_custom_drivers_packaging/packageManifest.json)
+- [Hub Inspector: updated.](https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/HubInspector/packageManifest.json)
+- [Holiday Lighting Plus: added.](https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Holiday%20Lighting%20Plus/packageManifest.json)
+- [Advanced Hue Hub Integration: updated.](https://raw.githubusercontent.com/apwelsh/hubitat/master/hue/packageManifest.json)
 - [iStore Heat Pump: changed manifest location.](https://raw.githubusercontent.com/jc21/hubitat-istore-heat-pump/main/packageManifest.json)
 - [Third Reality Custom Drivers: updated, changed source location, changed declared definitions.](https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/third_reality_custom_drivers_packaging/packageManifest.json)
 - [Rivian Connect: updated.](https://raw.githubusercontent.com/jlupien/hubitat-drivers/master/rivian-connect/packageManifest.json)
@@ -80,13 +86,5 @@ Latest observation: `2026-12-19T05:31:37Z`.
 - [HAI Engine: updated.](https://raw.githubusercontent.com/GordonThelander/HAI-Engine/main/packageManifest.json)
 - [Aqara MCCGQ11LM Door and Window Sensor: added.](https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/drivers/aqara/mccgq11lm/packageManifest.json)
 - [Android TV Remote: updated.](https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/androidtv/packageManifest.json)
-- [Stelpro Allia ZigBee Thermostat: updated.](https://raw.githubusercontent.com/mboisson/Hubitat-Stelpro-Allia-Thermostat/main/packageManifest.json)
-- [Schedule Manager: updated, changed source location.](https://raw.githubusercontent.com/evcallia/hubitat/refs/heads/main/apps/schedule-manager/hpm-packageManifest.json)
-- [Pushover: updated.](https://raw.githubusercontent.com/ogiewon/Hubitat/refs/heads/master/Drivers/pushover-notifications.src/pushover-notifications.json)
-- [MCP Rule Server: updated.](https://raw.githubusercontent.com/kingpanther13/Hubitat-local-MCP-server/main/packageManifest.json)
-- [Hub Inspector: updated.](https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/HubInspector/packageManifest.json)
-- [Bambu Lab Integration: updated.](https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Bambu%20Lab%20Integration/packagemanifest.json)
-- [Automatic Timer: updated, changed source location.](https://raw.githubusercontent.com/evcallia/hubitat/refs/heads/main/apps/automatic-timer/hpm-packageManifest.json)
-- [Aqara Radiator Thermostat E1: updated.](https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/drivers/aqara/radiator-thermostat-e1/packageManifest.json)
 
 [Browse the complete changelog](https://github.com/GordonThelander/HPM_Manifest_Crawl/tree/main/site/package-feed)

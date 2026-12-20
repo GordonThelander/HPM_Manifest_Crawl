@@ -1,6 +1,6 @@
 {
   "dataset": "package-health",
-  "packageCount": 1016,
+  "packageCount": 1018,
   "packages": [
     {
       "checks": {
@@ -1226,6 +1226,39 @@
       },
       "crawlErrors": [],
       "packageId": "hpm:11f6b093-755a-4dc0-92aa-557b2a5df37f"
+    },
+    {
+      "checks": {
+        "communityLink": {
+          "status": "MISSING",
+          "url": null
+        },
+        "definitionIdentity": {
+          "components": {
+            "MATCH": 1
+          },
+          "status": "MATCH"
+        },
+        "documentationLink": {
+          "status": "PRESENT",
+          "url": "https://github.com/jdthomas24/Hubitat-Apps-Drivers/tree/main/Holiday%20Lighting%20Plus"
+        },
+        "httpsTransport": {
+          "nonHttpsUrls": [],
+          "status": "PASS"
+        },
+        "manifestFetch": {
+          "status": "PASS",
+          "url": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Holiday%20Lighting%20Plus/packageManifest.json"
+        },
+        "sourceFetch": {
+          "components": 1,
+          "fetched": 1,
+          "status": "PASS"
+        }
+      },
+      "crawlErrors": [],
+      "packageId": "hpm:121dd517-b891-4460-9a38-4c59d163ecb5"
     },
     {
       "checks": {
@@ -20192,6 +20225,39 @@
     {
       "checks": {
         "communityLink": {
+          "status": "MISSING",
+          "url": null
+        },
+        "definitionIdentity": {
+          "components": {
+            "MATCH": 5
+          },
+          "status": "MATCH"
+        },
+        "documentationLink": {
+          "status": "PRESENT",
+          "url": "https://github.com/thaeropath/iaqualink-hubitat-integration#readme"
+        },
+        "httpsTransport": {
+          "nonHttpsUrls": [],
+          "status": "PASS"
+        },
+        "manifestFetch": {
+          "status": "PASS",
+          "url": "https://raw.githubusercontent.com/thaeropath/iaqualink-hubitat-integration/main/packageManifest.json"
+        },
+        "sourceFetch": {
+          "components": 5,
+          "fetched": 5,
+          "status": "PASS"
+        }
+      },
+      "crawlErrors": [],
+      "packageId": "manifest:1ef34fbf06d2155835fd"
+    },
+    {
+      "checks": {
+        "communityLink": {
           "status": "PRESENT",
           "url": "https://community.hubitat.com/t/165352"
         },
@@ -20527,9 +20593,10 @@
         },
         "definitionIdentity": {
           "components": {
-            "MATCH": 6
+            "MATCH": 5,
+            "MISMATCH": 1
           },
-          "status": "MATCH"
+          "status": "MISMATCH"
         },
         "documentationLink": {
           "status": "MISSING",
@@ -30997,7 +31064,8 @@
         },
         "definitionIdentity": {
           "components": {
-            "MISMATCH": 9
+            "MATCH": 2,
+            "MISMATCH": 7
           },
           "status": "MISMATCH"
         },
@@ -33637,7 +33705,7 @@
     }
   ],
   "schemaVersion": "1.0",
-  "snapshotGenerated": "2026-12-19T05:31:37Z",
+  "snapshotGenerated": "2026-12-20T05:23:06Z",
   "source": {
     "file": "hpm_package_index.json",
     "schemaVersion": "1",

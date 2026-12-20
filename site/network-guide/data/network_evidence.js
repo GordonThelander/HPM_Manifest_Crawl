@@ -1,7 +1,7 @@
 window.NETWORK_EVIDENCE = {
   "counts": {
     "BOTH": 189,
-    "CLOUD": 282,
+    "CLOUD": 284,
     "INSUFFICIENT": 328,
     "LAN": 217
   },
@@ -13,7 +13,7 @@ window.NETWORK_EVIDENCE = {
     "observed": "literal external hosts after a source definition and Hubitat LAN primitives found by bounded static analysis",
     "reviewed": "Automation Map dependency conclusions matched using its reviewed rules"
   },
-  "packageCount": 1016,
+  "packageCount": 1018,
   "packages": [
     {
       "author": "Jo Rhett",
@@ -9320,6 +9320,37 @@ window.NETWORK_EVIDENCE = {
       ]
     },
     {
+      "author": "jdthomas24",
+      "category": "Lighting",
+      "classification": "CLOUD",
+      "communityUrl": null,
+      "declared": {
+        "cloudTag": false,
+        "lanTag": false
+      },
+      "description": "Themed light shows on RGB lights for 31 built-in holidays or your own dates: per-holiday times, colors, lights and switches, smooth color fades, a Test button and light restore. Built on Mike Bishop's Holiday Lighting.",
+      "documentationUrl": "https://github.com/jdthomas24/Hubitat-Apps-Drivers/tree/main/Holiday%20Lighting%20Plus",
+      "id": "hpm:121dd517-b891-4460-9a38-4c59d163ecb5",
+      "manifestUrl": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Holiday%20Lighting%20Plus/packageManifest.json",
+      "name": "Holiday Lighting Plus",
+      "observed": {
+        "externalHosts": [
+          "quasar.as.utexas.edu",
+          "webspace.science.uu.nl",
+          "www.geeksforgeeks.org",
+          "www.paypal.com"
+        ],
+        "lanPrimitives": [],
+        "sourceFilesAnalysed": 1,
+        "urlLiteralCount": 6
+      },
+      "reviewed": [],
+      "tags": [
+        "Holiday",
+        "Lights & Switches"
+      ]
+    },
+    {
       "author": "Dominick Meglio",
       "category": "Utility",
       "classification": "CLOUD",
@@ -12026,6 +12057,37 @@ window.NETWORK_EVIDENCE = {
       },
       "reviewed": [],
       "tags": [
+        "Pools & Spas"
+      ]
+    },
+    {
+      "author": "Thaeropath (based on Vyrolan's iAqualink-Hubitat)",
+      "category": "Integrations",
+      "classification": "CLOUD",
+      "communityUrl": null,
+      "declared": {
+        "cloudTag": true,
+        "lanTag": false
+      },
+      "description": "Controls Jandy iAqualink pool and spa systems from Hubitat: filter pump, spa mode, heaters, aux circuits, color lights, OneTouch scenes and temperature sensors, with optional salt cell output automation and Google Sheets temperature logging.",
+      "documentationUrl": "https://github.com/thaeropath/iaqualink-hubitat-integration#readme",
+      "id": "manifest:1ef34fbf06d2155835fd",
+      "manifestUrl": "https://raw.githubusercontent.com/thaeropath/iaqualink-hubitat-integration/main/packageManifest.json",
+      "name": "iAqualink Enhanced (Thaeropath)",
+      "observed": {
+        "externalHosts": [
+          "api.open-meteo.com",
+          "p-api.iaqualink.net",
+          "prod.zodiac-io.com",
+          "r-api.iaqualink.net"
+        ],
+        "lanPrimitives": [],
+        "sourceFilesAnalysed": 5,
+        "urlLiteralCount": 9
+      },
+      "reviewed": [],
+      "tags": [
+        "Cloud",
         "Pools & Spas"
       ]
     },
@@ -25216,7 +25278,7 @@ window.NETWORK_EVIDENCE = {
           "SEND_HUB_COMMAND"
         ],
         "sourceFilesAnalysed": 9,
-        "urlLiteralCount": 17
+        "urlLiteralCount": 16
       },
       "reviewed": [],
       "tags": [
@@ -30624,5 +30686,5 @@ window.NETWORK_EVIDENCE = {
     }
   ],
   "schemaVersion": "1.0",
-  "snapshotGenerated": "2026-12-19T05:31:37Z"
+  "snapshotGenerated": "2026-12-20T05:23:06Z"
 };
