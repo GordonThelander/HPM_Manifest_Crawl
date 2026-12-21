@@ -2,7 +2,7 @@
   "counts": {
     "COMMUNITY_APP": 80,
     "COMMUNITY_DRIVER": 536,
-    "HPM_PACKAGE": 1018,
+    "HPM_PACKAGE": 1020,
     "OFFICIAL_DEVICE": 1089
   },
   "dataset": "package-explorer",
@@ -11,7 +11,7 @@
     "claimBoundaries": "Official, community, HPM, source and network evidence remain separately labelled.",
     "remoteContentRenderedAsText": true
   },
-  "recordCount": 2723,
+  "recordCount": 2725,
   "records": [
     {
       "category": "Button Controller Apps",
@@ -22445,7 +22445,7 @@
       "author": "Kurt Sanders",
       "category": "Integrations",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-12-18",
+      "dateReleased": "2026-12-20",
       "definitions": [
         {
           "id": "definition:352835a284ce77b3427d",
@@ -22576,7 +22576,7 @@
         "Temperature & Humidity",
         "Weather"
       ],
-      "version": "7.1.1"
+      "version": "7.1.2"
     },
     {
       "author": "David LaPorte",
@@ -24154,7 +24154,7 @@
       "author": "Krassimir Kossev",
       "category": "Control",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-08-17",
+      "dateReleased": "2026-12-20",
       "definitions": [
         {
           "id": "definition:b2f013421248d2f6e121",
@@ -24230,7 +24230,7 @@
       "tags": [
         "Zigbee"
       ],
-      "version": "0.1.6"
+      "version": "0.1.7"
     },
     {
       "author": "TheCase",
@@ -45228,6 +45228,90 @@
       "version": "1.0"
     },
     {
+      "author": "shadowjig",
+      "category": "Integrations",
+      "classification": "HPM_PACKAGE_AVAILABLE",
+      "dateReleased": "2026-12-20",
+      "definitions": [
+        {
+          "id": "definition:fc447ee546d76757829d",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": "Harmony-NG Hub Parent",
+          "namespace": "shadowjig",
+          "sourceUrl": "https://raw.githubusercontent.com/shadowjig/shadowjig-hubitat-integrations/main/drivers/harmony-ng-hubitat/harmony-ng-hub-parent.groovy"
+        }
+      ],
+      "description": "Control Harmony-NG activities from Hubitat using automatically discovered child switches.",
+      "evidence": [
+        {
+          "classification": "HPM_PACKAGE_AVAILABLE",
+          "label": "HPM metadata"
+        },
+        {
+          "classification": "SOURCE_IDENTITY_MATCH",
+          "label": "Source identity"
+        }
+      ],
+      "hasDocumentation": true,
+      "health": {
+        "checks": [
+          {
+            "name": "communityLink",
+            "status": "MISSING"
+          },
+          {
+            "name": "definitionIdentity",
+            "status": "MATCH"
+          },
+          {
+            "name": "documentationLink",
+            "status": "PRESENT"
+          },
+          {
+            "name": "httpsTransport",
+            "status": "PASS"
+          },
+          {
+            "name": "manifestFetch",
+            "status": "PASS"
+          },
+          {
+            "name": "sourceFetch",
+            "status": "PASS"
+          }
+        ],
+        "classification": "PASS"
+      },
+      "id": "manifest:0b47a2c0fca4c3bc885a",
+      "kinds": [
+        "DRIVER"
+      ],
+      "links": {
+        "community": null,
+        "documentation": "https://github.com/shadowjig/shadowjig-hubitat-integrations/blob/main/drivers/harmony-ng-hubitat/README.md",
+        "manifest": "https://raw.githubusercontent.com/shadowjig/shadowjig-hubitat-integrations/main/drivers/harmony-ng-hubitat/packageManifest.json",
+        "repository": "https://github.com/shadowjig/shadowjig-hubitat-integrations"
+      },
+      "name": "Harmony-NG Hub Parent",
+      "network": {
+        "classification": "LAN",
+        "declared": {
+          "cloudTag": false,
+          "lanTag": true
+        },
+        "externalHosts": [],
+        "reviewed": []
+      },
+      "recordType": "HPM_PACKAGE",
+      "tags": [
+        "IR & RF",
+        "LAN",
+        "Multimedia"
+      ],
+      "version": "1.0.0"
+    },
+    {
       "author": "Jeff Lupien",
       "category": "Integrations",
       "classification": "HPM_PACKAGE_AVAILABLE",
@@ -50831,7 +50915,7 @@
       "author": "hubitrep",
       "category": "Utility",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-12-19",
+      "dateReleased": "2026-12-20",
       "definitions": [
         {
           "id": "definition:ffdf6e2418345b7f15d7",
@@ -50908,7 +50992,7 @@
         "Monitoring",
         "Tools & Utilities"
       ],
-      "version": "6.5.2"
+      "version": "6.6.0"
     },
     {
       "author": "Rasmus Christiansen",
@@ -72589,6 +72673,106 @@
       "version": "0.1.11"
     },
     {
+      "author": "Gordon Thelander",
+      "category": "Integrations",
+      "classification": "HPM_PACKAGE_AVAILABLE",
+      "dateReleased": "2026-12-21",
+      "definitions": [
+        {
+          "id": "definition:8485f63e9b4dfe6fa22a",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "APP",
+          "name": "MyAir Setup",
+          "namespace": "Hubitat Integrations",
+          "sourceUrl": "https://raw.githubusercontent.com/GordonThelander/hubitat-myair/main/apps/myair-setup.groovy"
+        },
+        {
+          "id": "definition:437f437870180e76c141",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": "MyAir Aircon",
+          "namespace": "Hubitat Integrations",
+          "sourceUrl": "https://raw.githubusercontent.com/GordonThelander/hubitat-myair/main/drivers/myair-aircon.groovy"
+        },
+        {
+          "id": "definition:a49ec30fc0d589e314db",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": "MyAir Zone",
+          "namespace": "Hubitat Integrations",
+          "sourceUrl": "https://raw.githubusercontent.com/GordonThelander/hubitat-myair/main/drivers/myair-zone.groovy"
+        }
+      ],
+      "description": "Controls an Advantage Air MyAir ducted aircon over your own network through the MyAir wall tablet's local API, no cloud account. A setup app finds the tablet; the aircon works as a thermostat, each zone as a dimmer (damper opening), with two-way updates and offline detection.",
+      "evidence": [
+        {
+          "classification": "HPM_PACKAGE_AVAILABLE",
+          "label": "HPM metadata"
+        },
+        {
+          "classification": "SOURCE_IDENTITY_MATCH",
+          "label": "Source identity"
+        }
+      ],
+      "hasDocumentation": true,
+      "health": {
+        "checks": [
+          {
+            "name": "communityLink",
+            "status": "MISSING"
+          },
+          {
+            "name": "definitionIdentity",
+            "status": "MATCH"
+          },
+          {
+            "name": "documentationLink",
+            "status": "PRESENT"
+          },
+          {
+            "name": "httpsTransport",
+            "status": "PASS"
+          },
+          {
+            "name": "manifestFetch",
+            "status": "PASS"
+          },
+          {
+            "name": "sourceFetch",
+            "status": "PASS"
+          }
+        ],
+        "classification": "PASS"
+      },
+      "id": "manifest:318ac10f51ed3d06c73c",
+      "kinds": [
+        "APP",
+        "DRIVER"
+      ],
+      "links": {
+        "community": null,
+        "documentation": "https://github.com/GordonThelander/hubitat-myair#readme",
+        "manifest": "https://raw.githubusercontent.com/GordonThelander/hubitat-myair/main/packageManifest.json",
+        "repository": "https://github.com/GordonThelander/hubitat-myair"
+      },
+      "name": "MyAir (Advantage Air)",
+      "network": {
+        "classification": "LAN",
+        "declared": {
+          "cloudTag": false,
+          "lanTag": true
+        },
+        "externalHosts": [],
+        "reviewed": []
+      },
+      "recordType": "HPM_PACKAGE",
+      "tags": [
+        "Climate Control",
+        "LAN"
+      ],
+      "version": "1.1.0"
+    },
+    {
       "author": "Paul Hutton",
       "category": "Integrations",
       "classification": "HPM_PACKAGE_AVAILABLE",
@@ -85521,7 +85705,7 @@
       "author": "jdthomas24",
       "category": "Integrations",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-12-14",
+      "dateReleased": "2026-12-20",
       "definitions": [
         {
           "id": "definition:4d11cbd8fa19379a2193",
@@ -85615,7 +85799,7 @@
         "Appliances",
         "Cleaning"
       ],
-      "version": "1.1.3"
+      "version": "1.1.4"
     },
     {
       "author": "Bloodtick Jones",
@@ -103765,7 +103949,7 @@
       "author": "Krassimir Kossev",
       "category": "Control",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-07-10",
+      "dateReleased": "2026-12-21",
       "definitions": [
         {
           "id": "definition:5ffbe49cf642969227bb",
@@ -103860,7 +104044,7 @@
       "tags": [
         "Zigbee"
       ],
-      "version": "1.6.1"
+      "version": "1.8.4"
     },
     {
       "author": "Krassimir Kossev",
@@ -142587,5 +142771,5 @@
     }
   ],
   "schemaVersion": "1.0",
-  "snapshotGenerated": "2026-12-20T05:23:06Z"
+  "snapshotGenerated": "2026-12-21T05:57:38Z"
 }

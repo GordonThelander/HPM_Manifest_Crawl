@@ -1,9 +1,9 @@
 # Registry validation report
 
-- Snapshot: `2026-12-20T05:23:06Z`
-- HPM repositories in master list: **233**
-- Repositories fetched successfully: **232**
-- Packages indexed: **1018**
+- Snapshot: `2026-12-21T05:57:38Z`
+- HPM repositories in master list: **234**
+- Repositories fetched successfully: **233**
+- Packages indexed: **1020**
 - Source-definition pass completed: **true**
 - Cache used: No - first/network run; 0 network fetches and zero cache hits.
 - Recorded fetch/parse errors: **13**
@@ -197,7 +197,7 @@ Maker API three-entry false-collision canary: **PASS** if neither `home-assistan
 
 ## G. Unrepresented packages
 
-Total packages not matched by any registry entry: **912**
+Total packages not matched by any registry entry: **914**
 
 Candidate subset below is limited to category `Integrations` or tags containing `LAN` or `Cloud`, as specified.
 
@@ -262,6 +262,7 @@ Candidate subset below is limited to category `Integrations` or tags containing 
 | Ernie Miller (@ernie) | Virtual Motion Sensor with Switch | Integrations | Lights & Switches | https://raw.githubusercontent.com/ernie/hubitat/main/drivers/package-manifests/virtual-motion-sensor-with-switch.json |
 | Ernie Miller (@ernie) | Zooz Power Switch w/State | Integrations | Appliances, Energy Monitoring, Lights & Switches, ZWave | https://raw.githubusercontent.com/ernie/hubitat/main/drivers/package-manifests/zooz-power-switch-with-state.json |
 | Gary J. Milne | Precipitation and Weather Monitor for NWS Data | Integrations | Irrigation, Weather, Temperature & Humidity, Water | https://raw.githubusercontent.com/GaryMilne/Hubitat-Apps/main/packageManifestApps.json |
+| Gordon Thelander | MyAir (Advantage Air) | Integrations | Climate Control, LAN | https://raw.githubusercontent.com/GordonThelander/hubitat-myair/main/packageManifest.json |
 | Gordon Thelander | Orbit B-hyve | Integrations | Irrigation, Valves, Cloud | https://raw.githubusercontent.com/GordonThelander/hubitat-bhyve/main/packageManifest.json |
 | HERMES Automation | HERMES Home Dispatch Solution | Security | Alarm Systems, Safety & Security, Monitoring, Cloud, Automations & Groups, Notifications | https://hermes-automation.com/app-code/home-dispatch/hubitat/manifests/hermes-home-dispatch-package.json |
 | Hugo Haas | Internet Connection Monitor | Utility | Cloud, Monitoring | https://raw.githubusercontent.com/hugoh/hubitat-internet-monitor/master/packageManifest.json |
@@ -584,6 +585,7 @@ Candidate subset below is limited to category `Integrations` or tags containing 
 | ritchierich | Plivo SMS and Voice Notifications | Integrations | LAN, Notifications | https://raw.githubusercontent.com/mlritchie/Hubitat/master/Drivers/Plivo%20SMS/packageManifest.json |
 | ritchierich | Textbelt SMS Notifications | Integrations | LAN, Notifications | https://raw.githubusercontent.com/mlritchie/Hubitat/refs/heads/master/Drivers/Textbelt%20SMS/packageManifest.json |
 | ritchierich | Twilio SMS and Voice Notifications | Integrations | LAN, Notifications | https://raw.githubusercontent.com/mlritchie/Hubitat/master/Drivers/Twilio%20SMS/packageManifest.json |
+| shadowjig | Harmony-NG Hub Parent | Integrations | LAN, IR & RF, Multimedia | https://raw.githubusercontent.com/shadowjig/shadowjig-hubitat-integrations/main/drivers/harmony-ng-hubitat/packageManifest.json |
 | spinrag | Cloudflare DNS Updater | Utility | Cloud, Tools & Utilities | https://raw.githubusercontent.com/spinrag/hubitat/main/cloudflareDnsUpdater/packageManifest.json |
 | spinrag | DMS Monitor (Dead Man's Snitch) | Utility | Monitoring, Cloud, Tools & Utilities | https://raw.githubusercontent.com/spinrag/hubitat/main/dmsMonitor/packageManifest.json |
 | spinrag | DNS Made Easy Updater | Utility | Cloud, Tools & Utilities | https://raw.githubusercontent.com/spinrag/hubitat/main/dnsMadeEasyUpdater/packageManifest.json |
@@ -640,8 +642,8 @@ Candidate subset below is limited to category `Integrations` or tags containing 
 | E. Schema defects | 0 |
 | F1. Duplicate identifiers | 0 |
 | F2. Genuine overlap pairs | 6 |
-| G. Unrepresented packages | 912 |
-| G candidate subset | 407 |
+| G. Unrepresented packages | 914 |
+| G candidate subset | 409 |
 
 ## H. Enrichment summary
 
@@ -651,13 +653,13 @@ The source pass is static and non-executing. Observations are implementation fac
 
 | Measure | Count |
 | --- | --- |
-| Distinct source URLs | 2500 |
-| Source URLs fetched | 2490 |
+| Distinct source URLs | 2504 |
+| Source URLs fetched | 2494 |
 | Source URLs failed | 10 |
-| Components attempted | 2516 |
-| Components fetched | 2506 |
-| Literal definitions verified | 2495 |
-| Components with observations | 2364 |
+| Components attempted | 2520 |
+| Components fetched | 2510 |
+| Literal definitions verified | 2499 |
+| Components with observations | 2368 |
 
 ### Official Hubitat documentation pass
 

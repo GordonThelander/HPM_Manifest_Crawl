@@ -2773,6 +2773,34 @@ window.CONTRIBUTOR_ACTIVITY = {
           "packageId": "hpm:bcacde4f-c695-4a63-9a48-f4e49edb9dd2",
           "packageName": "Tuya Temperature Humidity Illuminance LCD Display with a Clock",
           "summary": "Tuya Temperature Humidity Illuminance LCD Display with a Clock: updated."
+        },
+        {
+          "category": "Control",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:a490d54f106f667e42338110",
+          "observedAt": "2026-12-21T05:57:38Z",
+          "observedCommit": null,
+          "packageId": "hpm:953f1da4-5f70-4845-a157-ca9d36e80c2c",
+          "packageName": "Tuya Zigbee Valve",
+          "summary": "Tuya Zigbee Valve: updated."
+        },
+        {
+          "category": "Control",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:ccc7852576ec6d04f97ea19f",
+          "observedAt": "2026-12-21T05:57:38Z",
+          "observedCommit": null,
+          "packageId": "hpm:7e8d3951-8550-470b-84a8-21e9d07acdec",
+          "packageName": "Aqara P100 Multi-State Sensor",
+          "summary": "Aqara P100 Multi-State Sensor: updated."
         }
       ],
       "appCount": 2,
@@ -2795,7 +2823,7 @@ window.CONTRIBUTOR_ACTIVITY = {
       "driverCount": 36,
       "id": "contributor:2caa5ff89bed93a4a93e",
       "name": "Krassimir Kossev",
-      "observedActivityCount": 27,
+      "observedActivityCount": 29,
       "packages": [
         {
           "appCount": 0,
@@ -2832,9 +2860,9 @@ window.CONTRIBUTOR_ACTIVITY = {
           "id": "hpm:7e8d3951-8550-470b-84a8-21e9d07acdec",
           "manifestUrl": "https://raw.githubusercontent.com/kkossev/Hubitat/development/Drivers/Aqara%20P100%20Multi-State%20Sensor/packageManifest.json",
           "name": "Aqara P100 Multi-State Sensor",
-          "publisherDate": "2026-08-17",
+          "publisherDate": "2026-12-20",
           "repositoryUrl": "https://raw.githubusercontent.com/kkossev/Hubitat/main/repository.json",
-          "version": "0.1.6"
+          "version": "0.1.7"
         },
         {
           "appCount": 1,
@@ -3196,9 +3224,9 @@ window.CONTRIBUTOR_ACTIVITY = {
           "id": "hpm:953f1da4-5f70-4845-a157-ca9d36e80c2c",
           "manifestUrl": "https://raw.githubusercontent.com/kkossev/Hubitat/development/Drivers/Tuya%20Zigbee%20Valve/packageManifest.json",
           "name": "Tuya Zigbee Valve",
-          "publisherDate": "2026-07-10",
+          "publisherDate": "2026-12-21",
           "repositoryUrl": "https://raw.githubusercontent.com/kkossev/Hubitat/main/repository.json",
-          "version": "1.6.1"
+          "version": "1.8.4"
         },
         {
           "appCount": 0,
@@ -9273,6 +9301,20 @@ window.CONTRIBUTOR_ACTIVITY = {
           "packageId": "hpm:121dd517-b891-4460-9a38-4c59d163ecb5",
           "packageName": "Holiday Lighting Plus",
           "summary": "Holiday Lighting Plus: added."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:aa9a79be6015d132ad96f8f6",
+          "observedAt": "2026-12-21T05:57:38Z",
+          "observedCommit": null,
+          "packageId": "manifest:2198e51ff4278066f040",
+          "packageName": "Roborock Integration",
+          "summary": "Roborock Integration: updated."
         }
       ],
       "appCount": 10,
@@ -9303,7 +9345,7 @@ window.CONTRIBUTOR_ACTIVITY = {
       "driverCount": 22,
       "id": "contributor:7eb31971c1852a991d3b",
       "name": "jdthomas24",
-      "observedActivityCount": 95,
+      "observedActivityCount": 96,
       "packages": [
         {
           "appCount": 1,
@@ -9431,9 +9473,9 @@ window.CONTRIBUTOR_ACTIVITY = {
           "id": "manifest:2198e51ff4278066f040",
           "manifestUrl": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Roborock%20Integration/packageManifest.json",
           "name": "Roborock Integration",
-          "publisherDate": "2026-12-14",
+          "publisherDate": "2026-12-20",
           "repositoryUrl": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps/refs/heads/main/repo.json",
-          "version": "1.1.3"
+          "version": "1.1.4"
         },
         {
           "appCount": 0,
@@ -10500,6 +10542,20 @@ window.CONTRIBUTOR_ACTIVITY = {
           "packageId": "hpm:c9f26998-9303-409e-987c-72b43c6d9d0c",
           "packageName": "Hub Inspector",
           "summary": "Hub Inspector: updated."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:7d6bc80e3282a02a4c073866",
+          "observedAt": "2026-12-21T05:57:38Z",
+          "observedCommit": null,
+          "packageId": "hpm:c9f26998-9303-409e-987c-72b43c6d9d0c",
+          "packageName": "Hub Inspector",
+          "summary": "Hub Inspector: updated."
         }
       ],
       "appCount": 6,
@@ -10522,7 +10578,7 @@ window.CONTRIBUTOR_ACTIVITY = {
       "driverCount": 16,
       "id": "contributor:7875859b9cf29ece5325",
       "name": "hubitrep",
-      "observedActivityCount": 74,
+      "observedActivityCount": 75,
       "packages": [
         {
           "appCount": 1,
@@ -10572,9 +10628,9 @@ window.CONTRIBUTOR_ACTIVITY = {
           "id": "hpm:c9f26998-9303-409e-987c-72b43c6d9d0c",
           "manifestUrl": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/HubInspector/packageManifest.json",
           "name": "Hub Inspector",
-          "publisherDate": "2026-12-19",
+          "publisherDate": "2026-12-20",
           "repositoryUrl": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/repository.json",
-          "version": "6.5.2"
+          "version": "6.6.0"
         },
         {
           "appCount": 2,
@@ -11978,6 +12034,20 @@ window.CONTRIBUTOR_ACTIVITY = {
           "packageId": "hpm:e2e6903b-cfa3-463c-901f-ed9364212df2",
           "packageName": "Ambient Weather Station",
           "summary": "Ambient Weather Station: updated."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:2d74f92d0c113fa63a696d0a",
+          "observedAt": "2026-12-21T05:57:38Z",
+          "observedCommit": null,
+          "packageId": "hpm:e2e6903b-cfa3-463c-901f-ed9364212df2",
+          "packageName": "Ambient Weather Station",
+          "summary": "Ambient Weather Station: updated."
         }
       ],
       "appCount": 9,
@@ -12000,7 +12070,7 @@ window.CONTRIBUTOR_ACTIVITY = {
       "driverCount": 13,
       "id": "contributor:076e5477ab8ec37a09b7",
       "name": "Kurt Sanders",
-      "observedActivityCount": 22,
+      "observedActivityCount": 23,
       "packages": [
         {
           "appCount": 1,
@@ -12024,9 +12094,9 @@ window.CONTRIBUTOR_ACTIVITY = {
           "id": "hpm:e2e6903b-cfa3-463c-901f-ed9364212df2",
           "manifestUrl": "https://raw.githubusercontent.com/KurtSanders/STAmbientWeather/master/hubitat/packageManifest.json",
           "name": "Ambient Weather Station",
-          "publisherDate": "2026-12-18",
+          "publisherDate": "2026-12-20",
           "repositoryUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/master/repository.json",
-          "version": "7.1.1"
+          "version": "7.1.2"
         },
         {
           "appCount": 1,
@@ -16234,6 +16304,664 @@ window.CONTRIBUTOR_ACTIVITY = {
     {
       "activity": [
         {
+          "category": "Convenience",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": "https://github.com/GordonThelander/HPM_Manifest_Crawl/commit/451aabadcf8d477394f14da2b3db5ac99208e42a",
+          "id": "change:f771cca9432b7d044b037d23",
+          "observedAt": "2026-08-14T05:53:13Z",
+          "observedCommit": "451aabadcf8d477394f14da2b3db5ac99208e42a",
+          "packageId": "hpm:4c666d00-1c4c-44ec-bd30-f3b6a9645374",
+          "packageName": "Presence Manager",
+          "summary": "Presence Manager: added."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:5a816d45bdb8ae37f394d0d9",
+          "observedAt": "2026-08-19T11:29:52Z",
+          "observedCommit": null,
+          "packageId": "hpm:09e55dc6-79f7-4c6e-91e6-48ca516b83bf",
+          "packageName": "Automation Map",
+          "summary": "Automation Map: updated."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:08dbea7772bab859f74ca96e",
+          "observedAt": "2026-08-20T13:03:48Z",
+          "observedCommit": null,
+          "packageId": "hpm:09e55dc6-79f7-4c6e-91e6-48ca516b83bf",
+          "packageName": "Automation Map",
+          "summary": "Automation Map: updated."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:a6866f080c9e2700297180af",
+          "observedAt": "2026-08-21T00:41:25Z",
+          "observedCommit": null,
+          "packageId": "hpm:09e55dc6-79f7-4c6e-91e6-48ca516b83bf",
+          "packageName": "Automation Map",
+          "summary": "Automation Map: updated."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:67fadbffdb38fc18ac8b498f",
+          "observedAt": "2026-08-21T10:47:17Z",
+          "observedCommit": null,
+          "packageId": "hpm:09e55dc6-79f7-4c6e-91e6-48ca516b83bf",
+          "packageName": "Automation Map",
+          "summary": "Automation Map: updated."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:3a0a258f6246bd0b2e4a3746",
+          "observedAt": "2026-08-24T00:40:06Z",
+          "observedCommit": null,
+          "packageId": "manifest:39dad940d5c0acdc5e19",
+          "packageName": "LIFX Light Manager",
+          "summary": "LIFX Light Manager: updated."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:9a4f0c8a9bc3846fbb0490b3",
+          "observedAt": "2026-08-27T00:41:16Z",
+          "observedCommit": null,
+          "packageId": "hpm:09e55dc6-79f7-4c6e-91e6-48ca516b83bf",
+          "packageName": "Automation Map",
+          "summary": "Automation Map: updated."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:3ac87c4e92c71e92a9e3b4dc",
+          "observedAt": "2026-08-27T05:40:12Z",
+          "observedCommit": null,
+          "packageId": "hpm:09e55dc6-79f7-4c6e-91e6-48ca516b83bf",
+          "packageName": "Automation Map",
+          "summary": "Automation Map: updated."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:0cb1527b0cbf1cd7965c44ec",
+          "observedAt": "2026-09-03T08:18:18Z",
+          "observedCommit": null,
+          "packageId": "hpm:09e55dc6-79f7-4c6e-91e6-48ca516b83bf",
+          "packageName": "Automation Map",
+          "summary": "Automation Map: updated."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:0400815532e494bfba0b94a3",
+          "observedAt": "2026-09-06T01:50:42Z",
+          "observedCommit": null,
+          "packageId": "hpm:09e55dc6-79f7-4c6e-91e6-48ca516b83bf",
+          "packageName": "Automation Map",
+          "summary": "Automation Map: updated."
+        },
+        {
+          "category": "Convenience",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:fbbccb511601a7dc3a376b98",
+          "observedAt": "2026-09-09T02:04:35Z",
+          "observedCommit": null,
+          "packageId": "hpm:4c666d00-1c4c-44ec-bd30-f3b6a9645374",
+          "packageName": "Presence Manager",
+          "summary": "Presence Manager: updated."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:d4c4e113bc708145bcf7b8cf",
+          "observedAt": "2026-09-13T07:29:20Z",
+          "observedCommit": null,
+          "packageId": "hpm:09e55dc6-79f7-4c6e-91e6-48ca516b83bf",
+          "packageName": "Automation Map",
+          "summary": "Automation Map: updated."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:04264ef2f0876aa4090b26ba",
+          "observedAt": "2026-09-15T02:22:29Z",
+          "observedCommit": null,
+          "packageId": "hpm:09e55dc6-79f7-4c6e-91e6-48ca516b83bf",
+          "packageName": "Automation Map",
+          "summary": "Automation Map: updated."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "DECLARED_DEFINITIONS_CHANGED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:4c82ecdc78080448f4199a73",
+          "observedAt": "2026-09-16T03:36:32Z",
+          "observedCommit": null,
+          "packageId": "hpm:09e55dc6-79f7-4c6e-91e6-48ca516b83bf",
+          "packageName": "Automation Map",
+          "summary": "Automation Map: changed declared definitions."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:ae2188cb8819b3fdb8fbc226",
+          "observedAt": "2026-09-17T02:20:10Z",
+          "observedCommit": null,
+          "packageId": "hpm:09e55dc6-79f7-4c6e-91e6-48ca516b83bf",
+          "packageName": "Automation Map",
+          "summary": "Automation Map: updated."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:76db94719a1210b1fb01b3d5",
+          "observedAt": "2026-10-02T05:55:04Z",
+          "observedCommit": null,
+          "packageId": "hpm:09e55dc6-79f7-4c6e-91e6-48ca516b83bf",
+          "packageName": "Automation Map",
+          "summary": "Automation Map: updated."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:2ce5f679a37c22152bea902d",
+          "observedAt": "2026-10-11T06:02:51Z",
+          "observedCommit": null,
+          "packageId": "hpm:09e55dc6-79f7-4c6e-91e6-48ca516b83bf",
+          "packageName": "Automation Map",
+          "summary": "Automation Map: updated."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:322b94325c4d09b4396ccd98",
+          "observedAt": "2026-10-17T04:43:20Z",
+          "observedCommit": null,
+          "packageId": "hpm:09e55dc6-79f7-4c6e-91e6-48ca516b83bf",
+          "packageName": "Automation Map",
+          "summary": "Automation Map: updated."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:86d8848a763201d8b7e30147",
+          "observedAt": "2026-10-22T05:05:54Z",
+          "observedCommit": null,
+          "packageId": "hpm:09e55dc6-79f7-4c6e-91e6-48ca516b83bf",
+          "packageName": "Automation Map",
+          "summary": "Automation Map: updated."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:01dda701cd06204ff0fb2735",
+          "observedAt": "2026-11-02T06:30:15Z",
+          "observedCommit": null,
+          "packageId": "hpm:09e55dc6-79f7-4c6e-91e6-48ca516b83bf",
+          "packageName": "Automation Map",
+          "summary": "Automation Map: updated."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:63f3245f631d24870ec3ca3d",
+          "observedAt": "2026-11-22T07:08:54Z",
+          "observedCommit": null,
+          "packageId": "manifest:39dad940d5c0acdc5e19",
+          "packageName": "LIFX Light Manager",
+          "summary": "LIFX Light Manager: updated."
+        },
+        {
+          "category": "Automations",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:16b6a026d6961fab9a9d27a3",
+          "observedAt": "2026-11-22T10:55:07Z",
+          "observedCommit": null,
+          "packageId": "hpm:4d7a2e91-0c35-4b8f-a6e2-9f1c3b5d7e80",
+          "packageName": "HAI Engine",
+          "summary": "HAI Engine: added."
+        },
+        {
+          "category": "Convenience",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:050a05f236e5233d2c4c0165",
+          "observedAt": "2026-11-24T10:09:50Z",
+          "observedCommit": null,
+          "packageId": "hpm:4c666d00-1c4c-44ec-bd30-f3b6a9645374",
+          "packageName": "Presence Manager",
+          "summary": "Presence Manager: updated."
+        },
+        {
+          "category": "Convenience",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:4b74cbcbf39820dcf9fe5506",
+          "observedAt": "2026-12-04T01:15:51Z",
+          "observedCommit": null,
+          "packageId": "hpm:4c666d00-1c4c-44ec-bd30-f3b6a9645374",
+          "packageName": "Presence Manager",
+          "summary": "Presence Manager: updated."
+        },
+        {
+          "category": "Automations",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:2ca5e10ed509e8e1ba51d65c",
+          "observedAt": "2026-12-05T08:06:37Z",
+          "observedCommit": null,
+          "packageId": "hpm:4d7a2e91-0c35-4b8f-a6e2-9f1c3b5d7e80",
+          "packageName": "HAI Engine",
+          "summary": "HAI Engine: updated."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:c3667def449ec7dbe169654f",
+          "observedAt": "2026-12-05T08:06:37Z",
+          "observedCommit": null,
+          "packageId": "hpm:09e55dc6-79f7-4c6e-91e6-48ca516b83bf",
+          "packageName": "Automation Map",
+          "summary": "Automation Map: updated."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:97f94aa0accefa0a4f5b8acf",
+          "observedAt": "2026-12-06T07:53:12Z",
+          "observedCommit": null,
+          "packageId": "hpm:09e55dc6-79f7-4c6e-91e6-48ca516b83bf",
+          "packageName": "Automation Map",
+          "summary": "Automation Map: updated."
+        },
+        {
+          "category": "Automations",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:c39fc31c09bee04f0d390fcd",
+          "observedAt": "2026-12-06T07:53:12Z",
+          "observedCommit": null,
+          "packageId": "hpm:4d7a2e91-0c35-4b8f-a6e2-9f1c3b5d7e80",
+          "packageName": "HAI Engine",
+          "summary": "HAI Engine: updated."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:29e0f8ef7590eb0401ab3a70",
+          "observedAt": "2026-12-07T08:39:21Z",
+          "observedCommit": null,
+          "packageId": "hpm:09e55dc6-79f7-4c6e-91e6-48ca516b83bf",
+          "packageName": "Automation Map",
+          "summary": "Automation Map: updated."
+        },
+        {
+          "category": "Automations",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:59fa33a703d96929ea55ab26",
+          "observedAt": "2026-12-09T11:45:08Z",
+          "observedCommit": null,
+          "packageId": "hpm:4d7a2e91-0c35-4b8f-a6e2-9f1c3b5d7e80",
+          "packageName": "HAI Engine",
+          "summary": "HAI Engine: updated."
+        },
+        {
+          "category": "Automations",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:b253c847354a29f25ed9fe13",
+          "observedAt": "2026-12-13T13:40:35Z",
+          "observedCommit": null,
+          "packageId": "hpm:4d7a2e91-0c35-4b8f-a6e2-9f1c3b5d7e80",
+          "packageName": "HAI Engine",
+          "summary": "HAI Engine: updated."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:19f6b3996a03f496e988aba6",
+          "observedAt": "2026-12-14T14:35:07Z",
+          "observedCommit": null,
+          "packageId": "hpm:19396af4-e594-4a02-a644-78d1281b8b39",
+          "packageName": "Orbit B-hyve",
+          "summary": "Orbit B-hyve: added."
+        },
+        {
+          "category": "Automations",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:ba28db20b1882863e99f3680",
+          "observedAt": "2026-12-14T14:35:07Z",
+          "observedCommit": null,
+          "packageId": "hpm:4d7a2e91-0c35-4b8f-a6e2-9f1c3b5d7e80",
+          "packageName": "HAI Engine",
+          "summary": "HAI Engine: updated."
+        },
+        {
+          "category": "Automations",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:39b8c0ffeb19715546668a34",
+          "observedAt": "2026-12-16T11:51:13Z",
+          "observedCommit": null,
+          "packageId": "hpm:4d7a2e91-0c35-4b8f-a6e2-9f1c3b5d7e80",
+          "packageName": "HAI Engine",
+          "summary": "HAI Engine: updated."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:338b7b9c0cdfa5b6b046db53",
+          "observedAt": "2026-12-17T06:13:58Z",
+          "observedCommit": null,
+          "packageId": "hpm:09e55dc6-79f7-4c6e-91e6-48ca516b83bf",
+          "packageName": "Automation Map",
+          "summary": "Automation Map: updated."
+        },
+        {
+          "category": "Automations",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:a0ed8d59d4af353079e5919b",
+          "observedAt": "2026-12-17T06:13:58Z",
+          "observedCommit": null,
+          "packageId": "hpm:4d7a2e91-0c35-4b8f-a6e2-9f1c3b5d7e80",
+          "packageName": "HAI Engine",
+          "summary": "HAI Engine: updated."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:0a35b3c497924356fd7c5d3c",
+          "observedAt": "2026-12-19T05:31:37Z",
+          "observedCommit": null,
+          "packageId": "manifest:39dad940d5c0acdc5e19",
+          "packageName": "LIFX Light Manager",
+          "summary": "LIFX Light Manager: updated."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:236e82b44a0c6cdcd3589748",
+          "observedAt": "2026-12-21T05:57:38Z",
+          "observedCommit": null,
+          "packageId": "manifest:318ac10f51ed3d06c73c",
+          "packageName": "MyAir (Advantage Air)",
+          "summary": "MyAir (Advantage Air): added."
+        }
+      ],
+      "appCount": 8,
+      "categories": [
+        {
+          "name": "Automations",
+          "packageCount": 1
+        },
+        {
+          "name": "Convenience",
+          "packageCount": 1
+        },
+        {
+          "name": "Integrations",
+          "packageCount": 3
+        },
+        {
+          "name": "Notifications",
+          "packageCount": 1
+        },
+        {
+          "name": "Utility",
+          "packageCount": 1
+        }
+      ],
+      "currentPackageCount": 7,
+      "currentRank": 35,
+      "driverCount": 12,
+      "id": "contributor:eeb2e858a103a96d7ff9",
+      "name": "Gordon Thelander",
+      "observedActivityCount": 38,
+      "packages": [
+        {
+          "appCount": 1,
+          "category": "Utility",
+          "communityUrl": "https://community.hubitat.com/t/release-hubitat-automation-map/165524",
+          "documentationUrl": "https://github.com/GordonThelander/hubitat-automation-map/blob/main/README.md",
+          "driverCount": 0,
+          "id": "hpm:09e55dc6-79f7-4c6e-91e6-48ca516b83bf",
+          "manifestUrl": "https://raw.githubusercontent.com/GordonThelander/hubitat-automation-map/main/packageManifest.json",
+          "name": "Automation Map",
+          "publisherDate": "2026-11-01",
+          "repositoryUrl": "https://raw.githubusercontent.com/GordonThelander/hubitat-LIFX-Light-Manager/main/repository.json",
+          "version": "2.4.69"
+        },
+        {
+          "appCount": 0,
+          "category": "Notifications",
+          "communityUrl": "https://community.hubitat.com/t/gmail-notification-gateway/164723",
+          "documentationUrl": "https://github.com/GordonThelander/hubitat-gmail-notification-gateway/blob/main/README.md",
+          "driverCount": 1,
+          "id": "hpm:d94eea6f-1314-4921-9f87-04971b3f9279",
+          "manifestUrl": "https://raw.githubusercontent.com/GordonThelander/hubitat-gmail-notification-gateway/main/packageManifest.json",
+          "name": "Gmail Notification Gateway",
+          "publisherDate": "2026-08-08",
+          "repositoryUrl": "https://raw.githubusercontent.com/GordonThelander/hubitat-LIFX-Light-Manager/main/repository.json",
+          "version": "1.2.0"
+        },
+        {
+          "appCount": 4,
+          "category": "Automations",
+          "communityUrl": "https://community.hubitat.com/t/release-hai-engine-automation-rules-in-plain-words-with-a-browser-editor/167631",
+          "documentationUrl": "https://github.com/GordonThelander/HAI-Engine/blob/main/docs/user-guide.md",
+          "driverCount": 0,
+          "id": "hpm:4d7a2e91-0c35-4b8f-a6e2-9f1c3b5d7e80",
+          "manifestUrl": "https://raw.githubusercontent.com/GordonThelander/HAI-Engine/main/packageManifest.json",
+          "name": "HAI Engine",
+          "publisherDate": "2026-12-17",
+          "repositoryUrl": "https://raw.githubusercontent.com/GordonThelander/hubitat-LIFX-Light-Manager/main/repository.json",
+          "version": "1.0.8"
+        },
+        {
+          "appCount": 1,
+          "category": "Integrations",
+          "communityUrl": null,
+          "documentationUrl": null,
+          "driverCount": 5,
+          "id": "manifest:39dad940d5c0acdc5e19",
+          "manifestUrl": "https://raw.githubusercontent.com/GordonThelander/hubitat-LIFX-Light-Manager/main/packageManifest.json",
+          "name": "LIFX Light Manager",
+          "publisherDate": "2026-12-19",
+          "repositoryUrl": "https://raw.githubusercontent.com/GordonThelander/hubitat-LIFX-Light-Manager/main/repository.json",
+          "version": "1.6.14"
+        },
+        {
+          "appCount": 1,
+          "category": "Integrations",
+          "communityUrl": null,
+          "documentationUrl": "https://github.com/GordonThelander/hubitat-myair#readme",
+          "driverCount": 2,
+          "id": "manifest:318ac10f51ed3d06c73c",
+          "manifestUrl": "https://raw.githubusercontent.com/GordonThelander/hubitat-myair/main/packageManifest.json",
+          "name": "MyAir (Advantage Air)",
+          "publisherDate": "2026-12-21",
+          "repositoryUrl": "https://raw.githubusercontent.com/GordonThelander/hubitat-LIFX-Light-Manager/main/repository.json",
+          "version": "1.1.0"
+        },
+        {
+          "appCount": 0,
+          "category": "Integrations",
+          "communityUrl": "https://community.hubitat.com/t/release-orbit-b-hyve/168100",
+          "documentationUrl": "https://github.com/GordonThelander/hubitat-bhyve/blob/main/README.md",
+          "driverCount": 2,
+          "id": "hpm:19396af4-e594-4a02-a644-78d1281b8b39",
+          "manifestUrl": "https://raw.githubusercontent.com/GordonThelander/hubitat-bhyve/main/packageManifest.json",
+          "name": "Orbit B-hyve",
+          "publisherDate": "2026-12-13",
+          "repositoryUrl": "https://raw.githubusercontent.com/GordonThelander/hubitat-LIFX-Light-Manager/main/repository.json",
+          "version": "1.0.3"
+        },
+        {
+          "appCount": 1,
+          "category": "Convenience",
+          "communityUrl": "https://community.hubitat.com/",
+          "documentationUrl": "https://github.com/GordonThelander/hubitat-Presence-Manager",
+          "driverCount": 2,
+          "id": "hpm:4c666d00-1c4c-44ec-bd30-f3b6a9645374",
+          "manifestUrl": "https://raw.githubusercontent.com/GordonThelander/hubitat-Presence-Manager/main/packageManifest.json",
+          "name": "Presence Manager",
+          "publisherDate": "2026-12-03",
+          "repositoryUrl": "https://raw.githubusercontent.com/GordonThelander/hubitat-LIFX-Light-Manager/main/repository.json",
+          "version": "5.2.1"
+        }
+      ]
+    },
+    {
+      "activity": [
+        {
           "category": "Integrations",
           "changeTypes": [
             "UPDATED"
@@ -16268,7 +16996,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 7,
-      "currentRank": 35,
+      "currentRank": 36,
       "driverCount": 11,
       "id": "contributor:d322f323ee1e799e2f34",
       "name": "Robert Morris",
@@ -16385,7 +17113,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 6,
-      "currentRank": 36,
+      "currentRank": 37,
       "driverCount": 5,
       "id": "contributor:01b31c19dd0b37a99e0a",
       "name": "Aaron Ward",
@@ -16574,7 +17302,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 6,
-      "currentRank": 37,
+      "currentRank": 38,
       "driverCount": 6,
       "id": "contributor:a7aeeff26266da38f362",
       "name": "Boguslaw Wojcik (@bogus.wojcik)",
@@ -17169,7 +17897,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 6,
-      "currentRank": 38,
+      "currentRank": 39,
       "driverCount": 4,
       "id": "contributor:34f08322d454ddb6c2eb",
       "name": "Chris Ogden",
@@ -17294,7 +18022,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 6,
-      "currentRank": 39,
+      "currentRank": 40,
       "driverCount": 8,
       "id": "contributor:31607033023aad2d38db",
       "name": "cjcharles0",
@@ -17501,7 +18229,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 6,
-      "currentRank": 40,
+      "currentRank": 41,
       "driverCount": 18,
       "id": "contributor:56df602a3780b5728c97",
       "name": "Craig Dewar",
@@ -17826,7 +18554,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 6,
-      "currentRank": 41,
+      "currentRank": 42,
       "driverCount": 7,
       "id": "contributor:9421d6940089773abfd2",
       "name": "David LaPorte",
@@ -17909,637 +18637,6 @@ window.CONTRIBUTOR_ACTIVITY = {
           "publisherDate": "2026-11-23",
           "repositoryUrl": "https://raw.githubusercontent.com/dlaporte/Hubitat/main/repository.json",
           "version": "0.2.0"
-        }
-      ]
-    },
-    {
-      "activity": [
-        {
-          "category": "Convenience",
-          "changeTypes": [
-            "ADDED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": "https://github.com/GordonThelander/HPM_Manifest_Crawl/commit/451aabadcf8d477394f14da2b3db5ac99208e42a",
-          "id": "change:f771cca9432b7d044b037d23",
-          "observedAt": "2026-08-14T05:53:13Z",
-          "observedCommit": "451aabadcf8d477394f14da2b3db5ac99208e42a",
-          "packageId": "hpm:4c666d00-1c4c-44ec-bd30-f3b6a9645374",
-          "packageName": "Presence Manager",
-          "summary": "Presence Manager: added."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:5a816d45bdb8ae37f394d0d9",
-          "observedAt": "2026-08-19T11:29:52Z",
-          "observedCommit": null,
-          "packageId": "hpm:09e55dc6-79f7-4c6e-91e6-48ca516b83bf",
-          "packageName": "Automation Map",
-          "summary": "Automation Map: updated."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:08dbea7772bab859f74ca96e",
-          "observedAt": "2026-08-20T13:03:48Z",
-          "observedCommit": null,
-          "packageId": "hpm:09e55dc6-79f7-4c6e-91e6-48ca516b83bf",
-          "packageName": "Automation Map",
-          "summary": "Automation Map: updated."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:a6866f080c9e2700297180af",
-          "observedAt": "2026-08-21T00:41:25Z",
-          "observedCommit": null,
-          "packageId": "hpm:09e55dc6-79f7-4c6e-91e6-48ca516b83bf",
-          "packageName": "Automation Map",
-          "summary": "Automation Map: updated."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:67fadbffdb38fc18ac8b498f",
-          "observedAt": "2026-08-21T10:47:17Z",
-          "observedCommit": null,
-          "packageId": "hpm:09e55dc6-79f7-4c6e-91e6-48ca516b83bf",
-          "packageName": "Automation Map",
-          "summary": "Automation Map: updated."
-        },
-        {
-          "category": "Integrations",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:3a0a258f6246bd0b2e4a3746",
-          "observedAt": "2026-08-24T00:40:06Z",
-          "observedCommit": null,
-          "packageId": "manifest:39dad940d5c0acdc5e19",
-          "packageName": "LIFX Light Manager",
-          "summary": "LIFX Light Manager: updated."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:9a4f0c8a9bc3846fbb0490b3",
-          "observedAt": "2026-08-27T00:41:16Z",
-          "observedCommit": null,
-          "packageId": "hpm:09e55dc6-79f7-4c6e-91e6-48ca516b83bf",
-          "packageName": "Automation Map",
-          "summary": "Automation Map: updated."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:3ac87c4e92c71e92a9e3b4dc",
-          "observedAt": "2026-08-27T05:40:12Z",
-          "observedCommit": null,
-          "packageId": "hpm:09e55dc6-79f7-4c6e-91e6-48ca516b83bf",
-          "packageName": "Automation Map",
-          "summary": "Automation Map: updated."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:0cb1527b0cbf1cd7965c44ec",
-          "observedAt": "2026-09-03T08:18:18Z",
-          "observedCommit": null,
-          "packageId": "hpm:09e55dc6-79f7-4c6e-91e6-48ca516b83bf",
-          "packageName": "Automation Map",
-          "summary": "Automation Map: updated."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:0400815532e494bfba0b94a3",
-          "observedAt": "2026-09-06T01:50:42Z",
-          "observedCommit": null,
-          "packageId": "hpm:09e55dc6-79f7-4c6e-91e6-48ca516b83bf",
-          "packageName": "Automation Map",
-          "summary": "Automation Map: updated."
-        },
-        {
-          "category": "Convenience",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:fbbccb511601a7dc3a376b98",
-          "observedAt": "2026-09-09T02:04:35Z",
-          "observedCommit": null,
-          "packageId": "hpm:4c666d00-1c4c-44ec-bd30-f3b6a9645374",
-          "packageName": "Presence Manager",
-          "summary": "Presence Manager: updated."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:d4c4e113bc708145bcf7b8cf",
-          "observedAt": "2026-09-13T07:29:20Z",
-          "observedCommit": null,
-          "packageId": "hpm:09e55dc6-79f7-4c6e-91e6-48ca516b83bf",
-          "packageName": "Automation Map",
-          "summary": "Automation Map: updated."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:04264ef2f0876aa4090b26ba",
-          "observedAt": "2026-09-15T02:22:29Z",
-          "observedCommit": null,
-          "packageId": "hpm:09e55dc6-79f7-4c6e-91e6-48ca516b83bf",
-          "packageName": "Automation Map",
-          "summary": "Automation Map: updated."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "DECLARED_DEFINITIONS_CHANGED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:4c82ecdc78080448f4199a73",
-          "observedAt": "2026-09-16T03:36:32Z",
-          "observedCommit": null,
-          "packageId": "hpm:09e55dc6-79f7-4c6e-91e6-48ca516b83bf",
-          "packageName": "Automation Map",
-          "summary": "Automation Map: changed declared definitions."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:ae2188cb8819b3fdb8fbc226",
-          "observedAt": "2026-09-17T02:20:10Z",
-          "observedCommit": null,
-          "packageId": "hpm:09e55dc6-79f7-4c6e-91e6-48ca516b83bf",
-          "packageName": "Automation Map",
-          "summary": "Automation Map: updated."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:76db94719a1210b1fb01b3d5",
-          "observedAt": "2026-10-02T05:55:04Z",
-          "observedCommit": null,
-          "packageId": "hpm:09e55dc6-79f7-4c6e-91e6-48ca516b83bf",
-          "packageName": "Automation Map",
-          "summary": "Automation Map: updated."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:2ce5f679a37c22152bea902d",
-          "observedAt": "2026-10-11T06:02:51Z",
-          "observedCommit": null,
-          "packageId": "hpm:09e55dc6-79f7-4c6e-91e6-48ca516b83bf",
-          "packageName": "Automation Map",
-          "summary": "Automation Map: updated."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:322b94325c4d09b4396ccd98",
-          "observedAt": "2026-10-17T04:43:20Z",
-          "observedCommit": null,
-          "packageId": "hpm:09e55dc6-79f7-4c6e-91e6-48ca516b83bf",
-          "packageName": "Automation Map",
-          "summary": "Automation Map: updated."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:86d8848a763201d8b7e30147",
-          "observedAt": "2026-10-22T05:05:54Z",
-          "observedCommit": null,
-          "packageId": "hpm:09e55dc6-79f7-4c6e-91e6-48ca516b83bf",
-          "packageName": "Automation Map",
-          "summary": "Automation Map: updated."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:01dda701cd06204ff0fb2735",
-          "observedAt": "2026-11-02T06:30:15Z",
-          "observedCommit": null,
-          "packageId": "hpm:09e55dc6-79f7-4c6e-91e6-48ca516b83bf",
-          "packageName": "Automation Map",
-          "summary": "Automation Map: updated."
-        },
-        {
-          "category": "Integrations",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:63f3245f631d24870ec3ca3d",
-          "observedAt": "2026-11-22T07:08:54Z",
-          "observedCommit": null,
-          "packageId": "manifest:39dad940d5c0acdc5e19",
-          "packageName": "LIFX Light Manager",
-          "summary": "LIFX Light Manager: updated."
-        },
-        {
-          "category": "Automations",
-          "changeTypes": [
-            "ADDED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:16b6a026d6961fab9a9d27a3",
-          "observedAt": "2026-11-22T10:55:07Z",
-          "observedCommit": null,
-          "packageId": "hpm:4d7a2e91-0c35-4b8f-a6e2-9f1c3b5d7e80",
-          "packageName": "HAI Engine",
-          "summary": "HAI Engine: added."
-        },
-        {
-          "category": "Convenience",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:050a05f236e5233d2c4c0165",
-          "observedAt": "2026-11-24T10:09:50Z",
-          "observedCommit": null,
-          "packageId": "hpm:4c666d00-1c4c-44ec-bd30-f3b6a9645374",
-          "packageName": "Presence Manager",
-          "summary": "Presence Manager: updated."
-        },
-        {
-          "category": "Convenience",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:4b74cbcbf39820dcf9fe5506",
-          "observedAt": "2026-12-04T01:15:51Z",
-          "observedCommit": null,
-          "packageId": "hpm:4c666d00-1c4c-44ec-bd30-f3b6a9645374",
-          "packageName": "Presence Manager",
-          "summary": "Presence Manager: updated."
-        },
-        {
-          "category": "Automations",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:2ca5e10ed509e8e1ba51d65c",
-          "observedAt": "2026-12-05T08:06:37Z",
-          "observedCommit": null,
-          "packageId": "hpm:4d7a2e91-0c35-4b8f-a6e2-9f1c3b5d7e80",
-          "packageName": "HAI Engine",
-          "summary": "HAI Engine: updated."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:c3667def449ec7dbe169654f",
-          "observedAt": "2026-12-05T08:06:37Z",
-          "observedCommit": null,
-          "packageId": "hpm:09e55dc6-79f7-4c6e-91e6-48ca516b83bf",
-          "packageName": "Automation Map",
-          "summary": "Automation Map: updated."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:97f94aa0accefa0a4f5b8acf",
-          "observedAt": "2026-12-06T07:53:12Z",
-          "observedCommit": null,
-          "packageId": "hpm:09e55dc6-79f7-4c6e-91e6-48ca516b83bf",
-          "packageName": "Automation Map",
-          "summary": "Automation Map: updated."
-        },
-        {
-          "category": "Automations",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:c39fc31c09bee04f0d390fcd",
-          "observedAt": "2026-12-06T07:53:12Z",
-          "observedCommit": null,
-          "packageId": "hpm:4d7a2e91-0c35-4b8f-a6e2-9f1c3b5d7e80",
-          "packageName": "HAI Engine",
-          "summary": "HAI Engine: updated."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:29e0f8ef7590eb0401ab3a70",
-          "observedAt": "2026-12-07T08:39:21Z",
-          "observedCommit": null,
-          "packageId": "hpm:09e55dc6-79f7-4c6e-91e6-48ca516b83bf",
-          "packageName": "Automation Map",
-          "summary": "Automation Map: updated."
-        },
-        {
-          "category": "Automations",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:59fa33a703d96929ea55ab26",
-          "observedAt": "2026-12-09T11:45:08Z",
-          "observedCommit": null,
-          "packageId": "hpm:4d7a2e91-0c35-4b8f-a6e2-9f1c3b5d7e80",
-          "packageName": "HAI Engine",
-          "summary": "HAI Engine: updated."
-        },
-        {
-          "category": "Automations",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:b253c847354a29f25ed9fe13",
-          "observedAt": "2026-12-13T13:40:35Z",
-          "observedCommit": null,
-          "packageId": "hpm:4d7a2e91-0c35-4b8f-a6e2-9f1c3b5d7e80",
-          "packageName": "HAI Engine",
-          "summary": "HAI Engine: updated."
-        },
-        {
-          "category": "Integrations",
-          "changeTypes": [
-            "ADDED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:19f6b3996a03f496e988aba6",
-          "observedAt": "2026-12-14T14:35:07Z",
-          "observedCommit": null,
-          "packageId": "hpm:19396af4-e594-4a02-a644-78d1281b8b39",
-          "packageName": "Orbit B-hyve",
-          "summary": "Orbit B-hyve: added."
-        },
-        {
-          "category": "Automations",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:ba28db20b1882863e99f3680",
-          "observedAt": "2026-12-14T14:35:07Z",
-          "observedCommit": null,
-          "packageId": "hpm:4d7a2e91-0c35-4b8f-a6e2-9f1c3b5d7e80",
-          "packageName": "HAI Engine",
-          "summary": "HAI Engine: updated."
-        },
-        {
-          "category": "Automations",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:39b8c0ffeb19715546668a34",
-          "observedAt": "2026-12-16T11:51:13Z",
-          "observedCommit": null,
-          "packageId": "hpm:4d7a2e91-0c35-4b8f-a6e2-9f1c3b5d7e80",
-          "packageName": "HAI Engine",
-          "summary": "HAI Engine: updated."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:338b7b9c0cdfa5b6b046db53",
-          "observedAt": "2026-12-17T06:13:58Z",
-          "observedCommit": null,
-          "packageId": "hpm:09e55dc6-79f7-4c6e-91e6-48ca516b83bf",
-          "packageName": "Automation Map",
-          "summary": "Automation Map: updated."
-        },
-        {
-          "category": "Automations",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:a0ed8d59d4af353079e5919b",
-          "observedAt": "2026-12-17T06:13:58Z",
-          "observedCommit": null,
-          "packageId": "hpm:4d7a2e91-0c35-4b8f-a6e2-9f1c3b5d7e80",
-          "packageName": "HAI Engine",
-          "summary": "HAI Engine: updated."
-        },
-        {
-          "category": "Integrations",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:0a35b3c497924356fd7c5d3c",
-          "observedAt": "2026-12-19T05:31:37Z",
-          "observedCommit": null,
-          "packageId": "manifest:39dad940d5c0acdc5e19",
-          "packageName": "LIFX Light Manager",
-          "summary": "LIFX Light Manager: updated."
-        }
-      ],
-      "appCount": 7,
-      "categories": [
-        {
-          "name": "Automations",
-          "packageCount": 1
-        },
-        {
-          "name": "Convenience",
-          "packageCount": 1
-        },
-        {
-          "name": "Integrations",
-          "packageCount": 2
-        },
-        {
-          "name": "Notifications",
-          "packageCount": 1
-        },
-        {
-          "name": "Utility",
-          "packageCount": 1
-        }
-      ],
-      "currentPackageCount": 6,
-      "currentRank": 42,
-      "driverCount": 10,
-      "id": "contributor:eeb2e858a103a96d7ff9",
-      "name": "Gordon Thelander",
-      "observedActivityCount": 37,
-      "packages": [
-        {
-          "appCount": 1,
-          "category": "Utility",
-          "communityUrl": "https://community.hubitat.com/t/release-hubitat-automation-map/165524",
-          "documentationUrl": "https://github.com/GordonThelander/hubitat-automation-map/blob/main/README.md",
-          "driverCount": 0,
-          "id": "hpm:09e55dc6-79f7-4c6e-91e6-48ca516b83bf",
-          "manifestUrl": "https://raw.githubusercontent.com/GordonThelander/hubitat-automation-map/main/packageManifest.json",
-          "name": "Automation Map",
-          "publisherDate": "2026-11-01",
-          "repositoryUrl": "https://raw.githubusercontent.com/GordonThelander/hubitat-LIFX-Light-Manager/main/repository.json",
-          "version": "2.4.69"
-        },
-        {
-          "appCount": 0,
-          "category": "Notifications",
-          "communityUrl": "https://community.hubitat.com/t/gmail-notification-gateway/164723",
-          "documentationUrl": "https://github.com/GordonThelander/hubitat-gmail-notification-gateway/blob/main/README.md",
-          "driverCount": 1,
-          "id": "hpm:d94eea6f-1314-4921-9f87-04971b3f9279",
-          "manifestUrl": "https://raw.githubusercontent.com/GordonThelander/hubitat-gmail-notification-gateway/main/packageManifest.json",
-          "name": "Gmail Notification Gateway",
-          "publisherDate": "2026-08-08",
-          "repositoryUrl": "https://raw.githubusercontent.com/GordonThelander/hubitat-LIFX-Light-Manager/main/repository.json",
-          "version": "1.2.0"
-        },
-        {
-          "appCount": 4,
-          "category": "Automations",
-          "communityUrl": "https://community.hubitat.com/t/release-hai-engine-automation-rules-in-plain-words-with-a-browser-editor/167631",
-          "documentationUrl": "https://github.com/GordonThelander/HAI-Engine/blob/main/docs/user-guide.md",
-          "driverCount": 0,
-          "id": "hpm:4d7a2e91-0c35-4b8f-a6e2-9f1c3b5d7e80",
-          "manifestUrl": "https://raw.githubusercontent.com/GordonThelander/HAI-Engine/main/packageManifest.json",
-          "name": "HAI Engine",
-          "publisherDate": "2026-12-17",
-          "repositoryUrl": "https://raw.githubusercontent.com/GordonThelander/hubitat-LIFX-Light-Manager/main/repository.json",
-          "version": "1.0.8"
-        },
-        {
-          "appCount": 1,
-          "category": "Integrations",
-          "communityUrl": null,
-          "documentationUrl": null,
-          "driverCount": 5,
-          "id": "manifest:39dad940d5c0acdc5e19",
-          "manifestUrl": "https://raw.githubusercontent.com/GordonThelander/hubitat-LIFX-Light-Manager/main/packageManifest.json",
-          "name": "LIFX Light Manager",
-          "publisherDate": "2026-12-19",
-          "repositoryUrl": "https://raw.githubusercontent.com/GordonThelander/hubitat-LIFX-Light-Manager/main/repository.json",
-          "version": "1.6.14"
-        },
-        {
-          "appCount": 0,
-          "category": "Integrations",
-          "communityUrl": "https://community.hubitat.com/t/release-orbit-b-hyve/168100",
-          "documentationUrl": "https://github.com/GordonThelander/hubitat-bhyve/blob/main/README.md",
-          "driverCount": 2,
-          "id": "hpm:19396af4-e594-4a02-a644-78d1281b8b39",
-          "manifestUrl": "https://raw.githubusercontent.com/GordonThelander/hubitat-bhyve/main/packageManifest.json",
-          "name": "Orbit B-hyve",
-          "publisherDate": "2026-12-13",
-          "repositoryUrl": "https://raw.githubusercontent.com/GordonThelander/hubitat-LIFX-Light-Manager/main/repository.json",
-          "version": "1.0.3"
-        },
-        {
-          "appCount": 1,
-          "category": "Convenience",
-          "communityUrl": "https://community.hubitat.com/",
-          "documentationUrl": "https://github.com/GordonThelander/hubitat-Presence-Manager",
-          "driverCount": 2,
-          "id": "hpm:4c666d00-1c4c-44ec-bd30-f3b6a9645374",
-          "manifestUrl": "https://raw.githubusercontent.com/GordonThelander/hubitat-Presence-Manager/main/packageManifest.json",
-          "name": "Presence Manager",
-          "publisherDate": "2026-12-03",
-          "repositoryUrl": "https://raw.githubusercontent.com/GordonThelander/hubitat-LIFX-Light-Manager/main/repository.json",
-          "version": "5.2.1"
         }
       ]
     },
@@ -34393,6 +34490,52 @@ window.CONTRIBUTOR_ACTIVITY = {
         {
           "category": "Integrations",
           "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:82c0f25a0c2f6d67aa9577ef",
+          "observedAt": "2026-12-21T05:57:38Z",
+          "observedCommit": null,
+          "packageId": "manifest:0b47a2c0fca4c3bc885a",
+          "packageName": "Harmony-NG Hub Parent",
+          "summary": "Harmony-NG Hub Parent: added."
+        }
+      ],
+      "appCount": 0,
+      "categories": [
+        {
+          "name": "Integrations",
+          "packageCount": 1
+        }
+      ],
+      "currentPackageCount": 1,
+      "currentRank": 247,
+      "driverCount": 1,
+      "id": "contributor:841e9ea5dd885feee4f0",
+      "name": "shadowjig",
+      "observedActivityCount": 1,
+      "packages": [
+        {
+          "appCount": 0,
+          "category": "Integrations",
+          "communityUrl": null,
+          "documentationUrl": "https://github.com/shadowjig/shadowjig-hubitat-integrations/blob/main/drivers/harmony-ng-hubitat/README.md",
+          "driverCount": 1,
+          "id": "manifest:0b47a2c0fca4c3bc885a",
+          "manifestUrl": "https://raw.githubusercontent.com/shadowjig/shadowjig-hubitat-integrations/main/drivers/harmony-ng-hubitat/packageManifest.json",
+          "name": "Harmony-NG Hub Parent",
+          "publisherDate": "2026-12-20",
+          "repositoryUrl": "https://raw.githubusercontent.com/shadowjig/shadowjig-hubitat-integrations/main/repository.json",
+          "version": "1.0.0"
+        }
+      ]
+    },
+    {
+      "activity": [
+        {
+          "category": "Integrations",
+          "changeTypes": [
             "DECLARED_DEFINITIONS_CHANGED",
             "SOURCE_LOCATION_CHANGED",
             "UPDATED"
@@ -34460,7 +34603,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 247,
+      "currentRank": 248,
       "driverCount": 68,
       "id": "contributor:45735072cb5a4e1fb32b",
       "name": "ShellyUSA, Daniel Winks",
@@ -34506,7 +34649,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 248,
+      "currentRank": 249,
       "driverCount": 1,
       "id": "contributor:84a41b081d41fa54529d",
       "name": "signal15",
@@ -34537,7 +34680,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 249,
+      "currentRank": 250,
       "driverCount": 1,
       "id": "contributor:9a379d8493ec287521d5",
       "name": "SORS",
@@ -34584,7 +34727,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 250,
+      "currentRank": 251,
       "driverCount": 30,
       "id": "contributor:1737c8cdf203372ca660",
       "name": "Steven Barcus",
@@ -34615,7 +34758,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 251,
+      "currentRank": 252,
       "driverCount": 3,
       "id": "contributor:680be587ba5a94d69204",
       "name": "Steven Dale",
@@ -34646,7 +34789,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 252,
+      "currentRank": 253,
       "driverCount": 0,
       "id": "contributor:f0065c1f45bf6b1d5d58",
       "name": "Taylor Vierrether",
@@ -34677,7 +34820,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 253,
+      "currentRank": 254,
       "driverCount": 1,
       "id": "contributor:4b3cb752336fd2bd01a2",
       "name": "Terrel Allen",
@@ -34723,7 +34866,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 254,
+      "currentRank": 255,
       "driverCount": 5,
       "id": "contributor:96c859134b5d1c13a528",
       "name": "Thaeropath (based on Vyrolan's iAqualink-Hubitat)",
@@ -34754,7 +34897,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 255,
+      "currentRank": 256,
       "driverCount": 0,
       "id": "contributor:8ee4ab3e718eeb57eeae",
       "name": "TheBearMay",
@@ -34800,7 +34943,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 256,
+      "currentRank": 257,
       "driverCount": 1,
       "id": "contributor:70e9f5530d45c42c4744",
       "name": "TheCase",
@@ -34831,7 +34974,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 257,
+      "currentRank": 258,
       "driverCount": 0,
       "id": "contributor:7d5afc77b7d9fd6886a3",
       "name": "TheDanHealy",
@@ -34862,7 +35005,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 258,
+      "currentRank": 259,
       "driverCount": 2,
       "id": "contributor:aded9e2c5c57232eae75",
       "name": "Thomas Howard",
@@ -34893,7 +35036,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 259,
+      "currentRank": 260,
       "driverCount": 3,
       "id": "contributor:11674668553ffcc8770c",
       "name": "tinkorswim",
@@ -34967,7 +35110,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 260,
+      "currentRank": 261,
       "driverCount": 3,
       "id": "contributor:35dc5aff06542b2c6a54",
       "name": "Tobey Ljungberg",
@@ -34998,7 +35141,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 261,
+      "currentRank": 262,
       "driverCount": 6,
       "id": "contributor:f79b56140024d7668fa8",
       "name": "Todd",
@@ -35029,7 +35172,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 262,
+      "currentRank": 263,
       "driverCount": 1,
       "id": "contributor:bd2f6cbc2a8bc5dfec77",
       "name": "TR-Systems",
@@ -35060,7 +35203,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 263,
+      "currentRank": 264,
       "driverCount": 1,
       "id": "contributor:fe417dbbfca8a5140013",
       "name": "Travis Tomka",
@@ -35162,7 +35305,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 264,
+      "currentRank": 265,
       "driverCount": 1,
       "id": "contributor:2e46c4122819bb72fd5c",
       "name": "Trunzoc/Sleuth",
@@ -35193,7 +35336,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 265,
+      "currentRank": 266,
       "driverCount": 1,
       "id": "contributor:c0169b8774e9ef9eb1c9",
       "name": "uDevel",
@@ -35224,7 +35367,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 266,
+      "currentRank": 267,
       "driverCount": 0,
       "id": "contributor:0d7795bd85122e9c9ea5",
       "name": "UltronOfSpace",
@@ -35255,7 +35398,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 267,
+      "currentRank": 268,
       "driverCount": 1,
       "id": "contributor:3cfe986a247c5ae9cd27",
       "name": "Victor Santana",
@@ -35315,7 +35458,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 268,
+      "currentRank": 269,
       "driverCount": 1,
       "id": "contributor:43e3c3b9a75a2dd734a3",
       "name": "viertaxa",
@@ -35346,7 +35489,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 269,
+      "currentRank": 270,
       "driverCount": 1,
       "id": "contributor:0fc0469097552eede65b",
       "name": "Vincent van Didden",
@@ -35377,7 +35520,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 270,
+      "currentRank": 271,
       "driverCount": 5,
       "id": "contributor:ca4823a0a208aa6ab9ea",
       "name": "Vyrolan",
@@ -35408,7 +35551,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 271,
+      "currentRank": 272,
       "driverCount": 1,
       "id": "contributor:10b1e9e1c48029622d09",
       "name": "WalksOnAir",
@@ -35439,7 +35582,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 272,
+      "currentRank": 273,
       "driverCount": 3,
       "id": "contributor:7d9c33a19dcfd53b7eac",
       "name": "WarlockWeary + Claude AI + ChatGPT + Grok",
@@ -35499,7 +35642,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 273,
+      "currentRank": 274,
       "driverCount": 1,
       "id": "contributor:9fea13bdd5881e51b7bc",
       "name": "waterboysh",
@@ -35587,7 +35730,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 274,
+      "currentRank": 275,
       "driverCount": 2,
       "id": "contributor:6db542f5b830daa06a83",
       "name": "WBEVAN",
@@ -35709,7 +35852,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 275,
+      "currentRank": 276,
       "driverCount": 41,
       "id": "contributor:bd0f62eeeda2c2cbcd20",
       "name": "ymerj",
@@ -35740,7 +35883,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 276,
+      "currentRank": 277,
       "driverCount": 2,
       "id": "contributor:a3f57f1ce6aff5b0d6c6",
       "name": "Yonatan Striem Amit",
@@ -35771,7 +35914,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 277,
+      "currentRank": 278,
       "driverCount": 1,
       "id": "contributor:045e192d454d71c69590",
       "name": "Zac Shenker",
@@ -36019,14 +36162,14 @@ window.CONTRIBUTOR_ACTIVITY = {
       "packages": []
     }
   ],
-  "currentContributorCount": 277,
-  "currentPackageCount": 1018,
+  "currentContributorCount": 278,
+  "currentPackageCount": 1020,
   "dataset": "contributor-activity",
   "history": {
-    "attributedEventCount": 1203,
-    "eventCount": 1201,
+    "attributedEventCount": 1210,
+    "eventCount": 1208,
     "firstObservedAt": "2026-08-13T08:50:24Z",
-    "lastObservedAt": "2026-12-20T05:23:06Z"
+    "lastObservedAt": "2026-12-21T05:57:38Z"
   },
   "method": {
     "aliases": "not merged without explicit reviewed evidence",
@@ -36037,10 +36180,10 @@ window.CONTRIBUTOR_ACTIVITY = {
     "publisherDates": "publisher-declared package release dates, shown separately from observed activity",
     "ranking": "unique packages in the current successful community package snapshot"
   },
-  "observedContributorCount": 282,
-  "rankedPackageCount": 1016,
+  "observedContributorCount": 283,
+  "rankedPackageCount": 1018,
   "schemaVersion": "1.0",
-  "snapshotGenerated": "2026-12-20T05:23:06Z",
+  "snapshotGenerated": "2026-12-21T05:57:38Z",
   "sources": {
     "changes": "package_changes.json",
     "definitions": "definitions.json",

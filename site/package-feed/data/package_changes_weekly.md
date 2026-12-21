@@ -1,9 +1,16 @@
 # HPM package changes - weekly digest
 
-Latest observation: `2026-12-20T05:23:06Z`.
+Latest observation: `2026-12-21T05:57:38Z`.
 
-**82 package change(s):** added 17, broken 2, declared definitions changed 15, manifest changed 4, restored 2, source location changed 7, updated 52
+**84 package change(s):** added 18, broken 2, declared definitions changed 15, manifest changed 4, restored 2, source location changed 7, updated 53
 
+- [Tuya Zigbee Valve: updated.](https://raw.githubusercontent.com/kkossev/Hubitat/development/Drivers/Tuya%20Zigbee%20Valve/packageManifest.json)
+- [Roborock Integration: updated.](https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Roborock%20Integration/packageManifest.json)
+- [MyAir (Advantage Air): added.](https://raw.githubusercontent.com/GordonThelander/hubitat-myair/main/packageManifest.json)
+- [Hub Inspector: updated.](https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/HubInspector/packageManifest.json)
+- [Harmony-NG Hub Parent: added.](https://raw.githubusercontent.com/shadowjig/shadowjig-hubitat-integrations/main/drivers/harmony-ng-hubitat/packageManifest.json)
+- [Aqara P100 Multi-State Sensor: updated.](https://raw.githubusercontent.com/kkossev/Hubitat/development/Drivers/Aqara%20P100%20Multi-State%20Sensor/packageManifest.json)
+- [Ambient Weather Station: updated.](https://raw.githubusercontent.com/KurtSanders/STAmbientWeather/master/hubitat/packageManifest.json)
 - [iAqualink Enhanced (Thaeropath): added.](https://raw.githubusercontent.com/thaeropath/iaqualink-hubitat-integration/main/packageManifest.json)
 - [Zigbee Driver for Sinope device: changed declared definitions.](https://raw.githubusercontent.com/sacua/SinopeDriverHubitat/main/drivers/packageManifest.json)
 - [Third Reality Custom Drivers: updated, changed source location, changed declared definitions.](https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/third_reality_custom_drivers_packaging/packageManifest.json)
@@ -81,10 +88,5 @@ Latest observation: `2026-12-20T05:23:06Z`.
 - [Home Assistant Device Bridge: updated, changed source location, changed declared definitions.](https://raw.githubusercontent.com/ymerj/HE-HA-control/main/packageManifest.json)
 - [HAI Engine: updated.](https://raw.githubusercontent.com/GordonThelander/HAI-Engine/main/packageManifest.json)
 - [BigTalker3-DEV: added.](https://raw.githubusercontent.com/rayzurbock/BigTalker3/main/packageManifest-DEV.json)
-- [Pioneer Mini-Split Local: updated.](https://raw.githubusercontent.com/signal15/tuya-minisplit-hubitat/main/hubitat/packageManifest.json)
-- [MCP Rule Server: updated.](https://raw.githubusercontent.com/kingpanther13/Hubitat-local-MCP-server/main/packageManifest.json)
-- [HAI Engine: updated.](https://raw.githubusercontent.com/GordonThelander/HAI-Engine/main/packageManifest.json)
-- [Aqara MCCGQ11LM Door and Window Sensor: added.](https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/drivers/aqara/mccgq11lm/packageManifest.json)
-- [Android TV Remote: updated.](https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/androidtv/packageManifest.json)
 
 [Browse the complete changelog](https://github.com/GordonThelander/HPM_Manifest_Crawl/tree/main/site/package-feed)

@@ -3,7 +3,7 @@ window.NETWORK_EVIDENCE = {
     "BOTH": 189,
     "CLOUD": 284,
     "INSUFFICIENT": 328,
-    "LAN": 217
+    "LAN": 219
   },
   "dataset": "network-evidence-guide",
   "method": {
@@ -13,7 +13,7 @@ window.NETWORK_EVIDENCE = {
     "observed": "literal external hosts after a source definition and Hubitat LAN primitives found by bounded static analysis",
     "reviewed": "Automation Map dependency conclusions matched using its reviewed rules"
   },
-  "packageCount": 1018,
+  "packageCount": 1020,
   "packages": [
     {
       "author": "Jo Rhett",
@@ -8685,6 +8685,33 @@ window.NETWORK_EVIDENCE = {
       ]
     },
     {
+      "author": "shadowjig",
+      "category": "Integrations",
+      "classification": "LAN",
+      "communityUrl": null,
+      "declared": {
+        "cloudTag": false,
+        "lanTag": true
+      },
+      "description": "Control Harmony-NG activities from Hubitat using automatically discovered child switches.",
+      "documentationUrl": "https://github.com/shadowjig/shadowjig-hubitat-integrations/blob/main/drivers/harmony-ng-hubitat/README.md",
+      "id": "manifest:0b47a2c0fca4c3bc885a",
+      "manifestUrl": "https://raw.githubusercontent.com/shadowjig/shadowjig-hubitat-integrations/main/drivers/harmony-ng-hubitat/packageManifest.json",
+      "name": "Harmony-NG Hub Parent",
+      "observed": {
+        "externalHosts": [],
+        "lanPrimitives": [],
+        "sourceFilesAnalysed": 1,
+        "urlLiteralCount": 2
+      },
+      "reviewed": [],
+      "tags": [
+        "IR & RF",
+        "LAN",
+        "Multimedia"
+      ]
+    },
+    {
       "author": "Jeff Lupien",
       "category": "Integrations",
       "classification": "INSUFFICIENT",
@@ -16875,6 +16902,32 @@ window.NETWORK_EVIDENCE = {
       "reviewed": [],
       "tags": [
         "Presence & Location"
+      ]
+    },
+    {
+      "author": "Gordon Thelander",
+      "category": "Integrations",
+      "classification": "LAN",
+      "communityUrl": null,
+      "declared": {
+        "cloudTag": false,
+        "lanTag": true
+      },
+      "description": "Controls an Advantage Air MyAir ducted aircon over your own network through the MyAir wall tablet's local API, no cloud account. A setup app finds the tablet; the aircon works as a thermostat, each zone as a dimmer (damper opening), with two-way updates and offline detection.",
+      "documentationUrl": "https://github.com/GordonThelander/hubitat-myair#readme",
+      "id": "manifest:318ac10f51ed3d06c73c",
+      "manifestUrl": "https://raw.githubusercontent.com/GordonThelander/hubitat-myair/main/packageManifest.json",
+      "name": "MyAir (Advantage Air)",
+      "observed": {
+        "externalHosts": [],
+        "lanPrimitives": [],
+        "sourceFilesAnalysed": 3,
+        "urlLiteralCount": 9
+      },
+      "reviewed": [],
+      "tags": [
+        "Climate Control",
+        "LAN"
       ]
     },
     {
@@ -26511,7 +26564,7 @@ window.NETWORK_EVIDENCE = {
           "SEND_HUB_COMMAND"
         ],
         "sourceFilesAnalysed": 1,
-        "urlLiteralCount": 17
+        "urlLiteralCount": 19
       },
       "reviewed": [],
       "tags": [
@@ -30686,5 +30739,5 @@ window.NETWORK_EVIDENCE = {
     }
   ],
   "schemaVersion": "1.0",
-  "snapshotGenerated": "2026-12-20T05:23:06Z"
+  "snapshotGenerated": "2026-12-21T05:57:38Z"
 };

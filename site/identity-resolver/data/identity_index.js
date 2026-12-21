@@ -1557,7 +1557,7 @@ window.IDENTITY_INDEX = {
     }
   ],
   "dataset": "identity-resolver",
-  "definitionCount": 2516,
+  "definitionCount": 2520,
   "definitions": [
     {
       "id": "definition:00e3747a40065d2c0645",
@@ -7868,6 +7868,26 @@ window.IDENTITY_INDEX = {
         "name": "Hubitat Alarm.com Panel"
       },
       "sourceUrl": "https://raw.githubusercontent.com/schwark/hubitatADC/master/adc-manager-app.groovy"
+    },
+    {
+      "id": "definition:8485f63e9b4dfe6fa22a",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "MyAir Setup",
+          "namespace": "Hubitat Integrations"
+        }
+      ],
+      "kind": "APP",
+      "package": {
+        "author": "Gordon Thelander",
+        "communityUrl": null,
+        "documentationUrl": "https://github.com/GordonThelander/hubitat-myair#readme",
+        "id": "manifest:318ac10f51ed3d06c73c",
+        "manifestUrl": "https://raw.githubusercontent.com/GordonThelander/hubitat-myair/main/packageManifest.json",
+        "name": "MyAir (Advantage Air)"
+      },
+      "sourceUrl": "https://raw.githubusercontent.com/GordonThelander/hubitat-myair/main/apps/myair-setup.groovy"
     },
     {
       "id": "definition:8629e796479ff0d0fec3",
@@ -23218,6 +23238,26 @@ window.IDENTITY_INDEX = {
         "name": "Light Security Monitor"
       },
       "sourceUrl": "https://raw.githubusercontent.com/Warlock-Weary/Light.Security.Monitor/main/drivers/lsm-button-driver.groovy"
+    },
+    {
+      "id": "definition:437f437870180e76c141",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "MyAir Aircon",
+          "namespace": "Hubitat Integrations"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Gordon Thelander",
+        "communityUrl": null,
+        "documentationUrl": "https://github.com/GordonThelander/hubitat-myair#readme",
+        "id": "manifest:318ac10f51ed3d06c73c",
+        "manifestUrl": "https://raw.githubusercontent.com/GordonThelander/hubitat-myair/main/packageManifest.json",
+        "name": "MyAir (Advantage Air)"
+      },
+      "sourceUrl": "https://raw.githubusercontent.com/GordonThelander/hubitat-myair/main/drivers/myair-aircon.groovy"
     },
     {
       "id": "definition:43802f0350b57506cfed",
@@ -38655,6 +38695,26 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://github.com/Mavrrick/Hubitat-by-Mavrrick/raw/main/Govee/v2/Mavrrick.Goveev2CeilingFanDriver.groovy"
     },
     {
+      "id": "definition:a49ec30fc0d589e314db",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "MyAir Zone",
+          "namespace": "Hubitat Integrations"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Gordon Thelander",
+        "communityUrl": null,
+        "documentationUrl": "https://github.com/GordonThelander/hubitat-myair#readme",
+        "id": "manifest:318ac10f51ed3d06c73c",
+        "manifestUrl": "https://raw.githubusercontent.com/GordonThelander/hubitat-myair/main/packageManifest.json",
+        "name": "MyAir (Advantage Air)"
+      },
+      "sourceUrl": "https://raw.githubusercontent.com/GordonThelander/hubitat-myair/main/drivers/myair-zone.groovy"
+    },
+    {
       "id": "definition:a4d8ece6184750524815",
       "identities": [
         {
@@ -53005,6 +53065,26 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://raw.githubusercontent.com/tmastersmart/hubitat-code/main/smartthings-multiswitch-v3-samjin.groovy"
     },
     {
+      "id": "definition:fc447ee546d76757829d",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "Harmony-NG Hub Parent",
+          "namespace": "shadowjig"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "shadowjig",
+        "communityUrl": null,
+        "documentationUrl": "https://github.com/shadowjig/shadowjig-hubitat-integrations/blob/main/drivers/harmony-ng-hubitat/README.md",
+        "id": "manifest:0b47a2c0fca4c3bc885a",
+        "manifestUrl": "https://raw.githubusercontent.com/shadowjig/shadowjig-hubitat-integrations/main/drivers/harmony-ng-hubitat/packageManifest.json",
+        "name": "Harmony-NG Hub Parent"
+      },
+      "sourceUrl": "https://raw.githubusercontent.com/shadowjig/shadowjig-hubitat-integrations/main/drivers/harmony-ng-hubitat/harmony-ng-hub-parent.groovy"
+    },
+    {
       "id": "definition:fc5567fac8de0680d636",
       "identities": [
         {
@@ -53443,5 +53523,5 @@ window.IDENTITY_INDEX = {
     "uploadsHubInventory": false
   },
   "schemaVersion": "1.0",
-  "snapshotGenerated": "2026-12-20T05:23:06Z"
+  "snapshotGenerated": "2026-12-21T05:57:38Z"
 };
