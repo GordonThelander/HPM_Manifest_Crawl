@@ -1,26 +1,26 @@
 # HPM package health summary
 
-Snapshot: `2026-12-21T05:57:38Z`
+Snapshot: `2026-12-22T06:53:43Z`
 
 These are factual crawl observations, not package quality, safety, or abandonment scores.
 
 ## Current observations
 
-- Failing: **211**
-- Passing: **499**
-- Warning: **310**
+- Failing: **212**
+- Passing: **494**
+- Warning: **324**
 
 ## Changes since the previous successful snapshot
 
-- Baseline: **2**
+- Baseline: **10**
+- New Failure: **1**
 - Persistent Failure: **211**
-- Restored: **1**
-- Unchanged: **806**
+- Unchanged: **808**
 
 ## Introduced and resolved failures
 
 | Change | Package | Author | Evidence |
 | --- | --- | --- | --- |
-| RESTORED | Switch Dashboard | Mattias Fornander (@mfornander) | No current failure |
+| NEW_FAILURE | Switch Bindings | Joel Wetzel | communityReachability |
 
 A request failure can be transient. Persistent status means the same package was observed failing in consecutive successful snapshots; it does not prove that the project is unmaintained.

@@ -4,7 +4,7 @@
     "browserOnly": true,
     "uploadsHubInventory": false
   },
-  "recordCount": 525,
+  "recordCount": 527,
   "records": [
     {
       "author": null,
@@ -3199,6 +3199,40 @@
       "summary": "App originally written for Lightify Garden spots to allow color cycling and user selectable times, comes on automatically as sunset etc. but works with any color lights, can also set colors for holidays"
     },
     {
+      "author": "kwon2288",
+      "authority": "HPM_PACKAGE",
+      "definitionIdentities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "Navien Smart 숙면매트 (Connector)",
+          "namespace": "kwon2288"
+        }
+      ],
+      "displayName": "Navien Smart Mat (On-Hub)",
+      "evidenceChecks": {
+        "communityLink": "MISSING",
+        "definitionIdentity": "MATCH",
+        "documentationLink": "PRESENT",
+        "httpsTransport": "PASS",
+        "manifestFetch": "PASS",
+        "sourceFetch": "PASS"
+      },
+      "id": "hpm:2a231b66-e96b-5369-862c-0c5d3c95daba",
+      "kind": "APP",
+      "lifecycleFlags": [],
+      "links": {
+        "documentation": "https://github.com/kwon2288/hubitat-driver/tree/main/navien-mate",
+        "source": "https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/navien-mate/onhub-mode/apps/navien-mate-connector.groovy"
+      },
+      "networkEvidence": {
+        "classification": "INSUFFICIENT",
+        "reviewed": false
+      },
+      "packageName": "Navien Smart Mat (On-Hub)",
+      "qualityFlags": [],
+      "summary": "Navien smart sleep mat via the Navien cloud, app + drivers only (no Docker bridge). Uses an unofficial cloud API. Korea-only service."
+    },
+    {
       "author": "Ryan Elliott",
       "authority": "HPM_PACKAGE",
       "definitionIdentities": [
@@ -3671,6 +3705,40 @@
       "packageName": "Zen32 LED Coordinator",
       "qualityFlags": [],
       "summary": "Syncs Zooz ZEN32 scene controller button LEDs with the state of other devices (switches, plugs, anything on/off). Per-button or global colors, button actions, relay LED handling, reboot re-sync."
+    },
+    {
+      "author": "kwon2288",
+      "authority": "HPM_PACKAGE",
+      "definitionIdentities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "Homey Bridge",
+          "namespace": "kwon2288"
+        }
+      ],
+      "displayName": "Homey Bridge",
+      "evidenceChecks": {
+        "communityLink": "MISSING",
+        "definitionIdentity": "MATCH",
+        "documentationLink": "PRESENT",
+        "httpsTransport": "PASS",
+        "manifestFetch": "PASS",
+        "sourceFetch": "PASS"
+      },
+      "id": "hpm:3e426ee4-4d7c-5fdc-b842-9045cb3ddb84",
+      "kind": "APP",
+      "lifecycleFlags": [],
+      "links": {
+        "documentation": "https://github.com/kwon2288/hubitat-driver/tree/main/homey-bridge",
+        "source": "https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/homey-bridge/apps/homey-bridge-app.groovy"
+      },
+      "networkEvidence": {
+        "classification": "INSUFFICIENT",
+        "reviewed": false
+      },
+      "packageName": "Homey Bridge",
+      "qualityFlags": [],
+      "summary": "Homey Pro devices into Hubitat via the Homey local REST API (switch, dimmer, radio, generic drivers)."
     },
     {
       "author": "Craig Dewar",
@@ -11522,7 +11590,7 @@
         "source": "https://raw.githubusercontent.com/GordonThelander/hubitat-myair/main/apps/myair-setup.groovy"
       },
       "networkEvidence": {
-        "classification": "INSUFFICIENT",
+        "classification": "LAN",
         "reviewed": false
       },
       "packageName": "MyAir (Advantage Air)",
@@ -17822,5 +17890,5 @@
     }
   ],
   "schemaVersion": "1.0",
-  "snapshotGenerated": "2026-12-21T05:57:38Z"
+  "snapshotGenerated": "2026-12-22T06:53:43Z"
 }

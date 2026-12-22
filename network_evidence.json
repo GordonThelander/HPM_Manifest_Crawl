@@ -1,9 +1,9 @@
 {
   "counts": {
-    "BOTH": 189,
-    "CLOUD": 284,
+    "BOTH": 190,
+    "CLOUD": 288,
     "INSUFFICIENT": 328,
-    "LAN": 219
+    "LAN": 224
   },
   "dataset": "network-evidence-guide",
   "method": {
@@ -13,7 +13,7 @@
     "observed": "literal external hosts after a source definition and Hubitat LAN primitives found by bounded static analysis",
     "reviewed": "Automation Map dependency conclusions matched using its reviewed rules"
   },
-  "packageCount": 1020,
+  "packageCount": 1030,
   "packages": [
     {
       "author": "Jo Rhett",
@@ -9716,6 +9716,33 @@
       ]
     },
     {
+      "author": "kwon2288",
+      "category": "Integrations",
+      "classification": "LAN",
+      "communityUrl": null,
+      "declared": {
+        "cloudTag": false,
+        "lanTag": true
+      },
+      "description": "Homey Pro devices into Hubitat via the Homey local REST API (switch, dimmer, radio, generic drivers).",
+      "documentationUrl": "https://github.com/kwon2288/hubitat-driver/tree/main/homey-bridge",
+      "id": "hpm:3e426ee4-4d7c-5fdc-b842-9045cb3ddb84",
+      "manifestUrl": "https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/homey-bridge/packageManifest.json",
+      "name": "Homey Bridge",
+      "observed": {
+        "externalHosts": [],
+        "lanPrimitives": [],
+        "sourceFilesAnalysed": 5,
+        "urlLiteralCount": 2
+      },
+      "reviewed": [],
+      "tags": [
+        "LAN",
+        "Lights & Switches",
+        "Multimedia"
+      ]
+    },
+    {
       "author": "Larry Kahn",
       "category": "Integrations",
       "classification": "LAN",
@@ -15152,6 +15179,34 @@
       ]
     },
     {
+      "author": "kwon2288",
+      "category": "Integrations",
+      "classification": "CLOUD",
+      "communityUrl": null,
+      "declared": {
+        "cloudTag": true,
+        "lanTag": false
+      },
+      "description": "Fetches Korean Lotto 6/45 winning numbers from Dhlottery every Saturday and checks them against your own numbers.",
+      "documentationUrl": "https://github.com/kwon2288/hubitat-driver/tree/main/lotto645",
+      "id": "hpm:8419aa59-5d1a-5832-a9f7-b14809ec8e04",
+      "manifestUrl": "https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/lotto645/packageManifest.json",
+      "name": "Lotto 645 Winning Numbers",
+      "observed": {
+        "externalHosts": [
+          "www.dhlottery.co.kr"
+        ],
+        "lanPrimitives": [],
+        "sourceFilesAnalysed": 1,
+        "urlLiteralCount": 4
+      },
+      "reviewed": [],
+      "tags": [
+        "Cloud",
+        "Notifications"
+      ]
+    },
+    {
       "author": "VH",
       "category": "Control",
       "classification": "INSUFFICIENT",
@@ -17142,6 +17197,60 @@
         "jlslate",
         "MQTT",
         "Water Heater"
+      ]
+    },
+    {
+      "author": "kwon2288",
+      "category": "Integrations",
+      "classification": "LAN",
+      "communityUrl": null,
+      "declared": {
+        "cloudTag": false,
+        "lanTag": true
+      },
+      "description": "Navien smart sleep mat driver for the Docker bridge mode (bridge container installed separately). Korea-only service.",
+      "documentationUrl": "https://github.com/kwon2288/hubitat-driver/tree/main/navien-mate",
+      "id": "hpm:0cb153e7-58c2-5c11-ac35-abc86cd69a6c",
+      "manifestUrl": "https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/navien-mate/bridge-mode/packageManifest.json",
+      "name": "Navien Smart Mat (Bridge)",
+      "observed": {
+        "externalHosts": [],
+        "lanPrimitives": [],
+        "sourceFilesAnalysed": 1,
+        "urlLiteralCount": 3
+      },
+      "reviewed": [],
+      "tags": [
+        "Climate Control",
+        "LAN",
+        "Sleep"
+      ]
+    },
+    {
+      "author": "kwon2288",
+      "category": "Integrations",
+      "classification": "CLOUD",
+      "communityUrl": null,
+      "declared": {
+        "cloudTag": true,
+        "lanTag": false
+      },
+      "description": "Navien smart sleep mat via the Navien cloud, app + drivers only (no Docker bridge). Uses an unofficial cloud API. Korea-only service.",
+      "documentationUrl": "https://github.com/kwon2288/hubitat-driver/tree/main/navien-mate",
+      "id": "hpm:2a231b66-e96b-5369-862c-0c5d3c95daba",
+      "manifestUrl": "https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/navien-mate/onhub-mode/packageManifest.json",
+      "name": "Navien Smart Mat (On-Hub)",
+      "observed": {
+        "externalHosts": [],
+        "lanPrimitives": [],
+        "sourceFilesAnalysed": 3,
+        "urlLiteralCount": 6
+      },
+      "reviewed": [],
+      "tags": [
+        "Climate Control",
+        "Cloud",
+        "Sleep"
       ]
     },
     {
@@ -21344,6 +21453,33 @@
       ]
     },
     {
+      "author": "kwon2288",
+      "category": "Integrations",
+      "classification": "LAN",
+      "communityUrl": null,
+      "declared": {
+        "cloudTag": false,
+        "lanTag": true
+      },
+      "description": "Local LAN control of 2024+ Samsung Wi-Fi soundbars over the TCP 1516 JSON-RPC API.",
+      "documentationUrl": "https://github.com/kwon2288/hubitat-driver/tree/main/samsung-soundbar-local",
+      "id": "hpm:462570f8-3634-5def-badb-ff271f210859",
+      "manifestUrl": "https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/samsung-soundbar-local/packageManifest.json",
+      "name": "Samsung Soundbar Local",
+      "observed": {
+        "externalHosts": [],
+        "lanPrimitives": [],
+        "sourceFilesAnalysed": 1,
+        "urlLiteralCount": 3
+      },
+      "reviewed": [],
+      "tags": [
+        "LAN",
+        "Multimedia",
+        "Speakers"
+      ]
+    },
+    {
       "author": "Hugo Haas",
       "category": "Integrations",
       "classification": "LAN",
@@ -23690,6 +23826,33 @@
       "tags": [
         "Cloud",
         "Energy Monitoring"
+      ]
+    },
+    {
+      "author": "kwon2288",
+      "category": "Integrations",
+      "classification": "CLOUD",
+      "communityUrl": null,
+      "declared": {
+        "cloudTag": true,
+        "lanTag": false
+      },
+      "description": "SOLITY smart doorlock control and entry-log polling via the Solity cloud API, without SmartThings. Uses an unofficial cloud API.",
+      "documentationUrl": "https://github.com/kwon2288/hubitat-driver/tree/main/solity-doorlock-cloud",
+      "id": "hpm:d67251c7-1355-57a4-9b32-67fb920739c2",
+      "manifestUrl": "https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/solity-doorlock-cloud/packageManifest.json",
+      "name": "Solity Doorlock (Cloud)",
+      "observed": {
+        "externalHosts": [],
+        "lanPrimitives": [],
+        "sourceFilesAnalysed": 1,
+        "urlLiteralCount": 1
+      },
+      "reviewed": [],
+      "tags": [
+        "Cloud",
+        "Doors & Windows",
+        "Locks"
       ]
     },
     {
@@ -26160,6 +26323,35 @@
       ]
     },
     {
+      "author": "kwon2288",
+      "category": "Integrations",
+      "classification": "LAN",
+      "communityUrl": null,
+      "declared": {
+        "cloudTag": false,
+        "lanTag": false
+      },
+      "description": "Zigbee driver for Tuya TS0601 pressure-strap bed presence sensors.",
+      "documentationUrl": "https://github.com/kwon2288/hubitat-driver/tree/main/tuya-bed-presence",
+      "id": "hpm:cb5ee7e6-7086-55c7-a386-e2d87bcc234c",
+      "manifestUrl": "https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/tuya-bed-presence/packageManifest.json",
+      "name": "Tuya Zigbee Bed Presence Sensor",
+      "observed": {
+        "externalHosts": [],
+        "lanPrimitives": [
+          "SEND_HUB_COMMAND"
+        ],
+        "sourceFilesAnalysed": 1,
+        "urlLiteralCount": 0
+      },
+      "reviewed": [],
+      "tags": [
+        "Presence & Location",
+        "Sleep",
+        "Zigbee"
+      ]
+    },
+    {
       "author": "kkossev",
       "category": "Control",
       "classification": "BOTH",
@@ -26254,6 +26446,34 @@
       "tags": [
         "Buttons",
         "Misc. Devices",
+        "Zigbee"
+      ]
+    },
+    {
+      "author": "kwon2288",
+      "category": "Integrations",
+      "classification": "LAN",
+      "communityUrl": null,
+      "declared": {
+        "cloudTag": false,
+        "lanTag": false
+      },
+      "description": "Zigbee driver for Tuya TS0601_cover_8 curtain motors with position query and command retry.",
+      "documentationUrl": "https://github.com/kwon2288/hubitat-driver/tree/main/tuya-curtain-motor",
+      "id": "hpm:4e6db0df-2744-5f62-b886-c2ce85787613",
+      "manifestUrl": "https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/tuya-curtain-motor/packageManifest.json",
+      "name": "Tuya Zigbee Curtain Motor",
+      "observed": {
+        "externalHosts": [],
+        "lanPrimitives": [
+          "SEND_HUB_COMMAND"
+        ],
+        "sourceFilesAnalysed": 1,
+        "urlLiteralCount": 1
+      },
+      "reviewed": [],
+      "tags": [
+        "Window Coverings",
         "Zigbee"
       ]
     },
@@ -27273,6 +27493,35 @@
       ]
     },
     {
+      "author": "kwon2288",
+      "category": "Integrations",
+      "classification": "CLOUD",
+      "communityUrl": null,
+      "declared": {
+        "cloudTag": true,
+        "lanTag": false
+      },
+      "description": "VARRAM Mealle automatic pet feeder control (manual feed, schedules, intake) via the VARRAM cloud. Uses an unofficial cloud API.",
+      "documentationUrl": "https://github.com/kwon2288/hubitat-driver/tree/main/varram-mealle",
+      "id": "hpm:d5945742-5806-5819-a18c-36fbcf9a894c",
+      "manifestUrl": "https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/varram-mealle/packageManifest.json",
+      "name": "VARRAM Mealle Feeder",
+      "observed": {
+        "externalHosts": [
+          "auth.varram-robot.com"
+        ],
+        "lanPrimitives": [],
+        "sourceFilesAnalysed": 1,
+        "urlLiteralCount": 6
+      },
+      "reviewed": [],
+      "tags": [
+        "Appliances",
+        "Cloud",
+        "Pets & Animals"
+      ]
+    },
+    {
       "author": "Krassimir Kossev",
       "category": "Control",
       "classification": "BOTH",
@@ -27753,6 +28002,36 @@
         "LAN",
         "Misc. Devices",
         "Multimedia",
+        "Tools & Utilities"
+      ]
+    },
+    {
+      "author": "kwon2288",
+      "category": "Utility",
+      "classification": "BOTH",
+      "communityUrl": null,
+      "declared": {
+        "cloudTag": false,
+        "lanTag": true
+      },
+      "description": "Detects WAN failover by public IP polling, updates Cloudflare DDNS and restarts Docker/Proxmox workloads.",
+      "documentationUrl": "https://github.com/kwon2288/hubitat-driver/tree/main/wan-failover-monitor",
+      "id": "hpm:4aa5631c-9a30-554e-b656-046a0b871b40",
+      "manifestUrl": "https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/wan-failover-monitor/packageManifest.json",
+      "name": "WAN Failover Monitor",
+      "observed": {
+        "externalHosts": [
+          "api.cloudflare.com",
+          "api.ipify.org"
+        ],
+        "lanPrimitives": [],
+        "sourceFilesAnalysed": 5,
+        "urlLiteralCount": 14
+      },
+      "reviewed": [],
+      "tags": [
+        "LAN",
+        "Monitoring",
         "Tools & Utilities"
       ]
     },
@@ -29860,7 +30139,7 @@
           "SEND_HUB_COMMAND"
         ],
         "sourceFilesAnalysed": 5,
-        "urlLiteralCount": 159
+        "urlLiteralCount": 161
       },
       "reviewed": [],
       "tags": [
@@ -30739,5 +31018,5 @@
     }
   ],
   "schemaVersion": "1.0",
-  "snapshotGenerated": "2026-12-21T05:57:38Z"
+  "snapshotGenerated": "2026-12-22T06:53:43Z"
 }

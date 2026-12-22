@@ -1,9 +1,9 @@
 # Registry validation report
 
-- Snapshot: `2026-12-21T05:57:38Z`
-- HPM repositories in master list: **234**
-- Repositories fetched successfully: **233**
-- Packages indexed: **1020**
+- Snapshot: `2026-12-22T06:53:43Z`
+- HPM repositories in master list: **235**
+- Repositories fetched successfully: **234**
+- Packages indexed: **1030**
 - Source-definition pass completed: **true**
 - Cache used: No - first/network run; 0 network fetches and zero cache hits.
 - Recorded fetch/parse errors: **13**
@@ -197,7 +197,7 @@ Maker API three-entry false-collision canary: **PASS** if neither `home-assistan
 
 ## G. Unrepresented packages
 
-Total packages not matched by any registry entry: **914**
+Total packages not matched by any registry entry: **924**
 
 Candidate subset below is limited to category `Integrations` or tags containing `LAN` or `Cloud`, as specified.
 
@@ -561,6 +561,16 @@ Candidate subset below is limited to category `Integrations` or tags containing 
 | kkossev | ESPHome Apollo Automation Drivers | Integrations | Climate Control, LAN, Monitoring, Motion Control, Multi Sensors, Temperature & Humidity | https://raw.githubusercontent.com/kkossev/Hubitat-ESPHome-Apollo/main/apolloManifest.json |
 | kkossev | Matter Advanced Bridge | Integrations | Tools & Utilities, Matter | https://raw.githubusercontent.com/kkossev/Hubitat---Matter-Advanced-Bridge/main/packageManifest.json |
 | kkossev | Tuya Zigbee Control Screen Panel | Integrations | Buttons, Misc. Devices, Zigbee | https://raw.githubusercontent.com/kkossev/Hubitat/development/Drivers/Tuya%20Zigbee%20Control%20Screen%20Panel/packageManifest.json |
+| kwon2288 | Homey Bridge | Integrations | LAN, Lights & Switches, Multimedia | https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/homey-bridge/packageManifest.json |
+| kwon2288 | Lotto 645 Winning Numbers | Integrations | Notifications, Cloud | https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/lotto645/packageManifest.json |
+| kwon2288 | Navien Smart Mat (Bridge) | Integrations | LAN, Climate Control, Sleep | https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/navien-mate/bridge-mode/packageManifest.json |
+| kwon2288 | Navien Smart Mat (On-Hub) | Integrations | Cloud, Climate Control, Sleep | https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/navien-mate/onhub-mode/packageManifest.json |
+| kwon2288 | Samsung Soundbar Local | Integrations | LAN, Speakers, Multimedia | https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/samsung-soundbar-local/packageManifest.json |
+| kwon2288 | Solity Doorlock (Cloud) | Integrations | Cloud, Locks, Doors & Windows | https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/solity-doorlock-cloud/packageManifest.json |
+| kwon2288 | Tuya Zigbee Bed Presence Sensor | Integrations | Zigbee, Presence & Location, Sleep | https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/tuya-bed-presence/packageManifest.json |
+| kwon2288 | Tuya Zigbee Curtain Motor | Integrations | Zigbee, Window Coverings | https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/tuya-curtain-motor/packageManifest.json |
+| kwon2288 | VARRAM Mealle Feeder | Integrations | Cloud, Pets & Animals, Appliances | https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/varram-mealle/packageManifest.json |
+| kwon2288 | WAN Failover Monitor | Utility | LAN, Monitoring, Tools & Utilities | https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/wan-failover-monitor/packageManifest.json |
 | mateomanzari | Eight Sleep Pod (Unofficial) | Integrations |  | https://raw.githubusercontent.com/mateomanzari/hubitat-eight-sleep/main/packageManifest.json |
 | mbarone | SABnzbd | Integrations | LAN, Multimedia, Tools & Utilities | https://raw.githubusercontent.com/michaelbarone/hubitat/master/packagemanager/SABnzbd.json |
 | mbarone | iFrameAdvanced | Integrations | LAN, Multimedia, Tools & Utilities | https://raw.githubusercontent.com/michaelbarone/hubitat/master/packagemanager/iFrameAdvanced.json |
@@ -642,8 +652,8 @@ Candidate subset below is limited to category `Integrations` or tags containing 
 | E. Schema defects | 0 |
 | F1. Duplicate identifiers | 0 |
 | F2. Genuine overlap pairs | 6 |
-| G. Unrepresented packages | 914 |
-| G candidate subset | 409 |
+| G. Unrepresented packages | 924 |
+| G candidate subset | 419 |
 
 ## H. Enrichment summary
 
@@ -653,13 +663,13 @@ The source pass is static and non-executing. Observations are implementation fac
 
 | Measure | Count |
 | --- | --- |
-| Distinct source URLs | 2504 |
-| Source URLs fetched | 2494 |
+| Distinct source URLs | 2524 |
+| Source URLs fetched | 2514 |
 | Source URLs failed | 10 |
-| Components attempted | 2520 |
-| Components fetched | 2510 |
-| Literal definitions verified | 2499 |
-| Components with observations | 2368 |
+| Components attempted | 2540 |
+| Components fetched | 2530 |
+| Literal definitions verified | 2519 |
+| Components with observations | 2384 |
 
 ### Official Hubitat documentation pass
 

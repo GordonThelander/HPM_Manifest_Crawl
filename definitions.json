@@ -1,6 +1,6 @@
 {
   "dataset": "definitions",
-  "definitionCount": 2520,
+  "definitionCount": 2540,
   "definitions": [
     {
       "id": "definition:706834b0d3ee09dcb183",
@@ -1739,10 +1739,10 @@
       },
       "packageId": "hpm:09e55dc6-79f7-4c6e-91e6-48ca516b83bf",
       "source": {
-        "bytes": 1250739,
+        "bytes": 1254802,
         "definitionLine": 256,
         "fetched": true,
-        "sha256": "92a7d6d1efef98ab716072b8baeb250a1ddb00c88eedf924e7da427f7d2bc4de",
+        "sha256": "470263a5b9df35ed4a2a1444edef287a8cc1a79f3ca4a65d9cc0933c53c1679a",
         "url": "https://raw.githubusercontent.com/GordonThelander/hubitat-automation-map/main/apps/automation_map.groovy"
       },
       "sourceIdentity": {
@@ -1848,6 +1848,32 @@
       "sourceIdentity": {
         "name": "GE Enbrighten Z-Wave Plus Switch",
         "namespace": "Botched1"
+      }
+    },
+    {
+      "id": "definition:ede4f8315b26a5f2bd64",
+      "kind": "DRIVER",
+      "manifestIdentity": {
+        "name": "Navien Smart 숙면매트",
+        "namespace": "kwon2288"
+      },
+      "observationCounts": {
+        "EVENT_SUBSCRIPTION": 1,
+        "HTTP_CALL": 2,
+        "NETWORK_URL_LITERAL": 3,
+        "SCHEDULING": 3
+      },
+      "packageId": "hpm:0cb153e7-58c2-5c11-ac35-abc86cd69a6c",
+      "source": {
+        "bytes": 10455,
+        "definitionLine": 24,
+        "fetched": true,
+        "sha256": "c2cb2a6d6a0de36de2cbc1357abef138317cad16df6953566aed5ffcbe550ae7",
+        "url": "https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/navien-mate/bridge-mode/drivers/navien-smart-mat.groovy"
+      },
+      "sourceIdentity": {
+        "name": "Navien Smart 숙면매트",
+        "namespace": "kwon2288"
       }
     },
     {
@@ -5736,6 +5762,80 @@
       }
     },
     {
+      "id": "definition:68b23289a92c628de5b4",
+      "kind": "APP",
+      "manifestIdentity": {
+        "name": "Navien Smart 숙면매트 (Connector)",
+        "namespace": "kwon2288"
+      },
+      "observationCounts": {
+        "CHILD_DEVICE_ACCESS": 1,
+        "CHILD_DEVICE_CREATE": 1,
+        "HTTP_CALL": 6,
+        "NETWORK_URL_LITERAL": 4,
+        "SCHEDULING": 5
+      },
+      "packageId": "hpm:2a231b66-e96b-5369-862c-0c5d3c95daba",
+      "source": {
+        "bytes": 25515,
+        "definitionLine": 37,
+        "fetched": true,
+        "sha256": "264002403b51dafe3489b40686b86eaa9bd2920faa9c0ac2f0c4d6ee422ca46e",
+        "url": "https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/navien-mate/onhub-mode/apps/navien-mate-connector.groovy"
+      },
+      "sourceIdentity": {
+        "name": "Navien Smart 숙면매트 (Connector)",
+        "namespace": "kwon2288"
+      }
+    },
+    {
+      "id": "definition:1834e6969ece3b442f6b",
+      "kind": "DRIVER",
+      "manifestIdentity": {
+        "name": "Navien Smart 숙면매트 (구역 슬라이더)",
+        "namespace": "kwon2288"
+      },
+      "observationCounts": {},
+      "packageId": "hpm:2a231b66-e96b-5369-862c-0c5d3c95daba",
+      "source": {
+        "bytes": 6361,
+        "definitionLine": 24,
+        "fetched": true,
+        "sha256": "b920f137359fb8d8104c8ab4b0e3a4c6c1a5d4ac0eaf316311a8119bd84fb281",
+        "url": "https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/navien-mate/onhub-mode/drivers/navien-smart-mat-zone.groovy"
+      },
+      "sourceIdentity": {
+        "name": "Navien Smart 숙면매트 (구역 슬라이더)",
+        "namespace": "kwon2288"
+      }
+    },
+    {
+      "id": "definition:edcdb4179229da3ba303",
+      "kind": "DRIVER",
+      "manifestIdentity": {
+        "name": "Navien Smart 숙면매트 (On-Hub)",
+        "namespace": "kwon2288"
+      },
+      "observationCounts": {
+        "CHILD_DEVICE_CREATE": 1,
+        "EVENT_SUBSCRIPTION": 1,
+        "NETWORK_URL_LITERAL": 2,
+        "SCHEDULING": 11
+      },
+      "packageId": "hpm:2a231b66-e96b-5369-862c-0c5d3c95daba",
+      "source": {
+        "bytes": 18659,
+        "definitionLine": 27,
+        "fetched": true,
+        "sha256": "7935f1e98cc06ba419d849aa7f9efbc73f2a43766bb4d738fdec07d4479a9c26",
+        "url": "https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/navien-mate/onhub-mode/drivers/navien-smart-mat-onhub.groovy"
+      },
+      "sourceIdentity": {
+        "name": "Navien Smart 숙면매트 (On-Hub)",
+        "namespace": "kwon2288"
+      }
+    },
+    {
       "id": "definition:5b361cb4886fdd9005d9",
       "kind": "APP",
       "manifestIdentity": {
@@ -7771,6 +7871,121 @@
       }
     },
     {
+      "id": "definition:19996bd0238578258166",
+      "kind": "APP",
+      "manifestIdentity": {
+        "name": "Homey Bridge",
+        "namespace": "kwon2288"
+      },
+      "observationCounts": {
+        "CHILD_DEVICE_ACCESS": 5,
+        "CHILD_DEVICE_CREATE": 1,
+        "HTTP_CALL": 2,
+        "NETWORK_URL_LITERAL": 2,
+        "OAUTH_ACCESS_TOKEN": 2,
+        "OAUTH_API_MAPPINGS": 1,
+        "SCHEDULING": 5
+      },
+      "packageId": "hpm:3e426ee4-4d7c-5fdc-b842-9045cb3ddb84",
+      "source": {
+        "bytes": 10611,
+        "definitionLine": 12,
+        "fetched": true,
+        "sha256": "32b279351102ea00b5f8be92f2eb310e6f4eae0ddd845c3328603dc6cea58086",
+        "url": "https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/homey-bridge/apps/homey-bridge-app.groovy"
+      },
+      "sourceIdentity": {
+        "name": "Homey Bridge",
+        "namespace": "kwon2288"
+      }
+    },
+    {
+      "id": "definition:4d6a3f8432d98539c072",
+      "kind": "DRIVER",
+      "manifestIdentity": {
+        "name": "Homey Dimmer",
+        "namespace": "kwon2288"
+      },
+      "observationCounts": {},
+      "packageId": "hpm:3e426ee4-4d7c-5fdc-b842-9045cb3ddb84",
+      "source": {
+        "bytes": 2924,
+        "definitionLine": 13,
+        "fetched": true,
+        "sha256": "26723e8096cd9917164db2bddd62d5b30ede49802633aebc1690985898ac15da",
+        "url": "https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/homey-bridge/drivers/homey-dimmer-driver.groovy"
+      },
+      "sourceIdentity": {
+        "name": "Homey Dimmer",
+        "namespace": "kwon2288"
+      }
+    },
+    {
+      "id": "definition:7c656b43753aa3357cba",
+      "kind": "DRIVER",
+      "manifestIdentity": {
+        "name": "Homey OnAir Radio",
+        "namespace": "kwon2288"
+      },
+      "observationCounts": {
+        "SCHEDULING": 4
+      },
+      "packageId": "hpm:3e426ee4-4d7c-5fdc-b842-9045cb3ddb84",
+      "source": {
+        "bytes": 3966,
+        "definitionLine": 23,
+        "fetched": true,
+        "sha256": "9abe7eaa11c75d5206dc94eb5a3f30165e1dda334d392dea32ffe029360d61d2",
+        "url": "https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/homey-bridge/drivers/homey-onair-radio-driver.groovy"
+      },
+      "sourceIdentity": {
+        "name": "Homey OnAir Radio",
+        "namespace": "kwon2288"
+      }
+    },
+    {
+      "id": "definition:9b665836fd814e3fb967",
+      "kind": "DRIVER",
+      "manifestIdentity": {
+        "name": "Homey Switch",
+        "namespace": "kwon2288"
+      },
+      "observationCounts": {},
+      "packageId": "hpm:3e426ee4-4d7c-5fdc-b842-9045cb3ddb84",
+      "source": {
+        "bytes": 1684,
+        "definitionLine": 11,
+        "fetched": true,
+        "sha256": "f6ccfc65ca50e66b57a004685ee6261a93bcc31069ab4218564eb95d31f0fd57",
+        "url": "https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/homey-bridge/drivers/homey-switch-driver.groovy"
+      },
+      "sourceIdentity": {
+        "name": "Homey Switch",
+        "namespace": "kwon2288"
+      }
+    },
+    {
+      "id": "definition:d5f0b1b27e14f2eb2451",
+      "kind": "DRIVER",
+      "manifestIdentity": {
+        "name": "Homey Generic Device",
+        "namespace": "kwon2288"
+      },
+      "observationCounts": {},
+      "packageId": "hpm:3e426ee4-4d7c-5fdc-b842-9045cb3ddb84",
+      "source": {
+        "bytes": 4127,
+        "definitionLine": 13,
+        "fetched": true,
+        "sha256": "802992a792bbe81f94881169555cdb1e962e601536aac82e3e8592e816657fd1",
+        "url": "https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/homey-bridge/drivers/homey-generic-device-driver.groovy"
+      },
+      "sourceIdentity": {
+        "name": "Homey Generic Device",
+        "namespace": "kwon2288"
+      }
+    },
+    {
       "id": "definition:4c08823354912838766a",
       "kind": "DRIVER",
       "manifestIdentity": {
@@ -9046,6 +9261,31 @@
       }
     },
     {
+      "id": "definition:8347042f34d6e94c8aa3",
+      "kind": "DRIVER",
+      "manifestIdentity": {
+        "name": "Samsung Soundbar Local",
+        "namespace": "kwon2288"
+      },
+      "observationCounts": {
+        "HTTP_CALL": 1,
+        "NETWORK_URL_LITERAL": 3,
+        "SCHEDULING": 7
+      },
+      "packageId": "hpm:462570f8-3634-5def-badb-ff271f210859",
+      "source": {
+        "bytes": 12889,
+        "definitionLine": 40,
+        "fetched": true,
+        "sha256": "4ece9e72cbfa698897bab90c305d5cc51ec426e886f87941d2195a39d040b1a1",
+        "url": "https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/samsung-soundbar-local/drivers/samsung_soundbar_local.groovy"
+      },
+      "sourceIdentity": {
+        "name": "Samsung Soundbar Local",
+        "namespace": "kwon2288"
+      }
+    },
+    {
       "id": "definition:e2fcc64f1484245dd302",
       "kind": "APP",
       "manifestIdentity": {
@@ -9399,6 +9639,131 @@
       "sourceIdentity": {
         "name": "WLED Universal",
         "namespace": "obeisser"
+      }
+    },
+    {
+      "id": "definition:048b7838270fb74f0154",
+      "kind": "DRIVER",
+      "manifestIdentity": {
+        "name": "Public IP WAN Monitor - Stage 2",
+        "namespace": "kwon2288"
+      },
+      "observationCounts": {
+        "HTTP_CALL": 1,
+        "NETWORK_URL_LITERAL": 2,
+        "SCHEDULING": 3
+      },
+      "packageId": "hpm:4aa5631c-9a30-554e-b656-046a0b871b40",
+      "source": {
+        "bytes": 7329,
+        "definitionLine": 26,
+        "fetched": true,
+        "sha256": "d3887d2e8a807cf891ece9d70b1d1f1b25a1eac5b71d931dc496e3bb9b585fe0",
+        "url": "https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/wan-failover-monitor/drivers/stage2-cloudflare-ddns.groovy"
+      },
+      "sourceIdentity": {
+        "name": "Public IP WAN Monitor - Stage 2",
+        "namespace": "kwon2288"
+      }
+    },
+    {
+      "id": "definition:4004f37c9478b7eb3e5f",
+      "kind": "DRIVER",
+      "manifestIdentity": {
+        "name": "Public IP WAN Monitor - Stage 1",
+        "namespace": "kwon2288"
+      },
+      "observationCounts": {
+        "HTTP_CALL": 1,
+        "NETWORK_URL_LITERAL": 1,
+        "SCHEDULING": 4
+      },
+      "packageId": "hpm:4aa5631c-9a30-554e-b656-046a0b871b40",
+      "source": {
+        "bytes": 4388,
+        "definitionLine": 23,
+        "fetched": true,
+        "sha256": "3b3f1706231bd1a816cde8cf3b2c5754833cc922f7718e5b8d3e50a6ef729633",
+        "url": "https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/wan-failover-monitor/drivers/stage1-wan-ip-monitor.groovy"
+      },
+      "sourceIdentity": {
+        "name": "Public IP WAN Monitor - Stage 1",
+        "namespace": "kwon2288"
+      }
+    },
+    {
+      "id": "definition:8f10807c20aa3c08c028",
+      "kind": "DRIVER",
+      "manifestIdentity": {
+        "name": "Public IP WAN Monitor - Stage 3",
+        "namespace": "kwon2288"
+      },
+      "observationCounts": {
+        "HTTP_CALL": 2,
+        "NETWORK_URL_LITERAL": 3,
+        "SCHEDULING": 5
+      },
+      "packageId": "hpm:4aa5631c-9a30-554e-b656-046a0b871b40",
+      "source": {
+        "bytes": 11049,
+        "definitionLine": 29,
+        "fetched": true,
+        "sha256": "0f7642dfadfa5832615cf6f23cf436fbcdc513476326086674cab90d07a70dee",
+        "url": "https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/wan-failover-monitor/drivers/stage3-portainer-restart.groovy"
+      },
+      "sourceIdentity": {
+        "name": "Public IP WAN Monitor - Stage 3",
+        "namespace": "kwon2288"
+      }
+    },
+    {
+      "id": "definition:a21dce0b44ec69a33dce",
+      "kind": "DRIVER",
+      "manifestIdentity": {
+        "name": "Public IP WAN Monitor - Stage 4",
+        "namespace": "kwon2288"
+      },
+      "observationCounts": {
+        "HTTP_CALL": 4,
+        "NETWORK_URL_LITERAL": 4,
+        "SCHEDULING": 6
+      },
+      "packageId": "hpm:4aa5631c-9a30-554e-b656-046a0b871b40",
+      "source": {
+        "bytes": 24635,
+        "definitionLine": 29,
+        "fetched": true,
+        "sha256": "fe0c0f2ee06628591484094f9d850735fd28a733fed3d77e04f41b64731e3007",
+        "url": "https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/wan-failover-monitor/drivers/stage4-proxmox-restart.groovy"
+      },
+      "sourceIdentity": {
+        "name": "Public IP WAN Monitor - Stage 4",
+        "namespace": "kwon2288"
+      }
+    },
+    {
+      "id": "definition:f647e4b17cd93d7fe182",
+      "kind": "DRIVER",
+      "manifestIdentity": {
+        "name": "Public IP WAN Monitor (EN)",
+        "namespace": "kwon2288"
+      },
+      "observationCounts": {
+        "HTTP_CALL": 4,
+        "NETWORK_URL_LITERAL": 4,
+        "SCHEDULING": 6
+      },
+      "packageId": "hpm:4aa5631c-9a30-554e-b656-046a0b871b40",
+      "source": {
+        "bytes": 24583,
+        "definitionLine": 29,
+        "fetched": true,
+        "sha256": "d73b41d8e1831e34e9e0bbb24514f290b89a708e227bcfd296cbfe3aea701563",
+        "url": "https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/wan-failover-monitor/drivers/stage4-proxmox-restart-en.groovy"
+      },
+      "sourceIdentity": {
+        "name": "Public IP WAN Monitor (EN)",
+        "namespace": "kwon2288"
       }
     },
     {
@@ -10308,6 +10673,32 @@
       "sourceIdentity": {
         "name": "File Manager - Extended Characters",
         "namespace": "thebearmay"
+      }
+    },
+    {
+      "id": "definition:6887f4b1023f496b12c1",
+      "kind": "DRIVER",
+      "manifestIdentity": {
+        "name": "Tuya Zigbee Curtain Motor",
+        "namespace": "kwon2288"
+      },
+      "observationCounts": {
+        "NETWORK_URL_LITERAL": 1,
+        "SCHEDULING": 19,
+        "SEND_HUB_COMMAND": 1,
+        "ZIGBEE_API_REFERENCE": 11
+      },
+      "packageId": "hpm:4e6db0df-2744-5f62-b886-c2ce85787613",
+      "source": {
+        "bytes": 32239,
+        "definitionLine": 100,
+        "fetched": true,
+        "sha256": "e1996eaf63d0319d8d4abae1c30004d62d1b14df8688926a05f5e2f235903876",
+        "url": "https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/tuya-curtain-motor/drivers/tuya-curtain-motor.groovy"
+      },
+      "sourceIdentity": {
+        "name": "Tuya Zigbee Curtain Motor",
+        "namespace": "kwon2288"
       }
     },
     {
@@ -16559,6 +16950,31 @@
       }
     },
     {
+      "id": "definition:e510fe06b182954d9bf5",
+      "kind": "DRIVER",
+      "manifestIdentity": {
+        "name": "Lotto 645 Winning Numbers",
+        "namespace": "kwon2288"
+      },
+      "observationCounts": {
+        "HTTP_CALL": 1,
+        "NETWORK_URL_LITERAL": 4,
+        "SCHEDULING": 3
+      },
+      "packageId": "hpm:8419aa59-5d1a-5832-a9f7-b14809ec8e04",
+      "source": {
+        "bytes": 7870,
+        "definitionLine": 17,
+        "fetched": true,
+        "sha256": "f8797f4d43f4a5daae01fa2496bc910de972d3258a33086eb72812df3b187c9a",
+        "url": "https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/lotto645/lotto-645-driver.groovy"
+      },
+      "sourceIdentity": {
+        "name": "Lotto 645 Winning Numbers",
+        "namespace": "kwon2288"
+      }
+    },
+    {
       "id": "definition:643f94c6a4b7ce9778ad",
       "kind": "DRIVER",
       "manifestIdentity": {
@@ -20307,17 +20723,17 @@
         "CHILD_DEVICE_ACCESS": 1,
         "HTTP_CALL": 1,
         "HUB_ACTION": 1,
-        "NETWORK_URL_LITERAL": 53,
+        "NETWORK_URL_LITERAL": 55,
         "SCHEDULING": 31,
         "SEND_HUB_COMMAND": 1,
-        "ZIGBEE_API_REFERENCE": 56
+        "ZIGBEE_API_REFERENCE": 66
       },
       "packageId": "hpm:99d87625-9f1d-4b0d-9c41-a0da7f450947",
       "source": {
-        "bytes": 550467,
-        "definitionLine": 65,
+        "bytes": 568133,
+        "definitionLine": 66,
         "fetched": true,
-        "sha256": "eceeb60c6aa9beb8491dcb9af0198c333b7c7ece28da3ad48d7ca93ad91a9fe5",
+        "sha256": "e196023bcf17dd80f89fcafe3efac19d46310600083ca89cdcf032aebf99e053",
         "url": "https://raw.githubusercontent.com/kkossev/Hubitat/refs/heads/development/Drivers/Zigbee%20TRV/Tuya_Zigbee_Thermostat_lib_included.groovy"
       },
       "sourceIdentity": {
@@ -30291,6 +30707,31 @@
       }
     },
     {
+      "id": "definition:48a99330b91e46ce2633",
+      "kind": "DRIVER",
+      "manifestIdentity": {
+        "name": "Tuya Zigbee Bed Presence Sensor",
+        "namespace": "kwon2288"
+      },
+      "observationCounts": {
+        "SCHEDULING": 5,
+        "SEND_HUB_COMMAND": 1,
+        "ZIGBEE_API_REFERENCE": 10
+      },
+      "packageId": "hpm:cb5ee7e6-7086-55c7-a386-e2d87bcc234c",
+      "source": {
+        "bytes": 29309,
+        "definitionLine": 116,
+        "fetched": true,
+        "sha256": "2066155587d5b413aed26113ac9c90c8833c0001c19873ed1afe765209547aa9",
+        "url": "https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/tuya-bed-presence/drivers/tuya-bed-presence-sensor.groovy"
+      },
+      "sourceIdentity": {
+        "name": "Tuya Zigbee Bed Presence Sensor",
+        "namespace": "kwon2288"
+      }
+    },
+    {
       "id": "definition:075a8d4c8643ee8fbf53",
       "kind": "APP",
       "manifestIdentity": {
@@ -31226,6 +31667,32 @@
       }
     },
     {
+      "id": "definition:695b5f21fbc0dc37a3b8",
+      "kind": "DRIVER",
+      "manifestIdentity": {
+        "name": "VARRAM Mealle Feeder",
+        "namespace": "kwon2288"
+      },
+      "observationCounts": {
+        "HTTP_CALL": 4,
+        "NETWORK_URL_LITERAL": 6,
+        "SCHEDULING": 25,
+        "WEBSOCKET_INTERFACE": 3
+      },
+      "packageId": "hpm:d5945742-5806-5819-a18c-36fbcf9a894c",
+      "source": {
+        "bytes": 39336,
+        "definitionLine": 23,
+        "fetched": true,
+        "sha256": "11077d242e61da8ad5a7920ad0ebdda9c6b1a0748efcb3a77eed32da83b6fca1",
+        "url": "https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/varram-mealle/drivers/varram-mealle-feeder.groovy"
+      },
+      "sourceIdentity": {
+        "name": "VARRAM Mealle Feeder",
+        "namespace": "kwon2288"
+      }
+    },
+    {
       "id": "definition:517e4b1c60e508ddfd43",
       "kind": "DRIVER",
       "manifestIdentity": {
@@ -31248,6 +31715,31 @@
       "sourceIdentity": {
         "name": "Rituals Perfume Genie",
         "namespace": "community"
+      }
+    },
+    {
+      "id": "definition:5a55dc219cbd586350d8",
+      "kind": "DRIVER",
+      "manifestIdentity": {
+        "name": "Solity Doorlock (Cloud)",
+        "namespace": "kwon2288"
+      },
+      "observationCounts": {
+        "HTTP_CALL": 4,
+        "NETWORK_URL_LITERAL": 1,
+        "SCHEDULING": 22
+      },
+      "packageId": "hpm:d67251c7-1355-57a4-9b32-67fb920739c2",
+      "source": {
+        "bytes": 52481,
+        "definitionLine": 112,
+        "fetched": true,
+        "sha256": "431cc4c40953114541fd4992b8264a29d7bbd029d71e5e48e80d1619d8fd0368",
+        "url": "https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/solity-doorlock-cloud/drivers/solity-doorlock-cloud.groovy"
+      },
+      "sourceIdentity": {
+        "name": "Solity Doorlock (Cloud)",
+        "namespace": "kwon2288"
       }
     },
     {
@@ -63442,7 +63934,7 @@
     }
   ],
   "schemaVersion": "1.0",
-  "snapshotGenerated": "2026-12-21T05:57:38Z",
+  "snapshotGenerated": "2026-12-22T06:53:43Z",
   "source": {
     "file": "hpm_package_index.json",
     "schemaVersion": "1",

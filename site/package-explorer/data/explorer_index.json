@@ -2,7 +2,7 @@
   "counts": {
     "COMMUNITY_APP": 80,
     "COMMUNITY_DRIVER": 536,
-    "HPM_PACKAGE": 1020,
+    "HPM_PACKAGE": 1030,
     "OFFICIAL_DEVICE": 1089
   },
   "dataset": "package-explorer",
@@ -11,7 +11,7 @@
     "claimBoundaries": "Official, community, HPM, source and network evidence remain separately labelled.",
     "remoteContentRenderedAsText": true
   },
-  "recordCount": 2725,
+  "recordCount": 2735,
   "records": [
     {
       "category": "Button Controller Apps",
@@ -25991,7 +25991,7 @@
         "Monitoring",
         "Tools & Utilities"
       ],
-      "version": "2.4.69"
+      "version": "2.4.71"
     },
     {
       "author": "csteele",
@@ -48798,6 +48798,123 @@
       "version": "1.1.5"
     },
     {
+      "author": "kwon2288",
+      "category": "Integrations",
+      "classification": "HPM_PACKAGE_AVAILABLE",
+      "dateReleased": "2026-12-22",
+      "definitions": [
+        {
+          "id": "definition:19996bd0238578258166",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "APP",
+          "name": "Homey Bridge",
+          "namespace": "kwon2288",
+          "sourceUrl": "https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/homey-bridge/apps/homey-bridge-app.groovy"
+        },
+        {
+          "id": "definition:4d6a3f8432d98539c072",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": "Homey Dimmer",
+          "namespace": "kwon2288",
+          "sourceUrl": "https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/homey-bridge/drivers/homey-dimmer-driver.groovy"
+        },
+        {
+          "id": "definition:d5f0b1b27e14f2eb2451",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": "Homey Generic Device",
+          "namespace": "kwon2288",
+          "sourceUrl": "https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/homey-bridge/drivers/homey-generic-device-driver.groovy"
+        },
+        {
+          "id": "definition:7c656b43753aa3357cba",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": "Homey OnAir Radio",
+          "namespace": "kwon2288",
+          "sourceUrl": "https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/homey-bridge/drivers/homey-onair-radio-driver.groovy"
+        },
+        {
+          "id": "definition:9b665836fd814e3fb967",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": "Homey Switch",
+          "namespace": "kwon2288",
+          "sourceUrl": "https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/homey-bridge/drivers/homey-switch-driver.groovy"
+        }
+      ],
+      "description": "Homey Pro devices into Hubitat via the Homey local REST API (switch, dimmer, radio, generic drivers).",
+      "evidence": [
+        {
+          "classification": "HPM_PACKAGE_AVAILABLE",
+          "label": "HPM metadata"
+        },
+        {
+          "classification": "SOURCE_IDENTITY_MATCH",
+          "label": "Source identity"
+        }
+      ],
+      "hasDocumentation": true,
+      "health": {
+        "checks": [
+          {
+            "name": "communityLink",
+            "status": "MISSING"
+          },
+          {
+            "name": "definitionIdentity",
+            "status": "MATCH"
+          },
+          {
+            "name": "documentationLink",
+            "status": "PRESENT"
+          },
+          {
+            "name": "httpsTransport",
+            "status": "PASS"
+          },
+          {
+            "name": "manifestFetch",
+            "status": "PASS"
+          },
+          {
+            "name": "sourceFetch",
+            "status": "PASS"
+          }
+        ],
+        "classification": "PASS"
+      },
+      "id": "hpm:3e426ee4-4d7c-5fdc-b842-9045cb3ddb84",
+      "kinds": [
+        "APP",
+        "DRIVER"
+      ],
+      "links": {
+        "community": null,
+        "documentation": "https://github.com/kwon2288/hubitat-driver/tree/main/homey-bridge",
+        "manifest": "https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/homey-bridge/packageManifest.json",
+        "repository": "https://github.com/kwon2288/hubitat-driver"
+      },
+      "name": "Homey Bridge",
+      "network": {
+        "classification": "LAN",
+        "declared": {
+          "cloudTag": false,
+          "lanTag": true
+        },
+        "externalHosts": [],
+        "reviewed": []
+      },
+      "recordType": "HPM_PACKAGE",
+      "tags": [
+        "LAN",
+        "Lights & Switches",
+        "Multimedia"
+      ],
+      "version": "1.0.0"
+    },
+    {
       "author": "Larry Kahn",
       "category": "Integrations",
       "classification": "HPM_PACKAGE_AVAILABLE",
@@ -67094,6 +67211,91 @@
       "version": null
     },
     {
+      "author": "kwon2288",
+      "category": "Integrations",
+      "classification": "HPM_PACKAGE_AVAILABLE",
+      "dateReleased": "2026-12-22",
+      "definitions": [
+        {
+          "id": "definition:e510fe06b182954d9bf5",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": "Lotto 645 Winning Numbers",
+          "namespace": "kwon2288",
+          "sourceUrl": "https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/lotto645/lotto-645-driver.groovy"
+        }
+      ],
+      "description": "Fetches Korean Lotto 6/45 winning numbers from Dhlottery every Saturday and checks them against your own numbers.",
+      "evidence": [
+        {
+          "classification": "HPM_PACKAGE_AVAILABLE",
+          "label": "HPM metadata"
+        },
+        {
+          "classification": "SOURCE_IDENTITY_MATCH",
+          "label": "Source identity"
+        }
+      ],
+      "hasDocumentation": true,
+      "health": {
+        "checks": [
+          {
+            "name": "communityLink",
+            "status": "MISSING"
+          },
+          {
+            "name": "definitionIdentity",
+            "status": "MATCH"
+          },
+          {
+            "name": "documentationLink",
+            "status": "PRESENT"
+          },
+          {
+            "name": "httpsTransport",
+            "status": "PASS"
+          },
+          {
+            "name": "manifestFetch",
+            "status": "PASS"
+          },
+          {
+            "name": "sourceFetch",
+            "status": "PASS"
+          }
+        ],
+        "classification": "PASS"
+      },
+      "id": "hpm:8419aa59-5d1a-5832-a9f7-b14809ec8e04",
+      "kinds": [
+        "DRIVER"
+      ],
+      "links": {
+        "community": null,
+        "documentation": "https://github.com/kwon2288/hubitat-driver/tree/main/lotto645",
+        "manifest": "https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/lotto645/packageManifest.json",
+        "repository": "https://github.com/kwon2288/hubitat-driver"
+      },
+      "name": "Lotto 645 Winning Numbers",
+      "network": {
+        "classification": "CLOUD",
+        "declared": {
+          "cloudTag": true,
+          "lanTag": false
+        },
+        "externalHosts": [
+          "www.dhlottery.co.kr"
+        ],
+        "reviewed": []
+      },
+      "recordType": "HPM_PACKAGE",
+      "tags": [
+        "Cloud",
+        "Notifications"
+      ],
+      "version": "1.0.0"
+    },
+    {
       "author": "VH",
       "category": "Control",
       "classification": "HPM_PACKAGE_AVAILABLE",
@@ -68159,7 +68361,7 @@
       "author": "kingpanther13",
       "category": "Integrations",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-12-19",
+      "dateReleased": "2026-12-22",
       "definitions": [
         {
           "id": "definition:d758132dcd74db160242",
@@ -68241,7 +68443,7 @@
       },
       "recordType": "HPM_PACKAGE",
       "tags": [],
-      "version": "6.0.1"
+      "version": "6.0.2"
     },
     {
       "author": "Justin Leonard",
@@ -73479,6 +73681,191 @@
         "Water Heater"
       ],
       "version": "1.0.0"
+    },
+    {
+      "author": "kwon2288",
+      "category": "Integrations",
+      "classification": "HPM_PACKAGE_AVAILABLE",
+      "dateReleased": "2026-12-22",
+      "definitions": [
+        {
+          "id": "definition:ede4f8315b26a5f2bd64",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": "Navien Smart 숙면매트",
+          "namespace": "kwon2288",
+          "sourceUrl": "https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/navien-mate/bridge-mode/drivers/navien-smart-mat.groovy"
+        }
+      ],
+      "description": "Navien smart sleep mat driver for the Docker bridge mode (bridge container installed separately). Korea-only service.",
+      "evidence": [
+        {
+          "classification": "HPM_PACKAGE_AVAILABLE",
+          "label": "HPM metadata"
+        },
+        {
+          "classification": "SOURCE_IDENTITY_MATCH",
+          "label": "Source identity"
+        }
+      ],
+      "hasDocumentation": true,
+      "health": {
+        "checks": [
+          {
+            "name": "communityLink",
+            "status": "MISSING"
+          },
+          {
+            "name": "definitionIdentity",
+            "status": "MATCH"
+          },
+          {
+            "name": "documentationLink",
+            "status": "PRESENT"
+          },
+          {
+            "name": "httpsTransport",
+            "status": "PASS"
+          },
+          {
+            "name": "manifestFetch",
+            "status": "PASS"
+          },
+          {
+            "name": "sourceFetch",
+            "status": "PASS"
+          }
+        ],
+        "classification": "PASS"
+      },
+      "id": "hpm:0cb153e7-58c2-5c11-ac35-abc86cd69a6c",
+      "kinds": [
+        "DRIVER"
+      ],
+      "links": {
+        "community": null,
+        "documentation": "https://github.com/kwon2288/hubitat-driver/tree/main/navien-mate",
+        "manifest": "https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/navien-mate/bridge-mode/packageManifest.json",
+        "repository": "https://github.com/kwon2288/hubitat-driver"
+      },
+      "name": "Navien Smart Mat (Bridge)",
+      "network": {
+        "classification": "LAN",
+        "declared": {
+          "cloudTag": false,
+          "lanTag": true
+        },
+        "externalHosts": [],
+        "reviewed": []
+      },
+      "recordType": "HPM_PACKAGE",
+      "tags": [
+        "Climate Control",
+        "LAN",
+        "Sleep"
+      ],
+      "version": "1.0.0"
+    },
+    {
+      "author": "kwon2288",
+      "category": "Integrations",
+      "classification": "HPM_PACKAGE_AVAILABLE",
+      "dateReleased": "2026-12-22",
+      "definitions": [
+        {
+          "id": "definition:68b23289a92c628de5b4",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "APP",
+          "name": "Navien Smart 숙면매트 (Connector)",
+          "namespace": "kwon2288",
+          "sourceUrl": "https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/navien-mate/onhub-mode/apps/navien-mate-connector.groovy"
+        },
+        {
+          "id": "definition:edcdb4179229da3ba303",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": "Navien Smart 숙면매트 (On-Hub)",
+          "namespace": "kwon2288",
+          "sourceUrl": "https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/navien-mate/onhub-mode/drivers/navien-smart-mat-onhub.groovy"
+        },
+        {
+          "id": "definition:1834e6969ece3b442f6b",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": "Navien Smart 숙면매트 (구역 슬라이더)",
+          "namespace": "kwon2288",
+          "sourceUrl": "https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/navien-mate/onhub-mode/drivers/navien-smart-mat-zone.groovy"
+        }
+      ],
+      "description": "Navien smart sleep mat via the Navien cloud, app + drivers only (no Docker bridge). Uses an unofficial cloud API. Korea-only service.",
+      "evidence": [
+        {
+          "classification": "HPM_PACKAGE_AVAILABLE",
+          "label": "HPM metadata"
+        },
+        {
+          "classification": "SOURCE_IDENTITY_MATCH",
+          "label": "Source identity"
+        }
+      ],
+      "hasDocumentation": true,
+      "health": {
+        "checks": [
+          {
+            "name": "communityLink",
+            "status": "MISSING"
+          },
+          {
+            "name": "definitionIdentity",
+            "status": "MATCH"
+          },
+          {
+            "name": "documentationLink",
+            "status": "PRESENT"
+          },
+          {
+            "name": "httpsTransport",
+            "status": "PASS"
+          },
+          {
+            "name": "manifestFetch",
+            "status": "PASS"
+          },
+          {
+            "name": "sourceFetch",
+            "status": "PASS"
+          }
+        ],
+        "classification": "PASS"
+      },
+      "id": "hpm:2a231b66-e96b-5369-862c-0c5d3c95daba",
+      "kinds": [
+        "APP",
+        "DRIVER"
+      ],
+      "links": {
+        "community": null,
+        "documentation": "https://github.com/kwon2288/hubitat-driver/tree/main/navien-mate",
+        "manifest": "https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/navien-mate/onhub-mode/packageManifest.json",
+        "repository": "https://github.com/kwon2288/hubitat-driver"
+      },
+      "name": "Navien Smart Mat (On-Hub)",
+      "network": {
+        "classification": "CLOUD",
+        "declared": {
+          "cloudTag": true,
+          "lanTag": false
+        },
+        "externalHosts": [],
+        "reviewed": []
+      },
+      "recordType": "HPM_PACKAGE",
+      "tags": [
+        "Climate Control",
+        "Cloud",
+        "Sleep"
+      ],
+      "version": "2.0.0"
     },
     {
       "author": "Brian Wilson",
@@ -86998,6 +87385,90 @@
       "version": null
     },
     {
+      "author": "kwon2288",
+      "category": "Integrations",
+      "classification": "HPM_PACKAGE_AVAILABLE",
+      "dateReleased": "2026-12-22",
+      "definitions": [
+        {
+          "id": "definition:8347042f34d6e94c8aa3",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": "Samsung Soundbar Local",
+          "namespace": "kwon2288",
+          "sourceUrl": "https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/samsung-soundbar-local/drivers/samsung_soundbar_local.groovy"
+        }
+      ],
+      "description": "Local LAN control of 2024+ Samsung Wi-Fi soundbars over the TCP 1516 JSON-RPC API.",
+      "evidence": [
+        {
+          "classification": "HPM_PACKAGE_AVAILABLE",
+          "label": "HPM metadata"
+        },
+        {
+          "classification": "SOURCE_IDENTITY_MATCH",
+          "label": "Source identity"
+        }
+      ],
+      "hasDocumentation": true,
+      "health": {
+        "checks": [
+          {
+            "name": "communityLink",
+            "status": "MISSING"
+          },
+          {
+            "name": "definitionIdentity",
+            "status": "MATCH"
+          },
+          {
+            "name": "documentationLink",
+            "status": "PRESENT"
+          },
+          {
+            "name": "httpsTransport",
+            "status": "PASS"
+          },
+          {
+            "name": "manifestFetch",
+            "status": "PASS"
+          },
+          {
+            "name": "sourceFetch",
+            "status": "PASS"
+          }
+        ],
+        "classification": "PASS"
+      },
+      "id": "hpm:462570f8-3634-5def-badb-ff271f210859",
+      "kinds": [
+        "DRIVER"
+      ],
+      "links": {
+        "community": null,
+        "documentation": "https://github.com/kwon2288/hubitat-driver/tree/main/samsung-soundbar-local",
+        "manifest": "https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/samsung-soundbar-local/packageManifest.json",
+        "repository": "https://github.com/kwon2288/hubitat-driver"
+      },
+      "name": "Samsung Soundbar Local",
+      "network": {
+        "classification": "LAN",
+        "declared": {
+          "cloudTag": false,
+          "lanTag": true
+        },
+        "externalHosts": [],
+        "reviewed": []
+      },
+      "recordType": "HPM_PACKAGE",
+      "tags": [
+        "LAN",
+        "Multimedia",
+        "Speakers"
+      ],
+      "version": "1.0.0"
+    },
+    {
       "author": "Hugo Haas",
       "category": "Integrations",
       "classification": "HPM_PACKAGE_AVAILABLE",
@@ -94864,6 +95335,90 @@
         "Energy Monitoring"
       ],
       "version": "1.0.8"
+    },
+    {
+      "author": "kwon2288",
+      "category": "Integrations",
+      "classification": "HPM_PACKAGE_AVAILABLE",
+      "dateReleased": "2026-12-22",
+      "definitions": [
+        {
+          "id": "definition:5a55dc219cbd586350d8",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": "Solity Doorlock (Cloud)",
+          "namespace": "kwon2288",
+          "sourceUrl": "https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/solity-doorlock-cloud/drivers/solity-doorlock-cloud.groovy"
+        }
+      ],
+      "description": "SOLITY smart doorlock control and entry-log polling via the Solity cloud API, without SmartThings. Uses an unofficial cloud API.",
+      "evidence": [
+        {
+          "classification": "HPM_PACKAGE_AVAILABLE",
+          "label": "HPM metadata"
+        },
+        {
+          "classification": "SOURCE_IDENTITY_MATCH",
+          "label": "Source identity"
+        }
+      ],
+      "hasDocumentation": true,
+      "health": {
+        "checks": [
+          {
+            "name": "communityLink",
+            "status": "MISSING"
+          },
+          {
+            "name": "definitionIdentity",
+            "status": "MATCH"
+          },
+          {
+            "name": "documentationLink",
+            "status": "PRESENT"
+          },
+          {
+            "name": "httpsTransport",
+            "status": "PASS"
+          },
+          {
+            "name": "manifestFetch",
+            "status": "PASS"
+          },
+          {
+            "name": "sourceFetch",
+            "status": "PASS"
+          }
+        ],
+        "classification": "PASS"
+      },
+      "id": "hpm:d67251c7-1355-57a4-9b32-67fb920739c2",
+      "kinds": [
+        "DRIVER"
+      ],
+      "links": {
+        "community": null,
+        "documentation": "https://github.com/kwon2288/hubitat-driver/tree/main/solity-doorlock-cloud",
+        "manifest": "https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/solity-doorlock-cloud/packageManifest.json",
+        "repository": "https://github.com/kwon2288/hubitat-driver"
+      },
+      "name": "Solity Doorlock (Cloud)",
+      "network": {
+        "classification": "CLOUD",
+        "declared": {
+          "cloudTag": true,
+          "lanTag": false
+        },
+        "externalHosts": [],
+        "reviewed": []
+      },
+      "recordType": "HPM_PACKAGE",
+      "tags": [
+        "Cloud",
+        "Doors & Windows",
+        "Locks"
+      ],
+      "version": "1.2.6"
     },
     {
       "author": "uDevel",
@@ -102821,6 +103376,90 @@
       "version": "1.4.3"
     },
     {
+      "author": "kwon2288",
+      "category": "Integrations",
+      "classification": "HPM_PACKAGE_AVAILABLE",
+      "dateReleased": "2026-12-22",
+      "definitions": [
+        {
+          "id": "definition:48a99330b91e46ce2633",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": "Tuya Zigbee Bed Presence Sensor",
+          "namespace": "kwon2288",
+          "sourceUrl": "https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/tuya-bed-presence/drivers/tuya-bed-presence-sensor.groovy"
+        }
+      ],
+      "description": "Zigbee driver for Tuya TS0601 pressure-strap bed presence sensors.",
+      "evidence": [
+        {
+          "classification": "HPM_PACKAGE_AVAILABLE",
+          "label": "HPM metadata"
+        },
+        {
+          "classification": "SOURCE_IDENTITY_MATCH",
+          "label": "Source identity"
+        }
+      ],
+      "hasDocumentation": true,
+      "health": {
+        "checks": [
+          {
+            "name": "communityLink",
+            "status": "MISSING"
+          },
+          {
+            "name": "definitionIdentity",
+            "status": "MATCH"
+          },
+          {
+            "name": "documentationLink",
+            "status": "PRESENT"
+          },
+          {
+            "name": "httpsTransport",
+            "status": "PASS"
+          },
+          {
+            "name": "manifestFetch",
+            "status": "PASS"
+          },
+          {
+            "name": "sourceFetch",
+            "status": "PASS"
+          }
+        ],
+        "classification": "PASS"
+      },
+      "id": "hpm:cb5ee7e6-7086-55c7-a386-e2d87bcc234c",
+      "kinds": [
+        "DRIVER"
+      ],
+      "links": {
+        "community": null,
+        "documentation": "https://github.com/kwon2288/hubitat-driver/tree/main/tuya-bed-presence",
+        "manifest": "https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/tuya-bed-presence/packageManifest.json",
+        "repository": "https://github.com/kwon2288/hubitat-driver"
+      },
+      "name": "Tuya Zigbee Bed Presence Sensor",
+      "network": {
+        "classification": "LAN",
+        "declared": {
+          "cloudTag": false,
+          "lanTag": false
+        },
+        "externalHosts": [],
+        "reviewed": []
+      },
+      "recordType": "HPM_PACKAGE",
+      "tags": [
+        "Presence & Location",
+        "Sleep",
+        "Zigbee"
+      ],
+      "version": "1.3.6"
+    },
+    {
       "author": "kkossev",
       "category": "Control",
       "classification": "HPM_PACKAGE_AVAILABLE",
@@ -103079,6 +103718,89 @@
         "Zigbee"
       ],
       "version": "1.0.0"
+    },
+    {
+      "author": "kwon2288",
+      "category": "Integrations",
+      "classification": "HPM_PACKAGE_AVAILABLE",
+      "dateReleased": "2026-12-22",
+      "definitions": [
+        {
+          "id": "definition:6887f4b1023f496b12c1",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": "Tuya Zigbee Curtain Motor",
+          "namespace": "kwon2288",
+          "sourceUrl": "https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/tuya-curtain-motor/drivers/tuya-curtain-motor.groovy"
+        }
+      ],
+      "description": "Zigbee driver for Tuya TS0601_cover_8 curtain motors with position query and command retry.",
+      "evidence": [
+        {
+          "classification": "HPM_PACKAGE_AVAILABLE",
+          "label": "HPM metadata"
+        },
+        {
+          "classification": "SOURCE_IDENTITY_MATCH",
+          "label": "Source identity"
+        }
+      ],
+      "hasDocumentation": true,
+      "health": {
+        "checks": [
+          {
+            "name": "communityLink",
+            "status": "MISSING"
+          },
+          {
+            "name": "definitionIdentity",
+            "status": "MATCH"
+          },
+          {
+            "name": "documentationLink",
+            "status": "PRESENT"
+          },
+          {
+            "name": "httpsTransport",
+            "status": "PASS"
+          },
+          {
+            "name": "manifestFetch",
+            "status": "PASS"
+          },
+          {
+            "name": "sourceFetch",
+            "status": "PASS"
+          }
+        ],
+        "classification": "PASS"
+      },
+      "id": "hpm:4e6db0df-2744-5f62-b886-c2ce85787613",
+      "kinds": [
+        "DRIVER"
+      ],
+      "links": {
+        "community": null,
+        "documentation": "https://github.com/kwon2288/hubitat-driver/tree/main/tuya-curtain-motor",
+        "manifest": "https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/tuya-curtain-motor/packageManifest.json",
+        "repository": "https://github.com/kwon2288/hubitat-driver"
+      },
+      "name": "Tuya Zigbee Curtain Motor",
+      "network": {
+        "classification": "LAN",
+        "declared": {
+          "cloudTag": false,
+          "lanTag": false
+        },
+        "externalHosts": [],
+        "reviewed": []
+      },
+      "recordType": "HPM_PACKAGE",
+      "tags": [
+        "Window Coverings",
+        "Zigbee"
+      ],
+      "version": "1.1.0"
     },
     {
       "author": "Matt Hammond",
@@ -106683,6 +107405,92 @@
       "version": "0.4.1"
     },
     {
+      "author": "kwon2288",
+      "category": "Integrations",
+      "classification": "HPM_PACKAGE_AVAILABLE",
+      "dateReleased": "2026-12-22",
+      "definitions": [
+        {
+          "id": "definition:695b5f21fbc0dc37a3b8",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": "VARRAM Mealle Feeder",
+          "namespace": "kwon2288",
+          "sourceUrl": "https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/varram-mealle/drivers/varram-mealle-feeder.groovy"
+        }
+      ],
+      "description": "VARRAM Mealle automatic pet feeder control (manual feed, schedules, intake) via the VARRAM cloud. Uses an unofficial cloud API.",
+      "evidence": [
+        {
+          "classification": "HPM_PACKAGE_AVAILABLE",
+          "label": "HPM metadata"
+        },
+        {
+          "classification": "SOURCE_IDENTITY_MATCH",
+          "label": "Source identity"
+        }
+      ],
+      "hasDocumentation": true,
+      "health": {
+        "checks": [
+          {
+            "name": "communityLink",
+            "status": "MISSING"
+          },
+          {
+            "name": "definitionIdentity",
+            "status": "MATCH"
+          },
+          {
+            "name": "documentationLink",
+            "status": "PRESENT"
+          },
+          {
+            "name": "httpsTransport",
+            "status": "PASS"
+          },
+          {
+            "name": "manifestFetch",
+            "status": "PASS"
+          },
+          {
+            "name": "sourceFetch",
+            "status": "PASS"
+          }
+        ],
+        "classification": "PASS"
+      },
+      "id": "hpm:d5945742-5806-5819-a18c-36fbcf9a894c",
+      "kinds": [
+        "DRIVER"
+      ],
+      "links": {
+        "community": null,
+        "documentation": "https://github.com/kwon2288/hubitat-driver/tree/main/varram-mealle",
+        "manifest": "https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/varram-mealle/packageManifest.json",
+        "repository": "https://github.com/kwon2288/hubitat-driver"
+      },
+      "name": "VARRAM Mealle Feeder",
+      "network": {
+        "classification": "CLOUD",
+        "declared": {
+          "cloudTag": true,
+          "lanTag": false
+        },
+        "externalHosts": [
+          "auth.varram-robot.com"
+        ],
+        "reviewed": []
+      },
+      "recordType": "HPM_PACKAGE",
+      "tags": [
+        "Appliances",
+        "Cloud",
+        "Pets & Animals"
+      ],
+      "version": "7.1.0"
+    },
+    {
       "author": "Krassimir Kossev",
       "category": "Control",
       "classification": "HPM_PACKAGE_AVAILABLE",
@@ -108218,6 +109026,125 @@
         "Tools & Utilities"
       ],
       "version": "1.0.1"
+    },
+    {
+      "author": "kwon2288",
+      "category": "Utility",
+      "classification": "HPM_PACKAGE_AVAILABLE",
+      "dateReleased": "2026-12-22",
+      "definitions": [
+        {
+          "id": "definition:f647e4b17cd93d7fe182",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": "Public IP WAN Monitor (EN)",
+          "namespace": "kwon2288",
+          "sourceUrl": "https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/wan-failover-monitor/drivers/stage4-proxmox-restart-en.groovy"
+        },
+        {
+          "id": "definition:4004f37c9478b7eb3e5f",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": "Public IP WAN Monitor - Stage 1",
+          "namespace": "kwon2288",
+          "sourceUrl": "https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/wan-failover-monitor/drivers/stage1-wan-ip-monitor.groovy"
+        },
+        {
+          "id": "definition:048b7838270fb74f0154",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": "Public IP WAN Monitor - Stage 2",
+          "namespace": "kwon2288",
+          "sourceUrl": "https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/wan-failover-monitor/drivers/stage2-cloudflare-ddns.groovy"
+        },
+        {
+          "id": "definition:8f10807c20aa3c08c028",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": "Public IP WAN Monitor - Stage 3",
+          "namespace": "kwon2288",
+          "sourceUrl": "https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/wan-failover-monitor/drivers/stage3-portainer-restart.groovy"
+        },
+        {
+          "id": "definition:a21dce0b44ec69a33dce",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": "Public IP WAN Monitor - Stage 4",
+          "namespace": "kwon2288",
+          "sourceUrl": "https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/wan-failover-monitor/drivers/stage4-proxmox-restart.groovy"
+        }
+      ],
+      "description": "Detects WAN failover by public IP polling, updates Cloudflare DDNS and restarts Docker/Proxmox workloads.",
+      "evidence": [
+        {
+          "classification": "HPM_PACKAGE_AVAILABLE",
+          "label": "HPM metadata"
+        },
+        {
+          "classification": "SOURCE_IDENTITY_MATCH",
+          "label": "Source identity"
+        }
+      ],
+      "hasDocumentation": true,
+      "health": {
+        "checks": [
+          {
+            "name": "communityLink",
+            "status": "MISSING"
+          },
+          {
+            "name": "definitionIdentity",
+            "status": "MATCH"
+          },
+          {
+            "name": "documentationLink",
+            "status": "PRESENT"
+          },
+          {
+            "name": "httpsTransport",
+            "status": "PASS"
+          },
+          {
+            "name": "manifestFetch",
+            "status": "PASS"
+          },
+          {
+            "name": "sourceFetch",
+            "status": "PASS"
+          }
+        ],
+        "classification": "PASS"
+      },
+      "id": "hpm:4aa5631c-9a30-554e-b656-046a0b871b40",
+      "kinds": [
+        "DRIVER"
+      ],
+      "links": {
+        "community": null,
+        "documentation": "https://github.com/kwon2288/hubitat-driver/tree/main/wan-failover-monitor",
+        "manifest": "https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/wan-failover-monitor/packageManifest.json",
+        "repository": "https://github.com/kwon2288/hubitat-driver"
+      },
+      "name": "WAN Failover Monitor",
+      "network": {
+        "classification": "BOTH",
+        "declared": {
+          "cloudTag": false,
+          "lanTag": true
+        },
+        "externalHosts": [
+          "api.cloudflare.com",
+          "api.ipify.org"
+        ],
+        "reviewed": []
+      },
+      "recordType": "HPM_PACKAGE",
+      "tags": [
+        "LAN",
+        "Monitoring",
+        "Tools & Utilities"
+      ],
+      "version": "1.0.0"
     },
     {
       "author": "Sebastian YEPES FERNANDEZ",
@@ -142771,5 +143698,5 @@
     }
   ],
   "schemaVersion": "1.0",
-  "snapshotGenerated": "2026-12-21T05:57:38Z"
+  "snapshotGenerated": "2026-12-22T06:53:43Z"
 }

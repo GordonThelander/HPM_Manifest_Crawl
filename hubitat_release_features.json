@@ -7,11 +7,11 @@
   },
   "counts": {
     "features": 4271,
-    "linkedDetails": 74,
+    "linkedDetails": 75,
     "newlyPossible": 1165,
     "releaseBuilds": 358,
     "releaseTopics": 34,
-    "unavailableDetails": 3
+    "unavailableDetails": 2
   },
   "dataset": "hubitat-release-features",
   "details": [
@@ -498,6 +498,18 @@
       "title": "[NEW] Status Screens for WLED and Divoom Pixoo-64",
       "topicId": 167689,
       "updatedAt": "2026-12-09T12:14:38.851Z"
+    },
+    {
+      "author": "Bryan Copeland",
+      "createdAt": "2026-12-03T15:11:19.423Z",
+      "id": "detail:167839",
+      "qualifications": [],
+      "sourceUrl": "https://community.hubitat.com/t/zwave-js-update-15-32-4/167839/1",
+      "staffAuthored": true,
+      "summary": "15.32.4 Changes from 15.31.2 This release comes with improvements to OTW firmware upgrades, including better handling of timeouts and retries. This should make it much less likely to end up \"stuck in bootloader\". Bugfixes Fixed an issue on some systems where the bootloader was not correctly detected if the line break arrived in a separate data chunk ( #9507 ) Tolerate slightly malformed SmartStart QR codes (fixes an issue with Heatit Z-TRM6) ( #9449 ) Work around an SDK issue that could lead to an NVM restore erasing the flash page after the NVM ( #9473 ) NVM adapters now return false from has() for deleted objects ( #9488 ) Restart OTW firmware uploads after a timeout ( #9484 ) Resend OT...",
+      "title": "ZWave-JS Update 15.32.4",
+      "topicId": 167839,
+      "updatedAt": "2026-12-09T12:13:30.142Z"
     },
     {
       "author": "Bruce",
@@ -1387,7 +1399,9 @@
       "author": "Victor Urvantsev",
       "availability": "DOCUMENTED_IN_RELEASE",
       "classificationConfidence": "REVIEW",
-      "detailIds": [],
+      "detailIds": [
+        "detail:167839"
+      ],
       "evidenceType": "OTHER_CHANGE",
       "explorerLinks": [],
       "fingerprint": "240e2322bfdddba170c36f28f8e8b3ed0866ffdbdb05f42ef464ece3dce6e6b8",
@@ -103872,7 +103886,7 @@
       "sourceUrl": "https://community.hubitat.com/t/release-2-5-3-available/167413/6"
     }
   ],
-  "lastSuccessfulHarvest": "2026-12-21T06:01:59Z",
+  "lastSuccessfulHarvest": "2026-12-22T06:57:48Z",
   "method": {
     "automationMapIndependent": true,
     "failedHarvestReplacesOutput": false,
@@ -103927,7 +103941,8 @@
       "bugFixCount": 7,
       "detailIds": [
         "detail:167673",
-        "detail:167689"
+        "detail:167689",
+        "detail:167839"
       ],
       "featureCount": 28,
       "id": "release:167413:4",
@@ -114746,7 +114761,6 @@
   ],
   "unavailableDetails": [
     "https://community.hubitat.com/t/2-5-0-145-c8pro-js-runtime-exceptions-on-145/164136",
-    "https://community.hubitat.com/t/beta-release-2-4-2-available/153886",
-    "https://community.hubitat.com/t/zwave-js-update-15-32-4/167839"
+    "https://community.hubitat.com/t/beta-release-2-4-2-available/153886"
   ]
 }

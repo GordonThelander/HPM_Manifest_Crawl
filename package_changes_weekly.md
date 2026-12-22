@@ -1,9 +1,21 @@
 # HPM package changes - weekly digest
 
-Latest observation: `2026-12-21T05:57:38Z`.
+Latest observation: `2026-12-22T06:53:43Z`.
 
-**84 package change(s):** added 18, broken 2, declared definitions changed 15, manifest changed 4, restored 2, source location changed 7, updated 53
+**88 package change(s):** added 24, broken 2, declared definitions changed 14, manifest changed 4, restored 2, source location changed 6, updated 51
 
+- [WAN Failover Monitor: added.](https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/wan-failover-monitor/packageManifest.json)
+- [VARRAM Mealle Feeder: added.](https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/varram-mealle/packageManifest.json)
+- [Tuya Zigbee Curtain Motor: added.](https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/tuya-curtain-motor/packageManifest.json)
+- [Tuya Zigbee Bed Presence Sensor: added.](https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/tuya-bed-presence/packageManifest.json)
+- [Solity Doorlock (Cloud): added.](https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/solity-doorlock-cloud/packageManifest.json)
+- [Samsung Soundbar Local: added.](https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/samsung-soundbar-local/packageManifest.json)
+- [Navien Smart Mat (On-Hub): added.](https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/navien-mate/onhub-mode/packageManifest.json)
+- [Navien Smart Mat (Bridge): added.](https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/navien-mate/bridge-mode/packageManifest.json)
+- [MCP Rule Server: updated.](https://raw.githubusercontent.com/kingpanther13/Hubitat-local-MCP-server/main/packageManifest.json)
+- [Lotto 645 Winning Numbers: added.](https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/lotto645/packageManifest.json)
+- [Homey Bridge: added.](https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/homey-bridge/packageManifest.json)
+- [Automation Map: updated.](https://raw.githubusercontent.com/GordonThelander/hubitat-automation-map/main/packageManifest.json)
 - [Tuya Zigbee Valve: updated.](https://raw.githubusercontent.com/kkossev/Hubitat/development/Drivers/Tuya%20Zigbee%20Valve/packageManifest.json)
 - [Roborock Integration: updated.](https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Roborock%20Integration/packageManifest.json)
 - [MyAir (Advantage Air): added.](https://raw.githubusercontent.com/GordonThelander/hubitat-myair/main/packageManifest.json)
@@ -80,13 +92,5 @@ Latest observation: `2026-12-21T05:57:38Z`.
 - [Eight Sleep Pod (Unofficial): updated.](https://raw.githubusercontent.com/mateomanzari/hubitat-eight-sleep/main/packageManifest.json)
 - [Cync: added.](https://raw.githubusercontent.com/jlupien/hubitat-drivers/master/cync/packageManifest.json)
 - [Aeotec HEM Gen2 Dual Clamp: added.](https://raw.githubusercontent.com/jercoates/Hubitat-Things/main/packageManifest-aeotec.json)
-- [Shelly 1PM Gen4 (Local Zigbee): added.](https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/drivers/shelly/1pm-gen4/packageManifest.json)
-- [Reolink Integration: updated.](https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Reolink%20Integration/packagemanifest.json)
-- [Orbit B-hyve: added.](https://raw.githubusercontent.com/GordonThelander/hubitat-bhyve/main/packageManifest.json)
-- [Offsite Backup: added.](https://github.com/jc21/hubitat-offsite-backup/releases/latest/download/packageManifest.json)
-- [MCP Rule Server: updated.](https://raw.githubusercontent.com/kingpanther13/Hubitat-local-MCP-server/main/packageManifest.json)
-- [Home Assistant Device Bridge: updated, changed source location, changed declared definitions.](https://raw.githubusercontent.com/ymerj/HE-HA-control/main/packageManifest.json)
-- [HAI Engine: updated.](https://raw.githubusercontent.com/GordonThelander/HAI-Engine/main/packageManifest.json)
-- [BigTalker3-DEV: added.](https://raw.githubusercontent.com/rayzurbock/BigTalker3/main/packageManifest-DEV.json)
 
 [Browse the complete changelog](https://github.com/GordonThelander/HPM_Manifest_Crawl/tree/main/site/package-feed)
