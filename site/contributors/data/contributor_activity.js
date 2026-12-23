@@ -10556,6 +10556,20 @@ window.CONTRIBUTOR_ACTIVITY = {
           "packageId": "hpm:c9f26998-9303-409e-987c-72b43c6d9d0c",
           "packageName": "Hub Inspector",
           "summary": "Hub Inspector: updated."
+        },
+        {
+          "category": "Control",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:a07d4cbeb867285778006832",
+          "observedAt": "2026-12-23T06:19:10Z",
+          "observedCommit": null,
+          "packageId": "hpm:cf9f2ede-129b-471d-ba1d-ed3844b45be4",
+          "packageName": "IKEA Window Blinds",
+          "summary": "IKEA Window Blinds: updated."
         }
       ],
       "appCount": 6,
@@ -10578,7 +10592,7 @@ window.CONTRIBUTOR_ACTIVITY = {
       "driverCount": 16,
       "id": "contributor:7875859b9cf29ece5325",
       "name": "hubitrep",
-      "observedActivityCount": 75,
+      "observedActivityCount": 76,
       "packages": [
         {
           "appCount": 1,
@@ -10654,9 +10668,9 @@ window.CONTRIBUTOR_ACTIVITY = {
           "id": "hpm:cf9f2ede-129b-471d-ba1d-ed3844b45be4",
           "manifestUrl": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/IKEA-Blinds/packageManifest.json",
           "name": "IKEA Window Blinds",
-          "publisherDate": "2026-11-22",
+          "publisherDate": "2026-12-22",
           "repositoryUrl": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/repository.json",
-          "version": "0.1.1"
+          "version": "0.1.2"
         },
         {
           "appCount": 1,
@@ -11169,6 +11183,34 @@ window.CONTRIBUTOR_ACTIVITY = {
           "packageId": "manifest:d6513611d38422ced953",
           "packageName": "Third Reality Custom Drivers",
           "summary": "Third Reality Custom Drivers: updated, changed source location, changed declared definitions."
+        },
+        {
+          "category": "Control",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:218da73f06c18f9a8d87de65",
+          "observedAt": "2026-12-23T06:19:10Z",
+          "observedCommit": null,
+          "packageId": "manifest:3e874b873da2ba4628cc",
+          "packageName": "Centralite Pearl Zigbee Thermostat",
+          "summary": "Centralite Pearl Zigbee Thermostat: updated."
+        },
+        {
+          "category": "Control",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:7fa766241e370c620ed1c915",
+          "observedAt": "2026-12-23T06:19:10Z",
+          "observedCommit": null,
+          "packageId": "manifest:d6513611d38422ced953",
+          "packageName": "Third Reality Custom Drivers",
+          "summary": "Third Reality Custom Drivers: updated."
         }
       ],
       "appCount": 2,
@@ -11187,7 +11229,7 @@ window.CONTRIBUTOR_ACTIVITY = {
       "driverCount": 18,
       "id": "contributor:580a29544b06f5abedef",
       "name": "James Shimota",
-      "observedActivityCount": 31,
+      "observedActivityCount": 33,
       "packages": [
         {
           "appCount": 0,
@@ -11211,9 +11253,9 @@ window.CONTRIBUTOR_ACTIVITY = {
           "id": "manifest:3e874b873da2ba4628cc",
           "manifestUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/centralite_pearl_thermostat/packageManifest.json",
           "name": "Centralite Pearl Zigbee Thermostat",
-          "publisherDate": "2026-10-14",
+          "publisherDate": "2026-12-22",
           "repositoryUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/repository.json",
-          "version": "0.8.9"
+          "version": "0.9.5"
         },
         {
           "appCount": 0,
@@ -11276,9 +11318,9 @@ window.CONTRIBUTOR_ACTIVITY = {
           "id": "manifest:d6513611d38422ced953",
           "manifestUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/third_reality_custom_drivers_packaging/packageManifest.json",
           "name": "Third Reality Custom Drivers",
-          "publisherDate": "2026-12-19",
+          "publisherDate": "2026-12-22",
           "repositoryUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/repository.json",
-          "version": "1.0.22"
+          "version": "1.0.23"
         },
         {
           "appCount": 0,
@@ -12958,6 +13000,34 @@ window.CONTRIBUTOR_ACTIVITY = {
           "packageId": "hpm:4c7902e3-c9e2-4d3c-aea0-94e046ca5545",
           "packageName": "File Manager+",
           "summary": "File Manager+: updated."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:731527cd8ccc80c6b7baf327",
+          "observedAt": "2026-12-23T06:19:10Z",
+          "observedCommit": null,
+          "packageId": "hpm:7562796d-dd9f-42d1-a2ce-cd8caaf1533e",
+          "packageName": "Life360+",
+          "summary": "Life360+: updated."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:bb862f8512dcf3284c3ce607",
+          "observedAt": "2026-12-23T06:19:10Z",
+          "observedCommit": null,
+          "packageId": "hpm:4a095de5-dab8-4462-9c15-0910b0a2dd3c",
+          "packageName": "Google Chromecast+",
+          "summary": "Google Chromecast+: updated."
         }
       ],
       "appCount": 8,
@@ -12976,7 +13046,7 @@ window.CONTRIBUTOR_ACTIVITY = {
       "driverCount": 14,
       "id": "contributor:c440e7a82b5d4f2be238",
       "name": "Joe Page",
-      "observedActivityCount": 22,
+      "observedActivityCount": 24,
       "packages": [
         {
           "appCount": 1,
@@ -13028,7 +13098,7 @@ window.CONTRIBUTOR_ACTIVITY = {
           "name": "Google Chromecast+",
           "publisherDate": "2026-07-05",
           "repositoryUrl": "https://raw.githubusercontent.com/jpage4500/hubitat-drivers/master/repository.json",
-          "version": "1.0.15"
+          "version": "1.0.16"
         },
         {
           "appCount": 1,
@@ -13093,7 +13163,7 @@ window.CONTRIBUTOR_ACTIVITY = {
           "name": "Life360+",
           "publisherDate": "2023-05-08",
           "repositoryUrl": "https://raw.githubusercontent.com/jpage4500/hubitat-drivers/master/repository.json",
-          "version": "5.2.6"
+          "version": "5.3.0"
         },
         {
           "appCount": 1,
@@ -13251,6 +13321,34 @@ window.CONTRIBUTOR_ACTIVITY = {
           "packageId": "hpm:3e426ee4-4d7c-5fdc-b842-9045cb3ddb84",
           "packageName": "Homey Bridge",
           "summary": "Homey Bridge: added."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:09c1f0c5aa4d06b9d9b9abbe",
+          "observedAt": "2026-12-23T06:19:10Z",
+          "observedCommit": null,
+          "packageId": "hpm:f8812cdc-e3e1-402c-b8a7-1a9403570ed0",
+          "packageName": "Awair Omni Local",
+          "summary": "Awair Omni Local: added."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "REMOVED"
+          ],
+          "declarationRole": "PREVIOUS_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:abba5b5cb14a3c1075655409",
+          "observedAt": "2026-12-23T06:19:10Z",
+          "observedCommit": null,
+          "packageId": "hpm:0cb153e7-58c2-5c11-ac35-abc86cd69a6c",
+          "packageName": "Navien Smart Mat (Bridge)",
+          "summary": "Navien Smart Mat (Bridge): removed."
         }
       ],
       "appCount": 2,
@@ -13269,8 +13367,21 @@ window.CONTRIBUTOR_ACTIVITY = {
       "driverCount": 18,
       "id": "contributor:7a941b37d8675fe10f6a",
       "name": "kwon2288",
-      "observedActivityCount": 10,
+      "observedActivityCount": 12,
       "packages": [
+        {
+          "appCount": 0,
+          "category": "Integrations",
+          "communityUrl": null,
+          "documentationUrl": "https://github.com/kwon2288/hubitat-driver/tree/main/awair-omni-local",
+          "driverCount": 1,
+          "id": "hpm:f8812cdc-e3e1-402c-b8a7-1a9403570ed0",
+          "manifestUrl": "https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/awair-omni-local/packageManifest.json",
+          "name": "Awair Omni Local",
+          "publisherDate": "2026-12-22",
+          "repositoryUrl": "https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/repository.json",
+          "version": "1.1.0"
+        },
         {
           "appCount": 1,
           "category": "Integrations",
@@ -13293,19 +13404,6 @@ window.CONTRIBUTOR_ACTIVITY = {
           "id": "hpm:8419aa59-5d1a-5832-a9f7-b14809ec8e04",
           "manifestUrl": "https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/lotto645/packageManifest.json",
           "name": "Lotto 645 Winning Numbers",
-          "publisherDate": "2026-12-22",
-          "repositoryUrl": "https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/repository.json",
-          "version": "1.0.0"
-        },
-        {
-          "appCount": 0,
-          "category": "Integrations",
-          "communityUrl": null,
-          "documentationUrl": "https://github.com/kwon2288/hubitat-driver/tree/main/navien-mate",
-          "driverCount": 1,
-          "id": "hpm:0cb153e7-58c2-5c11-ac35-abc86cd69a6c",
-          "manifestUrl": "https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/navien-mate/bridge-mode/packageManifest.json",
-          "name": "Navien Smart Mat (Bridge)",
           "publisherDate": "2026-12-22",
           "repositoryUrl": "https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/repository.json",
           "version": "1.0.0"
@@ -19539,6 +19637,21 @@ window.CONTRIBUTOR_ACTIVITY = {
           "packageId": "hpm:035a80c2-9cc2-482c-b174-79142ca19768:ffb5957ea8140dbb936a",
           "packageName": "Govee Integration v2",
           "summary": "Govee Integration v2: changed declared definitions."
+        },
+        {
+          "category": "Convenience",
+          "changeTypes": [
+            "DECLARED_DEFINITIONS_CHANGED",
+            "SOURCE_LOCATION_CHANGED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:876629b35714d87a2dfaab81",
+          "observedAt": "2026-12-23T06:19:10Z",
+          "observedCommit": null,
+          "packageId": "hpm:035a80c2-9cc2-482c-b174-79142ca19768:ffb5957ea8140dbb936a",
+          "packageName": "Govee Integration v2",
+          "summary": "Govee Integration v2: changed source location, changed declared definitions."
         }
       ],
       "appCount": 7,
@@ -19554,10 +19667,10 @@ window.CONTRIBUTOR_ACTIVITY = {
       ],
       "currentPackageCount": 6,
       "currentRank": 47,
-      "driverCount": 54,
+      "driverCount": 56,
       "id": "contributor:9cc5054c6895052a301d",
       "name": "Mavrrick",
-      "observedActivityCount": 7,
+      "observedActivityCount": 8,
       "packages": [
         {
           "appCount": 0,
@@ -19590,7 +19703,7 @@ window.CONTRIBUTOR_ACTIVITY = {
           "category": "Convenience",
           "communityUrl": null,
           "documentationUrl": null,
-          "driverCount": 41,
+          "driverCount": 43,
           "id": "hpm:035a80c2-9cc2-482c-b174-79142ca19768:ffb5957ea8140dbb936a",
           "manifestUrl": "https://raw.githubusercontent.com/Mavrrick/Hubitat-by-Mavrrick/main/Govee/packageManifest2.json",
           "name": "Govee Integration v2",
@@ -20935,9 +21048,25 @@ window.CONTRIBUTOR_ACTIVITY = {
           "packageId": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
           "packageName": "Sonos Advanced Controller",
           "summary": "Sonos Advanced Controller: updated, changed source location."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "DECLARED_DEFINITIONS_CHANGED",
+            "SOURCE_LOCATION_CHANGED",
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:619cdea096b326c79a9ecb5a",
+          "observedAt": "2026-12-23T06:19:10Z",
+          "observedCommit": null,
+          "packageId": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
+          "packageName": "Sonos Advanced Controller",
+          "summary": "Sonos Advanced Controller: updated, changed source location, changed declared definitions."
         }
       ],
-      "appCount": 7,
+      "appCount": 8,
       "categories": [
         {
           "name": "Climate Control",
@@ -20962,10 +21091,10 @@ window.CONTRIBUTOR_ACTIVITY = {
       ],
       "currentPackageCount": 5,
       "currentRank": 55,
-      "driverCount": 16,
+      "driverCount": 17,
       "id": "contributor:2a573f71ae22762e7fa8",
       "name": "Daniel Winks",
-      "observedActivityCount": 28,
+      "observedActivityCount": 29,
       "packages": [
         {
           "appCount": 1,
@@ -21007,17 +21136,17 @@ window.CONTRIBUTOR_ACTIVITY = {
           "version": "1.1.0"
         },
         {
-          "appCount": 4,
+          "appCount": 5,
           "category": "Integrations",
           "communityUrl": null,
           "documentationUrl": null,
-          "driverCount": 11,
+          "driverCount": 12,
           "id": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
           "manifestUrl": "https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json",
           "name": "Sonos Advanced Controller",
-          "publisherDate": "2026-12-17",
+          "publisherDate": "2026-12-22",
           "repositoryUrl": "https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/repository.json",
-          "version": "0.20.7"
+          "version": "0.21.0"
         },
         {
           "appCount": 0,
@@ -24197,6 +24326,20 @@ window.CONTRIBUTOR_ACTIVITY = {
           "packageId": "hpm:2245959e-ac1c-4e16-af0a-1d4eb3b13630",
           "packageName": "Holmes Wemo Heater",
           "summary": "Holmes Wemo Heater: added."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:3ee77ef6b3deb137bebac295",
+          "observedAt": "2026-12-23T06:19:10Z",
+          "observedCommit": null,
+          "packageId": "hpm:2245959e-ac1c-4e16-af0a-1d4eb3b13630",
+          "packageName": "Holmes Wemo Heater",
+          "summary": "Holmes Wemo Heater: updated."
         }
       ],
       "appCount": 0,
@@ -24211,7 +24354,7 @@ window.CONTRIBUTOR_ACTIVITY = {
       "driverCount": 4,
       "id": "contributor:cfda4322e2d7cd482f51",
       "name": "brossow",
-      "observedActivityCount": 9,
+      "observedActivityCount": 10,
       "packages": [
         {
           "appCount": 0,
@@ -24222,9 +24365,9 @@ window.CONTRIBUTOR_ACTIVITY = {
           "id": "hpm:2245959e-ac1c-4e16-af0a-1d4eb3b13630",
           "manifestUrl": "https://raw.githubusercontent.com/brossow/hubitat-drivers/main/holmes-wemo-heater/packageManifest.json",
           "name": "Holmes Wemo Heater",
-          "publisherDate": "2026-12-18",
+          "publisherDate": "2026-12-23",
           "repositoryUrl": "https://raw.githubusercontent.com/brossow/hubitat-drivers/main/repository.json",
-          "version": "0.1.0"
+          "version": "0.1.1"
         },
         {
           "appCount": 0,
@@ -32868,6 +33011,20 @@ window.CONTRIBUTOR_ACTIVITY = {
           "packageId": "manifest:7afca99889f23291349b",
           "packageName": "MCP Rule Server",
           "summary": "MCP Rule Server: updated."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:8740d04428d8202141c3d41a",
+          "observedAt": "2026-12-23T06:19:10Z",
+          "observedCommit": null,
+          "packageId": "manifest:7afca99889f23291349b",
+          "packageName": "MCP Rule Server",
+          "summary": "MCP Rule Server: updated."
         }
       ],
       "appCount": 2,
@@ -32882,7 +33039,7 @@ window.CONTRIBUTOR_ACTIVITY = {
       "driverCount": 0,
       "id": "contributor:d39995a25b561fdfb85a",
       "name": "kingpanther13",
-      "observedActivityCount": 71,
+      "observedActivityCount": 72,
       "packages": [
         {
           "appCount": 2,
@@ -32893,9 +33050,9 @@ window.CONTRIBUTOR_ACTIVITY = {
           "id": "manifest:7afca99889f23291349b",
           "manifestUrl": "https://raw.githubusercontent.com/kingpanther13/Hubitat-local-MCP-server/main/packageManifest.json",
           "name": "MCP Rule Server",
-          "publisherDate": "2026-12-22",
+          "publisherDate": "2026-12-23",
           "repositoryUrl": "https://raw.githubusercontent.com/kingpanther13/Hubitat-local-MCP-server/main/repository.json",
-          "version": "6.0.2"
+          "version": "6.1.1"
         }
       ]
     },
@@ -36487,10 +36644,10 @@ window.CONTRIBUTOR_ACTIVITY = {
   "currentPackageCount": 1030,
   "dataset": "contributor-activity",
   "history": {
-    "attributedEventCount": 1222,
-    "eventCount": 1220,
+    "attributedEventCount": 1233,
+    "eventCount": 1231,
     "firstObservedAt": "2026-08-13T08:50:24Z",
-    "lastObservedAt": "2026-12-22T06:53:43Z"
+    "lastObservedAt": "2026-12-23T06:19:10Z"
   },
   "method": {
     "aliases": "not merged without explicit reviewed evidence",
@@ -36504,7 +36661,7 @@ window.CONTRIBUTOR_ACTIVITY = {
   "observedContributorCount": 284,
   "rankedPackageCount": 1028,
   "schemaVersion": "1.0",
-  "snapshotGenerated": "2026-12-22T06:53:43Z",
+  "snapshotGenerated": "2026-12-23T06:19:10Z",
   "sources": {
     "changes": "package_changes.json",
     "definitions": "definitions.json",

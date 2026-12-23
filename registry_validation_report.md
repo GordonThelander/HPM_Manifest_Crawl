@@ -1,6 +1,6 @@
 # Registry validation report
 
-- Snapshot: `2026-12-22T06:53:43Z`
+- Snapshot: `2026-12-23T06:19:10Z`
 - HPM repositories in master list: **235**
 - Repositories fetched successfully: **234**
 - Packages indexed: **1030**
@@ -561,9 +561,9 @@ Candidate subset below is limited to category `Integrations` or tags containing 
 | kkossev | ESPHome Apollo Automation Drivers | Integrations | Climate Control, LAN, Monitoring, Motion Control, Multi Sensors, Temperature & Humidity | https://raw.githubusercontent.com/kkossev/Hubitat-ESPHome-Apollo/main/apolloManifest.json |
 | kkossev | Matter Advanced Bridge | Integrations | Tools & Utilities, Matter | https://raw.githubusercontent.com/kkossev/Hubitat---Matter-Advanced-Bridge/main/packageManifest.json |
 | kkossev | Tuya Zigbee Control Screen Panel | Integrations | Buttons, Misc. Devices, Zigbee | https://raw.githubusercontent.com/kkossev/Hubitat/development/Drivers/Tuya%20Zigbee%20Control%20Screen%20Panel/packageManifest.json |
+| kwon2288 | Awair Omni Local | Integrations | LAN, Monitoring, Temperature & Humidity | https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/awair-omni-local/packageManifest.json |
 | kwon2288 | Homey Bridge | Integrations | LAN, Lights & Switches, Multimedia | https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/homey-bridge/packageManifest.json |
 | kwon2288 | Lotto 645 Winning Numbers | Integrations | Notifications, Cloud | https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/lotto645/packageManifest.json |
-| kwon2288 | Navien Smart Mat (Bridge) | Integrations | LAN, Climate Control, Sleep | https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/navien-mate/bridge-mode/packageManifest.json |
 | kwon2288 | Navien Smart Mat (On-Hub) | Integrations | Cloud, Climate Control, Sleep | https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/navien-mate/onhub-mode/packageManifest.json |
 | kwon2288 | Samsung Soundbar Local | Integrations | LAN, Speakers, Multimedia | https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/samsung-soundbar-local/packageManifest.json |
 | kwon2288 | Solity Doorlock (Cloud) | Integrations | Cloud, Locks, Doors & Windows | https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/solity-doorlock-cloud/packageManifest.json |
@@ -663,13 +663,13 @@ The source pass is static and non-executing. Observations are implementation fac
 
 | Measure | Count |
 | --- | --- |
-| Distinct source URLs | 2524 |
-| Source URLs fetched | 2514 |
+| Distinct source URLs | 2528 |
+| Source URLs fetched | 2518 |
 | Source URLs failed | 10 |
-| Components attempted | 2540 |
-| Components fetched | 2530 |
-| Literal definitions verified | 2519 |
-| Components with observations | 2384 |
+| Components attempted | 2544 |
+| Components fetched | 2534 |
+| Literal definitions verified | 2523 |
+| Components with observations | 2388 |
 
 ### Official Hubitat documentation pass
 

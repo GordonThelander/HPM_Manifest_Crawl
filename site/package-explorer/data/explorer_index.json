@@ -26094,6 +26094,92 @@
       "version": null
     },
     {
+      "author": "kwon2288",
+      "category": "Integrations",
+      "classification": "HPM_PACKAGE_AVAILABLE",
+      "dateReleased": "2026-12-22",
+      "definitions": [
+        {
+          "id": "definition:728d72121b07728533a9",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": "Awair Omni Local",
+          "namespace": "awair",
+          "sourceUrl": "https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/awair-omni-local/drivers/Awair_Onmi_Local.groovy"
+        }
+      ],
+      "description": "Local LAN polling of Awair Omni and Awair R2 air quality monitors (temperature, humidity, CO2, VOC, PM2.5).",
+      "evidence": [
+        {
+          "classification": "HPM_PACKAGE_AVAILABLE",
+          "label": "HPM metadata"
+        },
+        {
+          "classification": "SOURCE_IDENTITY_MATCH",
+          "label": "Source identity"
+        }
+      ],
+      "hasDocumentation": true,
+      "health": {
+        "checks": [
+          {
+            "name": "communityLink",
+            "status": "MISSING"
+          },
+          {
+            "name": "definitionIdentity",
+            "status": "MATCH"
+          },
+          {
+            "name": "documentationLink",
+            "status": "PRESENT"
+          },
+          {
+            "name": "httpsTransport",
+            "status": "PASS"
+          },
+          {
+            "name": "manifestFetch",
+            "status": "PASS"
+          },
+          {
+            "name": "sourceFetch",
+            "status": "PASS"
+          }
+        ],
+        "classification": "PASS"
+      },
+      "id": "hpm:f8812cdc-e3e1-402c-b8a7-1a9403570ed0",
+      "kinds": [
+        "DRIVER"
+      ],
+      "links": {
+        "community": null,
+        "documentation": "https://github.com/kwon2288/hubitat-driver/tree/main/awair-omni-local",
+        "manifest": "https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/awair-omni-local/packageManifest.json",
+        "repository": "https://github.com/kwon2288/hubitat-driver"
+      },
+      "name": "Awair Omni Local",
+      "network": {
+        "classification": "BOTH",
+        "declared": {
+          "cloudTag": false,
+          "lanTag": true
+        },
+        "externalHosts": [
+          "aqs.epa.gov"
+        ],
+        "reviewed": []
+      },
+      "recordType": "HPM_PACKAGE",
+      "tags": [
+        "LAN",
+        "Monitoring",
+        "Temperature & Humidity"
+      ],
+      "version": "1.1.0"
+    },
+    {
       "author": "jdthomas24",
       "category": "Integrations",
       "classification": "HPM_PACKAGE_AVAILABLE",
@@ -28693,7 +28779,7 @@
       "author": "James Shimota",
       "category": "Control",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-10-14",
+      "dateReleased": "2026-12-22",
       "definitions": [
         {
           "id": "definition:d9c57d8d50168fde0a14",
@@ -28704,7 +28790,7 @@
           "sourceUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/centralite_pearl_thermostat/centralitePearlThermostat.groovy"
         }
       ],
-      "description": "A Zigbee Thermostat driver specific to the Centralite Pearl Thermostat device, (aka Centralite model 3157100). Driver includes FanCirculate feature and accounts for thermostat hardware lack of Auto mode",
+      "description": "A Zigbee Thermostat driver specific to the Centralite Pearl Thermostat device, (aka Centralite model 3157100). Driver includes FanCirculate feature and accounts for thermostat hardware lack of Auto mode\n extended health check to handle either battery or mains\n better battery percentage curve",
       "evidence": [
         {
           "classification": "HPM_PACKAGE_AVAILABLE",
@@ -28775,7 +28861,7 @@
         "Thermostat",
         "Zigbee"
       ],
-      "version": "0.8.9"
+      "version": "0.9.5"
     },
     {
       "author": "n3!",
@@ -43414,7 +43500,7 @@
         "Multimedia",
         "Speakers"
       ],
-      "version": "1.0.15"
+      "version": "1.0.16"
     },
     {
       "author": "Miles Budnek",
@@ -44340,6 +44426,14 @@
           "sourceUrl": "https://github.com/Mavrrick/Hubitat-by-Mavrrick/raw/main/Govee/v2/Mavrrick.Goveev2H7126AirPurifier.groovy"
         },
         {
+          "id": "definition:096dd684c44968b3bb96",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": "Govee v2 H7129 Air Purifier",
+          "namespace": "Mavrrick",
+          "sourceUrl": "https://github.com/Mavrrick/Hubitat-by-Mavrrick/raw/main/Govee/v2/Mavrrick.Goveev2H7129AirPurifier.groovy"
+        },
+        {
           "id": "definition:e757f611d16586437041",
           "identityEvidence": "SOURCE_IDENTITY",
           "kind": "DRIVER",
@@ -44442,6 +44536,14 @@
           "name": "Govee v2 Thermo/Hygrometer Driver",
           "namespace": "Mavrrick",
           "sourceUrl": "https://github.com/Mavrrick/Hubitat-by-Mavrrick/raw/main/Govee/v2/Mavrrick.Goveev2ThermoHygrometerDriver.groovy"
+        },
+        {
+          "id": "definition:9efa6d970f21c551ec3b",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": "Govee v2 Warm Mist Humidifier Driver",
+          "namespace": "Mavrrick",
+          "sourceUrl": "https://github.com/Mavrrick/Hubitat-by-Mavrrick/raw/main/Govee/v2/Mavrrick.Goveev2WarmMistHumidifierDriver.groovy"
         },
         {
           "id": "definition:32f9d588c1e7ab7eaa6e",
@@ -47432,7 +47534,7 @@
       "author": "brossow",
       "category": "Integrations",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-12-18",
+      "dateReleased": "2026-12-23",
       "definitions": [
         {
           "id": "definition:7232d6eef1b42c74f136",
@@ -47512,7 +47614,7 @@
         "LAN",
         "Temperature & Humidity"
       ],
-      "version": "0.1.0"
+      "version": "0.1.1"
     },
     {
       "author": "ymerj",
@@ -58058,7 +58160,7 @@
       "author": "hubitrep",
       "category": "Control",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-11-22",
+      "dateReleased": "2026-12-22",
       "definitions": [
         {
           "id": "definition:83d7ee2bcbaa244ada96",
@@ -58135,7 +58237,7 @@
         "Window Coverings",
         "Zigbee"
       ],
-      "version": "0.1.1"
+      "version": "0.1.2"
     },
     {
       "author": "Dan Danache (@dandanache)",
@@ -64721,7 +64823,7 @@
       "tags": [
         "Presence & Location"
       ],
-      "version": "5.2.6"
+      "version": "5.3.0"
     },
     {
       "author": "Justin Leonard",
@@ -68361,7 +68463,7 @@
       "author": "kingpanther13",
       "category": "Integrations",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-12-22",
+      "dateReleased": "2026-12-23",
       "definitions": [
         {
           "id": "definition:d758132dcd74db160242",
@@ -68443,7 +68545,7 @@
       },
       "recordType": "HPM_PACKAGE",
       "tags": [],
-      "version": "6.0.2"
+      "version": "6.1.1"
     },
     {
       "author": "Justin Leonard",
@@ -73679,90 +73781,6 @@
         "jlslate",
         "MQTT",
         "Water Heater"
-      ],
-      "version": "1.0.0"
-    },
-    {
-      "author": "kwon2288",
-      "category": "Integrations",
-      "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-12-22",
-      "definitions": [
-        {
-          "id": "definition:ede4f8315b26a5f2bd64",
-          "identityEvidence": "SOURCE_IDENTITY",
-          "kind": "DRIVER",
-          "name": "Navien Smart 숙면매트",
-          "namespace": "kwon2288",
-          "sourceUrl": "https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/navien-mate/bridge-mode/drivers/navien-smart-mat.groovy"
-        }
-      ],
-      "description": "Navien smart sleep mat driver for the Docker bridge mode (bridge container installed separately). Korea-only service.",
-      "evidence": [
-        {
-          "classification": "HPM_PACKAGE_AVAILABLE",
-          "label": "HPM metadata"
-        },
-        {
-          "classification": "SOURCE_IDENTITY_MATCH",
-          "label": "Source identity"
-        }
-      ],
-      "hasDocumentation": true,
-      "health": {
-        "checks": [
-          {
-            "name": "communityLink",
-            "status": "MISSING"
-          },
-          {
-            "name": "definitionIdentity",
-            "status": "MATCH"
-          },
-          {
-            "name": "documentationLink",
-            "status": "PRESENT"
-          },
-          {
-            "name": "httpsTransport",
-            "status": "PASS"
-          },
-          {
-            "name": "manifestFetch",
-            "status": "PASS"
-          },
-          {
-            "name": "sourceFetch",
-            "status": "PASS"
-          }
-        ],
-        "classification": "PASS"
-      },
-      "id": "hpm:0cb153e7-58c2-5c11-ac35-abc86cd69a6c",
-      "kinds": [
-        "DRIVER"
-      ],
-      "links": {
-        "community": null,
-        "documentation": "https://github.com/kwon2288/hubitat-driver/tree/main/navien-mate",
-        "manifest": "https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/navien-mate/bridge-mode/packageManifest.json",
-        "repository": "https://github.com/kwon2288/hubitat-driver"
-      },
-      "name": "Navien Smart Mat (Bridge)",
-      "network": {
-        "classification": "LAN",
-        "declared": {
-          "cloudTag": false,
-          "lanTag": true
-        },
-        "externalHosts": [],
-        "reviewed": []
-      },
-      "recordType": "HPM_PACKAGE",
-      "tags": [
-        "Climate Control",
-        "LAN",
-        "Sleep"
       ],
       "version": "1.0.0"
     },
@@ -96208,127 +96226,143 @@
       "author": "Daniel Winks",
       "category": "Integrations",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-12-17",
+      "dateReleased": "2026-12-22",
       "definitions": [
         {
-          "id": "definition:247b56e3c6efbb88cca4",
+          "id": "definition:e77e71ee0849c2492645",
           "identityEvidence": "SOURCE_IDENTITY",
           "kind": "APP",
           "name": "Sonos Advanced Controller",
           "namespace": "dwinks",
-          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.7/SonosAdvancedApp.groovy"
+          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.21.0/SonosAdvancedApp.groovy"
         },
         {
-          "id": "definition:da32cf012d7a6f8b30e5",
+          "id": "definition:41a1a74756ec662fe04f",
           "identityEvidence": "SOURCE_IDENTITY",
           "kind": "APP",
           "name": "Sonos Advanced Controller - Discovery & Management",
           "namespace": "dwinks",
-          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.7/SonosAdvancedDiscoveryApp.groovy"
+          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.21.0/SonosAdvancedDiscoveryApp.groovy"
         },
         {
-          "id": "definition:99d873a76ead672d4857",
+          "id": "definition:4c1366bf584f9bd877b8",
           "identityEvidence": "SOURCE_IDENTITY",
           "kind": "APP",
           "name": "Sonos Advanced Controller - Favorites",
           "namespace": "dwinks",
-          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.7/SonosAdvancedFavoritesApp.groovy"
+          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.21.0/SonosAdvancedFavoritesApp.groovy"
         },
         {
-          "id": "definition:6f2d6590a8267eb41cff",
+          "id": "definition:f9c0131ad4e20c15b3ff",
           "identityEvidence": "SOURCE_IDENTITY",
           "kind": "APP",
           "name": "Sonos Advanced Controller - Playlists",
           "namespace": "dwinks",
-          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.7/SonosAdvancedPlaylistsApp.groovy"
+          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.21.0/SonosAdvancedPlaylistsApp.groovy"
         },
         {
-          "id": "definition:dc28902ee2b9d5a7000d",
+          "id": "definition:07c237e9f8f93e374854",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "APP",
+          "name": "Sonos Advanced Controller - Presets",
+          "namespace": "dwinks",
+          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.21.0/SonosAdvancedPresetsApp.groovy"
+        },
+        {
+          "id": "definition:77aaaae63349de527eb3",
           "identityEvidence": "SOURCE_IDENTITY",
           "kind": "DRIVER",
           "name": "Sonos Advanced Alarm Manager",
           "namespace": "dwinks",
-          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.7/SonosAdvAlarmManager.groovy"
+          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.21.0/SonosAdvAlarmManager.groovy"
         },
         {
-          "id": "definition:33abbd6157286fabffb0",
+          "id": "definition:d4545ecc2739ebe9de86",
           "identityEvidence": "SOURCE_IDENTITY",
           "kind": "DRIVER",
           "name": "Sonos Advanced Alarm Switch",
           "namespace": "dwinks",
-          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.7/SonosAdvAlarmSwitch.groovy"
+          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.21.0/SonosAdvAlarmSwitch.groovy"
         },
         {
-          "id": "definition:36a2ee910779b1bcf593",
+          "id": "definition:9dd1cedcd4a2c698259b",
           "identityEvidence": "SOURCE_IDENTITY",
           "kind": "DRIVER",
           "name": "Sonos Advanced Battery Status",
           "namespace": "dwinks",
-          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.7/SonosAdvBatteryStats.groovy"
+          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.21.0/SonosAdvBatteryStats.groovy"
         },
         {
-          "id": "definition:66b071334b665150bdb3",
+          "id": "definition:cddb41287c1569108d22",
           "identityEvidence": "SOURCE_IDENTITY",
           "kind": "DRIVER",
           "name": "Sonos Advanced Favorites",
           "namespace": "dwinks",
-          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.7/SonosAdvFavorites.groovy"
+          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.21.0/SonosAdvFavorites.groovy"
         },
         {
-          "id": "definition:58577eaaec2b5d51f0c3",
+          "id": "definition:cc99ed0f37f5b3c1c237",
           "identityEvidence": "SOURCE_IDENTITY",
           "kind": "DRIVER",
           "name": "Sonos Advanced Group",
           "namespace": "dwinks",
-          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.7/SonosAdvGroup.groovy"
+          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.21.0/SonosAdvGroup.groovy"
         },
         {
-          "id": "definition:e14609ec165bff7b568a",
+          "id": "definition:f5d8cd1adc01ac04f095",
           "identityEvidence": "SOURCE_IDENTITY",
           "kind": "DRIVER",
           "name": "Sonos Advanced Player",
           "namespace": "dwinks",
-          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.7/SonosAdvPlayer.groovy"
+          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.21.0/SonosAdvPlayer.groovy"
         },
         {
-          "id": "definition:b0b4ca8c215e3cf72081",
+          "id": "definition:cc48237165752bc056af",
           "identityEvidence": "SOURCE_IDENTITY",
           "kind": "DRIVER",
           "name": "Sonos Advanced Playlist",
           "namespace": "dwinks",
-          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.7/SonosAdvPlaylist.groovy"
+          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.21.0/SonosAdvPlaylist.groovy"
         },
         {
-          "id": "definition:875e353d18eff31412e8",
+          "id": "definition:6a65ea47af75d41b4b2f",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": "Sonos Advanced Preset",
+          "namespace": "dwinks",
+          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.21.0/SonosAdvPreset.groovy"
+        },
+        {
+          "id": "definition:23274ab3bc4fc6919907",
           "identityEvidence": "SOURCE_IDENTITY",
           "kind": "DRIVER",
           "name": "Sonos Advanced Queue",
           "namespace": "dwinks",
-          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.7/SonosAdvQueue.groovy"
+          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.21.0/SonosAdvQueue.groovy"
         },
         {
-          "id": "definition:6ce34f07ef64a9f9b1c9",
+          "id": "definition:91f45a5d4dd247f24511",
           "identityEvidence": "SOURCE_IDENTITY",
           "kind": "DRIVER",
           "name": "Sonos Advanced Secondaries",
           "namespace": "dwinks",
-          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.7/SonosAdvSecondaries.groovy"
+          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.21.0/SonosAdvSecondaries.groovy"
         },
         {
-          "id": "definition:f103499682fb19d885bf",
+          "id": "definition:eecb0128a17fa2e31feb",
           "identityEvidence": "SOURCE_IDENTITY",
           "kind": "DRIVER",
           "name": "Sonos Advanced Sleep Timer",
           "namespace": "dwinks",
-          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.7/SonosAdvSleepTimer.groovy"
+          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.21.0/SonosAdvSleepTimer.groovy"
         },
         {
-          "id": "definition:7bf038eb2569c68a7695",
+          "id": "definition:f149c41e510a30ac53af",
           "identityEvidence": "SOURCE_IDENTITY",
           "kind": "DRIVER",
           "name": "Sonos Advanced Snapshot",
           "namespace": "dwinks",
-          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.20.7/SonosAdvSnapshot.groovy"
+          "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.21.0/SonosAdvSnapshot.groovy"
         }
       ],
       "description": "Advanced app and driver for Sonos speakers. Allows non-interrupting TTS, grouping control, and more.",
@@ -96424,7 +96458,7 @@
         "Multimedia",
         "Speakers"
       ],
-      "version": "0.20.7"
+      "version": "0.21.0"
     },
     {
       "author": "Schwark Satyavolu",
@@ -100775,7 +100809,7 @@
       "author": "James Shimota",
       "category": "Control",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-12-19",
+      "dateReleased": "2026-12-22",
       "definitions": [
         {
           "id": "definition:4bb3fdc0eddf14cd7a69",
@@ -100850,7 +100884,7 @@
           "sourceUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/third_reality_temp-humidity_sensor_wo-display_custom/third_reality_temp_humidity_no_display_custom.groovy"
         }
       ],
-      "description": "A collection of production-grade custom drivers for Third Reality Zigbee devices. Select and install only the drivers you need (Contact, Motion, Night Light, Power Plug with Metering, and Temp/Humidity Display/Non-Display sensors, RGBW bulb), and 2 Gen 3 full featured outlets (a single and a dual).",
+      "description": "A collection of production-grade custom drivers for Third Reality Zigbee devices. Select and install only the drivers you need (Contact, Motion, Night Light, Power Plug with Metering, and Temp/Humidity Display/Non-Display sensors, RGBW bulb), and 2 Gen 3 full featured outlets (a single and a dual).\noverhaul health check on most drivers\nbetter identification of mains vs sleepy device health",
       "evidence": [
         {
           "classification": "HPM_PACKAGE_AVAILABLE",
@@ -100923,7 +100957,7 @@
         "Temperature & Humidity",
         "Zigbee"
       ],
-      "version": "1.0.22"
+      "version": "1.0.23"
     },
     {
       "author": "TheMaster",
@@ -143698,5 +143732,5 @@
     }
   ],
   "schemaVersion": "1.0",
-  "snapshotGenerated": "2026-12-22T06:53:43Z"
+  "snapshotGenerated": "2026-12-23T06:19:10Z"
 }

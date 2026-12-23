@@ -1,9 +1,9 @@
 window.NETWORK_EVIDENCE = {
   "counts": {
-    "BOTH": 190,
+    "BOTH": 191,
     "CLOUD": 288,
     "INSUFFICIENT": 328,
-    "LAN": 224
+    "LAN": 223
   },
   "dataset": "network-evidence-guide",
   "method": {
@@ -2668,6 +2668,35 @@ window.NETWORK_EVIDENCE = {
       ]
     },
     {
+      "author": "kwon2288",
+      "category": "Integrations",
+      "classification": "BOTH",
+      "communityUrl": null,
+      "declared": {
+        "cloudTag": false,
+        "lanTag": true
+      },
+      "description": "Local LAN polling of Awair Omni and Awair R2 air quality monitors (temperature, humidity, CO2, VOC, PM2.5).",
+      "documentationUrl": "https://github.com/kwon2288/hubitat-driver/tree/main/awair-omni-local",
+      "id": "hpm:f8812cdc-e3e1-402c-b8a7-1a9403570ed0",
+      "manifestUrl": "https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/awair-omni-local/packageManifest.json",
+      "name": "Awair Omni Local",
+      "observed": {
+        "externalHosts": [
+          "aqs.epa.gov"
+        ],
+        "lanPrimitives": [],
+        "sourceFilesAnalysed": 1,
+        "urlLiteralCount": 2
+      },
+      "reviewed": [],
+      "tags": [
+        "LAN",
+        "Monitoring",
+        "Temperature & Humidity"
+      ]
+    },
+    {
       "author": "jdthomas24",
       "category": "Integrations",
       "classification": "BOTH",
@@ -3465,7 +3494,7 @@ window.NETWORK_EVIDENCE = {
         "cloudTag": false,
         "lanTag": false
       },
-      "description": "A Zigbee Thermostat driver specific to the Centralite Pearl Thermostat device, (aka Centralite model 3157100). Driver includes FanCirculate feature and accounts for thermostat hardware lack of Auto mode",
+      "description": "A Zigbee Thermostat driver specific to the Centralite Pearl Thermostat device, (aka Centralite model 3157100). Driver includes FanCirculate feature and accounts for thermostat hardware lack of Auto mode\n extended health check to handle either battery or mains\n better battery percentage curve",
       "documentationUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/centralite_pearl_thermostat/README.md",
       "id": "manifest:3e874b873da2ba4628cc",
       "manifestUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/centralite_pearl_thermostat/packageManifest.json",
@@ -14414,7 +14443,7 @@ window.NETWORK_EVIDENCE = {
         ],
         "lanPrimitives": [],
         "sourceFilesAnalysed": 2,
-        "urlLiteralCount": 25
+        "urlLiteralCount": 26
       },
       "reviewed": [],
       "tags": [
@@ -17197,33 +17226,6 @@ window.NETWORK_EVIDENCE = {
         "jlslate",
         "MQTT",
         "Water Heater"
-      ]
-    },
-    {
-      "author": "kwon2288",
-      "category": "Integrations",
-      "classification": "LAN",
-      "communityUrl": null,
-      "declared": {
-        "cloudTag": false,
-        "lanTag": true
-      },
-      "description": "Navien smart sleep mat driver for the Docker bridge mode (bridge container installed separately). Korea-only service.",
-      "documentationUrl": "https://github.com/kwon2288/hubitat-driver/tree/main/navien-mate",
-      "id": "hpm:0cb153e7-58c2-5c11-ac35-abc86cd69a6c",
-      "manifestUrl": "https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/navien-mate/bridge-mode/packageManifest.json",
-      "name": "Navien Smart Mat (Bridge)",
-      "observed": {
-        "externalHosts": [],
-        "lanPrimitives": [],
-        "sourceFilesAnalysed": 1,
-        "urlLiteralCount": 3
-      },
-      "reviewed": [],
-      "tags": [
-        "Climate Control",
-        "LAN",
-        "Sleep"
       ]
     },
     {
@@ -24138,8 +24140,8 @@ window.NETWORK_EVIDENCE = {
           "PARSE_LAN_MESSAGE",
           "SEND_HUB_COMMAND"
         ],
-        "sourceFilesAnalysed": 15,
-        "urlLiteralCount": 77
+        "sourceFilesAnalysed": 17,
+        "urlLiteralCount": 68
       },
       "reviewed": [
         {
@@ -25483,7 +25485,7 @@ window.NETWORK_EVIDENCE = {
         "cloudTag": false,
         "lanTag": false
       },
-      "description": "A collection of production-grade custom drivers for Third Reality Zigbee devices. Select and install only the drivers you need (Contact, Motion, Night Light, Power Plug with Metering, and Temp/Humidity Display/Non-Display sensors, RGBW bulb), and 2 Gen 3 full featured outlets (a single and a dual).",
+      "description": "A collection of production-grade custom drivers for Third Reality Zigbee devices. Select and install only the drivers you need (Contact, Motion, Night Light, Power Plug with Metering, and Temp/Humidity Display/Non-Display sensors, RGBW bulb), and 2 Gen 3 full featured outlets (a single and a dual).\noverhaul health check on most drivers\nbetter identification of mains vs sleepy device health",
       "documentationUrl": "https://github.com/jshimota01/hubitat",
       "id": "manifest:d6513611d38422ced953",
       "manifestUrl": "https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/third_reality_custom_drivers_packaging/packageManifest.json",
@@ -31018,5 +31020,5 @@ window.NETWORK_EVIDENCE = {
     }
   ],
   "schemaVersion": "1.0",
-  "snapshotGenerated": "2026-12-22T06:53:43Z"
+  "snapshotGenerated": "2026-12-23T06:19:10Z"
 };

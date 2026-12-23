@@ -1,9 +1,20 @@
 # HPM package changes - weekly digest
 
-Latest observation: `2026-12-22T06:53:43Z`.
+Latest observation: `2026-12-23T06:19:10Z`.
 
-**88 package change(s):** added 24, broken 2, declared definitions changed 14, manifest changed 4, restored 2, source location changed 6, updated 51
+**83 package change(s):** added 19, broken 2, declared definitions changed 15, manifest changed 4, removed 1, restored 2, source location changed 8, updated 49
 
+- [Third Reality Custom Drivers: updated.](https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/third_reality_custom_drivers_packaging/packageManifest.json)
+- [Sonos Advanced Controller: updated, changed source location, changed declared definitions.](https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json)
+- [Navien Smart Mat (Bridge): removed.](https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/navien-mate/bridge-mode/packageManifest.json)
+- [MCP Rule Server: updated.](https://raw.githubusercontent.com/kingpanther13/Hubitat-local-MCP-server/main/packageManifest.json)
+- [Life360+: updated.](https://raw.githubusercontent.com/jpage4500/hubitat-drivers/master/life360/packageManifest.json)
+- [IKEA Window Blinds: updated.](https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/IKEA-Blinds/packageManifest.json)
+- [Holmes Wemo Heater: updated.](https://raw.githubusercontent.com/brossow/hubitat-drivers/main/holmes-wemo-heater/packageManifest.json)
+- [Govee Integration v2: changed source location, changed declared definitions.](https://raw.githubusercontent.com/Mavrrick/Hubitat-by-Mavrrick/main/Govee/packageManifest2.json)
+- [Google Chromecast+: updated.](https://raw.githubusercontent.com/jpage4500/hubitat-drivers/master/google-chromecast-plus/packageManifest.json)
+- [Centralite Pearl Zigbee Thermostat: updated.](https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/centralite_pearl_thermostat/packageManifest.json)
+- [Awair Omni Local: added.](https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/awair-omni-local/packageManifest.json)
 - [WAN Failover Monitor: added.](https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/wan-failover-monitor/packageManifest.json)
 - [VARRAM Mealle Feeder: added.](https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/varram-mealle/packageManifest.json)
 - [Tuya Zigbee Curtain Motor: added.](https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/tuya-curtain-motor/packageManifest.json)
@@ -76,21 +87,5 @@ Latest observation: `2026-12-22T06:53:43Z`.
 - [Inovelli Drivers (Gen 2): updated, changed source location, changed declared definitions, became unavailable.](https://raw.githubusercontent.com/InovelliUSA/Hubitat/master/Drivers/driversG2.json)
 - [HAI Engine: updated.](https://raw.githubusercontent.com/GordonThelander/HAI-Engine/main/packageManifest.json)
 - [File Manager+: updated.](https://raw.githubusercontent.com/jpage4500/hubitat-drivers/master/file-manager-app/packageManifest.json)
-- [SoundSmart - 2 Zone Matrix (MZ21): updated, changed declared definitions.](https://raw.githubusercontent.com/hhorigian/hubitat_SoundSmart_2Zonas/refs/heads/main/packageManifest.json)
-- [Roborock Integration: updated.](https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Roborock%20Integration/packageManifest.json)
-- [Reolink Integration: updated.](https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Reolink%20Integration/packagemanifest.json)
-- [Reolink Floodlight Camera: updated.](https://raw.githubusercontent.com/dlaporte/Hubitat/main/ReolinkFloodlight/packageManifest.json)
-- [MCP Rule Server: updated.](https://raw.githubusercontent.com/kingpanther13/Hubitat-local-MCP-server/main/packageManifest.json)
-- [LinknLink eMotion Ultra + IR Remotes: added.](https://raw.githubusercontent.com/jercoates/Hubitat-Things/main/packageManifest-linknlink.json)
-- [LinknLink Remote Import (UNTESTED): added.](https://raw.githubusercontent.com/jercoates/Hubitat-Things/main/packageManifest-linknlink-remotes.json)
-- [Hub Metric Graphing: updated.](https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Metric_Graphing/main/packageManifest.json)
-- [Hub Inspector: updated.](https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/HubInspector/packageManifest.json)
-- [Hub Flow Builder: updated.](https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Flow_Builder/main/packageManifest.json)
-- [Hub Device Graphing: updated.](https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Device_Graphing/main/packageManifest.json)
-- [Hub Bulk Updater: added.](https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Bulk_Updater/main/packageManifest.json)
-- [Hub Battery Monitor: added.](https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Battery_Monitor/main/packageManifest.json)
-- [Eight Sleep Pod (Unofficial): updated.](https://raw.githubusercontent.com/mateomanzari/hubitat-eight-sleep/main/packageManifest.json)
-- [Cync: added.](https://raw.githubusercontent.com/jlupien/hubitat-drivers/master/cync/packageManifest.json)
-- [Aeotec HEM Gen2 Dual Clamp: added.](https://raw.githubusercontent.com/jercoates/Hubitat-Things/main/packageManifest-aeotec.json)
 
 [Browse the complete changelog](https://github.com/GordonThelander/HPM_Manifest_Crawl/tree/main/site/package-feed)
