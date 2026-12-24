@@ -1,9 +1,22 @@
 # HPM package changes - weekly digest
 
-Latest observation: `2026-12-23T06:19:10Z`.
+Latest observation: `2026-12-24T06:27:13Z`.
 
-**83 package change(s):** added 19, broken 2, declared definitions changed 15, manifest changed 4, removed 1, restored 2, source location changed 8, updated 49
+**80 package change(s):** added 21, declared definitions changed 10, manifest changed 4, removed 1, restored 2, source location changed 7, updated 47
 
+- [Zooz Sensors Advanced Drivers: changed source location.](https://raw.githubusercontent.com/jtp10181/Hubitat/main/packageManifest/zooz-zen-sensors.json)
+- [MCP Rule Server: updated.](https://raw.githubusercontent.com/kingpanther13/Hubitat-local-MCP-server/main/packageManifest.json)
+- [LinknLink eMotion Ultra + IR Remotes: updated.](https://raw.githubusercontent.com/jercoates/Hubitat-Things/main/packageManifest-linknlink.json)
+- [Levoit Air Purifiers, Humidifiers, and Fans: updated.](https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/levoitManifest.json)
+- [Hub Metric Graphing: updated.](https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Metric_Graphing/main/packageManifest.json)
+- [Hub Flow Builder: updated.](https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Flow_Builder/main/packageManifest.json)
+- [Hub Device Graphing: updated.](https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Device_Graphing/main/packageManifest.json)
+- [Hub Bulk Updater: updated.](https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Bulk_Updater/main/packageManifest.json)
+- [Hub Battery Monitor: updated.](https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Battery_Monitor/main/packageManifest.json)
+- [Goug Labs Xfinity Contact Sensor: added.](https://raw.githubusercontent.com/goug76/Hubitat/main/packages/production/xfinity-contact/packageManifest.json)
+- [Goug Labs Virtual Hybrid Contact Switch: added.](https://raw.githubusercontent.com/goug76/Hubitat/main/packages/production/hybrid-contact-switch/packageManifest.json)
+- [Goug Labs MQTT Notifications: added.](https://raw.githubusercontent.com/goug76/Hubitat/main/packages/production/mqtt-notifications/packageManifest.json)
+- [Google Chromecast+: updated.](https://raw.githubusercontent.com/jpage4500/hubitat-drivers/master/google-chromecast-plus/packageManifest.json)
 - [Third Reality Custom Drivers: updated.](https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/third_reality_custom_drivers_packaging/packageManifest.json)
 - [Sonos Advanced Controller: updated, changed source location, changed declared definitions.](https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json)
 - [Navien Smart Mat (Bridge): removed.](https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/navien-mate/bridge-mode/packageManifest.json)
@@ -71,21 +84,5 @@ Latest observation: `2026-12-23T06:19:10Z`.
 - [Hub Battery Monitor: updated.](https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Battery_Monitor/main/packageManifest.json)
 - [Blink Drivers: changed declared definitions.](https://www.drdsnell.com/projects/hubitat/drivers/BlinkManifest.json)
 - [Ambient Ecowitt Weather: changed declared definitions, was restored.](https://www.drdsnell.com/projects/hubitat/drivers/AmbientEcowittWeather.json)
-- [WeatherFlow: changed declared definitions.](https://www.drdsnell.com/projects/hubitat/drivers/WeatherFlow.json)
-- [WSM4Hubitat: changed declared definitions.](https://www.drdsnell.com/projects/hubitat/drivers/WSM4Hubitat.json)
-- [Sonos Advanced Controller: updated, changed source location.](https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json)
-- [MCP Rule Server: updated.](https://raw.githubusercontent.com/kingpanther13/Hubitat-local-MCP-server/main/packageManifest.json)
-- [LinknLink eMotion Air: added.](https://raw.githubusercontent.com/almulder/Hubitat-Drivers/main/hpm/linknlink-emotion-air.json)
-- [Hub Inspector: updated.](https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/HubInspector/packageManifest.json)
-- [Home Connect Integration V3: updated.](https://raw.githubusercontent.com/craigde/hubitat-homeconnect-v3/main/packageManifest.json)
-- [HAI Engine: updated.](https://raw.githubusercontent.com/GordonThelander/HAI-Engine/main/packageManifest.json)
-- [Flair Vents: updated.](https://raw.githubusercontent.com/ljbotero/hubitat-flair-vents/main/packageManifest.json)
-- [Blink Drivers: changed declared definitions.](https://www.drdsnell.com/projects/hubitat/drivers/BlinkManifest.json)
-- [Automation Map: updated.](https://raw.githubusercontent.com/GordonThelander/hubitat-automation-map/main/packageManifest.json)
-- [Ambient Ecowitt Weather: changed declared definitions, became unavailable.](https://www.drdsnell.com/projects/hubitat/drivers/AmbientEcowittWeather.json)
-- [MCP Rule Server: updated.](https://raw.githubusercontent.com/kingpanther13/Hubitat-local-MCP-server/main/packageManifest.json)
-- [Inovelli Drivers (Gen 2): updated, changed source location, changed declared definitions, became unavailable.](https://raw.githubusercontent.com/InovelliUSA/Hubitat/master/Drivers/driversG2.json)
-- [HAI Engine: updated.](https://raw.githubusercontent.com/GordonThelander/HAI-Engine/main/packageManifest.json)
-- [File Manager+: updated.](https://raw.githubusercontent.com/jpage4500/hubitat-drivers/master/file-manager-app/packageManifest.json)
 
 [Browse the complete changelog](https://github.com/GordonThelander/HPM_Manifest_Crawl/tree/main/site/package-feed)

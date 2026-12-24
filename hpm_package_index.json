@@ -66,7 +66,7 @@
       "url": "https://raw.githubusercontent.com/lgkahn/hubitat/master/stg814v4.groovey"
     }
   ],
-  "packageCount": 1030,
+  "packageCount": 1033,
   "packages": [
     {
       "apps": [],
@@ -36835,12 +36835,12 @@
       "author": "Dan Cox (level99 fork); Niklas Gustafsson (original upstream)",
       "category": "Integrations",
       "communityLink": "https://community.hubitat.com/t/release-levoit-air-purifiers-humidifiers-and-fans/163499",
-      "dateReleased": "2026-07-16",
+      "dateReleased": "2026-12-23",
       "description": "Hubitat drivers for Levoit smart devices via VeSync cloud API. Supports air purifiers (Core 200S/300S/400S/600S, Vital 100S/200S, Sprout Air, EverestAir), humidifiers (Classic 200S/300S, Superior 6000S, OasisMist 450S/1000S, LV600S, LV600S Hub Connect, Dual 200S, Sprout), and fans (Tower, Pedestal). EU region support.",
       "documentationLink": "https://github.com/level99/Hubitat-VeSync/blob/main/Drivers/Levoit/readme.md",
       "drivers": [
         {
-          "definitionLine": 371,
+          "definitionLine": 401,
           "definitionName": "VeSync Integration",
           "definitionNamespace": "NiklasGustafsson",
           "manifestName": "VeSync Integration",
@@ -36931,8 +36931,188 @@
               "value": true
             },
             {
-              "evidence": "documentationLink: \"https://github.com/level99/Hubitat-VeSync\")",
+              "evidence": "\"300S\" : [\"Levoit Core300S Air Purifier\", \"https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitCore300S.groovy\", \"getPurifierStatus\"],",
+              "line": 372,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "raw.githubusercontent.com",
+                "scheme": "https",
+                "url": "https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitCore300S.groovy"
+              }
+            },
+            {
+              "evidence": "\"400S\" : [\"Levoit Core400S Air Purifier\", \"https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitCore400S.groovy\", \"getPurifierStatus\"],",
+              "line": 373,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "raw.githubusercontent.com",
+                "scheme": "https",
+                "url": "https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitCore400S.groovy"
+              }
+            },
+            {
+              "evidence": "\"600S\" : [\"Levoit Core600S Air Purifier\", \"https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitCore600S.groovy\", \"getPurifierStatus\"],",
+              "line": 374,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "raw.githubusercontent.com",
+                "scheme": "https",
+                "url": "https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitCore600S.groovy"
+              }
+            },
+            {
+              "evidence": "\"V200S\" : [\"Levoit Vital 200S Air Purifier\", \"https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitVital200S.groovy\", \"getPurifierStatus\"],",
+              "line": 375,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "raw.githubusercontent.com",
+                "scheme": "https",
+                "url": "https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitVital200S.groovy"
+              }
+            },
+            {
+              "evidence": "\"V601S\" : [\"Levoit Superior 6000S Humidifier\", \"https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitSuperior6000S.groovy\", \"getHumidifierStatus\"],",
+              "line": 376,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "raw.githubusercontent.com",
+                "scheme": "https",
+                "url": "https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitSuperior6000S.groovy"
+              }
+            },
+            {
+              "evidence": "\"V100S\" : [\"Levoit Vital 100S Air Purifier\", \"https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitVital100S.groovy\", \"getPurifierStatus\"],",
               "line": 377,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "raw.githubusercontent.com",
+                "scheme": "https",
+                "url": "https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitVital100S.groovy"
+              }
+            },
+            {
+              "evidence": "\"A601S\" : [\"Levoit Classic 300S Humidifier\", \"https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitClassic300S.groovy\", \"getHumidifierStatus\"],",
+              "line": 378,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "raw.githubusercontent.com",
+                "scheme": "https",
+                "url": "https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitClassic300S.groovy"
+              }
+            },
+            {
+              "evidence": "\"O451S\" : [\"Levoit OasisMist 450S Humidifier\", \"https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitOasisMist450S.groovy\", \"getHumidifierStatus\"],",
+              "line": 379,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "raw.githubusercontent.com",
+                "scheme": "https",
+                "url": "https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitOasisMist450S.groovy"
+              }
+            },
+            {
+              "evidence": "\"A602S\" : [\"Levoit LV600S Humidifier\", \"https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitLV600S.groovy\", \"getHumidifierStatus\"],",
+              "line": 380,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "raw.githubusercontent.com",
+                "scheme": "https",
+                "url": "https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitLV600S.groovy"
+              }
+            },
+            {
+              "evidence": "\"D301S\" : [\"Levoit Dual 200S Humidifier\", \"https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitDual200S.groovy\", \"getHumidifierStatus\"],",
+              "line": 381,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "raw.githubusercontent.com",
+                "scheme": "https",
+                "url": "https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitDual200S.groovy"
+              }
+            },
+            {
+              "evidence": "\"C200S\" : [\"Levoit Classic 200S Humidifier\", \"https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitClassic200S.groovy\", \"getHumidifierStatus\"],",
+              "line": 382,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "raw.githubusercontent.com",
+                "scheme": "https",
+                "url": "https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitClassic200S.groovy"
+              }
+            },
+            {
+              "evidence": "\"A603S\" : [\"Levoit LV600S Hub Connect Humidifier\", \"https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitLV600SHubConnect.groovy\", \"getHumidifierStatus\"],",
+              "line": 383,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "raw.githubusercontent.com",
+                "scheme": "https",
+                "url": "https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitLV600SHubConnect.groovy"
+              }
+            },
+            {
+              "evidence": "\"OM1000S\" : [\"Levoit OasisMist 1000S Humidifier\", \"https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitOasisMist1000S.groovy\", \"getHumidifierStatus\"],",
+              "line": 384,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "raw.githubusercontent.com",
+                "scheme": "https",
+                "url": "https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitOasisMist1000S.groovy"
+              }
+            },
+            {
+              "evidence": "\"B381S\" : [\"Levoit Sprout Humidifier\", \"https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitSproutHumidifier.groovy\", \"getHumidifierStatus\"],",
+              "line": 385,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "raw.githubusercontent.com",
+                "scheme": "https",
+                "url": "https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitSproutHumidifier.groovy"
+              }
+            },
+            {
+              "evidence": "\"B851S\" : [\"Levoit Sprout Air Purifier\", \"https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitSproutAir.groovy\", \"getPurifierStatus\"],",
+              "line": 386,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "raw.githubusercontent.com",
+                "scheme": "https",
+                "url": "https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitSproutAir.groovy"
+              }
+            },
+            {
+              "evidence": "\"EL551S\" : [\"Levoit EverestAir Air Purifier\", \"https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitEverestAir.groovy\", \"getPurifierStatus\"],",
+              "line": 387,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "raw.githubusercontent.com",
+                "scheme": "https",
+                "url": "https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitEverestAir.groovy"
+              }
+            },
+            {
+              "evidence": "\"TOWERFAN\" : [\"Levoit Tower Fan\", \"https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitTowerFan.groovy\", \"getTowerFanStatus\"],",
+              "line": 388,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "raw.githubusercontent.com",
+                "scheme": "https",
+                "url": "https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitTowerFan.groovy"
+              }
+            },
+            {
+              "evidence": "\"PEDESTALFAN\": [\"Levoit Pedestal Fan\", \"https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitPedestalFan.groovy\", \"getFanStatus\"]",
+              "line": 389,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "raw.githubusercontent.com",
+                "scheme": "https",
+                "url": "https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitPedestalFan.groovy"
+              }
+            },
+            {
+              "evidence": "documentationLink: \"https://github.com/level99/Hubitat-VeSync\")",
+              "line": 407,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "github.com",
@@ -36942,115 +37122,115 @@
             },
             {
               "evidence": "runIn(15, \"initialize\")",
-              "line": 405,
+              "line": 435,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule()",
-              "line": 429,
+              "line": 459,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "// Always clear reload flag — even if unschedule() or pauseExecution() throws",
-              "line": 434,
+              "line": 464,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(15, \"initialize\")",
-              "line": 439,
+              "line": 469,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(1800, \"logDebugOff\")",
-              "line": 443,
+              "line": 473,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule()",
-              "line": 452,
+              "line": 482,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "for (device in getChildDevices())",
-              "line": 456,
+              "line": 486,
               "type": "CHILD_DEVICE_ACCESS",
               "value": true
             },
             {
               "evidence": "* Arm (or re-arm) the persistent schedule()-based poll cron (Bug Pattern #14).",
-              "line": 481,
+              "line": 511,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "* schedule() registers a platform-level cron job that survives hub reboots.",
-              "line": 483,
+              "line": 513,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "* unschedule(\"updateDevices\") first clears any prior schedule() OR runIn() chain",
-              "line": 484,
+              "line": 514,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "* can distinguish schedule()-armed installs from legacy runIn()-only installs.",
-              "line": 500,
+              "line": 530,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "* NOTE: subscribe(location, ...) is NOT available in driver context (Bug Pattern #15).",
-              "line": 502,
+              "line": 532,
               "type": "EVENT_SUBSCRIPTION",
               "value": true
             },
             {
               "evidence": "unschedule(\"updateDevices\")",
-              "line": 507,
+              "line": 537,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "schedule(cron, \"updateDevices\")",
-              "line": 520,
+              "line": 550,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "logDebug \"Poll schedule armed: every ${interval}s via cron '${cron}' (schedule()-based, persists across reboots)\"",
-              "line": 522,
+              "line": 552,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "logInfo \"BP14 migration: switching from runIn-based to schedule()-based poll cycle\"",
-              "line": 536,
+              "line": 566,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "* runIn(1800, \"logDebugOff\") in updated() is in-memory only and evaporates across",
-              "line": 544,
+              "line": 574,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(2, \"getDevices\") // async — keeps current poll thread from blocking",
-              "line": 631,
+              "line": 661,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "uri : \"https://${getApiHost()}/globalPlatform/api/accountAuth/v1/authByPWDOrOTM\",",
-              "line": 1049,
+              "line": 1079,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "${getapihost(",
@@ -37060,13 +37240,13 @@
             },
             {
               "evidence": "httpPost(params) { resp ->",
-              "line": 1072,
+              "line": 1102,
               "type": "HTTP_CALL",
               "value": "httpPost"
             },
             {
               "evidence": "uri : \"https://${getApiHost()}/user/api/accountManage/v1/loginByAuthorizeCode4Vesync\",",
-              "line": 1191,
+              "line": 1221,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "${getapihost(",
@@ -37076,61 +37256,61 @@
             },
             {
               "evidence": "httpPost(params) { resp ->",
-              "line": 1221,
+              "line": 1251,
               "type": "HTTP_CALL",
               "value": "httpPost"
             },
             {
               "evidence": "// to schedule()-based on first call. Idempotent once state.scheduleVersion == \"2.2\".",
-              "line": 1375,
+              "line": 1405,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "// Children are polled in a for-loop that dispatches all httpPost() calls near-",
-              "line": 1404,
+              "line": 1434,
               "type": "HTTP_CALL",
               "value": "httpPost"
             },
             {
               "evidence": "// NOTE (BP14): the schedule()-based cron (set up in setupPollSchedule()) drives the",
-              "line": 1478,
+              "line": 1508,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "// recurring poll tick automatically. There is NO runIn() call here for the next",
-              "line": 1479,
+              "line": 1509,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "// fix. Adding a runIn() back here would create a second concurrent chain on top of the",
-              "line": 1481,
+              "line": 1511,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "// schedule() cron and is incorrect.",
-              "line": 1482,
+              "line": 1512,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(5 * (int)settings.refreshInterval, \"timeOutLevoit\")",
-              "line": 1602,
+              "line": 1632,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "// runIn(2, \"getDevices\") by the BP17 poll-health self-heal. Hubitat's scheduler",
-              "line": 1861,
+              "line": 1887,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "uri: \"https://${getApiHost()}/cloud/v1/deviceManaged/devices\",",
-              "line": 1869,
+              "line": 1895,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "${getapihost(",
@@ -37140,13 +37320,13 @@
             },
             {
               "evidence": "def list = getChildDevices();",
-              "line": 1955,
+              "line": 1991,
               "type": "CHILD_DEVICE_ACCESS",
               "value": true
             },
             {
               "evidence": "\"https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitCore200S%20Light.groovy\")",
-              "line": 2003,
+              "line": 2040,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "raw.githubusercontent.com",
@@ -37155,8 +37335,8 @@
               }
             },
             {
-              "evidence": "\"https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitCore200S.groovy\")",
-              "line": 2038,
+              "evidence": "\"https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitCore200S.groovy\",",
+              "line": 2071,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "raw.githubusercontent.com",
@@ -37165,188 +37345,8 @@
               }
             },
             {
-              "evidence": "\"https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitCore300S.groovy\")",
-              "line": 2071,
-              "type": "NETWORK_URL_LITERAL",
-              "value": {
-                "host": "raw.githubusercontent.com",
-                "scheme": "https",
-                "url": "https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitCore300S.groovy"
-              }
-            },
-            {
-              "evidence": "\"https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitCore400S.groovy\")",
-              "line": 2103,
-              "type": "NETWORK_URL_LITERAL",
-              "value": {
-                "host": "raw.githubusercontent.com",
-                "scheme": "https",
-                "url": "https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitCore400S.groovy"
-              }
-            },
-            {
-              "evidence": "\"https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitCore600S.groovy\")",
-              "line": 2135,
-              "type": "NETWORK_URL_LITERAL",
-              "value": {
-                "host": "raw.githubusercontent.com",
-                "scheme": "https",
-                "url": "https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitCore600S.groovy"
-              }
-            },
-            {
-              "evidence": "\"https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitVital200S.groovy\")",
-              "line": 2167,
-              "type": "NETWORK_URL_LITERAL",
-              "value": {
-                "host": "raw.githubusercontent.com",
-                "scheme": "https",
-                "url": "https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitVital200S.groovy"
-              }
-            },
-            {
-              "evidence": "\"https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitSuperior6000S.groovy\")",
-              "line": 2199,
-              "type": "NETWORK_URL_LITERAL",
-              "value": {
-                "host": "raw.githubusercontent.com",
-                "scheme": "https",
-                "url": "https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitSuperior6000S.groovy"
-              }
-            },
-            {
-              "evidence": "\"https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitVital100S.groovy\")",
-              "line": 2231,
-              "type": "NETWORK_URL_LITERAL",
-              "value": {
-                "host": "raw.githubusercontent.com",
-                "scheme": "https",
-                "url": "https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitVital100S.groovy"
-              }
-            },
-            {
-              "evidence": "\"https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitClassic300S.groovy\")",
-              "line": 2263,
-              "type": "NETWORK_URL_LITERAL",
-              "value": {
-                "host": "raw.githubusercontent.com",
-                "scheme": "https",
-                "url": "https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitClassic300S.groovy"
-              }
-            },
-            {
-              "evidence": "\"https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitOasisMist450S.groovy\")",
-              "line": 2295,
-              "type": "NETWORK_URL_LITERAL",
-              "value": {
-                "host": "raw.githubusercontent.com",
-                "scheme": "https",
-                "url": "https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitOasisMist450S.groovy"
-              }
-            },
-            {
-              "evidence": "\"https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitLV600S.groovy\")",
-              "line": 2327,
-              "type": "NETWORK_URL_LITERAL",
-              "value": {
-                "host": "raw.githubusercontent.com",
-                "scheme": "https",
-                "url": "https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitLV600S.groovy"
-              }
-            },
-            {
-              "evidence": "\"https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitDual200S.groovy\")",
-              "line": 2359,
-              "type": "NETWORK_URL_LITERAL",
-              "value": {
-                "host": "raw.githubusercontent.com",
-                "scheme": "https",
-                "url": "https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitDual200S.groovy"
-              }
-            },
-            {
-              "evidence": "\"https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitClassic200S.groovy\")",
-              "line": 2391,
-              "type": "NETWORK_URL_LITERAL",
-              "value": {
-                "host": "raw.githubusercontent.com",
-                "scheme": "https",
-                "url": "https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitClassic200S.groovy"
-              }
-            },
-            {
-              "evidence": "\"https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitLV600SHubConnect.groovy\")",
-              "line": 2422,
-              "type": "NETWORK_URL_LITERAL",
-              "value": {
-                "host": "raw.githubusercontent.com",
-                "scheme": "https",
-                "url": "https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitLV600SHubConnect.groovy"
-              }
-            },
-            {
-              "evidence": "\"https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitOasisMist1000S.groovy\")",
-              "line": 2453,
-              "type": "NETWORK_URL_LITERAL",
-              "value": {
-                "host": "raw.githubusercontent.com",
-                "scheme": "https",
-                "url": "https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitOasisMist1000S.groovy"
-              }
-            },
-            {
-              "evidence": "\"https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitSproutHumidifier.groovy\")",
-              "line": 2484,
-              "type": "NETWORK_URL_LITERAL",
-              "value": {
-                "host": "raw.githubusercontent.com",
-                "scheme": "https",
-                "url": "https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitSproutHumidifier.groovy"
-              }
-            },
-            {
-              "evidence": "\"https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitSproutAir.groovy\")",
-              "line": 2515,
-              "type": "NETWORK_URL_LITERAL",
-              "value": {
-                "host": "raw.githubusercontent.com",
-                "scheme": "https",
-                "url": "https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitSproutAir.groovy"
-              }
-            },
-            {
-              "evidence": "\"https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitEverestAir.groovy\")",
-              "line": 2546,
-              "type": "NETWORK_URL_LITERAL",
-              "value": {
-                "host": "raw.githubusercontent.com",
-                "scheme": "https",
-                "url": "https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitEverestAir.groovy"
-              }
-            },
-            {
-              "evidence": "\"https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitTowerFan.groovy\")",
-              "line": 2577,
-              "type": "NETWORK_URL_LITERAL",
-              "value": {
-                "host": "raw.githubusercontent.com",
-                "scheme": "https",
-                "url": "https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitTowerFan.groovy"
-              }
-            },
-            {
-              "evidence": "\"https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitPedestalFan.groovy\")",
-              "line": 2609,
-              "type": "NETWORK_URL_LITERAL",
-              "value": {
-                "host": "raw.githubusercontent.com",
-                "scheme": "https",
-                "url": "https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitPedestalFan.groovy"
-              }
-            },
-            {
               "evidence": "\"https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitGeneric.groovy\")",
-              "line": 2641,
+              "line": 2084,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "raw.githubusercontent.com",
@@ -37356,37 +37356,37 @@
             },
             {
               "evidence": "runIn(5 * (int)settings.refreshInterval, \"timeOutLevoit\")",
-              "line": 2679,
+              "line": 2124,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "// Removed v2.2 — schedule()-based cron from setupPollSchedule() handles initial",
-              "line": 2680,
+              "line": 2125,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "// poll within 30s of installed/updated; runIn(10, \"updateDevices\") was redundant",
-              "line": 2681,
+              "line": 2126,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "httpPost(params, processResponse)",
-              "line": 2702,
+              "line": 2147,
               "type": "HTTP_CALL",
               "value": "httpPost"
             },
             {
               "evidence": "httpPost(params, effectiveClosure)",
-              "line": 2717,
+              "line": 2162,
               "type": "HTTP_CALL",
               "value": "httpPost"
             },
             {
               "evidence": "uri: \"https://${getApiHost()}/cloud/v2/deviceManaged/bypassV2\",",
-              "line": 2809,
+              "line": 2254,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "${getapihost(",
@@ -37396,56 +37396,56 @@
             },
             {
               "evidence": "httpPost(params, tracingClosure)",
-              "line": 2883,
+              "line": 2328,
               "type": "HTTP_CALL",
               "value": "httpPost"
             },
             {
               "evidence": "logDebug \"BP22: skipping httpPost (network unreachable; waiting for next 5-min probe bucket)\"",
-              "line": 2912,
+              "line": 2357,
               "type": "HTTP_CALL",
               "value": "httpPost"
             },
             {
               "evidence": "httpPost(params, effectiveClosure)",
-              "line": 2921,
+              "line": 2366,
               "type": "HTTP_CALL",
               "value": "httpPost"
             },
             {
               "evidence": "unschedule()",
-              "line": 3029,
+              "line": 2474,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "* thrown by addChildDevice() when the named driver type has not been installed on the",
-              "line": 3091,
+              "line": 2536,
               "type": "CHILD_DEVICE_CREATE",
               "value": true
             },
             {
               "evidence": "* existing child device — addChildDevice() with an existing DNI returns the existing",
-              "line": 3111,
+              "line": 2556,
               "type": "CHILD_DEVICE_CREATE",
               "value": true
             },
             {
               "evidence": "return addChildDevice(driverName, dni, opts)",
-              "line": 3140,
+              "line": 2585,
               "type": "CHILD_DEVICE_CREATE",
               "value": true
             },
             {
               "evidence": "// runIn() callback to disable \"Debug\" logging after 30 minutes",
-              "line": 3221,
+              "line": 2705,
               "type": "SCHEDULING",
               "value": true
             }
           ],
-          "sourceBytes": 193384,
+          "sourceBytes": 156647,
           "sourceFetched": true,
-          "sourceSha256": "237286a309894e6ca35f53cf8184e327b0ca979eed1c74891f9c186f545b05bc",
+          "sourceSha256": "e7b7b9986083d083583802e65fa6edad87b210f41cc86fa45db4de6164514ff5",
           "sourceUrl": "https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/VeSyncIntegration.groovy"
         },
         {
@@ -37478,9 +37478,9 @@
               "value": true
             }
           ],
-          "sourceBytes": 10209,
+          "sourceBytes": 9858,
           "sourceFetched": true,
-          "sourceSha256": "c62610fe520ea7d488ba5c59c0e52f6c71b5335b7c29ab7209b1908fe28bd13e",
+          "sourceSha256": "be7bc3d400298fa19716908eaba1a9a5521f39cc068f09468d1dc8ce6ae1fc30",
           "sourceUrl": "https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitCore200S%20Light.groovy"
         },
         {
@@ -37501,9 +37501,9 @@
               }
             }
           ],
-          "sourceBytes": 12504,
+          "sourceBytes": 12551,
           "sourceFetched": true,
-          "sourceSha256": "2ee88ab3e51a0748048a5ea925b08eecda8218cd9fb5b88138a5ad79398e26b4",
+          "sourceSha256": "9049be0e8bafa2492447a88f51c5a6f8b508cb9f64f6c7c4bdbce6768d5c638b",
           "sourceUrl": "https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitCore200S.groovy"
         },
         {
@@ -37526,7 +37526,7 @@
           ],
           "sourceBytes": 9289,
           "sourceFetched": true,
-          "sourceSha256": "2e38535f8286f8205681d3d39745a4758cce366351adb6ec4afc0b6b90cbb48d",
+          "sourceSha256": "049d8ea5bc3b650a908fd58a688360cb8607088a42f0a0f093e45e8571058772",
           "sourceUrl": "https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitCore300S.groovy"
         },
         {
@@ -37549,7 +37549,7 @@
           ],
           "sourceBytes": 9225,
           "sourceFetched": true,
-          "sourceSha256": "76458cdace071354deec94a38cacc75c6760f4ab645f6c0f2aee994feba6b8d0",
+          "sourceSha256": "cb892a80bb597e319754ca4f0dae9f773af7280f90a4d0309fdd2c9a1248369c",
           "sourceUrl": "https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitCore400S.groovy"
         },
         {
@@ -37572,7 +37572,7 @@
           ],
           "sourceBytes": 9204,
           "sourceFetched": true,
-          "sourceSha256": "4a922a8da10c6e21fc3dbc0918fa3f59e4924ca4ab4f4515ddef94183aec3194",
+          "sourceSha256": "ccf4b9824cdd410ef413e3b8f1896e3398c0079f4204884d093d90f780a8cd40",
           "sourceUrl": "https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitCore600S.groovy"
         },
         {
@@ -37615,11 +37615,11 @@
           ],
           "sourceBytes": 12025,
           "sourceFetched": true,
-          "sourceSha256": "eecce5453625fdc3545d79fee260328af5c607cfb31980ca12947e174358b874",
+          "sourceSha256": "c2716531709662f13c629d949be7dd4d49ce1e361e9905511536f6f954f46281",
           "sourceUrl": "https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitVital200S.groovy"
         },
         {
-          "definitionLine": 61,
+          "definitionLine": 76,
           "definitionName": "Levoit Superior 6000S Humidifier",
           "definitionNamespace": "NiklasGustafsson",
           "manifestName": "Levoit Superior 6000S Humidifier",
@@ -37647,7 +37647,7 @@
             },
             {
               "evidence": "documentationLink: \"https://github.com/level99/Hubitat-VeSync\")",
-              "line": 68,
+              "line": 83,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "github.com",
@@ -37656,9 +37656,9 @@
               }
             }
           ],
-          "sourceBytes": 24386,
+          "sourceBytes": 42500,
           "sourceFetched": true,
-          "sourceSha256": "bfb131a8e73d7d7fa029d802726d78fbfe1da8b600f791f580911eb092c30ec9",
+          "sourceSha256": "d0fb22707e178c46dd74e7a6df23c9e2820f2d00091cb629733d8a8ae53a6216",
           "sourceUrl": "https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitSuperior6000S.groovy"
         },
         {
@@ -37718,7 +37718,7 @@
             },
             {
               "evidence": "sb.append(\"(https://github.com/level99/Hubitat-VeSync/issues/new?template=new_device_support.yml)_\\n\")",
-              "line": 379,
+              "line": 390,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "github.com",
@@ -37727,9 +37727,9 @@
               }
             }
           ],
-          "sourceBytes": 23578,
+          "sourceBytes": 26035,
           "sourceFetched": true,
-          "sourceSha256": "f5150633032e879444636b599b6e5d7ce7e503a8afa141cc5d2d7eadc8ee74b5",
+          "sourceSha256": "aa95addf09809a7da8558077c35fbca5c7697b26a3b69c24fbd8b25395a75d62",
           "sourceUrl": "https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitGeneric.groovy"
         },
         {
@@ -37782,11 +37782,11 @@
           ],
           "sourceBytes": 11806,
           "sourceFetched": true,
-          "sourceSha256": "8fc78c952ffb7cab227da237fa2fc08b04129c70fa198d097306fc14ab69b163",
+          "sourceSha256": "a9a9801f64329cccc333ab0c0c96af23476cf9db00307d2d60a2f84b3d5f5ad8",
           "sourceUrl": "https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitVital100S.groovy"
         },
         {
-          "definitionLine": 52,
+          "definitionLine": 55,
           "definitionName": "Levoit Classic 300S Humidifier",
           "definitionNamespace": "NiklasGustafsson",
           "manifestName": "Levoit Classic 300S Humidifier",
@@ -37814,7 +37814,7 @@
             },
             {
               "evidence": "documentationLink: \"https://github.com/level99/Hubitat-VeSync\")",
-              "line": 59,
+              "line": 62,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "github.com",
@@ -37824,7 +37824,7 @@
             },
             {
               "evidence": "// Source: https://github.com/webdjoe/pyvesync/blob/master/src/pyvesync/device_map.py",
-              "line": 143,
+              "line": 147,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "github.com",
@@ -37834,7 +37834,7 @@
             },
             {
               "evidence": "// https://github.com/RaresAil/homebridge-levoit-humidifiers (Classic300S config).",
-              "line": 145,
+              "line": 149,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "github.com",
@@ -37844,7 +37844,7 @@
             },
             {
               "evidence": "// Source: https://github.com/home-assistant/core/pull/137544 (HA Classic300S humidifier PR,",
-              "line": 196,
+              "line": 200,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "github.com",
@@ -37853,13 +37853,13 @@
               }
             }
           ],
-          "sourceBytes": 20475,
+          "sourceBytes": 21544,
           "sourceFetched": true,
-          "sourceSha256": "c65210742defe14296397ff6797c8a8c8250dc72609aed97bd2e3e9175742b11",
+          "sourceSha256": "85fd6b34ca5c6a9aba13b6e982c2b6337936d3f441fb7edaed2df0b412886558",
           "sourceUrl": "https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitClassic300S.groovy"
         },
         {
-          "definitionLine": 125,
+          "definitionLine": 132,
           "definitionName": "Levoit OasisMist 450S Humidifier",
           "definitionNamespace": "NiklasGustafsson",
           "manifestName": "Levoit OasisMist 450S Humidifier",
@@ -37897,7 +37897,7 @@
             },
             {
               "evidence": "// Source: https://github.com/webdjoe/pyvesync/pull/502",
-              "line": 108,
+              "line": 115,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "github.com",
@@ -37907,7 +37907,7 @@
             },
             {
               "evidence": "// Source: https://github.com/webdjoe/pyvesync/issues/295 (pyvesync issue #295);",
-              "line": 119,
+              "line": 126,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "github.com",
@@ -37917,7 +37917,7 @@
             },
             {
               "evidence": "documentationLink: \"https://github.com/level99/Hubitat-VeSync\")",
-              "line": 132,
+              "line": 139,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "github.com",
@@ -37927,7 +37927,7 @@
             },
             {
               "evidence": "// Source: https://github.com/webdjoe/pyvesync/issues/500",
-              "line": 186,
+              "line": 193,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "github.com",
@@ -37937,7 +37937,7 @@
             },
             {
               "evidence": "// Source: https://github.com/webdjoe/pyvesync/issues/295 (issue #295, universal US rejection);",
-              "line": 232,
+              "line": 248,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "github.com",
@@ -37947,7 +37947,7 @@
             },
             {
               "evidence": "// https://github.com/webdjoe/pyvesync/issues/500 (issue #500, WUSR nightlight/behavior query).",
-              "line": 233,
+              "line": 249,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "github.com",
@@ -37957,7 +37957,7 @@
             },
             {
               "evidence": "// Source: https://github.com/webdjoe/pyvesync/blob/master/src/pyvesync/devices/",
-              "line": 340,
+              "line": 359,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "github.com",
@@ -37967,7 +37967,7 @@
             },
             {
               "evidence": "// Source: https://github.com/webdjoe/pyvesync/issues/296 (pyvesync issue #296);",
-              "line": 386,
+              "line": 405,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "github.com",
@@ -37977,7 +37977,7 @@
             },
             {
               "evidence": "// https://github.com/RaresAil/homebridge-levoit-humidifiers (OasisMist 450S config,",
-              "line": 387,
+              "line": 406,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "github.com",
@@ -37987,7 +37987,7 @@
             },
             {
               "evidence": "\"(https://github.com/webdjoe/pyvesync/issues/500) as evidence. \" +",
-              "line": 658,
+              "line": 762,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "github.com",
@@ -37997,7 +37997,7 @@
             },
             {
               "evidence": "\"(https://github.com/webdjoe/pyvesync/issues/500). \" +",
-              "line": 666,
+              "line": 770,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "github.com",
@@ -38006,13 +38006,13 @@
               }
             }
           ],
-          "sourceBytes": 52161,
+          "sourceBytes": 63856,
           "sourceFetched": true,
-          "sourceSha256": "5577120f6b46304a0ed66a1be85b00917e01bdfb54952b9d73d9ec0bd7f5296c",
+          "sourceSha256": "eb3a555b79bbd9c82a2235147fd1585b313c6d97b7e335e7eab14c2158ddd5eb",
           "sourceUrl": "https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitOasisMist450S.groovy"
         },
         {
-          "definitionLine": 67,
+          "definitionLine": 68,
           "definitionName": "Levoit LV600S Humidifier",
           "definitionNamespace": "NiklasGustafsson",
           "manifestName": "Levoit LV600S Humidifier",
@@ -38040,7 +38040,7 @@
             },
             {
               "evidence": "* See: https://github.com/webdjoe/pyvesync/pull/505",
-              "line": 36,
+              "line": 37,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "github.com",
@@ -38050,7 +38050,7 @@
             },
             {
               "evidence": "documentationLink: \"https://github.com/level99/Hubitat-VeSync\")",
-              "line": 74,
+              "line": 75,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "github.com",
@@ -38059,8 +38059,8 @@
               }
             },
             {
-              "evidence": "// Source: https://github.com/webdjoe/pyvesync/pull/505 (pyvesync PR #505, open 2026-04-27);",
-              "line": 155,
+              "evidence": "// Source: https://github.com/webdjoe/pyvesync/pull/505 (pyvesync PR #505, closed without merging 2026-07-11);",
+              "line": 160,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "github.com",
@@ -38070,7 +38070,7 @@
             },
             {
               "evidence": "// https://raw.githubusercontent.com/webdjoe/pyvesync/master/src/tests/api/",
-              "line": 156,
+              "line": 161,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "raw.githubusercontent.com",
@@ -38080,7 +38080,7 @@
             },
             {
               "evidence": "// Source: https://github.com/webdjoe/pyvesync/blob/master/src/pyvesync/device_map.py",
-              "line": 319,
+              "line": 327,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "github.com",
@@ -38089,9 +38089,9 @@
               }
             }
           ],
-          "sourceBytes": 30132,
+          "sourceBytes": 30532,
           "sourceFetched": true,
-          "sourceSha256": "8cd370833e9e9fd462641b90127ca9791326fb2d923df3fbfe6f969a0aaf51b5",
+          "sourceSha256": "ca80b6fd691d878e2e4ac7164eb37626f1d34c38aa8c8023cf53d58a1133ac04",
           "sourceUrl": "https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitLV600S.groovy"
         },
         {
@@ -38133,7 +38133,7 @@
             },
             {
               "evidence": "// Source: https://github.com/webdjoe/pyvesync/blob/master/src/pyvesync/device_map.py",
-              "line": 172,
+              "line": 176,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "github.com",
@@ -38143,7 +38143,7 @@
             },
             {
               "evidence": "// Source: https://github.com/webdjoe/pyvesync/blob/master/src/pyvesync/device_map.py",
-              "line": 256,
+              "line": 263,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "github.com",
@@ -38152,9 +38152,9 @@
               }
             }
           ],
-          "sourceBytes": 29056,
+          "sourceBytes": 29390,
           "sourceFetched": true,
-          "sourceSha256": "c578129fafe9bdd163780f78e7066c9f3374439a2ad26feec5d987fe7cdae879",
+          "sourceSha256": "394eba50d797fd6317c698cdbb668ba6f0b53e99c2b78133a74905ec61d985a6",
           "sourceUrl": "https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitDual200S.groovy"
         },
         {
@@ -38195,9 +38195,9 @@
               }
             }
           ],
-          "sourceBytes": 22750,
+          "sourceBytes": 22859,
           "sourceFetched": true,
-          "sourceSha256": "609387495550e9e4d4ca7eae4fd62770e09fddf06bfea318ca1d2fdcc29db188",
+          "sourceSha256": "a2f20ecf9a6225b75ff718497dbc47ee195b0813ddcdc3d36872b58246bc31c1",
           "sourceUrl": "https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitClassic200S.groovy"
         },
         {
@@ -38238,13 +38238,13 @@
               }
             }
           ],
-          "sourceBytes": 25009,
+          "sourceBytes": 25118,
           "sourceFetched": true,
-          "sourceSha256": "786498711c71523e0bac8500d300e67f3b9637658e8154cd1662159f23089cc1",
+          "sourceSha256": "38ef3cdd4dee2231a664f2a73f09944af5c072d6a66419f0de6c9795878e974e",
           "sourceUrl": "https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitLV600SHubConnect.groovy"
         },
         {
-          "definitionLine": 93,
+          "definitionLine": 95,
           "definitionName": "Levoit OasisMist 1000S Humidifier",
           "definitionNamespace": "NiklasGustafsson",
           "manifestName": "Levoit OasisMist 1000S Humidifier",
@@ -38262,7 +38262,7 @@
             },
             {
               "evidence": "* Project: https://github.com/level99/Hubitat-VeSync",
-              "line": 71,
+              "line": 73,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "github.com",
@@ -38272,7 +38272,7 @@
             },
             {
               "evidence": "documentationLink: \"https://github.com/level99/Hubitat-VeSync\")",
-              "line": 100,
+              "line": 102,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "github.com",
@@ -38281,9 +38281,9 @@
               }
             }
           ],
-          "sourceBytes": 23966,
+          "sourceBytes": 24725,
           "sourceFetched": true,
-          "sourceSha256": "02806a08ff28b2d3b4468c4ac49bf79551e3da0eaddb1d4bbf9760716ad623ae",
+          "sourceSha256": "bf37b874f8728e47925e5c079da977fef7808340cc8c9749a6dee71a977d9d36",
           "sourceUrl": "https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitOasisMist1000S.groovy"
         },
         {
@@ -38324,13 +38324,13 @@
               }
             }
           ],
-          "sourceBytes": 25301,
+          "sourceBytes": 28480,
           "sourceFetched": true,
-          "sourceSha256": "a5d9e4ed313fbf092533bb07ab1da660d875aeef8a5b986438411a522300de84",
+          "sourceSha256": "bf9c691ccf5a97090ec85f923496cd4094addfd713af28b2667e7a44cee65b80",
           "sourceUrl": "https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitSproutHumidifier.groovy"
         },
         {
-          "definitionLine": 98,
+          "definitionLine": 112,
           "definitionName": "Levoit Sprout Air Purifier",
           "definitionNamespace": "NiklasGustafsson",
           "manifestName": "Levoit Sprout Air Purifier",
@@ -38348,7 +38348,7 @@
             },
             {
               "evidence": "* Project: https://github.com/level99/Hubitat-VeSync",
-              "line": 75,
+              "line": 80,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "github.com",
@@ -38358,40 +38358,22 @@
             },
             {
               "evidence": "documentationLink: \"https://github.com/level99/Hubitat-VeSync\")",
-              "line": 105,
+              "line": 119,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "github.com",
                 "scheme": "https",
                 "url": "https://github.com/level99/Hubitat-VeSync"
               }
-            },
-            {
-              "evidence": "state.clear(); unschedule(); initialize()",
-              "line": 159,
-              "type": "SCHEDULING",
-              "value": true
-            },
-            {
-              "evidence": "runIn(3, \"refresh\")",
-              "line": 160,
-              "type": "SCHEDULING",
-              "value": true
-            },
-            {
-              "evidence": "runIn(1800, \"logDebugOff\")",
-              "line": 162,
-              "type": "SCHEDULING",
-              "value": true
             }
           ],
-          "sourceBytes": 37183,
+          "sourceBytes": 20226,
           "sourceFetched": true,
-          "sourceSha256": "59babfa363951ed37d9959f839bf03e4ce86a5d5031e7b72bf4b4f654b13e310",
+          "sourceSha256": "ce1196b5925b08f6e9ce70b707c9530e26917e3247f2d94b3c416af74a37f65c",
           "sourceUrl": "https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitSproutAir.groovy"
         },
         {
-          "definitionLine": 113,
+          "definitionLine": 124,
           "definitionName": "Levoit EverestAir Air Purifier",
           "definitionNamespace": "NiklasGustafsson",
           "manifestName": "Levoit EverestAir Air Purifier",
@@ -38409,7 +38391,7 @@
             },
             {
               "evidence": "* Project: https://github.com/level99/Hubitat-VeSync",
-              "line": 85,
+              "line": 87,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "github.com",
@@ -38419,36 +38401,18 @@
             },
             {
               "evidence": "documentationLink: \"https://github.com/level99/Hubitat-VeSync\")",
-              "line": 120,
+              "line": 131,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "github.com",
                 "scheme": "https",
                 "url": "https://github.com/level99/Hubitat-VeSync"
               }
-            },
-            {
-              "evidence": "unschedule(); initialize()",
-              "line": 189,
-              "type": "SCHEDULING",
-              "value": true
-            },
-            {
-              "evidence": "runIn(3, \"refresh\")",
-              "line": 190,
-              "type": "SCHEDULING",
-              "value": true
-            },
-            {
-              "evidence": "runIn(1800, \"logDebugOff\")",
-              "line": 192,
-              "type": "SCHEDULING",
-              "value": true
             }
           ],
-          "sourceBytes": 43042,
+          "sourceBytes": 25165,
           "sourceFetched": true,
-          "sourceSha256": "a304171fc928d63afa517c59d8da5c5d1ca99066ee05a0a1937db6c7ad0b3405",
+          "sourceSha256": "5405a657793ec39f01f99bacffbeb8b4abcd7af93950342ab047e4321d1e187a",
           "sourceUrl": "https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitEverestAir.groovy"
         },
         {
@@ -38520,7 +38484,7 @@
             },
             {
               "evidence": "// Source: https://github.com/webdjoe/pyvesync/blob/master/src/pyvesync/devices/",
-              "line": 417,
+              "line": 421,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "github.com",
@@ -38529,9 +38493,9 @@
               }
             }
           ],
-          "sourceBytes": 26260,
+          "sourceBytes": 26532,
           "sourceFetched": true,
-          "sourceSha256": "0ec7c3094fcc2bc00621cea02324b06cc4cacd4310bfd132cdd2a2bb74c685f9",
+          "sourceSha256": "7d325525883a2d2dbc427dc8c0546580d1ec1a0152cc65713a0bd5afeae1ea37",
           "sourceUrl": "https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitTowerFan.groovy"
         },
         {
@@ -38613,7 +38577,7 @@
             },
             {
               "evidence": "// Source: https://github.com/webdjoe/pyvesync/blob/master/src/tests/api/vesyncfan/",
-              "line": 356,
+              "line": 360,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "github.com",
@@ -38623,7 +38587,7 @@
             },
             {
               "evidence": "// Source: https://github.com/webdjoe/pyvesync/blob/master/src/pyvesync/devices/",
-              "line": 676,
+              "line": 680,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "github.com",
@@ -38632,13 +38596,13 @@
               }
             }
           ],
-          "sourceBytes": 42538,
+          "sourceBytes": 42810,
           "sourceFetched": true,
-          "sourceSha256": "07022079ff267231e615400f56a75e6065938d780e67df110c59f4846c5f4238",
+          "sourceSha256": "5b004f3d183f39ea81fa9dd56936ab2fe2abff260b05cb790bef1f009844f6bc",
           "sourceUrl": "https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitPedestalFan.groovy"
         },
         {
-          "definitionLine": 678,
+          "definitionLine": 706,
           "definitionName": "VeSync Virtual Test Parent",
           "definitionNamespace": "NiklasGustafsson",
           "manifestName": "VeSync Virtual Test Parent",
@@ -38652,7 +38616,7 @@
             },
             {
               "evidence": "importUrl: \"https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/VeSyncIntegrationVirtual.groovy\",",
-              "line": 683,
+              "line": 711,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "raw.githubusercontent.com",
@@ -38662,7 +38626,7 @@
             },
             {
               "evidence": "documentationLink: \"https://github.com/level99/Hubitat-VeSync/blob/main/CONTRIBUTING.md\",",
-              "line": 684,
+              "line": 712,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "github.com",
@@ -38672,68 +38636,68 @@
             },
             {
               "evidence": "runIn(1, \"runPreFlight\")",
-              "line": 749,
+              "line": 777,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(1800, \"logDebugOff\")",
-              "line": 768,
+              "line": 796,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(1, \"runPreFlight\")",
-              "line": 773,
+              "line": 801,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "getChildDevices()?.each { child ->",
-              "line": 782,
+              "line": 810,
               "type": "CHILD_DEVICE_ACCESS",
               "value": true
             },
             {
               "evidence": "* In production: we check getChildDevices() for any DNI NOT matching our own",
-              "line": 832,
+              "line": 860,
               "type": "CHILD_DEVICE_ACCESS",
               "value": true
             },
             {
               "evidence": "def allChildren = getChildDevices() ?: []",
-              "line": 848,
+              "line": 876,
               "type": "CHILD_DEVICE_ACCESS",
               "value": true
             },
             {
               "evidence": "child = addChildDevice(\"NiklasGustafsson\", driverName, virtualDni,",
-              "line": 892,
+              "line": 920,
               "type": "CHILD_DEVICE_CREATE",
               "value": true
             },
             {
               "evidence": "getChildDevices()?.each { child ->",
-              "line": 939,
+              "line": 967,
               "type": "CHILD_DEVICE_ACCESS",
               "value": true
             },
             {
               "evidence": "runIn(1, \"deliverFixtureResponse\", [data: [dni: childDni, fixtureName: state.childFixtures?.get(childDni)]])",
-              "line": 955,
+              "line": 983,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(1, \"deliverFixtureResponse\", [data: [dni: dni, fixtureName: fixtureName]])",
-              "line": 1068,
+              "line": 1096,
               "type": "SCHEDULING",
               "value": true
             }
           ],
-          "sourceBytes": 68875,
+          "sourceBytes": 70921,
           "sourceFetched": true,
-          "sourceSha256": "cfd51bcc3b7633809b0f1a0dd20da9de72d832a2a6bae4ad81c901661677e6b8",
+          "sourceSha256": "9f952e4c63eef3d2c8e02a128e91415bf69d5ef5879ac8909b53c71bb79650a1",
           "sourceUrl": "https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/VeSyncIntegrationVirtual.groovy"
         }
       ],
@@ -38751,7 +38715,7 @@
         "Air Purifier",
         "Fan"
       ],
-      "version": "2.10"
+      "version": "2.11"
     },
     {
       "apps": [],
@@ -73765,6 +73729,374 @@
         "Monitoring"
       ],
       "version": "5.2.1"
+    },
+    {
+      "apps": [],
+      "author": "John Goughenour",
+      "category": "Notifications",
+      "communityLink": null,
+      "dateReleased": "2026-12-23",
+      "description": "Publish Hubitat notifications as plain text or JSON and track submitted, failed and skipped requests.",
+      "documentationLink": "https://github.com/goug76/Hubitat/tree/main/packages/production/mqtt-notifications",
+      "drivers": [
+        {
+          "definitionLine": 28,
+          "definitionName": "Goug Labs MQTT Notifications",
+          "definitionNamespace": "gouglabs",
+          "manifestName": "Goug Labs MQTT Notifications",
+          "manifestNamespace": "gouglabs",
+          "observations": [
+            {
+              "evidence": "importUrl:'https://raw.githubusercontent.com/goug76/Hubitat/main/builds/drivers/mqtt-notifications.groovy') {",
+              "line": 30,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "raw.githubusercontent.com",
+                "scheme": "https",
+                "url": "https://raw.githubusercontent.com/goug76/Hubitat/main/builds/drivers/mqtt-notifications.groovy"
+              }
+            },
+            {
+              "evidence": "unschedule()",
+              "line": 66,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule('glExpireDebug')",
+              "line": 149,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(delay, 'glExpireDebug', [overwrite: true])",
+              "line": 164,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule('glMqttTimeout')",
+              "line": 190,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule('glMqttIdle')",
+              "line": 191,
+              "type": "SCHEDULING",
+              "value": true
+            }
+          ],
+          "sourceBytes": 12046,
+          "sourceFetched": true,
+          "sourceSha256": "bdb87d70a7dec328ca9da23548711892dab94237869334040d916fa0b6e26b9d",
+          "sourceUrl": "https://raw.githubusercontent.com/goug76/Hubitat/967fb4e34043b4cd04769185b8f9e2250b3fad4a/builds/drivers/mqtt-notifications.groovy"
+        }
+      ],
+      "manifestFetched": true,
+      "manifestUrl": "https://raw.githubusercontent.com/goug76/Hubitat/main/packages/production/mqtt-notifications/packageManifest.json",
+      "packageId": null,
+      "packageName": "Goug Labs MQTT Notifications",
+      "repoAuthor": "John Goughenour",
+      "repoName": "Goug Labs",
+      "repoUrl": "https://raw.githubusercontent.com/goug76/Hubitat/main/repository.json",
+      "tags": [
+        "Notifications",
+        "MQTT",
+        "LAN"
+      ],
+      "version": "1.0.0"
+    },
+    {
+      "apps": [],
+      "author": "John Goughenour",
+      "category": "Convenience",
+      "communityLink": null,
+      "dateReleased": "2026-12-23",
+      "description": "Mirror a virtual switch as a contact sensor with optional auto-off and MQTT publishing.",
+      "documentationLink": "https://github.com/goug76/Hubitat/tree/main/packages/production/hybrid-contact-switch",
+      "drivers": [
+        {
+          "definitionLine": 28,
+          "definitionName": "Goug Labs Virtual Hybrid Contact Switch",
+          "definitionNamespace": "gouglabs",
+          "manifestName": "Goug Labs Virtual Hybrid Contact Switch",
+          "manifestNamespace": "gouglabs",
+          "observations": [
+            {
+              "evidence": "importUrl:'https://raw.githubusercontent.com/goug76/Hubitat/develop/builds/drivers/hybrid-contact-switch.groovy') {",
+              "line": 30,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "raw.githubusercontent.com",
+                "scheme": "https",
+                "url": "https://raw.githubusercontent.com/goug76/Hubitat/develop/builds/drivers/hybrid-contact-switch.groovy"
+              }
+            },
+            {
+              "evidence": "unschedule()",
+              "line": 71,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule('autoOffDue')",
+              "line": 97,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule('autoOffDue')",
+              "line": 103,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "} else runIn((int)Math.ceil(remaining / 1000.0d),'autoOffDue',[overwrite:true])",
+              "line": 111,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule('glExpireDebug')",
+              "line": 189,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(delay, 'glExpireDebug', [overwrite: true])",
+              "line": 204,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule('glMqttTimeout')",
+              "line": 230,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule('glMqttIdle')",
+              "line": 231,
+              "type": "SCHEDULING",
+              "value": true
+            }
+          ],
+          "sourceBytes": 12330,
+          "sourceFetched": true,
+          "sourceSha256": "603cfa5fbc20e29a5ee877fce00c05f9ac70434891ab81f9a3f394ceffb11081",
+          "sourceUrl": "https://raw.githubusercontent.com/goug76/Hubitat/274647f2787902ede788adbf8a5ea587b90b6313/builds/drivers/hybrid-contact-switch.groovy"
+        }
+      ],
+      "manifestFetched": true,
+      "manifestUrl": "https://raw.githubusercontent.com/goug76/Hubitat/main/packages/production/hybrid-contact-switch/packageManifest.json",
+      "packageId": null,
+      "packageName": "Goug Labs Virtual Hybrid Contact Switch",
+      "repoAuthor": "John Goughenour",
+      "repoName": "Goug Labs",
+      "repoUrl": "https://raw.githubusercontent.com/goug76/Hubitat/main/repository.json",
+      "tags": [
+        "Lights & Switches",
+        "Automations & Groups",
+        "MQTT"
+      ],
+      "version": "1.0.0"
+    },
+    {
+      "apps": [],
+      "author": "John Goughenour",
+      "category": "Security",
+      "communityLink": null,
+      "dateReleased": "2026-12-23",
+      "description": "Monitor Xfinity Zigbee contact sensors with tamper, temperature, battery, passive health tracking and optional MQTT.",
+      "documentationLink": "https://github.com/goug76/Hubitat/tree/main/packages/production/xfinity-contact",
+      "drivers": [
+        {
+          "definitionLine": 31,
+          "definitionName": "Goug Labs Xfinity Contact Sensor",
+          "definitionNamespace": "gouglabs",
+          "manifestName": "Goug Labs Xfinity Contact Sensor",
+          "manifestNamespace": "gouglabs",
+          "observations": [
+            {
+              "evidence": "// https://github.com/goug76/Hubitat/tree/main/drivers/xfinity",
+              "line": 29,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "github.com",
+                "scheme": "https",
+                "url": "https://github.com/goug76/Hubitat/tree/main/drivers/xfinity"
+              }
+            },
+            {
+              "evidence": "importUrl:'https://raw.githubusercontent.com/goug76/Hubitat/main/builds/drivers/xfinity-contact.groovy') {",
+              "line": 33,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "raw.githubusercontent.com",
+                "scheme": "https",
+                "url": "https://raw.githubusercontent.com/goug76/Hubitat/main/builds/drivers/xfinity-contact.groovy"
+              }
+            },
+            {
+              "evidence": "unschedule('checkInactivity')",
+              "line": 105,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(minutes * 60, 'checkInactivity', [overwrite:true])",
+              "line": 111,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "void uninstalled() { unschedule(); glMqttStop() }",
+              "line": 127,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "if (commands) sendHubCommand(new hubitat.device.HubMultiAction(commands, hubitat.device.Protocol.ZIGBEE))",
+              "line": 130,
+              "type": "SEND_HUB_COMMAND",
+              "value": true
+            },
+            {
+              "evidence": "return zigbee.readAttribute(0x0500, 0x0002) +",
+              "line": 134,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "zigbee.readAttribute(0x0001, 0x0020) +",
+              "line": 135,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "zigbee.readAttribute(0x0402, 0x0000)",
+              "line": 136,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "commands += zigbee.enrollResponse(1200)",
+              "line": 144,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "commands += zigbee.configureReporting(0x0500, 2, 0x19, 0, 3600, null)",
+              "line": 146,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "commands += zigbee.readAttribute(0x0500, 0)",
+              "line": 147,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "commands += zigbee.configureReporting(0x0001, 0x0020, 0x20, 0, hours * 3600, 1)",
+              "line": 149,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "commands += zigbee.configureReporting(0x0402, 0, 0x29, 0, minutes ? minutes * 60 : 0xFFFF, 10)",
+              "line": 150,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "transmit(zigbee.enrollResponse(1200))",
+              "line": 198,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "try { status = zigbee.parseZoneStatus(description) }",
+              "line": 209,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "try { report = zigbee.parseDescriptionAsMap(description) }",
+              "line": 218,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "unschedule('glExpireDebug')",
+              "line": 290,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(delay, 'glExpireDebug', [overwrite: true])",
+              "line": 305,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule('glHealthCheck')",
+              "line": 363,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "if (!glHealthShouldProbe()) unschedule('glHealthCheck')",
+              "line": 397,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule('glHealthCheck')",
+              "line": 406,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(minutes * 60, 'glHealthCheck', [overwrite:true])",
+              "line": 409,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule('glMqttTimeout')",
+              "line": 443,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule('glMqttIdle')",
+              "line": 444,
+              "type": "SCHEDULING",
+              "value": true
+            }
+          ],
+          "sourceBytes": 24146,
+          "sourceFetched": true,
+          "sourceSha256": "b4ab3b4338ccac196260d3a6919ce75aa7a79662c26d88a037d53da8e7b03173",
+          "sourceUrl": "https://raw.githubusercontent.com/goug76/Hubitat/2327405e3c609c55e2570f2f85cbd04705319c50/builds/drivers/xfinity-contact.groovy"
+        }
+      ],
+      "manifestFetched": true,
+      "manifestUrl": "https://raw.githubusercontent.com/goug76/Hubitat/main/packages/production/xfinity-contact/packageManifest.json",
+      "packageId": null,
+      "packageName": "Goug Labs Xfinity Contact Sensor",
+      "repoAuthor": "John Goughenour",
+      "repoName": "Goug Labs",
+      "repoUrl": "https://raw.githubusercontent.com/goug76/Hubitat/main/repository.json",
+      "tags": [
+        "Zigbee",
+        "Doors & Windows",
+        "Monitoring",
+        "MQTT"
+      ],
+      "version": "1.0.0"
     },
     {
       "apps": [],
@@ -121419,7 +121751,7 @@
           "sourceBytes": 47924,
           "sourceFetched": true,
           "sourceSha256": "31391b7539e198c6386b6e021d86f4f13d99b2ce4c6e2eeccdadeb328b2b54fc",
-          "sourceUrl": "https://jtp10181.gateway.scarf.sh/zooz-zse11-v1.2.2.groovy"
+          "sourceUrl": "https://jtp10181.gateway.scarf.sh/zooz-zensors/main/zooz-zse11-q-sensor.groovy"
         },
         {
           "definitionLine": 49,
@@ -121840,7 +122172,7 @@
           "sourceBytes": 42292,
           "sourceFetched": true,
           "sourceSha256": "2de34d404caf8a3c587d47b2f589fe3118d66e26da5ecb5eff66e53c5291802e",
-          "sourceUrl": "https://jtp10181.gateway.scarf.sh/zooz-zse18-v1.2.2.groovy"
+          "sourceUrl": "https://jtp10181.gateway.scarf.sh/zooz-zensors/main/zooz-zse18-motion-sensor.groovy"
         },
         {
           "definitionLine": 118,
@@ -122243,7 +122575,7 @@
           "sourceBytes": 44105,
           "sourceFetched": true,
           "sourceSha256": "c36c9aee994ec68c399b67622d3c0dc5bd09a7c7abbb9e5c6835a220d86fa63c",
-          "sourceUrl": "https://jtp10181.gateway.scarf.sh/zooz-zse40-v1.2.2.groovy"
+          "sourceUrl": "https://jtp10181.gateway.scarf.sh/zooz-zensors/main/zooz-zse40-multisensor.groovy"
         },
         {
           "definitionLine": 52,
@@ -122640,7 +122972,7 @@
           "sourceBytes": 36823,
           "sourceFetched": true,
           "sourceSha256": "982b0d44dc1a5ba18c2cbacfc101865ed48ad441658ce6d5a994c3a1ec372df7",
-          "sourceUrl": "https://jtp10181.gateway.scarf.sh/zooz-zse41-v1.2.2.groovy"
+          "sourceUrl": "https://jtp10181.gateway.scarf.sh/zooz-zensors/main/zooz-zse41-open-close.groovy"
         },
         {
           "definitionLine": 52,
@@ -123037,7 +123369,7 @@
           "sourceBytes": 36820,
           "sourceFetched": true,
           "sourceSha256": "f9dcdcf9bc1b8e9d7d51b9c206cb131de7ab5300d7e6b212984f380eaa00fb97",
-          "sourceUrl": "https://jtp10181.gateway.scarf.sh/zooz-zse42-v1.2.2.groovy"
+          "sourceUrl": "https://jtp10181.gateway.scarf.sh/zooz-zensors/main/zooz-zse42-water-leak.groovy"
         },
         {
           "definitionLine": 52,
@@ -123434,7 +123766,7 @@
           "sourceBytes": 37459,
           "sourceFetched": true,
           "sourceSha256": "ca840c5cb3e2785cb2f31805e7516a9d772be1cd6d62a80b2665710226461a84",
-          "sourceUrl": "https://jtp10181.gateway.scarf.sh/zooz-zse43-v1.2.2.groovy"
+          "sourceUrl": "https://jtp10181.gateway.scarf.sh/zooz-zensors/main/zooz-zse43-tilt-shock.groovy"
         },
         {
           "definitionLine": 86,
@@ -123831,7 +124163,7 @@
           "sourceBytes": 40969,
           "sourceFetched": true,
           "sourceSha256": "c1579676a8d967b0907ed99d9fc3e4263797565eca154faaa682464e232f1b83",
-          "sourceUrl": "https://jtp10181.gateway.scarf.sh/zooz-zse44-v1.2.2.groovy"
+          "sourceUrl": "https://jtp10181.gateway.scarf.sh/zooz-zensors/main/zooz-zse44-temp-humidity.groovy"
         },
         {
           "definitionLine": 38,
@@ -124258,7 +124590,7 @@
           "sourceBytes": 44439,
           "sourceFetched": true,
           "sourceSha256": "648a9db5284ea29468cbe6e9f470e4c86f744ed3a17a00b90ec62ef93fd80d89",
-          "sourceUrl": "https://jtp10181.gateway.scarf.sh/zooz-zse70-v1.2.2.groovy"
+          "sourceUrl": "https://jtp10181.gateway.scarf.sh/zooz-zensors/main/zooz-zse70-outdoor-sensor.groovy"
         }
       ],
       "manifestFetched": true,
@@ -127614,7 +127946,7 @@
       "author": "Jeremy Coates (jercoates)",
       "category": "Integrations",
       "communityLink": null,
-      "dateReleased": "2026-12-11",
+      "dateReleased": "2026-12-23",
       "description": "Local MQTT presence/zone sensors and IR remote control for the LinknLink eMotion Ultra. eMotion Pro support is untested.",
       "documentationLink": "https://github.com/jercoates/Hubitat-Things#linknlink-emotion-ultra--ir-remotes",
       "drivers": [
@@ -127811,15 +128143,15 @@
           "sourceUrl": "https://raw.githubusercontent.com/jercoates/Hubitat-Things/main/drivers/linknlink-emotion-ultra.groovy"
         },
         {
-          "definitionLine": 28,
+          "definitionLine": 29,
           "definitionName": "LinknLink IR Remote",
           "definitionNamespace": "jercoates",
           "manifestName": "LinknLink IR Remote",
           "manifestNamespace": "jercoates",
           "observations": [],
-          "sourceBytes": 8417,
+          "sourceBytes": 8897,
           "sourceFetched": true,
-          "sourceSha256": "0967765308aab183c1606f1dce822cb232ca9aab0f3649b60039818697581adf",
+          "sourceSha256": "67a419f70b42b0c389801d2050c3ecf647313e6e9f6582825e7ca989e6a71735",
           "sourceUrl": "https://raw.githubusercontent.com/jercoates/Hubitat-Things/main/drivers/linknlink-ir-remote.groovy"
         }
       ],
@@ -127831,7 +128163,7 @@
       "repoName": "Jeremy Coates",
       "repoUrl": "https://raw.githubusercontent.com/jercoates/Hubitat-Things/main/repository.json",
       "tags": [],
-      "version": "1.2.0"
+      "version": "1.2.1"
     },
     {
       "apps": [
@@ -129206,7 +129538,7 @@
       "documentationLink": null,
       "drivers": [
         {
-          "definitionLine": 73,
+          "definitionLine": 77,
           "definitionName": "Google Chromecast+",
           "definitionNamespace": "jpage4500",
           "manifestName": "Google Chromecast+ Driver",
@@ -129214,7 +129546,7 @@
           "observations": [
             {
               "evidence": "importUrl: \"https://raw.githubusercontent.com/jpage4500/hubitat-drivers/master/google-chromecast-plus/google-chromecast-plus-driver.groovy\"",
-              "line": 77,
+              "line": 81,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "raw.githubusercontent.com",
@@ -129224,146 +129556,266 @@
             },
             {
               "evidence": "unschedule()",
-              "line": 175,
+              "line": 182,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule()",
-              "line": 183,
+              "line": 190,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "if (img.timedOut && img.restoreVol != null) runIn(5, \"restoreImageVolume\") // ...and the restore fallback",
+              "line": 215,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "if (isKeepAlive() && !isEmpty(getIp())) runIn(2, \"connect\")",
-              "line": 212,
+              "line": 227,
               "type": "SCHEDULING",
               "value": true
             },
             {
-              "evidence": "def reconnect() { logInfo \"reconnect\"; closeSocket(); runIn(1, \"connect\") }",
-              "line": 288,
+              "evidence": "unschedule(\"imageTimeout\")",
+              "line": 321,
               "type": "SCHEDULING",
               "value": true
             },
             {
-              "evidence": "httpGet([uri: ttsUrl, contentType: \"application/octet-stream\", timeout: 5]) { resp -> bytes = readResponseBytes(resp.data) }",
-              "line": 317,
-              "type": "HTTP_CALL",
-              "value": "httpGet"
-            },
-            {
-              "evidence": "runIn(5, \"ttsStartCheck\") // warn if the speaker never reports this audio PLAYING (stale/dropped session)",
-              "line": 483,
+              "evidence": "unschedule(\"restoreImageVolume\")",
+              "line": 322,
               "type": "SCHEDULING",
               "value": true
             },
             {
-              "evidence": "if ((state.ttsDur ?: 0) > 0) runIn((Math.ceil((state.ttsDur as BigDecimal).doubleValue()) as Integer) + 3, \"ttsTimeoutRestore\")",
+              "evidence": "unschedule(\"imageSendCheck\")",
+              "line": 323,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "if (imageSess[key]) runIn(IMAGE_SEND_CHECK_SEC, \"imageSendCheck\", [data: [url: u, check: 1]])",
+              "line": 342,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(s.secs as Integer, \"imageTimeout\", [data: [url: s.url, mediaSessionId: s.mediaSessionId, sessionId: s.sessionId, restoreVol: s.restoreVol]])",
+              "line": 378,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "if (s.restoreVol != null) runIn(5, \"restoreImageVolume\") // fallback in case no session-end RECEIVER_STATUS arrives",
+              "line": 396,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(\"imageTimeout\")",
+              "line": 405,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "if (s.restoreVol != null) runIn(1, \"restoreImageVolume\") // short delay so it lands after the session teardown",
+              "line": 406,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(\"imageTimeout\")",
+              "line": 430,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(\"imageTimeout\")",
+              "line": 441,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "if (check < IMAGE_SEND_CHECKS) runIn(IMAGE_SEND_CHECK_SEC, \"imageSendCheck\", [data: [url: s.url, check: check + 1]])",
+              "line": 459,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(\"imageTimeout\")",
+              "line": 465,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(\"imageTimeout\")",
+              "line": 474,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(IMAGE_SEND_CHECK_SEC, \"imageSendCheck\", [data: [url: s.url, check: check + 1]])",
               "line": 484,
               "type": "SCHEDULING",
               "value": true
             },
             {
-              "evidence": "unschedule(\"ttsTimeoutRestore\")",
-              "line": 546,
+              "evidence": "unschedule(\"imageTimeout\")",
+              "line": 494,
               "type": "SCHEDULING",
               "value": true
             },
             {
-              "evidence": "unschedule(\"ttsStartCheck\")",
-              "line": 547,
+              "evidence": "unschedule(\"restoreImageVolume\")",
+              "line": 495,
               "type": "SCHEDULING",
               "value": true
             },
             {
-              "evidence": "interfaces.rawSocket.connect(getIp(), getPort(), byteInterface: true, secureSocket: true, ignoreSSLIssues: true)",
-              "line": 644,
-              "type": "RAW_SOCKET_INTERFACE",
-              "value": true
-            },
-            {
-              "evidence": "unschedule(\"heartbeatTick\")",
-              "line": 665,
+              "evidence": "unschedule(\"imageTimeout\")",
+              "line": 505,
               "type": "SCHEDULING",
               "value": true
             },
             {
-              "evidence": "unschedule(\"reconnectAttempt\")",
-              "line": 666,
+              "evidence": "unschedule(\"restoreImageVolume\")",
+              "line": 506,
               "type": "SCHEDULING",
               "value": true
             },
             {
-              "evidence": "try { interfaces.rawSocket.close() } catch (e) { /* ignore */ }",
-              "line": 667,
-              "type": "RAW_SOCKET_INTERFACE",
-              "value": true
-            },
-            {
-              "evidence": "unschedule(\"heartbeatTick\")",
-              "line": 702,
+              "evidence": "def reconnect() { logInfo \"reconnect\"; closeSocket(); runIn(1, \"connect\") }",
+              "line": 511,
               "type": "SCHEDULING",
               "value": true
             },
             {
-              "evidence": "try { interfaces.rawSocket.close() } catch (e) { /* ignore */ }",
-              "line": 703,
-              "type": "RAW_SOCKET_INTERFACE",
-              "value": true
+              "evidence": "httpGet([uri: ttsUrl, contentType: \"application/octet-stream\", timeout: 5]) { resp -> bytes = readResponseBytes(resp.data) }",
+              "line": 540,
+              "type": "HTTP_CALL",
+              "value": "httpGet"
             },
             {
-              "evidence": "runIn(delay, \"reconnectAttempt\")",
-              "line": 720,
-              "type": "SCHEDULING",
-              "value": true
-            },
-            {
-              "evidence": "unschedule(\"heartbeatTick\")",
+              "evidence": "runIn(5, \"ttsStartCheck\") // warn if the speaker never reports this audio PLAYING (stale/dropped session)",
               "line": 731,
               "type": "SCHEDULING",
               "value": true
             },
             {
-              "evidence": "runIn(300, \"connect\") // retry slowly (both modes) so recovery is noticed; never a tight loop",
-              "line": 736,
+              "evidence": "if ((state.ttsDur ?: 0) > 0) runIn((Math.ceil((state.ttsDur as BigDecimal).doubleValue()) as Integer) + 3, \"ttsTimeoutRestore\")",
+              "line": 732,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(20, \"imageLoadWatchdog\", [data: [reqId: reqId]])",
+              "line": 775,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(\"ttsTimeoutRestore\")",
+              "line": 827,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(\"ttsStartCheck\")",
+              "line": 828,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "interfaces.rawSocket.connect(getIp(), getPort(), byteInterface: true, secureSocket: true, ignoreSSLIssues: true)",
+              "line": 934,
+              "type": "RAW_SOCKET_INTERFACE",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(\"heartbeatTick\")",
+              "line": 955,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(\"reconnectAttempt\")",
+              "line": 956,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "try { interfaces.rawSocket.close() } catch (e) { /* ignore */ }",
+              "line": 957,
+              "type": "RAW_SOCKET_INTERFACE",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(\"heartbeatTick\")",
+              "line": 992,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "try { interfaces.rawSocket.close() } catch (e) { /* ignore */ }",
+              "line": 993,
+              "type": "RAW_SOCKET_INTERFACE",
+              "value": true
+            },
+            {
+              "evidence": "runIn(delay, \"reconnectAttempt\")",
+              "line": 1011,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule(\"heartbeatTick\")",
-              "line": 743,
+              "line": 1023,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(300, \"connect\") // retry slowly (both modes) so recovery is noticed; never a tight loop",
+              "line": 1028,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(\"heartbeatTick\")",
+              "line": 1035,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(5, \"heartbeatTick\")",
-              "line": 744,
+              "line": 1036,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(5, \"heartbeatTick\")",
-              "line": 766,
+              "line": 1058,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "interfaces.rawSocket.sendMessage(hex)",
-              "line": 833,
+              "line": 1125,
               "type": "RAW_SOCKET_INTERFACE",
               "value": true
             },
             {
               "evidence": "runIn(12, \"idleDisconnect\")",
-              "line": 1073,
+              "line": 1387,
               "type": "SCHEDULING",
               "value": true
             }
           ],
-          "sourceBytes": 63775,
+          "sourceBytes": 84661,
           "sourceFetched": true,
-          "sourceSha256": "ceae2b797469a4b969f37fb03798162ec7f718040e00bc822ada296a0e3cbf76",
+          "sourceSha256": "146461f902a6c910a3c08e30c7346c45b2081a8af0957dfadcfa731263f921cc",
           "sourceUrl": "https://raw.githubusercontent.com/jpage4500/hubitat-drivers/master/google-chromecast-plus/google-chromecast-plus-driver.groovy"
         },
         {
@@ -129461,7 +129913,7 @@
         "Multimedia",
         "Speakers"
       ],
-      "version": "1.0.16"
+      "version": "1.0.17"
     },
     {
       "apps": [
@@ -195835,16 +196287,16 @@
               "value": true
             }
           ],
-          "sourceBytes": 24855,
+          "sourceBytes": 25049,
           "sourceFetched": true,
-          "sourceSha256": "ce2be197d1b3307418fb70b329a4dbf30b6d70f8091be92b582b9343178789da",
+          "sourceSha256": "37e56a36632615ef7c1d0a298d61b8eb0fefae641767820b4542d076abb78ec8",
           "sourceUrl": "https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Battery_Monitor/main/Hub_Battery_Monitor.groovy"
         }
       ],
       "author": "Rasmus Christiansen",
       "category": "Utility",
-      "communityLink": null,
-      "dateReleased": "2026-12-17",
+      "communityLink": "https://community.hubitat.com/t/release-hub-battery-monitor-modern-ui2-battery-table-drain-trends-forecasts-alerts/168330",
+      "dateReleased": "2026-12-23",
       "description": "Monitor all battery-powered Hubitat devices in one clean table—with automatic device discovery, customizable status & drain-trend boundaries, battery-replacement detection, lifetime forecasts, multi-device history comparison, dashboard graph URLs, and customizable alert notifications.",
       "documentationLink": "https://github.com/rcconsult-hubitat/Hub_Battery_Monitor#readme",
       "drivers": [],
@@ -195869,7 +196321,7 @@
         "Zigbee",
         "ZWave"
       ],
-      "version": "1.1.0"
+      "version": "1.1.1"
     },
     {
       "apps": [
@@ -195991,7 +196443,7 @@
       ],
       "author": "Rasmus Christiansen",
       "category": "Utility",
-      "communityLink": null,
+      "communityLink": "https://community.hubitat.com/t/release-hub-bulk-updater-modern-ui2-matrix-to-compare-bulk-edit-preferences-states-rooms/168331",
       "dateReleased": "2026-12-17",
       "description": "Compare and bulk-update device states, room assignments, custom commands, and driver preferences across multiple Hubitat devices side by side—with automatic driver discovery, battery vs. mains power indicators, diff preview, and 1-click Undo.",
       "documentationLink": "https://github.com/rcconsult-hubitat/Hub_Bulk_Updater#readme",
@@ -196377,7 +196829,7 @@
       ],
       "author": "Rasmus Christiansen",
       "category": "Utility",
-      "communityLink": null,
+      "communityLink": "https://community.hubitat.com/t/release-hub-device-graphing-modern-ui2-local-multi-year-device-sensor-charts-for-dashboards/168332",
       "dateReleased": "2026-12-17",
       "description": "Monitor and track your smart home devices and sensors over time on customizable graphs—easily configured and displayed in any dashboard via a shortlink or URL parameters.",
       "documentationLink": "https://github.com/rcconsult-hubitat/Hub_Device_Graphing#readme",
@@ -196515,25 +196967,25 @@
             },
             {
               "evidence": "runIn(Math.max(delaySec, 1), \"prewarmStaticCaches\", [overwrite: true])",
-              "line": 323,
+              "line": 325,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(1, \"prewarmStaticCaches\", [overwrite: true])",
-              "line": 329,
+              "line": 331,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "createAccessToken()",
-              "line": 410,
+              "line": 412,
               "type": "OAUTH_ACCESS_TOKEN",
               "value": true
             },
             {
               "evidence": "return \"http://${hubIp}/apps/api/${app.id}/mcp\"",
-              "line": 497,
+              "line": 499,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "${hubip",
@@ -196543,80 +196995,80 @@
             },
             {
               "evidence": "unschedule()",
-              "line": 604,
+              "line": 606,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "try { unschedule() } catch (Exception e) { debugLog(\"Uninstall unschedule note: ${e.message ?: e.class.simpleName}\") }",
-              "line": 615,
+              "line": 617,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "new ArrayList(getChildDevices() ?: []).each { def dev ->",
-              "line": 624,
+              "line": 626,
               "type": "CHILD_DEVICE_ACCESS",
               "value": true
             },
             {
               "evidence": "try { unschedule() } catch (Exception e) { debugLog(\"Uninstall final unschedule note: ${e.message ?: e.class.simpleName}\") }",
-              "line": 628,
+              "line": 630,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "subscribe(location, \"systemStart\", \"handleSystemStart\")",
-              "line": 638,
+              "line": 640,
               "type": "EVENT_SUBSCRIPTION",
               "value": true
             },
             {
               "evidence": "schedule(\"25 4 0 * * ?\", \"nightlyBackupHousekeeping\")",
-              "line": 639,
-              "type": "SCHEDULING",
-              "value": true
-            },
-            {
-              "evidence": "runIn(1800, \"logsOff\", [overwrite: true])",
               "line": 641,
               "type": "SCHEDULING",
               "value": true
             },
             {
+              "evidence": "runIn(1800, \"logsOff\", [overwrite: true])",
+              "line": 643,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
               "evidence": "runIn(Math.max(delaySec, 1), \"runDeferredBackup\", [overwrite: true])",
-              "line": 648,
+              "line": 650,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "createAccessToken()",
-              "line": 665,
+              "line": 667,
               "type": "OAUTH_ACCESS_TOKEN",
               "value": true
             },
             {
               "evidence": "(getChildDevices() ?: []).each { dev ->",
-              "line": 699,
+              "line": 701,
               "type": "CHILD_DEVICE_ACCESS",
               "value": true
             },
             {
               "evidence": "for (def dev : (getChildDevices() ?: [])) {",
-              "line": 737,
+              "line": 739,
               "type": "CHILD_DEVICE_ACCESS",
               "value": true
             },
             {
               "evidence": "def created = addChildDevice(\"hubitat\", driverName, dni, [name: cleanLbl, label: cleanLbl, isComponent: false])",
-              "line": 761,
+              "line": 763,
               "type": "CHILD_DEVICE_CREATE",
               "value": true
             }
           ],
-          "sourceBytes": 155534,
+          "sourceBytes": 156283,
           "sourceFetched": true,
-          "sourceSha256": "795936f0a47ae1c3e068b989bfba8c7630a701aad24791b9b504b184dc808aa5",
+          "sourceSha256": "786a49447cdbf49cf126bd1c19bc491c45beeda6b4bac8e22c53fde77a5a1009",
           "sourceUrl": "https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Flow_Builder/main/Hub_Flow_Builder.groovy"
         },
         {
@@ -196653,14 +197105,14 @@
           ],
           "sourceBytes": 109993,
           "sourceFetched": true,
-          "sourceSha256": "7753278cc07cfad478483f8ffd13a71f965394b56096edf7e5c4d92b2db8ed0a",
+          "sourceSha256": "587d45b2d32bb6d5773f06edfa6fd786ce2f87c2cd4ff8d240ffac96826bc5ce",
           "sourceUrl": "https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Flow_Builder/main/Hub_Flow_Builder_Flow.groovy"
         }
       ],
       "author": "Rasmus Christiansen",
       "category": "Utility",
-      "communityLink": null,
-      "dateReleased": "2026-12-17",
+      "communityLink": "https://community.hubitat.com/t/release-hub-flow-builder-modern-ui2-visual-flow-canvas-simulator-41-source-importer-mcp/168334",
+      "dateReleased": "2026-12-23",
       "description": "Build, test, and manage your smart home automations visually on an interactive flow canvas—with guided migration from 41 Hubitat rule sources, interactive step-through simulation, flow duplication, version history, and optional AI/MCP integration.",
       "documentationLink": "https://github.com/rcconsult-hubitat/Hub_Flow_Builder#readme",
       "drivers": [],
@@ -196684,7 +197136,7 @@
         "Safety & Security",
         "Tools & Utilities"
       ],
-      "version": "1.2.1"
+      "version": "1.2.2"
     },
     {
       "apps": [
@@ -197013,7 +197465,7 @@
       ],
       "author": "Rasmus Christiansen",
       "category": "Utility",
-      "communityLink": null,
+      "communityLink": "https://community.hubitat.com/t/release-hub-metric-graphing-modern-ui2-zero-driver-hub-memory-cpu-db-system-event-charts/168333",
       "dateReleased": "2026-12-17",
       "description": "Monitor your Hubitat hub's health, performance, and system events over time on customizable graphs—easily configured and displayed in any dashboard via a shortlink or URL parameters.",
       "documentationLink": "https://github.com/rcconsult-hubitat/Hub_Metric_Graphing#readme",
@@ -314441,7 +314893,7 @@
       "documentationLink": "https://github.com/hubitrep/hubitat/tree/main/thirdreality",
       "drivers": [
         {
-          "definitionLine": 150,
+          "definitionLine": 151,
           "definitionName": "Third Reality Energy-Monitoring Smart Plug Gen2 (US/EU) and Gen3 (US/UK/EU)",
           "definitionNamespace": "hubitrep",
           "manifestName": "Third Reality Energy-Monitoring Smart Plug Gen2 (US/EU) and Gen3 (US/UK/EU)",
@@ -314449,19 +314901,19 @@
           "observations": [
             {
               "evidence": "import hubitat.zigbee.zcl.DataType",
-              "line": 30,
+              "line": 31,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "// ZCL attribute IDs (standard clusters use zigbee.{BASIC,ON_OFF,ELECTRICAL_MEASUREMENT,METERING}_CLUSTER)",
-              "line": 50,
+              "line": 51,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "importUrl: \"https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/thirdreality/ThirdReality_3RSP02028BZ.groovy\"",
-              "line": 156,
+              "line": 157,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "raw.githubusercontent.com",
@@ -314471,302 +314923,302 @@
             },
             {
               "evidence": "unschedule()",
-              "line": 289,
+              "line": 290,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "if (debugEnable || traceEnable) runIn(1800, \"logsOff\")",
-              "line": 294,
+              "line": 295,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "cmds += zigbee.writeAttribute(zigbee.ON_OFF_CLUSTER, ATTR_POWER_RESTORE, DataType.ENUM8, powerRestore)",
-              "line": 303,
+              "line": 304,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "cmds += zigbee.writeAttribute(CLUSTER_MFG, ATTR_MFG_ON_TO_OFF_DELAY, DataType.UINT16, onToOff, [mfgCode: mfg])",
-              "line": 307,
+              "line": 308,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "cmds += zigbee.writeAttribute(CLUSTER_MFG, ATTR_MFG_OFF_TO_ON_DELAY, DataType.UINT16, offToOn, [mfgCode: mfg])",
-              "line": 310,
+              "line": 311,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "cmds += zigbee.writeAttribute(CLUSTER_MFG, ATTR_MFG_POWER_RISE_THRESHOLD, DataType.UINT16,",
-              "line": 314,
+              "line": 315,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "cmds += zigbee.writeAttribute(CLUSTER_MFG, ATTR_MFG_POWER_DROP_THRESHOLD, DataType.UINT16,",
-              "line": 316,
+              "line": 317,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "cmds += zigbee.writeAttribute(CLUSTER_MFG, ATTR_MFG_METERING_ONLY, DataType.UINT8,",
-              "line": 318,
+              "line": 319,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "unschedule()",
-              "line": 330,
+              "line": 331,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "cmds += zigbee.configureReporting(zigbee.ON_OFF_CLUSTER, ATTR_ON_OFF, DataType.BOOLEAN, 0, 600)",
-              "line": 368,
-              "type": "ZIGBEE_API_REFERENCE",
-              "value": true
-            },
-            {
-              "evidence": "cmds += zigbee.configureReporting(zigbee.ELECTRICAL_MEASUREMENT_CLUSTER, ATTR_ACTIVE_POWER, DataType.INT16, minInterval, maxInterval, powerDeltaRaw)",
               "line": 369,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
-              "evidence": "cmds += zigbee.configureReporting(zigbee.ELECTRICAL_MEASUREMENT_CLUSTER, ATTR_RMS_CURRENT, DataType.UINT16, minInterval, maxInterval, currentDeltaRaw)",
+              "evidence": "cmds += zigbee.configureReporting(zigbee.ELECTRICAL_MEASUREMENT_CLUSTER, ATTR_ACTIVE_POWER, DataType.INT16, minInterval, maxInterval, powerDeltaRaw)",
               "line": 370,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
-              "evidence": "cmds += zigbee.configureReporting(zigbee.ELECTRICAL_MEASUREMENT_CLUSTER, ATTR_RMS_VOLTAGE, DataType.UINT16, minInterval, maxInterval, voltageDeltaRaw)",
+              "evidence": "cmds += zigbee.configureReporting(zigbee.ELECTRICAL_MEASUREMENT_CLUSTER, ATTR_RMS_CURRENT, DataType.UINT16, minInterval, maxInterval, currentDeltaRaw)",
               "line": 371,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
-              "evidence": "cmds += zigbee.configureReporting(zigbee.ELECTRICAL_MEASUREMENT_CLUSTER, ATTR_POWER_FACTOR, DataType.INT8, minInterval, maxInterval, 25)",
-              "line": 373,
+              "evidence": "cmds += zigbee.configureReporting(zigbee.ELECTRICAL_MEASUREMENT_CLUSTER, ATTR_RMS_VOLTAGE, DataType.UINT16, minInterval, maxInterval, voltageDeltaRaw)",
+              "line": 372,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
-              "evidence": "cmds += zigbee.configureReporting(zigbee.METERING_CLUSTER, ATTR_SUMMATION, DataType.UINT48, minInterval, maxInterval, energyDeltaRaw)",
+              "evidence": "cmds += zigbee.configureReporting(zigbee.ELECTRICAL_MEASUREMENT_CLUSTER, ATTR_POWER_FACTOR, DataType.INT8, minInterval, maxInterval, 25)",
               "line": 374,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
-              "evidence": "cmds += zigbee.reportingConfiguration(zigbee.ON_OFF_CLUSTER, ATTR_ON_OFF)",
-              "line": 376,
+              "evidence": "cmds += zigbee.configureReporting(zigbee.METERING_CLUSTER, ATTR_SUMMATION, DataType.UINT48, minInterval, maxInterval, energyDeltaRaw)",
+              "line": 375,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
-              "evidence": "cmds += zigbee.reportingConfiguration(zigbee.ELECTRICAL_MEASUREMENT_CLUSTER, ATTR_ACTIVE_POWER)",
+              "evidence": "cmds += zigbee.reportingConfiguration(zigbee.ON_OFF_CLUSTER, ATTR_ON_OFF)",
               "line": 377,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
-              "evidence": "cmds += zigbee.reportingConfiguration(zigbee.ELECTRICAL_MEASUREMENT_CLUSTER, ATTR_RMS_CURRENT)",
+              "evidence": "cmds += zigbee.reportingConfiguration(zigbee.ELECTRICAL_MEASUREMENT_CLUSTER, ATTR_ACTIVE_POWER)",
               "line": 378,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
-              "evidence": "cmds += zigbee.reportingConfiguration(zigbee.ELECTRICAL_MEASUREMENT_CLUSTER, ATTR_RMS_VOLTAGE)",
+              "evidence": "cmds += zigbee.reportingConfiguration(zigbee.ELECTRICAL_MEASUREMENT_CLUSTER, ATTR_RMS_CURRENT)",
               "line": 379,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
-              "evidence": "cmds += zigbee.reportingConfiguration(zigbee.ELECTRICAL_MEASUREMENT_CLUSTER, ATTR_POWER_FACTOR)",
+              "evidence": "cmds += zigbee.reportingConfiguration(zigbee.ELECTRICAL_MEASUREMENT_CLUSTER, ATTR_RMS_VOLTAGE)",
               "line": 380,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
-              "evidence": "cmds += zigbee.reportingConfiguration(zigbee.METERING_CLUSTER, ATTR_SUMMATION)",
+              "evidence": "cmds += zigbee.reportingConfiguration(zigbee.ELECTRICAL_MEASUREMENT_CLUSTER, ATTR_POWER_FACTOR)",
               "line": 381,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
-              "evidence": "cmds += zigbee.readAttribute(zigbee.ELECTRICAL_MEASUREMENT_CLUSTER, [0x0600, 0x0601, 0x0602, 0x0603, 0x0604, 0x0605])",
-              "line": 384,
+              "evidence": "cmds += zigbee.reportingConfiguration(zigbee.METERING_CLUSTER, ATTR_SUMMATION)",
+              "line": 382,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
-              "evidence": "cmds += zigbee.readAttribute(zigbee.METERING_CLUSTER, [0x0300, 0x0301, 0x0302])",
+              "evidence": "cmds += zigbee.readAttribute(zigbee.ELECTRICAL_MEASUREMENT_CLUSTER, [0x0600, 0x0601, 0x0602, 0x0603, 0x0604, 0x0605])",
               "line": 385,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
-              "evidence": "cmds += zigbee.readAttribute(zigbee.ON_OFF_CLUSTER, ATTR_ON_OFF)",
-              "line": 388,
+              "evidence": "cmds += zigbee.readAttribute(zigbee.METERING_CLUSTER, [0x0300, 0x0301, 0x0302])",
+              "line": 386,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
-              "evidence": "cmds += zigbee.readAttribute(zigbee.ON_OFF_CLUSTER, ATTR_POWER_RESTORE)",
+              "evidence": "cmds += zigbee.readAttribute(zigbee.ON_OFF_CLUSTER, ATTR_ON_OFF)",
               "line": 389,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
-              "evidence": "cmds += zigbee.readAttribute(zigbee.ELECTRICAL_MEASUREMENT_CLUSTER, [ATTR_AC_FREQUENCY, ATTR_RMS_VOLTAGE, ATTR_RMS_CURRENT, ATTR_ACTIVE_POWER, ATTR_POWER_FACTOR])",
+              "evidence": "cmds += zigbee.readAttribute(zigbee.ON_OFF_CLUSTER, ATTR_POWER_RESTORE)",
               "line": 390,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
-              "evidence": "cmds += zigbee.readAttribute(zigbee.METERING_CLUSTER, ATTR_SUMMATION)",
+              "evidence": "cmds += zigbee.readAttribute(zigbee.ELECTRICAL_MEASUREMENT_CLUSTER, [ATTR_AC_FREQUENCY, ATTR_RMS_VOLTAGE, ATTR_RMS_CURRENT, ATTR_ACTIVE_POWER, ATTR_POWER_FACTOR])",
               "line": 391,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
-              "evidence": "cmds += zigbee.readAttribute(zigbee.BASIC_CLUSTER, ATTR_FW_VERSION)",
+              "evidence": "cmds += zigbee.readAttribute(zigbee.METERING_CLUSTER, ATTR_SUMMATION)",
               "line": 392,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
-              "evidence": "cmds += zigbee.readAttribute(zigbee.BASIC_CLUSTER, ATTR_BASIC_LED_BRIGHTNESS_GEN3, [mfgCode: MFG_CODE_GEN3])",
-              "line": 394,
+              "evidence": "cmds += zigbee.readAttribute(zigbee.BASIC_CLUSTER, ATTR_FW_VERSION)",
+              "line": 393,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
-              "evidence": "cmds += zigbee.readAttribute(CLUSTER_MFG, [ATTR_MFG_POWER_RISE_THRESHOLD, ATTR_MFG_POWER_DROP_THRESHOLD, ATTR_MFG_METERING_ONLY],",
+              "evidence": "cmds += zigbee.readAttribute(zigbee.BASIC_CLUSTER, ATTR_BASIC_LED_BRIGHTNESS_GEN3, [mfgCode: MFG_CODE_GEN3])",
               "line": 395,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
+              "evidence": "cmds += zigbee.readAttribute(CLUSTER_MFG, [ATTR_MFG_POWER_RISE_THRESHOLD, ATTR_MFG_POWER_DROP_THRESHOLD, ATTR_MFG_METERING_ONLY],",
+              "line": 396,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
               "evidence": "runIn(5, \"configureApply\")",
-              "line": 400,
+              "line": 401,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "cmds += zigbee.readAttribute(zigbee.ON_OFF_CLUSTER, ATTR_ON_OFF)",
-              "line": 410,
-              "type": "ZIGBEE_API_REFERENCE",
-              "value": true
-            },
-            {
-              "evidence": "cmds += zigbee.readAttribute(zigbee.ELECTRICAL_MEASUREMENT_CLUSTER, [ATTR_AC_FREQUENCY, ATTR_RMS_VOLTAGE, ATTR_RMS_CURRENT, ATTR_ACTIVE_POWER, ATTR_POWER_FACTOR])",
               "line": 411,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
-              "evidence": "cmds += zigbee.readAttribute(zigbee.METERING_CLUSTER, ATTR_SUMMATION)",
+              "evidence": "cmds += zigbee.readAttribute(zigbee.ELECTRICAL_MEASUREMENT_CLUSTER, [ATTR_AC_FREQUENCY, ATTR_RMS_VOLTAGE, ATTR_RMS_CURRENT, ATTR_ACTIVE_POWER, ATTR_POWER_FACTOR])",
               "line": 412,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
-              "evidence": "cmds += zigbee.on()",
-              "line": 429,
+              "evidence": "cmds += zigbee.readAttribute(zigbee.METERING_CLUSTER, ATTR_SUMMATION)",
+              "line": 413,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
-              "evidence": "cmds += zigbee.readAttribute(zigbee.ON_OFF_CLUSTER, ATTR_ON_OFF)",
+              "evidence": "cmds += zigbee.on()",
               "line": 430,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
-              "evidence": "cmds += zigbee.off()",
-              "line": 442,
+              "evidence": "cmds += zigbee.readAttribute(zigbee.ON_OFF_CLUSTER, ATTR_ON_OFF)",
+              "line": 431,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
-              "evidence": "cmds += zigbee.readAttribute(zigbee.ON_OFF_CLUSTER, ATTR_ON_OFF)",
+              "evidence": "cmds += zigbee.off()",
               "line": 443,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
-              "evidence": "cmds += zigbee.command(zigbee.ON_OFF_CLUSTER, 0x02)",
-              "line": 455,
+              "evidence": "cmds += zigbee.readAttribute(zigbee.ON_OFF_CLUSTER, ATTR_ON_OFF)",
+              "line": 444,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
-              "evidence": "cmds += zigbee.readAttribute(zigbee.ON_OFF_CLUSTER, ATTR_ON_OFF)",
+              "evidence": "cmds += zigbee.command(zigbee.ON_OFF_CLUSTER, 0x02)",
               "line": 456,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
+              "evidence": "cmds += zigbee.readAttribute(zigbee.ON_OFF_CLUSTER, ATTR_ON_OFF)",
+              "line": 457,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
               "evidence": "return zigbee.updateFirmware()",
-              "line": 467,
+              "line": 468,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "cmds += zigbee.writeAttribute(CLUSTER_MFG, ATTR_MFG_RESET_ENERGY, DataType.UINT8, 1, [mfgCode: mfgCode()])",
-              "line": 476,
+              "line": 477,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "cmds += zigbee.readAttribute(zigbee.METERING_CLUSTER, ATTR_SUMMATION)",
-              "line": 478,
+              "line": 479,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "sendZigbeeCommands(zigbee.writeAttribute(CLUSTER_MFG, ATTR_MFG_ALLOW_BIND, DataType.UINT8, 1, [mfgCode: mfgCode()]))",
-              "line": 485,
+              "line": 486,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "Map descMap = zigbee.parseDescriptionAsMap(description)",
-              "line": 497,
+              "line": 498,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "schedule(cron, \"checkPresence\")",
-              "line": 856,
+              "line": 857,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "return zigbee.writeAttribute(zigbee.BASIC_CLUSTER, ATTR_BASIC_LED_BRIGHTNESS_GEN3,",
-              "line": 879,
+              "line": 880,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "return zigbee.writeAttribute(CLUSTER_MFG, ATTR_MFG_LED_BRIGHTNESS,",
-              "line": 882,
+              "line": 883,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "sendHubCommand(action)",
-              "line": 890,
+              "line": 891,
               "type": "SEND_HUB_COMMAND",
               "value": true
             }
           ],
-          "sourceBytes": 42800,
+          "sourceBytes": 43021,
           "sourceFetched": true,
-          "sourceSha256": "1e6ac322e137fa2d3069601849015c004f2da6ab05c2720ab6ab00e9a13a9de5",
+          "sourceSha256": "87bbb9fb6a53fdb8eb543296077825212044badcdb1609da935a76665a7150d1",
           "sourceUrl": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/thirdreality/ThirdReality_3RSP02028BZ.groovy"
         },
         {
@@ -323544,7 +323996,7 @@
       "repoName": "kingpanther13",
       "repoUrl": "https://raw.githubusercontent.com/kingpanther13/Hubitat-local-MCP-server/main/repository.json",
       "tags": [],
-      "version": "6.1.1"
+      "version": "6.1.3"
     },
     {
       "apps": [],
@@ -390313,21 +390765,21 @@
       "version": "1.1.5"
     }
   ],
-  "repositoriesFetched": 234,
-  "repositoryCount": 235,
+  "repositoriesFetched": 235,
+  "repositoryCount": 236,
   "schemaVersion": "1",
-  "snapshotGenerated": "2026-12-23T06:19:10Z",
+  "snapshotGenerated": "2026-12-24T06:27:13Z",
   "source": "https://raw.githubusercontent.com/HubitatCommunity/hubitat-packagerepositories/master/repositories.json",
   "sourceAnalysisVersion": "1",
   "sourcePassCompleted": true,
   "sourceStats": {
-    "componentsAttempted": 2544,
+    "componentsAttempted": 2547,
     "componentsFailed": 10,
-    "componentsFetched": 2534,
-    "componentsWithObservations": 2388,
-    "definitionsVerified": 2523,
-    "distinctSourceUrls": 2528,
+    "componentsFetched": 2537,
+    "componentsWithObservations": 2391,
+    "definitionsVerified": 2526,
+    "distinctSourceUrls": 2531,
     "sourceUrlsFailed": 10,
-    "sourceUrlsFetched": 2518
+    "sourceUrlsFetched": 2521
   }
 }

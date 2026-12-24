@@ -2,7 +2,7 @@
   "counts": {
     "COMMUNITY_APP": 80,
     "COMMUNITY_DRIVER": 536,
-    "HPM_PACKAGE": 1030,
+    "HPM_PACKAGE": 1033,
     "OFFICIAL_DEVICE": 1089
   },
   "dataset": "package-explorer",
@@ -11,7 +11,7 @@
     "claimBoundaries": "Official, community, HPM, source and network evidence remain separately labelled.",
     "remoteContentRenderedAsText": true
   },
-  "recordCount": 2735,
+  "recordCount": 2738,
   "records": [
     {
       "category": "Button Controller Apps",
@@ -43500,7 +43500,7 @@
         "Multimedia",
         "Speakers"
       ],
-      "version": "1.0.16"
+      "version": "1.0.17"
     },
     {
       "author": "Miles Budnek",
@@ -43940,6 +43940,259 @@
         "Temperature & Humidity"
       ],
       "version": null
+    },
+    {
+      "author": "John Goughenour",
+      "category": "Notifications",
+      "classification": "HPM_PACKAGE_AVAILABLE",
+      "dateReleased": "2026-12-23",
+      "definitions": [
+        {
+          "id": "definition:ca1949978208c6f68fa7",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": "Goug Labs MQTT Notifications",
+          "namespace": "gouglabs",
+          "sourceUrl": "https://raw.githubusercontent.com/goug76/Hubitat/967fb4e34043b4cd04769185b8f9e2250b3fad4a/builds/drivers/mqtt-notifications.groovy"
+        }
+      ],
+      "description": "Publish Hubitat notifications as plain text or JSON and track submitted, failed and skipped requests.",
+      "evidence": [
+        {
+          "classification": "HPM_PACKAGE_AVAILABLE",
+          "label": "HPM metadata"
+        },
+        {
+          "classification": "SOURCE_IDENTITY_MATCH",
+          "label": "Source identity"
+        }
+      ],
+      "hasDocumentation": true,
+      "health": {
+        "checks": [
+          {
+            "name": "communityLink",
+            "status": "MISSING"
+          },
+          {
+            "name": "definitionIdentity",
+            "status": "MATCH"
+          },
+          {
+            "name": "documentationLink",
+            "status": "PRESENT"
+          },
+          {
+            "name": "httpsTransport",
+            "status": "PASS"
+          },
+          {
+            "name": "manifestFetch",
+            "status": "PASS"
+          },
+          {
+            "name": "sourceFetch",
+            "status": "PASS"
+          }
+        ],
+        "classification": "PASS"
+      },
+      "id": "manifest:7b0150af04fd95a2b375",
+      "kinds": [
+        "DRIVER"
+      ],
+      "links": {
+        "community": null,
+        "documentation": "https://github.com/goug76/Hubitat/tree/main/packages/production/mqtt-notifications",
+        "manifest": "https://raw.githubusercontent.com/goug76/Hubitat/main/packages/production/mqtt-notifications/packageManifest.json",
+        "repository": "https://github.com/goug76/Hubitat"
+      },
+      "name": "Goug Labs MQTT Notifications",
+      "network": {
+        "classification": "LAN",
+        "declared": {
+          "cloudTag": false,
+          "lanTag": true
+        },
+        "externalHosts": [],
+        "reviewed": []
+      },
+      "recordType": "HPM_PACKAGE",
+      "tags": [
+        "LAN",
+        "MQTT",
+        "Notifications"
+      ],
+      "version": "1.0.0"
+    },
+    {
+      "author": "John Goughenour",
+      "category": "Convenience",
+      "classification": "HPM_PACKAGE_AVAILABLE",
+      "dateReleased": "2026-12-23",
+      "definitions": [
+        {
+          "id": "definition:bccbf287f60eb9b2fef8",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": "Goug Labs Virtual Hybrid Contact Switch",
+          "namespace": "gouglabs",
+          "sourceUrl": "https://raw.githubusercontent.com/goug76/Hubitat/274647f2787902ede788adbf8a5ea587b90b6313/builds/drivers/hybrid-contact-switch.groovy"
+        }
+      ],
+      "description": "Mirror a virtual switch as a contact sensor with optional auto-off and MQTT publishing.",
+      "evidence": [
+        {
+          "classification": "HPM_PACKAGE_AVAILABLE",
+          "label": "HPM metadata"
+        },
+        {
+          "classification": "SOURCE_IDENTITY_MATCH",
+          "label": "Source identity"
+        }
+      ],
+      "hasDocumentation": true,
+      "health": {
+        "checks": [
+          {
+            "name": "communityLink",
+            "status": "MISSING"
+          },
+          {
+            "name": "definitionIdentity",
+            "status": "MATCH"
+          },
+          {
+            "name": "documentationLink",
+            "status": "PRESENT"
+          },
+          {
+            "name": "httpsTransport",
+            "status": "PASS"
+          },
+          {
+            "name": "manifestFetch",
+            "status": "PASS"
+          },
+          {
+            "name": "sourceFetch",
+            "status": "PASS"
+          }
+        ],
+        "classification": "PASS"
+      },
+      "id": "manifest:57a437726007e16777e5",
+      "kinds": [
+        "DRIVER"
+      ],
+      "links": {
+        "community": null,
+        "documentation": "https://github.com/goug76/Hubitat/tree/main/packages/production/hybrid-contact-switch",
+        "manifest": "https://raw.githubusercontent.com/goug76/Hubitat/main/packages/production/hybrid-contact-switch/packageManifest.json",
+        "repository": "https://github.com/goug76/Hubitat"
+      },
+      "name": "Goug Labs Virtual Hybrid Contact Switch",
+      "network": {
+        "classification": "INSUFFICIENT",
+        "declared": {
+          "cloudTag": false,
+          "lanTag": false
+        },
+        "externalHosts": [],
+        "reviewed": []
+      },
+      "recordType": "HPM_PACKAGE",
+      "tags": [
+        "Automations & Groups",
+        "Lights & Switches",
+        "MQTT"
+      ],
+      "version": "1.0.0"
+    },
+    {
+      "author": "John Goughenour",
+      "category": "Security",
+      "classification": "HPM_PACKAGE_AVAILABLE",
+      "dateReleased": "2026-12-23",
+      "definitions": [
+        {
+          "id": "definition:e4d3cf8d93b56e8b40f9",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": "Goug Labs Xfinity Contact Sensor",
+          "namespace": "gouglabs",
+          "sourceUrl": "https://raw.githubusercontent.com/goug76/Hubitat/2327405e3c609c55e2570f2f85cbd04705319c50/builds/drivers/xfinity-contact.groovy"
+        }
+      ],
+      "description": "Monitor Xfinity Zigbee contact sensors with tamper, temperature, battery, passive health tracking and optional MQTT.",
+      "evidence": [
+        {
+          "classification": "HPM_PACKAGE_AVAILABLE",
+          "label": "HPM metadata"
+        },
+        {
+          "classification": "SOURCE_IDENTITY_MATCH",
+          "label": "Source identity"
+        }
+      ],
+      "hasDocumentation": true,
+      "health": {
+        "checks": [
+          {
+            "name": "communityLink",
+            "status": "MISSING"
+          },
+          {
+            "name": "definitionIdentity",
+            "status": "MATCH"
+          },
+          {
+            "name": "documentationLink",
+            "status": "PRESENT"
+          },
+          {
+            "name": "httpsTransport",
+            "status": "PASS"
+          },
+          {
+            "name": "manifestFetch",
+            "status": "PASS"
+          },
+          {
+            "name": "sourceFetch",
+            "status": "PASS"
+          }
+        ],
+        "classification": "PASS"
+      },
+      "id": "manifest:050ab39c35705dfd70db",
+      "kinds": [
+        "DRIVER"
+      ],
+      "links": {
+        "community": null,
+        "documentation": "https://github.com/goug76/Hubitat/tree/main/packages/production/xfinity-contact",
+        "manifest": "https://raw.githubusercontent.com/goug76/Hubitat/main/packages/production/xfinity-contact/packageManifest.json",
+        "repository": "https://github.com/goug76/Hubitat"
+      },
+      "name": "Goug Labs Xfinity Contact Sensor",
+      "network": {
+        "classification": "LAN",
+        "declared": {
+          "cloudTag": false,
+          "lanTag": false
+        },
+        "externalHosts": [],
+        "reviewed": []
+      },
+      "recordType": "HPM_PACKAGE",
+      "tags": [
+        "Doors & Windows",
+        "Monitoring",
+        "MQTT",
+        "Zigbee"
+      ],
+      "version": "1.0.0"
     },
     {
       "author": "Jean P. May, Jr.",
@@ -50417,7 +50670,7 @@
       "author": "Rasmus Christiansen",
       "category": "Utility",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-12-17",
+      "dateReleased": "2026-12-23",
       "definitions": [
         {
           "id": "definition:b9895ad0d6e55f141de0",
@@ -50444,7 +50697,7 @@
         "checks": [
           {
             "name": "communityLink",
-            "status": "MISSING"
+            "status": "PRESENT"
           },
           {
             "name": "definitionIdentity",
@@ -50474,7 +50727,7 @@
         "APP"
       ],
       "links": {
-        "community": null,
+        "community": "https://community.hubitat.com/t/release-hub-battery-monitor-modern-ui2-battery-table-drain-trends-forecasts-alerts/168330",
         "documentation": "https://github.com/rcconsult-hubitat/Hub_Battery_Monitor#readme",
         "manifest": "https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Battery_Monitor/main/packageManifest.json",
         "repository": "https://github.com/rcconsult-hubitat/Hub_Battery_Monitor"
@@ -50504,7 +50757,7 @@
         "Zigbee",
         "ZWave"
       ],
-      "version": "1.1.0"
+      "version": "1.1.1"
     },
     {
       "author": "Rasmus Christiansen",
@@ -50537,7 +50790,7 @@
         "checks": [
           {
             "name": "communityLink",
-            "status": "MISSING"
+            "status": "PRESENT"
           },
           {
             "name": "definitionIdentity",
@@ -50567,7 +50820,7 @@
         "APP"
       ],
       "links": {
-        "community": null,
+        "community": "https://community.hubitat.com/t/release-hub-bulk-updater-modern-ui2-matrix-to-compare-bulk-edit-preferences-states-rooms/168331",
         "documentation": "https://github.com/rcconsult-hubitat/Hub_Bulk_Updater#readme",
         "manifest": "https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Bulk_Updater/main/packageManifest.json",
         "repository": "https://github.com/rcconsult-hubitat/Hub_Bulk_Updater"
@@ -50717,7 +50970,7 @@
         "checks": [
           {
             "name": "communityLink",
-            "status": "MISSING"
+            "status": "PRESENT"
           },
           {
             "name": "definitionIdentity",
@@ -50747,7 +51000,7 @@
         "APP"
       ],
       "links": {
-        "community": null,
+        "community": "https://community.hubitat.com/t/release-hub-device-graphing-modern-ui2-local-multi-year-device-sensor-charts-for-dashboards/168332",
         "documentation": "https://github.com/rcconsult-hubitat/Hub_Device_Graphing#readme",
         "manifest": "https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Device_Graphing/main/packageManifest.json",
         "repository": "https://github.com/rcconsult-hubitat/Hub_Device_Graphing"
@@ -50864,7 +51117,7 @@
       "author": "Rasmus Christiansen",
       "category": "Utility",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-12-17",
+      "dateReleased": "2026-12-23",
       "definitions": [
         {
           "id": "definition:ad1b3dd60343a9727e58",
@@ -50899,7 +51152,7 @@
         "checks": [
           {
             "name": "communityLink",
-            "status": "MISSING"
+            "status": "PRESENT"
           },
           {
             "name": "definitionIdentity",
@@ -50929,7 +51182,7 @@
         "APP"
       ],
       "links": {
-        "community": null,
+        "community": "https://community.hubitat.com/t/release-hub-flow-builder-modern-ui2-visual-flow-canvas-simulator-41-source-importer-mcp/168334",
         "documentation": "https://github.com/rcconsult-hubitat/Hub_Flow_Builder#readme",
         "manifest": "https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Flow_Builder/main/packageManifest.json",
         "repository": "https://github.com/rcconsult-hubitat/Hub_Flow_Builder"
@@ -50958,7 +51211,7 @@
         "Safety & Security",
         "Tools & Utilities"
       ],
-      "version": "1.2.1"
+      "version": "1.2.2"
     },
     {
       "author": "Jean P. May, Jr.",
@@ -51252,7 +51505,7 @@
         "checks": [
           {
             "name": "communityLink",
-            "status": "MISSING"
+            "status": "PRESENT"
           },
           {
             "name": "definitionIdentity",
@@ -51282,7 +51535,7 @@
         "APP"
       ],
       "links": {
-        "community": null,
+        "community": "https://community.hubitat.com/t/release-hub-metric-graphing-modern-ui2-zero-driver-hub-memory-cpu-db-system-event-charts/168333",
         "documentation": "https://github.com/rcconsult-hubitat/Hub_Metric_Graphing#readme",
         "manifest": "https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Metric_Graphing/main/packageManifest.json",
         "repository": "https://github.com/rcconsult-hubitat/Hub_Metric_Graphing"
@@ -63545,7 +63798,7 @@
       "author": "Dan Cox (level99 fork); Niklas Gustafsson (original upstream)",
       "category": "Integrations",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-07-16",
+      "dateReleased": "2026-12-23",
       "definitions": [
         {
           "id": "definition:315861af70a3b6a36878",
@@ -63801,7 +64054,7 @@
         "Fan",
         "Humidifier"
       ],
-      "version": "2.10"
+      "version": "2.11"
     },
     {
       "author": "Ionut Turturica",
@@ -65959,7 +66212,7 @@
       "author": "Jeremy Coates (jercoates)",
       "category": "Integrations",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-12-11",
+      "dateReleased": "2026-12-23",
       "definitions": [
         {
           "id": "definition:627e25bc6d52058d6448",
@@ -66058,7 +66311,7 @@
       },
       "recordType": "HPM_PACKAGE",
       "tags": [],
-      "version": "1.2.0"
+      "version": "1.2.1"
     },
     {
       "author": "Jeremy Coates (jercoates)",
@@ -68545,7 +68798,7 @@
       },
       "recordType": "HPM_PACKAGE",
       "tags": [],
-      "version": "6.1.1"
+      "version": "6.1.3"
     },
     {
       "author": "Justin Leonard",
@@ -117102,68 +117355,68 @@
       "dateReleased": "2024-06-28",
       "definitions": [
         {
-          "id": "definition:1f58acb4b665e3f4a60b",
+          "id": "definition:301bde3252495ee8f269",
           "identityEvidence": "SOURCE_IDENTITY",
           "kind": "DRIVER",
           "name": "Zooz ZSE11 Q Sensor",
           "namespace": "jtp10181",
-          "sourceUrl": "https://jtp10181.gateway.scarf.sh/zooz-zse11-v1.2.2.groovy"
+          "sourceUrl": "https://jtp10181.gateway.scarf.sh/zooz-zensors/main/zooz-zse11-q-sensor.groovy"
         },
         {
-          "id": "definition:992d94121734a638a2c7",
+          "id": "definition:6ec897774fc8105f6d95",
           "identityEvidence": "SOURCE_IDENTITY",
           "kind": "DRIVER",
           "name": "Zooz ZSE18 Motion Sensor",
           "namespace": "jtp10181",
-          "sourceUrl": "https://jtp10181.gateway.scarf.sh/zooz-zse18-v1.2.2.groovy"
+          "sourceUrl": "https://jtp10181.gateway.scarf.sh/zooz-zensors/main/zooz-zse18-motion-sensor.groovy"
         },
         {
-          "id": "definition:67ee1bda092458d1070d",
+          "id": "definition:315ee26d0c76b9196b09",
           "identityEvidence": "SOURCE_IDENTITY",
           "kind": "DRIVER",
           "name": "Zooz ZSE40 4-in-1 Multisensor",
           "namespace": "jtp10181",
-          "sourceUrl": "https://jtp10181.gateway.scarf.sh/zooz-zse40-v1.2.2.groovy"
+          "sourceUrl": "https://jtp10181.gateway.scarf.sh/zooz-zensors/main/zooz-zse40-multisensor.groovy"
         },
         {
-          "id": "definition:d3f5e1b423014cd1416d",
+          "id": "definition:10ed30580146c179a299",
           "identityEvidence": "SOURCE_IDENTITY",
           "kind": "DRIVER",
           "name": "Zooz ZSE41 Open-Close XS Sensor",
           "namespace": "jtp10181",
-          "sourceUrl": "https://jtp10181.gateway.scarf.sh/zooz-zse41-v1.2.2.groovy"
+          "sourceUrl": "https://jtp10181.gateway.scarf.sh/zooz-zensors/main/zooz-zse41-open-close.groovy"
         },
         {
-          "id": "definition:0512193e6cb026795631",
+          "id": "definition:a181db58f0e468b79034",
           "identityEvidence": "SOURCE_IDENTITY",
           "kind": "DRIVER",
           "name": "Zooz ZSE42 Water Leak XS Sensor",
           "namespace": "jtp10181",
-          "sourceUrl": "https://jtp10181.gateway.scarf.sh/zooz-zse42-v1.2.2.groovy"
+          "sourceUrl": "https://jtp10181.gateway.scarf.sh/zooz-zensors/main/zooz-zse42-water-leak.groovy"
         },
         {
-          "id": "definition:9aad598a2d0ead290a04",
+          "id": "definition:7584bda017cd94981872",
           "identityEvidence": "SOURCE_IDENTITY",
           "kind": "DRIVER",
           "name": "Zooz ZSE43 Tilt-Shock XS Sensor",
           "namespace": "jtp10181",
-          "sourceUrl": "https://jtp10181.gateway.scarf.sh/zooz-zse43-v1.2.2.groovy"
+          "sourceUrl": "https://jtp10181.gateway.scarf.sh/zooz-zensors/main/zooz-zse43-tilt-shock.groovy"
         },
         {
-          "id": "definition:4fe094deb942a1d4cdc7",
+          "id": "definition:c22fc9844e58e4f7f3ee",
           "identityEvidence": "SOURCE_IDENTITY",
           "kind": "DRIVER",
           "name": "Zooz ZSE44 Temperature Humidity XS Sensor",
           "namespace": "jtp10181",
-          "sourceUrl": "https://jtp10181.gateway.scarf.sh/zooz-zse44-v1.2.2.groovy"
+          "sourceUrl": "https://jtp10181.gateway.scarf.sh/zooz-zensors/main/zooz-zse44-temp-humidity.groovy"
         },
         {
-          "id": "definition:2e4667a8401c9528a9ff",
+          "id": "definition:a4357b9ae0146cb1e90e",
           "identityEvidence": "SOURCE_IDENTITY",
           "kind": "DRIVER",
           "name": "Zooz ZSE70 Outdoor Motion Sensor",
           "namespace": "jtp10181",
-          "sourceUrl": "https://jtp10181.gateway.scarf.sh/zooz-zse70-v1.2.2.groovy"
+          "sourceUrl": "https://jtp10181.gateway.scarf.sh/zooz-zensors/main/zooz-zse70-outdoor-sensor.groovy"
         }
       ],
       "description": "Zooz Sensor drivers with advanced features and settings: <br>ZSE11, ZSE18, ZSE40, ZSE41, ZSE42, ZSE43, ZSE44, ZSE70",
@@ -143732,5 +143985,5 @@
     }
   ],
   "schemaVersion": "1.0",
-  "snapshotGenerated": "2026-12-23T06:19:10Z"
+  "snapshotGenerated": "2026-12-24T06:27:13Z"
 }

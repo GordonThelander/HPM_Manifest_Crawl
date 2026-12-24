@@ -7611,12 +7611,12 @@
           "check": "communityReachability",
           "details": {
             "finalUrl": "https://community.hubitat.com/t/driver-zooz-relays-advanced-zen16-zen17-zen51-zen52/98194",
-            "httpStatus": 200,
-            "reason": null
+            "httpStatus": 429,
+            "reason": "Too Many Requests"
           },
           "remediation": null,
-          "state": "PASSING",
-          "status": "REACHABLE",
+          "state": "WARNING",
+          "status": "TRANSIENT_FAILURE",
           "url": "https://community.hubitat.com/t/zooz-relays-advanced/98194"
         },
         {
@@ -7640,7 +7640,7 @@
       "name": "Zooz Relays Advanced Drivers",
       "packageId": "hpm:2cc22e33-72ed-47bb-b4d5-6efc2c570ca3",
       "repositoryUrl": "https://raw.githubusercontent.com/jtp10181/Hubitat/main/repository.json",
-      "state": "PASSING",
+      "state": "WARNING",
       "transition": "UNCHANGED"
     },
     {
@@ -7779,12 +7779,12 @@
           "check": "communityReachability",
           "details": {
             "finalUrl": "https://community.hubitat.com/t/final-release-tuya-wall-mount-thermostat-water-electric-floor-heating-zigbee-driver/87050",
-            "httpStatus": 200,
-            "reason": null
+            "httpStatus": 429,
+            "reason": "Too Many Requests"
           },
           "remediation": null,
-          "state": "PASSING",
-          "status": "REACHABLE",
+          "state": "WARNING",
+          "status": "TRANSIENT_FAILURE",
           "url": "https://community.hubitat.com/t/release-tuya-wall-mount-thermostat-water-electric-floor-heating-zigbee-driver/87050"
         }
       ],
@@ -7796,7 +7796,7 @@
       "name": "Tuya Wall Thermostat",
       "packageId": "hpm:2d09ce90-729a-444c-8159-7c90ca1857f6",
       "repositoryUrl": "https://raw.githubusercontent.com/kkossev/Hubitat/main/repository.json",
-      "state": "PASSING",
+      "state": "WARNING",
       "transition": "UNCHANGED"
     },
     {
@@ -7935,12 +7935,12 @@
           "check": "communityReachability",
           "details": {
             "finalUrl": "https://community.hubitat.com/t/release-rain-bird-lnk-lnk2-wifi-module-controller/159062",
-            "httpStatus": 200,
-            "reason": null
+            "httpStatus": 429,
+            "reason": "Too Many Requests"
           },
           "remediation": null,
-          "state": "PASSING",
-          "status": "REACHABLE",
+          "state": "WARNING",
+          "status": "TRANSIENT_FAILURE",
           "url": "https://community.hubitat.com/t/release-rain-bird-lnk-lnk2-wifi-module-controller/159062"
         },
         {
@@ -7964,7 +7964,7 @@
       "name": "Rain Bird LNK/LNK2 WiFi Module Controller",
       "packageId": "hpm:2ee323ee-9133-4a31-b84e-192b7a33d0ab",
       "repositoryUrl": "https://raw.githubusercontent.com/MHedish/Hubitat/main/repository.json",
-      "state": "PASSING",
+      "state": "WARNING",
       "transition": "UNCHANGED"
     },
     {
@@ -8030,7 +8030,7 @@
         {
           "check": "communityReachability",
           "details": {
-            "finalUrl": "https://community.hubitat.com/t/app-smartstart-manager-for-z-wave-long-range-support/137492",
+            "finalUrl": "https://community.hubitat.com/t/smartstart-manager/137492",
             "httpStatus": 429,
             "reason": "Too Many Requests"
           },
@@ -8415,12 +8415,12 @@
           "check": "communityReachability",
           "details": {
             "finalUrl": "https://community.hubitat.com/t/release-powerley-thermostat-and-energy-bridge-driver/54248",
-            "httpStatus": 200,
-            "reason": null
+            "httpStatus": 429,
+            "reason": "Too Many Requests"
           },
           "remediation": null,
-          "state": "PASSING",
-          "status": "REACHABLE",
+          "state": "WARNING",
+          "status": "TRANSIENT_FAILURE",
           "url": "https://community.hubitat.com/t/release-powerley-thermostat-and-energy-bridge-driver/54248"
         },
         {
@@ -8444,7 +8444,7 @@
       "name": "Hubitat Powerley",
       "packageId": "hpm:3185fd0e-d5a4-4e94-b178-f57eb95752f7",
       "repositoryUrl": "https://raw.githubusercontent.com/bcastellucci/hubitat/main/repository.json",
-      "state": "PASSING",
+      "state": "WARNING",
       "transition": "UNCHANGED"
     },
     {
@@ -30705,8 +30705,8 @@
           "details": {},
           "remediation": null,
           "state": "INFORMATIONAL",
-          "status": "MISSING",
-          "url": null
+          "status": "PRESENT",
+          "url": "https://community.hubitat.com/t/release-hub-flow-builder-modern-ui2-visual-flow-canvas-simulator-41-source-importer-mcp/168334"
         },
         {
           "check": "definitionIdentity",
@@ -30758,6 +30758,18 @@
           "url": null
         },
         {
+          "check": "communityReachability",
+          "details": {
+            "finalUrl": "https://community.hubitat.com/t/release-hub-flow-builder-modern-ui2-visual-flow-canvas-simulator-41-source-importer-mcp/168334",
+            "httpStatus": 429,
+            "reason": "Too Many Requests"
+          },
+          "remediation": null,
+          "state": "WARNING",
+          "status": "TRANSIENT_FAILURE",
+          "url": "https://community.hubitat.com/t/release-hub-flow-builder-modern-ui2-visual-flow-canvas-simulator-41-source-importer-mcp/168334"
+        },
+        {
           "check": "documentationReachability",
           "details": {
             "finalUrl": "https://github.com/rcconsult-hubitat/Hub_Flow_Builder#readme",
@@ -30771,14 +30783,14 @@
         }
       ],
       "links": {
-        "community": null,
+        "community": "https://community.hubitat.com/t/release-hub-flow-builder-modern-ui2-visual-flow-canvas-simulator-41-source-importer-mcp/168334",
         "documentation": "https://github.com/rcconsult-hubitat/Hub_Flow_Builder#readme"
       },
       "manifestUrl": "https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Flow_Builder/main/packageManifest.json",
       "name": "Hub Flow Builder",
       "packageId": "hpm:a9c4d1e2-6b7f-4839-9d0a-1b2c3d4e5f10",
       "repositoryUrl": "https://raw.githubusercontent.com/rcconsult-hubitat/HPM/main/repository.json",
-      "state": "PASSING",
+      "state": "WARNING",
       "transition": "UNCHANGED"
     },
     {
@@ -33903,8 +33915,8 @@
           "details": {},
           "remediation": null,
           "state": "INFORMATIONAL",
-          "status": "MISSING",
-          "url": null
+          "status": "PRESENT",
+          "url": "https://community.hubitat.com/t/release-hub-device-graphing-modern-ui2-local-multi-year-device-sensor-charts-for-dashboards/168332"
         },
         {
           "check": "definitionIdentity",
@@ -33956,6 +33968,18 @@
           "url": null
         },
         {
+          "check": "communityReachability",
+          "details": {
+            "finalUrl": "https://community.hubitat.com/t/release-hub-device-graphing-modern-ui2-local-multi-year-device-sensor-charts-for-dashboards/168332",
+            "httpStatus": 429,
+            "reason": "Too Many Requests"
+          },
+          "remediation": null,
+          "state": "WARNING",
+          "status": "TRANSIENT_FAILURE",
+          "url": "https://community.hubitat.com/t/release-hub-device-graphing-modern-ui2-local-multi-year-device-sensor-charts-for-dashboards/168332"
+        },
+        {
           "check": "documentationReachability",
           "details": {
             "finalUrl": "https://github.com/rcconsult-hubitat/Hub_Device_Graphing#readme",
@@ -33969,14 +33993,14 @@
         }
       ],
       "links": {
-        "community": null,
+        "community": "https://community.hubitat.com/t/release-hub-device-graphing-modern-ui2-local-multi-year-device-sensor-charts-for-dashboards/168332",
         "documentation": "https://github.com/rcconsult-hubitat/Hub_Device_Graphing#readme"
       },
       "manifestUrl": "https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Device_Graphing/main/packageManifest.json",
       "name": "Hub Device Graphing",
       "packageId": "hpm:b7e8c9d0-3f4a-4576-aa8b-9c0d1e2f3a07",
       "repositoryUrl": "https://raw.githubusercontent.com/rcconsult-hubitat/HPM/main/repository.json",
-      "state": "PASSING",
+      "state": "WARNING",
       "transition": "UNCHANGED"
     },
     {
@@ -35751,8 +35775,8 @@
           "details": {},
           "remediation": null,
           "state": "INFORMATIONAL",
-          "status": "MISSING",
-          "url": null
+          "status": "PRESENT",
+          "url": "https://community.hubitat.com/t/release-hub-bulk-updater-modern-ui2-matrix-to-compare-bulk-edit-preferences-states-rooms/168331"
         },
         {
           "check": "definitionIdentity",
@@ -35804,6 +35828,18 @@
           "url": null
         },
         {
+          "check": "communityReachability",
+          "details": {
+            "finalUrl": "https://community.hubitat.com/t/release-hub-bulk-updater-modern-ui2-matrix-to-compare-bulk-edit-preferences-states-rooms/168331",
+            "httpStatus": 429,
+            "reason": "Too Many Requests"
+          },
+          "remediation": null,
+          "state": "WARNING",
+          "status": "TRANSIENT_FAILURE",
+          "url": "https://community.hubitat.com/t/release-hub-bulk-updater-modern-ui2-matrix-to-compare-bulk-edit-preferences-states-rooms/168331"
+        },
+        {
           "check": "documentationReachability",
           "details": {
             "finalUrl": "https://github.com/rcconsult-hubitat/Hub_Bulk_Updater#readme",
@@ -35817,14 +35853,14 @@
         }
       ],
       "links": {
-        "community": null,
+        "community": "https://community.hubitat.com/t/release-hub-bulk-updater-modern-ui2-matrix-to-compare-bulk-edit-preferences-states-rooms/168331",
         "documentation": "https://github.com/rcconsult-hubitat/Hub_Bulk_Updater#readme"
       },
       "manifestUrl": "https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Bulk_Updater/main/packageManifest.json",
       "name": "Hub Bulk Updater",
       "packageId": "hpm:c3d4e5f6-7a8b-4910-8c2d-3e4f5a6b7c08",
       "repositoryUrl": "https://raw.githubusercontent.com/rcconsult-hubitat/HPM/main/repository.json",
-      "state": "PASSING",
+      "state": "WARNING",
       "transition": "UNCHANGED"
     },
     {
@@ -42251,8 +42287,8 @@
           "details": {},
           "remediation": null,
           "state": "INFORMATIONAL",
-          "status": "MISSING",
-          "url": null
+          "status": "PRESENT",
+          "url": "https://community.hubitat.com/t/release-hub-metric-graphing-modern-ui2-zero-driver-hub-memory-cpu-db-system-event-charts/168333"
         },
         {
           "check": "definitionIdentity",
@@ -42304,6 +42340,18 @@
           "url": null
         },
         {
+          "check": "communityReachability",
+          "details": {
+            "finalUrl": "https://community.hubitat.com/t/release-hub-metric-graphing-modern-ui2-zero-driver-hub-memory-cpu-db-system-event-charts/168333",
+            "httpStatus": 429,
+            "reason": "Too Many Requests"
+          },
+          "remediation": null,
+          "state": "WARNING",
+          "status": "TRANSIENT_FAILURE",
+          "url": "https://community.hubitat.com/t/release-hub-metric-graphing-modern-ui2-zero-driver-hub-memory-cpu-db-system-event-charts/168333"
+        },
+        {
           "check": "documentationReachability",
           "details": {
             "finalUrl": "https://github.com/rcconsult-hubitat/Hub_Metric_Graphing#readme",
@@ -42317,14 +42365,14 @@
         }
       ],
       "links": {
-        "community": null,
+        "community": "https://community.hubitat.com/t/release-hub-metric-graphing-modern-ui2-zero-driver-hub-memory-cpu-db-system-event-charts/168333",
         "documentation": "https://github.com/rcconsult-hubitat/Hub_Metric_Graphing#readme"
       },
       "manifestUrl": "https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Metric_Graphing/main/packageManifest.json",
       "name": "Hub Metric Graphing",
       "packageId": "hpm:e4b5f6a7-0c1d-4243-bd5e-6f7a8b9c0d04",
       "repositoryUrl": "https://raw.githubusercontent.com/rcconsult-hubitat/HPM/main/repository.json",
-      "state": "PASSING",
+      "state": "WARNING",
       "transition": "UNCHANGED"
     },
     {
@@ -44887,8 +44935,8 @@
           "details": {},
           "remediation": null,
           "state": "INFORMATIONAL",
-          "status": "MISSING",
-          "url": null
+          "status": "PRESENT",
+          "url": "https://community.hubitat.com/t/release-hub-battery-monitor-modern-ui2-battery-table-drain-trends-forecasts-alerts/168330"
         },
         {
           "check": "definitionIdentity",
@@ -44940,6 +44988,18 @@
           "url": null
         },
         {
+          "check": "communityReachability",
+          "details": {
+            "finalUrl": "https://community.hubitat.com/t/release-hub-battery-monitor-modern-ui2-battery-table-drain-trends-forecasts-alerts/168330",
+            "httpStatus": 429,
+            "reason": "Too Many Requests"
+          },
+          "remediation": null,
+          "state": "WARNING",
+          "status": "TRANSIENT_FAILURE",
+          "url": "https://community.hubitat.com/t/release-hub-battery-monitor-modern-ui2-battery-table-drain-trends-forecasts-alerts/168330"
+        },
+        {
           "check": "documentationReachability",
           "details": {
             "finalUrl": "https://github.com/rcconsult-hubitat/Hub_Battery_Monitor#readme",
@@ -44953,14 +45013,14 @@
         }
       ],
       "links": {
-        "community": null,
+        "community": "https://community.hubitat.com/t/release-hub-battery-monitor-modern-ui2-battery-table-drain-trends-forecasts-alerts/168330",
         "documentation": "https://github.com/rcconsult-hubitat/Hub_Battery_Monitor#readme"
       },
       "manifestUrl": "https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Battery_Monitor/main/packageManifest.json",
       "name": "Hub Battery Monitor",
       "packageId": "hpm:f1a2b3c4-9d8e-4712-8a6b-5c4d3e2f1a09",
       "repositoryUrl": "https://raw.githubusercontent.com/rcconsult-hubitat/HPM/main/repository.json",
-      "state": "PASSING",
+      "state": "WARNING",
       "transition": "UNCHANGED"
     },
     {
@@ -45823,7 +45883,7 @@
       "packageId": "hpm:f8812cdc-e3e1-402c-b8a7-1a9403570ed0",
       "repositoryUrl": "https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/repository.json",
       "state": "PASSING",
-      "transition": "BASELINE"
+      "transition": "UNCHANGED"
     },
     {
       "author": "Andrew Davison",
@@ -48285,6 +48345,90 @@
       "repositoryUrl": "https://raw.githubusercontent.com/PrayerfulDrop/Hubitat/master/repository.json",
       "state": "WARNING",
       "transition": "UNCHANGED"
+    },
+    {
+      "author": "John Goughenour",
+      "evidence": [
+        {
+          "check": "communityLink",
+          "details": {},
+          "remediation": null,
+          "state": "INFORMATIONAL",
+          "status": "MISSING",
+          "url": null
+        },
+        {
+          "check": "definitionIdentity",
+          "details": {
+            "components": {
+              "MATCH": 1
+            }
+          },
+          "remediation": null,
+          "state": "PASSING",
+          "status": "MATCH",
+          "url": null
+        },
+        {
+          "check": "documentationLink",
+          "details": {},
+          "remediation": null,
+          "state": "INFORMATIONAL",
+          "status": "PRESENT",
+          "url": "https://github.com/goug76/Hubitat/tree/main/packages/production/xfinity-contact"
+        },
+        {
+          "check": "httpsTransport",
+          "details": {
+            "nonHttpsUrls": []
+          },
+          "remediation": null,
+          "state": "PASSING",
+          "status": "PASS",
+          "url": null
+        },
+        {
+          "check": "manifestFetch",
+          "details": {},
+          "remediation": null,
+          "state": "PASSING",
+          "status": "PASS",
+          "url": "https://raw.githubusercontent.com/goug76/Hubitat/main/packages/production/xfinity-contact/packageManifest.json"
+        },
+        {
+          "check": "sourceFetch",
+          "details": {
+            "components": 1,
+            "fetched": 1
+          },
+          "remediation": null,
+          "state": "PASSING",
+          "status": "PASS",
+          "url": null
+        },
+        {
+          "check": "documentationReachability",
+          "details": {
+            "finalUrl": "https://github.com/goug76/Hubitat/tree/main/packages/production/xfinity-contact",
+            "httpStatus": 206,
+            "reason": null
+          },
+          "remediation": null,
+          "state": "PASSING",
+          "status": "REACHABLE",
+          "url": "https://github.com/goug76/Hubitat/tree/main/packages/production/xfinity-contact"
+        }
+      ],
+      "links": {
+        "community": null,
+        "documentation": "https://github.com/goug76/Hubitat/tree/main/packages/production/xfinity-contact"
+      },
+      "manifestUrl": "https://raw.githubusercontent.com/goug76/Hubitat/main/packages/production/xfinity-contact/packageManifest.json",
+      "name": "Goug Labs Xfinity Contact Sensor",
+      "packageId": "manifest:050ab39c35705dfd70db",
+      "repositoryUrl": "https://raw.githubusercontent.com/goug76/Hubitat/main/repository.json",
+      "state": "PASSING",
+      "transition": "BASELINE"
     },
     {
       "author": "Albert Mulder",
@@ -59015,6 +59159,90 @@
       "transition": "UNCHANGED"
     },
     {
+      "author": "John Goughenour",
+      "evidence": [
+        {
+          "check": "communityLink",
+          "details": {},
+          "remediation": null,
+          "state": "INFORMATIONAL",
+          "status": "MISSING",
+          "url": null
+        },
+        {
+          "check": "definitionIdentity",
+          "details": {
+            "components": {
+              "MATCH": 1
+            }
+          },
+          "remediation": null,
+          "state": "PASSING",
+          "status": "MATCH",
+          "url": null
+        },
+        {
+          "check": "documentationLink",
+          "details": {},
+          "remediation": null,
+          "state": "INFORMATIONAL",
+          "status": "PRESENT",
+          "url": "https://github.com/goug76/Hubitat/tree/main/packages/production/hybrid-contact-switch"
+        },
+        {
+          "check": "httpsTransport",
+          "details": {
+            "nonHttpsUrls": []
+          },
+          "remediation": null,
+          "state": "PASSING",
+          "status": "PASS",
+          "url": null
+        },
+        {
+          "check": "manifestFetch",
+          "details": {},
+          "remediation": null,
+          "state": "PASSING",
+          "status": "PASS",
+          "url": "https://raw.githubusercontent.com/goug76/Hubitat/main/packages/production/hybrid-contact-switch/packageManifest.json"
+        },
+        {
+          "check": "sourceFetch",
+          "details": {
+            "components": 1,
+            "fetched": 1
+          },
+          "remediation": null,
+          "state": "PASSING",
+          "status": "PASS",
+          "url": null
+        },
+        {
+          "check": "documentationReachability",
+          "details": {
+            "finalUrl": "https://github.com/goug76/Hubitat/tree/main/packages/production/hybrid-contact-switch",
+            "httpStatus": 206,
+            "reason": null
+          },
+          "remediation": null,
+          "state": "PASSING",
+          "status": "REACHABLE",
+          "url": "https://github.com/goug76/Hubitat/tree/main/packages/production/hybrid-contact-switch"
+        }
+      ],
+      "links": {
+        "community": null,
+        "documentation": "https://github.com/goug76/Hubitat/tree/main/packages/production/hybrid-contact-switch"
+      },
+      "manifestUrl": "https://raw.githubusercontent.com/goug76/Hubitat/main/packages/production/hybrid-contact-switch/packageManifest.json",
+      "name": "Goug Labs Virtual Hybrid Contact Switch",
+      "packageId": "manifest:57a437726007e16777e5",
+      "repositoryUrl": "https://raw.githubusercontent.com/goug76/Hubitat/main/repository.json",
+      "state": "PASSING",
+      "transition": "BASELINE"
+    },
+    {
       "author": "Robert Morris",
       "evidence": [
         {
@@ -64726,6 +64954,90 @@
       "repositoryUrl": "https://raw.githubusercontent.com/kingpanther13/Hubitat-local-MCP-server/main/repository.json",
       "state": "FAILING",
       "transition": "PERSISTENT_FAILURE"
+    },
+    {
+      "author": "John Goughenour",
+      "evidence": [
+        {
+          "check": "communityLink",
+          "details": {},
+          "remediation": null,
+          "state": "INFORMATIONAL",
+          "status": "MISSING",
+          "url": null
+        },
+        {
+          "check": "definitionIdentity",
+          "details": {
+            "components": {
+              "MATCH": 1
+            }
+          },
+          "remediation": null,
+          "state": "PASSING",
+          "status": "MATCH",
+          "url": null
+        },
+        {
+          "check": "documentationLink",
+          "details": {},
+          "remediation": null,
+          "state": "INFORMATIONAL",
+          "status": "PRESENT",
+          "url": "https://github.com/goug76/Hubitat/tree/main/packages/production/mqtt-notifications"
+        },
+        {
+          "check": "httpsTransport",
+          "details": {
+            "nonHttpsUrls": []
+          },
+          "remediation": null,
+          "state": "PASSING",
+          "status": "PASS",
+          "url": null
+        },
+        {
+          "check": "manifestFetch",
+          "details": {},
+          "remediation": null,
+          "state": "PASSING",
+          "status": "PASS",
+          "url": "https://raw.githubusercontent.com/goug76/Hubitat/main/packages/production/mqtt-notifications/packageManifest.json"
+        },
+        {
+          "check": "sourceFetch",
+          "details": {
+            "components": 1,
+            "fetched": 1
+          },
+          "remediation": null,
+          "state": "PASSING",
+          "status": "PASS",
+          "url": null
+        },
+        {
+          "check": "documentationReachability",
+          "details": {
+            "finalUrl": "https://github.com/goug76/Hubitat/tree/main/packages/production/mqtt-notifications",
+            "httpStatus": 206,
+            "reason": null
+          },
+          "remediation": null,
+          "state": "PASSING",
+          "status": "REACHABLE",
+          "url": "https://github.com/goug76/Hubitat/tree/main/packages/production/mqtt-notifications"
+        }
+      ],
+      "links": {
+        "community": null,
+        "documentation": "https://github.com/goug76/Hubitat/tree/main/packages/production/mqtt-notifications"
+      },
+      "manifestUrl": "https://raw.githubusercontent.com/goug76/Hubitat/main/packages/production/mqtt-notifications/packageManifest.json",
+      "name": "Goug Labs MQTT Notifications",
+      "packageId": "manifest:7b0150af04fd95a2b375",
+      "repositoryUrl": "https://raw.githubusercontent.com/goug76/Hubitat/main/repository.json",
+      "state": "PASSING",
+      "transition": "BASELINE"
     },
     {
       "author": "Bryan Copeland",
@@ -70991,12 +71303,12 @@
           "check": "communityReachability",
           "details": {
             "finalUrl": "https://community.hubitat.com/t/nuheat-signature-integration/41148",
-            "httpStatus": 200,
-            "reason": null
+            "httpStatus": 429,
+            "reason": "Too Many Requests"
           },
           "remediation": null,
-          "state": "PASSING",
-          "status": "REACHABLE",
+          "state": "WARNING",
+          "status": "TRANSIENT_FAILURE",
           "url": "https://community.hubitat.com/t/nuheat-signature-integration/41148"
         },
         {
@@ -72721,7 +73033,7 @@
         {
           "check": "communityReachability",
           "details": {
-            "finalUrl": "https://community.hubitat.com/t/release-fibaro-fgd-212-fgs-224-fgs-223-and-fgs-222/59108",
+            "finalUrl": "https://community.hubitat.com/t/fibaro-fgs-224/59108",
             "httpStatus": 429,
             "reason": "Too Many Requests"
           },
@@ -75856,12 +76168,12 @@
           "check": "communityReachability",
           "details": {
             "finalUrl": "https://community.hubitat.com/t/release-envisalink-app-driver-for-vista-ademco-honeywell-alarm-via-smartthings-nodeproxy/9726",
-            "httpStatus": 200,
-            "reason": null
+            "httpStatus": 429,
+            "reason": "Too Many Requests"
           },
           "remediation": null,
-          "state": "PASSING",
-          "status": "REACHABLE",
+          "state": "WARNING",
+          "status": "TRANSIENT_FAILURE",
           "url": "https://community.hubitat.com/t/release-envisalink-app-driver-for-vista-ademco-honeywell-alarm-via-smartthings-nodeproxy/9726"
         },
         {
@@ -75885,7 +76197,7 @@
       "name": "Honeywell Security",
       "packageId": "manifest:bf9c809aeff026e9ef89",
       "repositoryUrl": "https://raw.githubusercontent.com/bdwilson/hubitat/master/repository.json",
-      "state": "PASSING",
+      "state": "WARNING",
       "transition": "UNCHANGED"
     },
     {
@@ -77250,12 +77562,12 @@
           "check": "communityReachability",
           "details": {
             "finalUrl": "https://community.hubitat.com/t/pump-scheduler/165333",
-            "httpStatus": 200,
-            "reason": null
+            "httpStatus": 429,
+            "reason": "Too Many Requests"
           },
           "remediation": null,
-          "state": "PASSING",
-          "status": "REACHABLE",
+          "state": "WARNING",
+          "status": "TRANSIENT_FAILURE",
           "url": "https://community.hubitat.com/t/pump-scheduler/165333"
         },
         {
@@ -77706,12 +78018,12 @@
           "check": "communityReachability",
           "details": {
             "finalUrl": "https://community.hubitat.com/t/release-unified-thermostat-driver-alpha-melcloud-melview-kumo-cloud-and-more-if-you-want",
-            "httpStatus": 404,
-            "reason": "Not Found"
+            "httpStatus": 429,
+            "reason": "Too Many Requests"
           },
-          "remediation": "Open the declared link and update or replace it.",
-          "state": "FAILING",
-          "status": "BROKEN",
+          "remediation": null,
+          "state": "WARNING",
+          "status": "TRANSIENT_FAILURE",
           "url": "https://community.hubitat.com/t/release-unified-thermostat-driver-alpha-melcloud-melview-kumo-cloud-and-more-if-you-want"
         },
         {
@@ -77735,8 +78047,8 @@
       "name": "Unified Thermostat",
       "packageId": "manifest:c903a182ed6214859619",
       "repositoryUrl": "https://raw.githubusercontent.com/sburke781/hubitat/master/repository.json",
-      "state": "FAILING",
-      "transition": "NEW_FAILURE"
+      "state": "WARNING",
+      "transition": "RESTORED"
     },
     {
       "author": "Joel Wetzel",
@@ -77801,7 +78113,7 @@
         {
           "check": "communityReachability",
           "details": {
-            "finalUrl": "https://community.hubitat.com/t/release-cooper-eaton-aspire-rfwc5-keypad-driver-for-hubitat",
+            "finalUrl": "https://community.hubitat.com/t/release-cooper-eaton-aspire-rfwc5-keypad-driver-for-hubitat/9844",
             "httpStatus": 429,
             "reason": "Too Many Requests"
           },
@@ -78937,7 +79249,7 @@
       "packageId": "manifest:cef806703984713dd287",
       "repositoryUrl": "https://raw.githubusercontent.com/joelwetzel/HubitatPackages/master/repository.json",
       "state": "WARNING",
-      "transition": "RESTORED"
+      "transition": "UNCHANGED"
     },
     {
       "author": "Brian Wilson",
@@ -79446,13 +79758,13 @@
         {
           "check": "communityReachability",
           "details": {
-            "finalUrl": "https://community.hubitat.com/t/tp-link-tapo-devices/121084",
-            "httpStatus": 429,
-            "reason": "Too Many Requests"
+            "finalUrl": "https://community.hubitat.com/t/withdrawn-tp-link-tapo-device-integration/121084",
+            "httpStatus": 200,
+            "reason": null
           },
           "remediation": null,
-          "state": "WARNING",
-          "status": "TRANSIENT_FAILURE",
+          "state": "PASSING",
+          "status": "REACHABLE",
           "url": "https://community.hubitat.com/t/tp-link-tapo-devices/121084"
         },
         {
@@ -79615,12 +79927,12 @@
           "check": "communityReachability",
           "details": {
             "finalUrl": "https://community.hubitat.com/t/samsung-hubitat-tv-integration-2016-and-later-depricated/55120",
-            "httpStatus": 429,
-            "reason": "Too Many Requests"
+            "httpStatus": 200,
+            "reason": null
           },
           "remediation": null,
-          "state": "WARNING",
-          "status": "TRANSIENT_FAILURE",
+          "state": "PASSING",
+          "status": "REACHABLE",
           "url": "https://community.hubitat.com/t/samsung-hubitat-tv-integration/55120"
         },
         {
@@ -79644,7 +79956,7 @@
       "name": "Samsung TV Remote",
       "packageId": "manifest:d5fd69d97d88d58dcc45",
       "repositoryUrl": "https://raw.githubusercontent.com/DaveGut/HubitatActive/master/repository.json",
-      "state": "WARNING",
+      "state": "PASSING",
       "transition": "UNCHANGED"
     },
     {
@@ -79710,7 +80022,7 @@
         {
           "check": "communityReachability",
           "details": {
-            "finalUrl": "https://community.hubitat.com/t/somfy-z-wave-to-rts-interface-ii-driver/43745",
+            "finalUrl": "https://community.hubitat.com/t/release-somfy-z-wave-to-rts-interface-ii-driver/43745",
             "httpStatus": 429,
             "reason": "Too Many Requests"
           },
@@ -80239,13 +80551,13 @@
         {
           "check": "communityReachability",
           "details": {
-            "finalUrl": "https://community.hubitat.com/t/release-memory-monitor-auto-reboot-application/160272",
-            "httpStatus": 429,
-            "reason": "Too Many Requests"
+            "finalUrl": "https://community.hubitat.com/t/release-hub-health-monitor-auto-reboot-application/160272",
+            "httpStatus": 200,
+            "reason": null
           },
           "remediation": null,
-          "state": "WARNING",
-          "status": "TRANSIENT_FAILURE",
+          "state": "PASSING",
+          "status": "REACHABLE",
           "url": "https://community.hubitat.com/t/release-memory-monitor-auto-reboot-application/160272"
         }
       ],
@@ -80257,7 +80569,7 @@
       "name": "Memory Monitor & Auto Reboot",
       "packageId": "manifest:dab3b5729280a7da2247",
       "repositoryUrl": "https://raw.githubusercontent.com/dJOS1475/Hubitat_WU_Driver/main/repository.json",
-      "state": "WARNING",
+      "state": "PASSING",
       "transition": "UNCHANGED"
     },
     {
@@ -80323,7 +80635,7 @@
         {
           "check": "communityReachability",
           "details": {
-            "finalUrl": "https://community.hubitat.com/t/release-hs-fls100-floodlight-sensor/39283?u=bcopeland",
+            "finalUrl": "https://community.hubitat.com/t/deprecated-hs-fls100-floodlight-sensor/39283",
             "httpStatus": 429,
             "reason": "Too Many Requests"
           },
@@ -80410,12 +80722,12 @@
           "check": "communityReachability",
           "details": {
             "finalUrl": "https://community.hubitat.com/t/driver-release-radio-thermostat-zwave-driver/99188",
-            "httpStatus": 429,
-            "reason": "Too Many Requests"
+            "httpStatus": 200,
+            "reason": null
           },
           "remediation": null,
-          "state": "WARNING",
-          "status": "TRANSIENT_FAILURE",
+          "state": "PASSING",
+          "status": "REACHABLE",
           "url": "https://community.hubitat.com/t/driver-release-radio-thermostat-zwave-driver/99188"
         },
         {
@@ -80674,12 +80986,12 @@
           "check": "communityReachability",
           "details": {
             "finalUrl": "https://community.hubitat.com/t/release-dimmer-minimums/27931",
-            "httpStatus": 429,
-            "reason": "Too Many Requests"
+            "httpStatus": 200,
+            "reason": null
           },
           "remediation": null,
-          "state": "WARNING",
-          "status": "TRANSIENT_FAILURE",
+          "state": "PASSING",
+          "status": "REACHABLE",
           "url": "https://community.hubitat.com/t/release-dimmer-minimums"
         },
         {
@@ -80703,7 +81015,7 @@
       "name": "Dimmer Minimums",
       "packageId": "manifest:de59c69873525a766a8d",
       "repositoryUrl": "https://raw.githubusercontent.com/joelwetzel/HubitatPackages/master/repository.json",
-      "state": "WARNING",
+      "state": "PASSING",
       "transition": "UNCHANGED"
     },
     {
@@ -80854,12 +81166,12 @@
           "check": "communityReachability",
           "details": {
             "finalUrl": "https://community.hubitat.com/t/release-aeotec-range-extender-7/45303",
-            "httpStatus": 429,
-            "reason": "Too Many Requests"
+            "httpStatus": 200,
+            "reason": null
           },
           "remediation": null,
-          "state": "WARNING",
-          "status": "TRANSIENT_FAILURE",
+          "state": "PASSING",
+          "status": "REACHABLE",
           "url": "https://community.hubitat.com/t/release-aeotec-range-extender-7/45303"
         },
         {
@@ -80883,7 +81195,7 @@
       "name": "Aeotec Range Extender 7",
       "packageId": "manifest:e08f15bb23c24cae4c37",
       "repositoryUrl": "https://raw.githubusercontent.com/dennypage/hubitat/master/hpm/repository.json",
-      "state": "WARNING",
+      "state": "PASSING",
       "transition": "UNCHANGED"
     },
     {
@@ -80949,7 +81261,7 @@
         {
           "check": "communityReachability",
           "details": {
-            "finalUrl": "https://community.hubitat.com/t/release-epson-projector-driver",
+            "finalUrl": "https://community.hubitat.com/t/release-epson-projector-driver/70099",
             "httpStatus": 429,
             "reason": "Too Many Requests"
           },
@@ -81130,12 +81442,12 @@
           "check": "communityReachability",
           "details": {
             "finalUrl": "https://community.hubitat.com/t/re-release-netatmo-connect-weather-station/97788",
-            "httpStatus": 429,
-            "reason": "Too Many Requests"
+            "httpStatus": 200,
+            "reason": null
           },
           "remediation": null,
-          "state": "WARNING",
-          "status": "TRANSIENT_FAILURE",
+          "state": "PASSING",
+          "status": "REACHABLE",
           "url": "https://community.hubitat.com/t/re-release-netatmo-connect-weather-station/97788"
         }
       ],
@@ -81147,7 +81459,7 @@
       "name": "Netatmo (Connect) - Weather Station",
       "packageId": "manifest:e15a1fbd81c133c591bd",
       "repositoryUrl": "https://raw.githubusercontent.com/dJOS1475/Hubitat_WU_Driver/main/repository.json",
-      "state": "WARNING",
+      "state": "PASSING",
       "transition": "UNCHANGED"
     },
     {
@@ -81298,12 +81610,12 @@
           "check": "communityReachability",
           "details": {
             "finalUrl": "https://community.hubitat.com/t/release-visonic-interlogix-networx-elk-alarm-bridge/55040",
-            "httpStatus": 429,
-            "reason": "Too Many Requests"
+            "httpStatus": 200,
+            "reason": null
           },
           "remediation": null,
-          "state": "WARNING",
-          "status": "TRANSIENT_FAILURE",
+          "state": "PASSING",
+          "status": "REACHABLE",
           "url": "https://community.hubitat.com/t/release-visonic-interlogix-networx-elk-alarm-bridge/55040"
         },
         {
@@ -81633,13 +81945,13 @@
         {
           "check": "communityReachability",
           "details": {
-            "finalUrl": "https://community.hubitat.com/t/broadlink-ir-rf-remotes-integration-rm3-mini-rm-pro-rm4-mini-rm4-pro-etc/98827",
-            "httpStatus": 429,
-            "reason": "Too Many Requests"
+            "finalUrl": "https://community.hubitat.com/t/broadlink-ir-rf-remotes-integration-rm3-mini-rm-pro-rm4-mini-pro/98827",
+            "httpStatus": 200,
+            "reason": null
           },
           "remediation": null,
-          "state": "WARNING",
-          "status": "TRANSIENT_FAILURE",
+          "state": "PASSING",
+          "status": "REACHABLE",
           "url": "https://community.hubitat.com/t/broadlink-ir-rf-remotes-integration-rm3-mini-rm-pro-rm4-mini-rm4-pro-etc/98827"
         },
         {
@@ -81663,7 +81975,7 @@
       "name": "hubitat_broadlink",
       "packageId": "manifest:e62f8f536d7c19821407",
       "repositoryUrl": "https://raw.githubusercontent.com/tomwpublic/hpm/main/repository.json",
-      "state": "WARNING",
+      "state": "PASSING",
       "transition": "UNCHANGED"
     },
     {
@@ -82330,12 +82642,12 @@
           "check": "communityReachability",
           "details": {
             "finalUrl": "https://community.hubitat.com/t/release-envisalink-app-driver-for-vista-ademco-honeywell-alarm-via-smartthings-nodeproxy/9726",
-            "httpStatus": 200,
-            "reason": null
+            "httpStatus": 429,
+            "reason": "Too Many Requests"
           },
           "remediation": null,
-          "state": "PASSING",
-          "status": "REACHABLE",
+          "state": "WARNING",
+          "status": "TRANSIENT_FAILURE",
           "url": "https://community.hubitat.com/t/release-envisalink-app-driver-for-vista-ademco-honeywell-alarm-via-smartthings-nodeproxy/9726"
         },
         {
@@ -82359,7 +82671,7 @@
       "name": "Envisalink for Vista Ademco/20p Alarm System",
       "packageId": "manifest:e8191ecaa47c6df6bfbe",
       "repositoryUrl": "https://raw.githubusercontent.com/bdwilson/hubitat/master/repository.json",
-      "state": "PASSING",
+      "state": "WARNING",
       "transition": "UNCHANGED"
     },
     {
@@ -82665,7 +82977,7 @@
         {
           "check": "communityReachability",
           "details": {
-            "finalUrl": "https://community.hubitat.com/t/re-release-ecowitt-gateway-drivers/78492",
+            "finalUrl": "https://community.hubitat.com/t/re-release-ecowitt-and-wittboy-weather-stations-and-sensors-local/78492",
             "httpStatus": 429,
             "reason": "Too Many Requests"
           },
@@ -83206,12 +83518,12 @@
           "check": "communityReachability",
           "details": {
             "finalUrl": "https://community.hubitat.com/t/release-leviton-smart-load-center/163950",
-            "httpStatus": 200,
-            "reason": null
+            "httpStatus": 429,
+            "reason": "Too Many Requests"
           },
           "remediation": null,
-          "state": "PASSING",
-          "status": "REACHABLE",
+          "state": "WARNING",
+          "status": "TRANSIENT_FAILURE",
           "url": "https://community.hubitat.com/t/release-leviton-smart-load-center/163950"
         },
         {
@@ -83235,7 +83547,7 @@
       "name": "Leviton Smart Load Center",
       "packageId": "manifest:ef7f5edf77a6625b6a9b",
       "repositoryUrl": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps/refs/heads/main/repo.json",
-      "state": "PASSING",
+      "state": "WARNING",
       "transition": "UNCHANGED"
     },
     {
@@ -83650,12 +83962,12 @@
           "check": "communityReachability",
           "details": {
             "finalUrl": "https://community.hubitat.com/t/release-geofency-presence/22788",
-            "httpStatus": 429,
-            "reason": "Too Many Requests"
+            "httpStatus": 200,
+            "reason": null
           },
           "remediation": null,
-          "state": "WARNING",
-          "status": "TRANSIENT_FAILURE",
+          "state": "PASSING",
+          "status": "REACHABLE",
           "url": "https://community.hubitat.com/t/release-geofency-presence/22788"
         },
         {
@@ -83679,7 +83991,7 @@
       "name": "Geofency Presence",
       "packageId": "manifest:f11fdc6c0df7bac0ad7f",
       "repositoryUrl": "https://raw.githubusercontent.com/bdwilson/hubitat/master/repository.json",
-      "state": "WARNING",
+      "state": "PASSING",
       "transition": "UNCHANGED"
     },
     {
@@ -84275,12 +84587,12 @@
           "check": "communityReachability",
           "details": {
             "finalUrl": "https://community.hubitat.com/t/release-remote-builder-a-new-way-to-control-devices-7-remotes-available/142060",
-            "httpStatus": 200,
-            "reason": null
+            "httpStatus": 429,
+            "reason": "Too Many Requests"
           },
           "remediation": null,
-          "state": "PASSING",
-          "status": "REACHABLE",
+          "state": "WARNING",
+          "status": "TRANSIENT_FAILURE",
           "url": "https://community.hubitat.com/t/release-remote-builder-a-new-way-to-control-devices-7-remotes-available/142060"
         },
         {
@@ -85382,12 +85694,12 @@
           "check": "communityReachability",
           "details": {
             "finalUrl": "https://community.hubitat.com/t/release-synology-srm-router-integration/164624",
-            "httpStatus": 429,
-            "reason": "Too Many Requests"
+            "httpStatus": 200,
+            "reason": null
           },
           "remediation": null,
-          "state": "WARNING",
-          "status": "TRANSIENT_FAILURE",
+          "state": "PASSING",
+          "status": "REACHABLE",
           "url": "https://community.hubitat.com/t/release-synology-srm-router-integration/164624"
         }
       ],
@@ -85399,7 +85711,7 @@
       "name": "Synology SRM Router Integration",
       "packageId": "manifest:f92a356f20dd42bf3244",
       "repositoryUrl": "https://raw.githubusercontent.com/dJOS1475/Hubitat_WU_Driver/main/repository.json",
-      "state": "WARNING",
+      "state": "PASSING",
       "transition": "UNCHANGED"
     },
     {
@@ -85466,12 +85778,12 @@
           "check": "communityReachability",
           "details": {
             "finalUrl": "https://community.hubitat.com/t/release-eight-sleep-community/60913/18",
-            "httpStatus": 200,
-            "reason": null
+            "httpStatus": 429,
+            "reason": "Too Many Requests"
           },
           "remediation": null,
-          "state": "PASSING",
-          "status": "REACHABLE",
+          "state": "WARNING",
+          "status": "TRANSIENT_FAILURE",
           "url": "https://community.hubitat.com/t/release-eight-sleep-community/60913/18"
         },
         {
@@ -85495,7 +85807,7 @@
       "name": "Eight Sleep (Connect)",
       "packageId": "manifest:f9809086fb716e794c70",
       "repositoryUrl": "https://raw.githubusercontent.com/amosyuen/hubitat/main/repository.json",
-      "state": "PASSING",
+      "state": "WARNING",
       "transition": "UNCHANGED"
     },
     {
@@ -86486,12 +86798,12 @@
           "check": "communityReachability",
           "details": {
             "finalUrl": "https://community.hubitat.com/t/release-darksky-net-weather-driver-no-pws-required/22699",
-            "httpStatus": 429,
-            "reason": "Too Many Requests"
+            "httpStatus": 200,
+            "reason": null
           },
           "remediation": null,
-          "state": "WARNING",
-          "status": "TRANSIENT_FAILURE",
+          "state": "PASSING",
+          "status": "REACHABLE",
           "url": "https://community.hubitat.com/t/release-darksky-net-weather-driver-no-pws-required/22699"
         },
         {
@@ -86515,7 +86827,7 @@
       "name": "DarkSky.net-Weather-Driver",
       "packageId": "manifest:fdb430237f436bf1f3c0",
       "repositoryUrl": "https://raw.githubusercontent.com/Scottma61/Hubitat/master/docs/Matthew_repository.json",
-      "state": "WARNING",
+      "state": "PASSING",
       "transition": "UNCHANGED"
     },
     {
@@ -86665,7 +86977,7 @@
         {
           "check": "communityReachability",
           "details": {
-            "finalUrl": "https://community.hubitat.com/t/release-fibaro-fgd-212-fgs-224-fgs-223-and-fgs-222/59108",
+            "finalUrl": "https://community.hubitat.com/t/fibaro-fgs-224/59108",
             "httpStatus": 429,
             "reason": "Too Many Requests"
           },
@@ -86699,22 +87011,21 @@
       "transition": "PERSISTENT_FAILURE"
     }
   ],
-  "previousSnapshot": "2026-12-22T06:53:43Z",
+  "previousSnapshot": "2026-12-23T06:19:10Z",
   "schemaVersion": "1.0",
-  "snapshotGenerated": "2026-12-23T06:19:10Z",
+  "snapshotGenerated": "2026-12-24T06:27:13Z",
   "summary": {
-    "packageCount": 1030,
+    "packageCount": 1033,
     "states": {
-      "FAILING": 212,
-      "PASSING": 492,
-      "WARNING": 326
+      "FAILING": 211,
+      "PASSING": 491,
+      "WARNING": 331
     },
     "transitions": {
-      "BASELINE": 1,
-      "NEW_FAILURE": 1,
+      "BASELINE": 3,
       "PERSISTENT_FAILURE": 211,
       "RESTORED": 1,
-      "UNCHANGED": 816
+      "UNCHANGED": 818
     }
   }
 }

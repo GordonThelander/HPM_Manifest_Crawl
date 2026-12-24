@@ -2,8 +2,8 @@ window.NETWORK_EVIDENCE = {
   "counts": {
     "BOTH": 191,
     "CLOUD": 288,
-    "INSUFFICIENT": 328,
-    "LAN": 223
+    "INSUFFICIENT": 329,
+    "LAN": 225
   },
   "dataset": "network-evidence-guide",
   "method": {
@@ -13,7 +13,7 @@ window.NETWORK_EVIDENCE = {
     "observed": "literal external hosts after a source definition and Hubitat LAN primitives found by bounded static analysis",
     "reviewed": "Automation Map dependency conclusions matched using its reviewed rules"
   },
-  "packageCount": 1030,
+  "packageCount": 1033,
   "packages": [
     {
       "author": "Jo Rhett",
@@ -8325,6 +8325,90 @@ window.NETWORK_EVIDENCE = {
       ]
     },
     {
+      "author": "John Goughenour",
+      "category": "Notifications",
+      "classification": "LAN",
+      "communityUrl": null,
+      "declared": {
+        "cloudTag": false,
+        "lanTag": true
+      },
+      "description": "Publish Hubitat notifications as plain text or JSON and track submitted, failed and skipped requests.",
+      "documentationUrl": "https://github.com/goug76/Hubitat/tree/main/packages/production/mqtt-notifications",
+      "id": "manifest:7b0150af04fd95a2b375",
+      "manifestUrl": "https://raw.githubusercontent.com/goug76/Hubitat/main/packages/production/mqtt-notifications/packageManifest.json",
+      "name": "Goug Labs MQTT Notifications",
+      "observed": {
+        "externalHosts": [],
+        "lanPrimitives": [],
+        "sourceFilesAnalysed": 1,
+        "urlLiteralCount": 1
+      },
+      "reviewed": [],
+      "tags": [
+        "LAN",
+        "MQTT",
+        "Notifications"
+      ]
+    },
+    {
+      "author": "John Goughenour",
+      "category": "Convenience",
+      "classification": "INSUFFICIENT",
+      "communityUrl": null,
+      "declared": {
+        "cloudTag": false,
+        "lanTag": false
+      },
+      "description": "Mirror a virtual switch as a contact sensor with optional auto-off and MQTT publishing.",
+      "documentationUrl": "https://github.com/goug76/Hubitat/tree/main/packages/production/hybrid-contact-switch",
+      "id": "manifest:57a437726007e16777e5",
+      "manifestUrl": "https://raw.githubusercontent.com/goug76/Hubitat/main/packages/production/hybrid-contact-switch/packageManifest.json",
+      "name": "Goug Labs Virtual Hybrid Contact Switch",
+      "observed": {
+        "externalHosts": [],
+        "lanPrimitives": [],
+        "sourceFilesAnalysed": 1,
+        "urlLiteralCount": 1
+      },
+      "reviewed": [],
+      "tags": [
+        "Automations & Groups",
+        "Lights & Switches",
+        "MQTT"
+      ]
+    },
+    {
+      "author": "John Goughenour",
+      "category": "Security",
+      "classification": "LAN",
+      "communityUrl": null,
+      "declared": {
+        "cloudTag": false,
+        "lanTag": false
+      },
+      "description": "Monitor Xfinity Zigbee contact sensors with tamper, temperature, battery, passive health tracking and optional MQTT.",
+      "documentationUrl": "https://github.com/goug76/Hubitat/tree/main/packages/production/xfinity-contact",
+      "id": "manifest:050ab39c35705dfd70db",
+      "manifestUrl": "https://raw.githubusercontent.com/goug76/Hubitat/main/packages/production/xfinity-contact/packageManifest.json",
+      "name": "Goug Labs Xfinity Contact Sensor",
+      "observed": {
+        "externalHosts": [],
+        "lanPrimitives": [
+          "SEND_HUB_COMMAND"
+        ],
+        "sourceFilesAnalysed": 1,
+        "urlLiteralCount": 2
+      },
+      "reviewed": [],
+      "tags": [
+        "Doors & Windows",
+        "Monitoring",
+        "MQTT",
+        "Zigbee"
+      ]
+    },
+    {
       "author": "Jean P. May, Jr.",
       "category": "Utility",
       "classification": "INSUFFICIENT",
@@ -10185,7 +10269,7 @@ window.NETWORK_EVIDENCE = {
       "author": "Rasmus Christiansen",
       "category": "Utility",
       "classification": "INSUFFICIENT",
-      "communityUrl": null,
+      "communityUrl": "https://community.hubitat.com/t/release-hub-battery-monitor-modern-ui2-battery-table-drain-trends-forecasts-alerts/168330",
       "declared": {
         "cloudTag": false,
         "lanTag": false
@@ -10221,7 +10305,7 @@ window.NETWORK_EVIDENCE = {
       "author": "Rasmus Christiansen",
       "category": "Utility",
       "classification": "INSUFFICIENT",
-      "communityUrl": null,
+      "communityUrl": "https://community.hubitat.com/t/release-hub-bulk-updater-modern-ui2-matrix-to-compare-bulk-edit-preferences-states-rooms/168331",
       "declared": {
         "cloudTag": false,
         "lanTag": false
@@ -10279,7 +10363,7 @@ window.NETWORK_EVIDENCE = {
       "author": "Rasmus Christiansen",
       "category": "Utility",
       "classification": "INSUFFICIENT",
-      "communityUrl": null,
+      "communityUrl": "https://community.hubitat.com/t/release-hub-device-graphing-modern-ui2-local-multi-year-device-sensor-charts-for-dashboards/168332",
       "declared": {
         "cloudTag": false,
         "lanTag": false
@@ -10339,7 +10423,7 @@ window.NETWORK_EVIDENCE = {
       "author": "Rasmus Christiansen",
       "category": "Utility",
       "classification": "INSUFFICIENT",
-      "communityUrl": null,
+      "communityUrl": "https://community.hubitat.com/t/release-hub-flow-builder-modern-ui2-visual-flow-canvas-simulator-41-source-importer-mcp/168334",
       "declared": {
         "cloudTag": false,
         "lanTag": false
@@ -10456,7 +10540,7 @@ window.NETWORK_EVIDENCE = {
       "author": "Rasmus Christiansen",
       "category": "Utility",
       "classification": "INSUFFICIENT",
-      "communityUrl": null,
+      "communityUrl": "https://community.hubitat.com/t/release-hub-metric-graphing-modern-ui2-zero-driver-hub-memory-cpu-db-system-event-charts/168333",
       "declared": {
         "cloudTag": false,
         "lanTag": false
@@ -31020,5 +31104,5 @@ window.NETWORK_EVIDENCE = {
     }
   ],
   "schemaVersion": "1.0",
-  "snapshotGenerated": "2026-12-23T06:19:10Z"
+  "snapshotGenerated": "2026-12-24T06:27:13Z"
 };

@@ -1,9 +1,9 @@
 # Registry validation report
 
-- Snapshot: `2026-12-23T06:19:10Z`
-- HPM repositories in master list: **235**
-- Repositories fetched successfully: **234**
-- Packages indexed: **1030**
+- Snapshot: `2026-12-24T06:27:13Z`
+- HPM repositories in master list: **236**
+- Repositories fetched successfully: **235**
+- Packages indexed: **1033**
 - Source-definition pass completed: **true**
 - Cache used: No - first/network run; 0 network fetches and zero cache hits.
 - Recorded fetch/parse errors: **13**
@@ -197,7 +197,7 @@ Maker API three-entry false-collision canary: **PASS** if neither `home-assistan
 
 ## G. Unrepresented packages
 
-Total packages not matched by any registry entry: **924**
+Total packages not matched by any registry entry: **927**
 
 Candidate subset below is limited to category `Integrations` or tags containing `LAN` or `Cloud`, as specified.
 
@@ -264,6 +264,7 @@ Candidate subset below is limited to category `Integrations` or tags containing 
 | Gary J. Milne | Precipitation and Weather Monitor for NWS Data | Integrations | Irrigation, Weather, Temperature & Humidity, Water | https://raw.githubusercontent.com/GaryMilne/Hubitat-Apps/main/packageManifestApps.json |
 | Gordon Thelander | MyAir (Advantage Air) | Integrations | Climate Control, LAN | https://raw.githubusercontent.com/GordonThelander/hubitat-myair/main/packageManifest.json |
 | Gordon Thelander | Orbit B-hyve | Integrations | Irrigation, Valves, Cloud | https://raw.githubusercontent.com/GordonThelander/hubitat-bhyve/main/packageManifest.json |
+| Goug Labs | Goug Labs MQTT Notifications | Notifications | Notifications, MQTT, LAN | https://raw.githubusercontent.com/goug76/Hubitat/main/packages/production/mqtt-notifications/packageManifest.json |
 | HERMES Automation | HERMES Home Dispatch Solution | Security | Alarm Systems, Safety & Security, Monitoring, Cloud, Automations & Groups, Notifications | https://hermes-automation.com/app-code/home-dispatch/hubitat/manifests/hermes-home-dispatch-package.json |
 | Hugo Haas | Internet Connection Monitor | Utility | Cloud, Monitoring | https://raw.githubusercontent.com/hugoh/hubitat-internet-monitor/master/packageManifest.json |
 | Hugo Haas | Samsung Tizen TV Control | Integrations | LAN | https://raw.githubusercontent.com/hugoh/samsung-tizen-tv-control/main/hubitat/packageManifest.json |
@@ -652,8 +653,8 @@ Candidate subset below is limited to category `Integrations` or tags containing 
 | E. Schema defects | 0 |
 | F1. Duplicate identifiers | 0 |
 | F2. Genuine overlap pairs | 6 |
-| G. Unrepresented packages | 924 |
-| G candidate subset | 419 |
+| G. Unrepresented packages | 927 |
+| G candidate subset | 420 |
 
 ## H. Enrichment summary
 
@@ -663,13 +664,13 @@ The source pass is static and non-executing. Observations are implementation fac
 
 | Measure | Count |
 | --- | --- |
-| Distinct source URLs | 2528 |
-| Source URLs fetched | 2518 |
+| Distinct source URLs | 2531 |
+| Source URLs fetched | 2521 |
 | Source URLs failed | 10 |
-| Components attempted | 2544 |
-| Components fetched | 2534 |
-| Literal definitions verified | 2523 |
-| Components with observations | 2388 |
+| Components attempted | 2547 |
+| Components fetched | 2537 |
+| Literal definitions verified | 2526 |
+| Components with observations | 2391 |
 
 ### Official Hubitat documentation pass
 
