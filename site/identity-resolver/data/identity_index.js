@@ -1557,7 +1557,7 @@ window.IDENTITY_INDEX = {
     }
   ],
   "dataset": "identity-resolver",
-  "definitionCount": 2547,
+  "definitionCount": 2553,
   "definitions": [
     {
       "id": "definition:00e3747a40065d2c0645",
@@ -12030,6 +12030,26 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://raw.githubusercontent.com/joelwetzel/Hubitat-Auto-Shades/master/autoShadesInstance.groovy"
     },
     {
+      "id": "definition:dcc69c75e598d9ca9752",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "SmartFilterPro Thermostat Bridge",
+          "namespace": "smartfilterpro"
+        }
+      ],
+      "kind": "APP",
+      "package": {
+        "author": "Eric Hanfman",
+        "communityUrl": null,
+        "documentationUrl": null,
+        "id": "manifest:13662367cfd1a859628d",
+        "manifestUrl": "https://raw.githubusercontent.com/smartfilterpro/smartfilterpro-hubitat-app/main/packageManifest.json",
+        "name": "SmartFilterPro Thermostat Bridge"
+      },
+      "sourceUrl": "https://raw.githubusercontent.com/smartfilterpro/smartfilterpro-hubitat-app/v1.0.16/SmartFilterProHubitatApp.groovy"
+    },
+    {
       "id": "definition:de16b83ebe578e41573f",
       "identities": [
         {
@@ -15365,6 +15385,26 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://raw.githubusercontent.com/bloodtick/Hubitat/main/hubiThingsReplica/devices/replicaLocationKnob.groovy"
     },
     {
+      "id": "definition:0a7e5a2fbd8e921a6273",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "ESPHome Everything Presence Lite",
+          "namespace": "mluckolson"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "mluckolson",
+        "communityUrl": null,
+        "documentationUrl": "https://github.com/mluckolson/public/blob/main/hubitat/EverythingPresenceLite/README.md",
+        "id": "hpm:67793327-9b9b-4618-8259-ffa5475ee0b2",
+        "manifestUrl": "https://raw.githubusercontent.com/mluckolson/public/main/hubitat/EverythingPresenceLite/packageManifest.json",
+        "name": "Everything Presence Lite (ESPHome)"
+      },
+      "sourceUrl": "https://raw.githubusercontent.com/mluckolson/public/main/hubitat/EverythingPresenceLite/ESPHome-EverythingPresenceLite.groovy"
+    },
+    {
       "id": "definition:0aba313fa310775cc30e",
       "identities": [
         {
@@ -16353,6 +16393,26 @@ window.IDENTITY_INDEX = {
         "name": "SignalBricks Yale Lock"
       },
       "sourceUrl": "https://raw.githubusercontent.com/spinrag/hubitat/main/signalbricksYaleLock/driver.groovy"
+    },
+    {
+      "id": "definition:1134e04aaba0dd5bebf9",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "ESPHome Everything Presence One",
+          "namespace": "mluckolson"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "mluckolson",
+        "communityUrl": null,
+        "documentationUrl": "https://github.com/mluckolson/public/blob/main/hubitat/EverythingPresenceOne/README.md",
+        "id": "hpm:c466753e-4a0c-4e87-9bcf-0845c57314d8",
+        "manifestUrl": "https://raw.githubusercontent.com/mluckolson/public/main/hubitat/EverythingPresenceOne/packageManifest.json",
+        "name": "Everything Presence One (ESPHome)"
+      },
+      "sourceUrl": "https://raw.githubusercontent.com/mluckolson/public/main/hubitat/EverythingPresenceOne/ESPHome-EverythingPresenceOne.groovy"
     },
     {
       "id": "definition:1169a9f6115ca8696cdf",
@@ -24563,6 +24623,26 @@ window.IDENTITY_INDEX = {
         "name": "Samsung Tizen TV Control"
       },
       "sourceUrl": "https://raw.githubusercontent.com/hugoh/samsung-tizen-tv-control/main/hubitat/SamsungTizenTvControl.groovy"
+    },
+    {
+      "id": "definition:4b2140144c0c03ba2a16",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "Golden Designs Sauna (Tuya 3.5)",
+          "namespace": "chrismartino"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "chrismartino",
+        "communityUrl": "https://community.hubitat.com/t/release-golden-designs-sauna-local-control-tuya-3-5/168365",
+        "documentationUrl": "https://github.com/chrismartino/hubitat/tree/main/golden-designs-sauna",
+        "id": "manifest:b930f9b362daa729f508",
+        "manifestUrl": "https://raw.githubusercontent.com/chrismartino/hubitat/main/golden-designs-sauna/packageManifest.json",
+        "name": "Golden Designs Sauna (Local)"
+      },
+      "sourceUrl": "https://raw.githubusercontent.com/chrismartino/hubitat/main/golden-designs-sauna/SaunaDriver.groovy"
     },
     {
       "id": "definition:4b2822f24c3d3568408e",
@@ -45165,6 +45245,26 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://raw.githubusercontent.com/tomwpublic/hubitat_myLeviton/master/myLevitonSystem"
     },
     {
+      "id": "definition:c7f9e649cc3e76ebd653",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "SmartFilterPro Reset Button",
+          "namespace": "smartfilterpro"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Eric Hanfman",
+        "communityUrl": null,
+        "documentationUrl": null,
+        "id": "manifest:13662367cfd1a859628d",
+        "manifestUrl": "https://raw.githubusercontent.com/smartfilterpro/smartfilterpro-hubitat-app/main/packageManifest.json",
+        "name": "SmartFilterPro Thermostat Bridge"
+      },
+      "sourceUrl": "https://raw.githubusercontent.com/smartfilterpro/smartfilterpro-hubitat-app/v1.0.16/SmartFilterProResetButton.groovy"
+    },
+    {
       "id": "definition:c8135c2641fa92729daf",
       "identities": [
         {
@@ -50315,6 +50415,26 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://raw.githubusercontent.com/syepes/Hubitat/master/Drivers/Zipato/Zipato%20Mini%20RFID%20Keypad.groovy"
     },
     {
+      "id": "definition:e68e1a04ce3b7c2ae060",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "SmartFilterPro Status Sensor",
+          "namespace": "smartfilterpro"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Eric Hanfman",
+        "communityUrl": null,
+        "documentationUrl": null,
+        "id": "manifest:13662367cfd1a859628d",
+        "manifestUrl": "https://raw.githubusercontent.com/smartfilterpro/smartfilterpro-hubitat-app/main/packageManifest.json",
+        "name": "SmartFilterPro Thermostat Bridge"
+      },
+      "sourceUrl": "https://raw.githubusercontent.com/smartfilterpro/smartfilterpro-hubitat-app/v1.0.16/SmartFilterProResetStatus.groovy"
+    },
+    {
       "id": "definition:e6b7418fa171563a472f",
       "identities": [
         {
@@ -54063,5 +54183,5 @@ window.IDENTITY_INDEX = {
     "uploadsHubInventory": false
   },
   "schemaVersion": "1.0",
-  "snapshotGenerated": "2026-12-24T06:27:13Z"
+  "snapshotGenerated": "2026-12-25T06:34:02Z"
 };

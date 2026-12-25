@@ -1,9 +1,9 @@
 window.NETWORK_EVIDENCE = {
   "counts": {
     "BOTH": 191,
-    "CLOUD": 288,
-    "INSUFFICIENT": 329,
-    "LAN": 225
+    "CLOUD": 289,
+    "INSUFFICIENT": 330,
+    "LAN": 227
   },
   "dataset": "network-evidence-guide",
   "method": {
@@ -13,7 +13,7 @@ window.NETWORK_EVIDENCE = {
     "observed": "literal external hosts after a source definition and Hubitat LAN primitives found by bounded static analysis",
     "reviewed": "Automation Map dependency conclusions matched using its reviewed rules"
   },
-  "packageCount": 1033,
+  "packageCount": 1037,
   "packages": [
     {
       "author": "Jo Rhett",
@@ -6166,6 +6166,90 @@ window.NETWORK_EVIDENCE = {
         "cloudTag": false,
         "lanTag": true
       },
+      "description": "Connects an Everything Presence Lite directly to Hubitat, without Home Assistant: motion/occupancy, zones, tracked targets, target counts, light level and CO2. Works with every stock sensor variant. Requires a device without ESPHome API encryption.",
+      "documentationUrl": "https://github.com/mluckolson/public/blob/main/hubitat/EverythingPresenceLite/README.md",
+      "id": "hpm:67793327-9b9b-4618-8259-ffa5475ee0b2",
+      "manifestUrl": "https://raw.githubusercontent.com/mluckolson/public/main/hubitat/EverythingPresenceLite/packageManifest.json",
+      "name": "Everything Presence Lite (ESPHome)",
+      "observed": {
+        "externalHosts": [],
+        "lanPrimitives": [],
+        "sourceFilesAnalysed": 1,
+        "urlLiteralCount": 2
+      },
+      "reviewed": [
+        {
+          "dependencies": [
+            {
+              "class": "LOCAL_DEVICE",
+              "name": "ESPHome Node",
+              "runtimeCriticality": "RUNTIME",
+              "transport": "LAN_NATIVE_API"
+            }
+          ],
+          "documentation": [],
+          "id": "esphome",
+          "name": "ESPHome Integration",
+          "status": "VERIFIED_COMMUNITY"
+        }
+      ],
+      "tags": [
+        "LAN",
+        "Motion Control",
+        "Presence & Location"
+      ]
+    },
+    {
+      "author": "mluckolson",
+      "category": "Integrations",
+      "classification": "LAN",
+      "communityUrl": null,
+      "declared": {
+        "cloudTag": false,
+        "lanTag": true
+      },
+      "description": "Connects an Everything Presence One directly to Hubitat, without Home Assistant: motion/occupancy, PIR, mmWave, temperature, humidity, light level and CO2. Requires a device without ESPHome API encryption.",
+      "documentationUrl": "https://github.com/mluckolson/public/blob/main/hubitat/EverythingPresenceOne/README.md",
+      "id": "hpm:c466753e-4a0c-4e87-9bcf-0845c57314d8",
+      "manifestUrl": "https://raw.githubusercontent.com/mluckolson/public/main/hubitat/EverythingPresenceOne/packageManifest.json",
+      "name": "Everything Presence One (ESPHome)",
+      "observed": {
+        "externalHosts": [],
+        "lanPrimitives": [],
+        "sourceFilesAnalysed": 1,
+        "urlLiteralCount": 2
+      },
+      "reviewed": [
+        {
+          "dependencies": [
+            {
+              "class": "LOCAL_DEVICE",
+              "name": "ESPHome Node",
+              "runtimeCriticality": "RUNTIME",
+              "transport": "LAN_NATIVE_API"
+            }
+          ],
+          "documentation": [],
+          "id": "esphome",
+          "name": "ESPHome Integration",
+          "status": "VERIFIED_COMMUNITY"
+        }
+      ],
+      "tags": [
+        "LAN",
+        "Motion Control",
+        "Presence & Location"
+      ]
+    },
+    {
+      "author": "mluckolson",
+      "category": "Integrations",
+      "classification": "LAN",
+      "communityUrl": null,
+      "declared": {
+        "cloudTag": false,
+        "lanTag": true
+      },
       "description": "Connects an Everything Presence Pro directly to Hubitat, without Home Assistant: motion/occupancy, PIR, mmWave, zones, target counts, temperature, humidity, light level and relay. Requires a device without ESPHome API encryption.",
       "documentationUrl": "https://github.com/mluckolson/public/blob/main/hubitat/EverythingPresencePro/README.md",
       "id": "hpm:2ad6d13c-deb4-46fe-bb18-736acfd0fdd7",
@@ -8028,6 +8112,29 @@ window.NETWORK_EVIDENCE = {
       "tags": []
     },
     {
+      "author": "chrismartino",
+      "category": "Control",
+      "classification": "INSUFFICIENT",
+      "communityUrl": "https://community.hubitat.com/t/release-golden-designs-sauna-local-control-tuya-3-5/168365",
+      "declared": {
+        "cloudTag": false,
+        "lanTag": false
+      },
+      "description": "Local (no cloud) control of a Golden Designs sauna's heater and lights over Tuya protocol 3.5.",
+      "documentationUrl": "https://github.com/chrismartino/hubitat/tree/main/golden-designs-sauna",
+      "id": "manifest:b930f9b362daa729f508",
+      "manifestUrl": "https://raw.githubusercontent.com/chrismartino/hubitat/main/golden-designs-sauna/packageManifest.json",
+      "name": "Golden Designs Sauna (Local)",
+      "observed": {
+        "externalHosts": [],
+        "lanPrimitives": [],
+        "sourceFilesAnalysed": 1,
+        "urlLiteralCount": 2
+      },
+      "reviewed": [],
+      "tags": []
+    },
+    {
       "author": "Ricardo Nogueira Garcia",
       "category": "Integrations",
       "classification": "LAN",
@@ -9545,7 +9652,7 @@ window.NETWORK_EVIDENCE = {
           "SEND_HUB_COMMAND"
         ],
         "sourceFilesAnalysed": 1,
-        "urlLiteralCount": 5
+        "urlLiteralCount": 6
       },
       "reviewed": [],
       "tags": [
@@ -23350,6 +23457,35 @@ window.NETWORK_EVIDENCE = {
       ]
     },
     {
+      "author": "Eric Hanfman",
+      "category": "Integrations",
+      "classification": "CLOUD",
+      "communityUrl": null,
+      "declared": {
+        "cloudTag": true,
+        "lanTag": false
+      },
+      "description": "Tracks your thermostat's heating, cooling and fan runtime so SmartFilterPro knows when your air filter needs changing.",
+      "documentationUrl": null,
+      "id": "manifest:13662367cfd1a859628d",
+      "manifestUrl": "https://raw.githubusercontent.com/smartfilterpro/smartfilterpro-hubitat-app/main/packageManifest.json",
+      "name": "SmartFilterPro Thermostat Bridge",
+      "observed": {
+        "externalHosts": [
+          "51568b615cebbb736b16194a197c101f.cdn.bubble.io"
+        ],
+        "lanPrimitives": [],
+        "sourceFilesAnalysed": 3,
+        "urlLiteralCount": 14
+      },
+      "reviewed": [],
+      "tags": [
+        "Climate Control",
+        "Cloud",
+        "Monitoring"
+      ]
+    },
+    {
       "author": "craigde",
       "category": "Integrations",
       "classification": "CLOUD",
@@ -31104,5 +31240,5 @@ window.NETWORK_EVIDENCE = {
     }
   ],
   "schemaVersion": "1.0",
-  "snapshotGenerated": "2026-12-24T06:27:13Z"
+  "snapshotGenerated": "2026-12-25T06:34:02Z"
 };

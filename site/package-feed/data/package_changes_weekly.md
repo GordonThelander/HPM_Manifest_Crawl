@@ -1,9 +1,18 @@
 # HPM package changes - weekly digest
 
-Latest observation: `2026-12-24T06:27:13Z`.
+Latest observation: `2026-12-25T06:34:02Z`.
 
-**80 package change(s):** added 21, declared definitions changed 10, manifest changed 4, removed 1, restored 2, source location changed 7, updated 47
+**74 package change(s):** added 24, declared definitions changed 5, manifest changed 4, removed 1, source location changed 5, updated 42
 
+- [SmartFilterPro Thermostat Bridge: added.](https://raw.githubusercontent.com/smartfilterpro/smartfilterpro-hubitat-app/main/packageManifest.json)
+- [Moen FLO Device Manager: updated.](https://raw.githubusercontent.com/dacmanj/hubitat/main/MoenFloManager/packageManifest.json)
+- [MCP Rule Server: updated.](https://raw.githubusercontent.com/kingpanther13/Hubitat-local-MCP-server/main/packageManifest.json)
+- [LinknLink eMotion Ultra + IR Remotes: updated.](https://raw.githubusercontent.com/jercoates/Hubitat-Things/main/packageManifest-linknlink.json)
+- [Holmes Wemo Heater: updated.](https://raw.githubusercontent.com/brossow/hubitat-drivers/main/holmes-wemo-heater/packageManifest.json)
+- [Google Chromecast+: updated.](https://raw.githubusercontent.com/jpage4500/hubitat-drivers/master/google-chromecast-plus/packageManifest.json)
+- [Golden Designs Sauna (Local): added.](https://raw.githubusercontent.com/chrismartino/hubitat/main/golden-designs-sauna/packageManifest.json)
+- [Everything Presence One (ESPHome): added.](https://raw.githubusercontent.com/mluckolson/public/main/hubitat/EverythingPresenceOne/packageManifest.json)
+- [Everything Presence Lite (ESPHome): added.](https://raw.githubusercontent.com/mluckolson/public/main/hubitat/EverythingPresenceLite/packageManifest.json)
 - [Zooz Sensors Advanced Drivers: changed source location.](https://raw.githubusercontent.com/jtp10181/Hubitat/main/packageManifest/zooz-zen-sensors.json)
 - [MCP Rule Server: updated.](https://raw.githubusercontent.com/kingpanther13/Hubitat-local-MCP-server/main/packageManifest.json)
 - [LinknLink eMotion Ultra + IR Remotes: updated.](https://raw.githubusercontent.com/jercoates/Hubitat-Things/main/packageManifest-linknlink.json)
@@ -69,20 +78,5 @@ Latest observation: `2026-12-24T06:27:13Z`.
 - [BamBuddy/PrintBuddy Printers Driver: changed manifest location.](https://raw.githubusercontent.com/jc21/hubitat-bambuddy/main/packageManifest.json)
 - [Ambient Weather Station: updated.](https://raw.githubusercontent.com/KurtSanders/STAmbientWeather/master/hubitat/packageManifest.json)
 - [AirTouch 5 Drivers: changed manifest location.](https://raw.githubusercontent.com/jc21/hubitat-airtouch5/main/packageManifest.json)
-- [WeatherFlow: changed declared definitions.](https://www.drdsnell.com/projects/hubitat/drivers/WeatherFlow.json)
-- [WSM4Hubitat: changed declared definitions.](https://www.drdsnell.com/projects/hubitat/drivers/WSM4Hubitat.json)
-- [Third Reality Custom Drivers: updated.](https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/third_reality_custom_drivers_packaging/packageManifest.json)
-- [Superior Plus Propane: added.](https://raw.githubusercontent.com/jlupien/hubitat-drivers/master/superior-plus-propane/packageManifest.json)
-- [Sonos Advanced Controller: updated, changed source location.](https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json)
-- [MyFuelPortal Propane Integration: updated.](https://raw.githubusercontent.com/mpalermo73/hubitat/main/myfuelportal/packageManifest.json)
-- [MCP Rule Server: updated.](https://raw.githubusercontent.com/kingpanther13/Hubitat-local-MCP-server/main/packageManifest.json)
-- [Inovelli Drivers (Gen 2): updated, changed source location, changed declared definitions, was restored.](https://raw.githubusercontent.com/InovelliUSA/Hubitat/master/Drivers/driversG2.json)
-- [Hub Metric Graphing: updated.](https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Metric_Graphing/main/packageManifest.json)
-- [Hub Flow Builder: updated.](https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Flow_Builder/main/packageManifest.json)
-- [Hub Device Graphing: updated.](https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Device_Graphing/main/packageManifest.json)
-- [Hub Bulk Updater: updated.](https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Bulk_Updater/main/packageManifest.json)
-- [Hub Battery Monitor: updated.](https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Battery_Monitor/main/packageManifest.json)
-- [Blink Drivers: changed declared definitions.](https://www.drdsnell.com/projects/hubitat/drivers/BlinkManifest.json)
-- [Ambient Ecowitt Weather: changed declared definitions, was restored.](https://www.drdsnell.com/projects/hubitat/drivers/AmbientEcowittWeather.json)
 
 [Browse the complete changelog](https://github.com/GordonThelander/HPM_Manifest_Crawl/tree/main/site/package-feed)

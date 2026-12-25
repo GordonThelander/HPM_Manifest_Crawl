@@ -1,9 +1,9 @@
 # Registry validation report
 
-- Snapshot: `2026-12-24T06:27:13Z`
-- HPM repositories in master list: **236**
-- Repositories fetched successfully: **235**
-- Packages indexed: **1033**
+- Snapshot: `2026-12-25T06:34:02Z`
+- HPM repositories in master list: **238**
+- Repositories fetched successfully: **237**
+- Packages indexed: **1037**
 - Source-definition pass completed: **true**
 - Cache used: No - first/network run; 0 network fetches and zero cache hits.
 - Recorded fetch/parse errors: **13**
@@ -197,7 +197,7 @@ Maker API three-entry false-collision canary: **PASS** if neither `home-assistan
 
 ## G. Unrepresented packages
 
-Total packages not matched by any registry entry: **927**
+Total packages not matched by any registry entry: **929**
 
 Candidate subset below is limited to category `Integrations` or tags containing `LAN` or `Cloud`, as specified.
 
@@ -428,6 +428,7 @@ Candidate subset below is limited to category `Integrations` or tags containing 
 | Simon Burke (Scruffy-Sjb) | Secure SRT321 Thermostat | Integrations | ZWave, Climate Control, Temperature & Humidity | https://raw.githubusercontent.com/scruffy-sjb/Hubitat_HPM/main/repository.json |
 | Simon Burke (sburke781) | BoM Radar Images Data File | Integrations | Weather | https://raw.githubusercontent.com/sburke781/hubitat/master/BoMWeather/RadarImages/packageManifest.json |
 | Simon Burke (sburke781) | Unified Thermostat | Integrations | Climate Control, Temperature & Humidity, Cloud, LAN | https://raw.githubusercontent.com/sburke781/hubitat/master/UnifiedThermostat/packageManifest.json |
+| SmartFilterPro | SmartFilterPro Thermostat Bridge | Integrations | Climate Control, Cloud, Monitoring | https://raw.githubusercontent.com/smartfilterpro/smartfilterpro-hubitat-app/main/packageManifest.json |
 | Snell | Blink Drivers | Integrations | Cameras, Cloud, Misc. Devices, Monitoring, Safety & Security | https://www.drdsnell.com/projects/hubitat/drivers/BlinkManifest.json |
 | Snell | FireBoard | Integrations | Cloud, Monitoring, Temperature & Humidity | https://www.drdsnell.com/projects/hubitat/drivers/FireBoard.json |
 | Snell | Grizzl-ECharger | Integrations | Energy Monitoring, LAN, Misc. Devices, Monitoring, Vehicles & Transportation | https://www.drdsnell.com/projects/hubitat/drivers/Grizzl-EChargerManifest.json |
@@ -653,8 +654,8 @@ Candidate subset below is limited to category `Integrations` or tags containing 
 | E. Schema defects | 0 |
 | F1. Duplicate identifiers | 0 |
 | F2. Genuine overlap pairs | 6 |
-| G. Unrepresented packages | 927 |
-| G candidate subset | 420 |
+| G. Unrepresented packages | 929 |
+| G candidate subset | 421 |
 
 ## H. Enrichment summary
 
@@ -664,13 +665,13 @@ The source pass is static and non-executing. Observations are implementation fac
 
 | Measure | Count |
 | --- | --- |
-| Distinct source URLs | 2531 |
-| Source URLs fetched | 2521 |
+| Distinct source URLs | 2537 |
+| Source URLs fetched | 2527 |
 | Source URLs failed | 10 |
-| Components attempted | 2547 |
-| Components fetched | 2537 |
-| Literal definitions verified | 2526 |
-| Components with observations | 2391 |
+| Components attempted | 2553 |
+| Components fetched | 2543 |
+| Literal definitions verified | 2532 |
+| Components with observations | 2397 |
 
 ### Official Hubitat documentation pass
 
