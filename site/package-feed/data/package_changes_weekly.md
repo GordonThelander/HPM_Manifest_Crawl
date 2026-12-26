@@ -1,9 +1,14 @@
 # HPM package changes - weekly digest
 
-Latest observation: `2026-12-25T06:34:02Z`.
+Latest observation: `2026-12-26T06:19:03Z`.
 
-**74 package change(s):** added 24, declared definitions changed 5, manifest changed 4, removed 1, source location changed 5, updated 42
+**63 package change(s):** added 22, declared definitions changed 4, removed 1, source location changed 4, updated 37
 
+- [MCP Rule Server: updated.](https://raw.githubusercontent.com/kingpanther13/Hubitat-local-MCP-server/main/packageManifest.json)
+- [Life360+: updated.](https://raw.githubusercontent.com/jpage4500/hubitat-drivers/master/life360/packageManifest.json)
+- [Everything Presence Pro (ESPHome): updated.](https://raw.githubusercontent.com/mluckolson/public/main/hubitat/EverythingPresencePro/packageManifest.json)
+- [Everything Presence One (ESPHome): updated.](https://raw.githubusercontent.com/mluckolson/public/main/hubitat/EverythingPresenceOne/packageManifest.json)
+- [Everything Presence Lite (ESPHome): updated.](https://raw.githubusercontent.com/mluckolson/public/main/hubitat/EverythingPresenceLite/packageManifest.json)
 - [SmartFilterPro Thermostat Bridge: added.](https://raw.githubusercontent.com/smartfilterpro/smartfilterpro-hubitat-app/main/packageManifest.json)
 - [Moen FLO Device Manager: updated.](https://raw.githubusercontent.com/dacmanj/hubitat/main/MoenFloManager/packageManifest.json)
 - [MCP Rule Server: updated.](https://raw.githubusercontent.com/kingpanther13/Hubitat-local-MCP-server/main/packageManifest.json)
@@ -62,21 +67,5 @@ Latest observation: `2026-12-25T06:34:02Z`.
 - [Hub Inspector: updated.](https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/HubInspector/packageManifest.json)
 - [Holiday Lighting Plus: added.](https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Holiday%20Lighting%20Plus/packageManifest.json)
 - [Advanced Hue Hub Integration: updated.](https://raw.githubusercontent.com/apwelsh/hubitat/master/hue/packageManifest.json)
-- [iStore Heat Pump: changed manifest location.](https://raw.githubusercontent.com/jc21/hubitat-istore-heat-pump/main/packageManifest.json)
-- [Third Reality Custom Drivers: updated, changed source location, changed declared definitions.](https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/third_reality_custom_drivers_packaging/packageManifest.json)
-- [Rivian Connect: updated.](https://raw.githubusercontent.com/jlupien/hubitat-drivers/master/rivian-connect/packageManifest.json)
-- [Offsite Backup: changed manifest location.](https://raw.githubusercontent.com/jc21/hubitat-offsite-backup/main/packageManifest.json)
-- [Netatmo Weather Station: updated.](https://raw.githubusercontent.com/brossow/hubitat-drivers/main/netatmo-weather-station/packageManifest.json)
-- [Mitsubishi Comfort: updated.](https://raw.githubusercontent.com/jlupien/hubitat-drivers/master/mitsubishi-comfort/packageManifest.json)
-- [MCP Rule Server: updated.](https://raw.githubusercontent.com/kingpanther13/Hubitat-local-MCP-server/main/packageManifest.json)
-- [LIFX Light Manager: updated.](https://raw.githubusercontent.com/GordonThelander/hubitat-LIFX-Light-Manager/main/packageManifest.json)
-- [Hubitat MQTT Connection (Updated): added.](https://raw.githubusercontent.com/jc21/hubitat-mqtt-connection/main/packageManifest.json)
-- [Hub Inspector: updated.](https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/HubInspector/packageManifest.json)
-- [Holmes Wemo Heater: added.](https://raw.githubusercontent.com/brossow/hubitat-drivers/main/holmes-wemo-heater/packageManifest.json)
-- [Hatch Connect: updated.](https://raw.githubusercontent.com/jlupien/hubitat-drivers/master/hatch/packageManifest.json)
-- [Cync: updated.](https://raw.githubusercontent.com/jlupien/hubitat-drivers/master/cync/packageManifest.json)
-- [BamBuddy/PrintBuddy Printers Driver: changed manifest location.](https://raw.githubusercontent.com/jc21/hubitat-bambuddy/main/packageManifest.json)
-- [Ambient Weather Station: updated.](https://raw.githubusercontent.com/KurtSanders/STAmbientWeather/master/hubitat/packageManifest.json)
-- [AirTouch 5 Drivers: changed manifest location.](https://raw.githubusercontent.com/jc21/hubitat-airtouch5/main/packageManifest.json)
 
 [Browse the complete changelog](https://github.com/GordonThelander/HPM_Manifest_Crawl/tree/main/site/package-feed)

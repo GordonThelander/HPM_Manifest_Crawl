@@ -130925,7 +130925,7 @@
     {
       "apps": [
         {
-          "definitionLine": 67,
+          "definitionLine": 72,
           "definitionName": "Life360+",
           "definitionNamespace": "jpage4500",
           "manifestName": "Life360+",
@@ -130962,8 +130962,14 @@
               }
             },
             {
+              "evidence": "devices: \"capability.notification\", arriveMsg: \"text\", leaveMsg: \"text\", on: \"bool\"]",
+              "line": 41,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "notification"
+            },
+            {
               "evidence": "* - Community discussion: https://community.hubitat.com/t/release-life360/118544",
-              "line": 57,
+              "line": 62,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "community.hubitat.com",
@@ -130973,7 +130979,7 @@
             },
             {
               "evidence": "* https://github.com/jpage4500/hubitat-drivers/blob/master/life360/CHANGELOG.md",
-              "line": 60,
+              "line": 65,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "github.com",
@@ -130983,7 +130989,7 @@
             },
             {
               "evidence": "* NOTE: This is a re-write of Life360+, which was just a continuation of \"Life360 with States\" -> https://community.hubitat.com/t/release-life360-with-states-track-all-attributes-with-app-and-driver-also-supports-rm4-and-dashboards/18274",
-              "line": 62,
+              "line": 67,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "community.hubitat.com",
@@ -130993,7 +130999,7 @@
             },
             {
               "evidence": "importUrl: \"https://raw.githubusercontent.com/jpage4500/hubitat-drivers/master/life360/life360_app.groovy\",",
-              "line": 77,
+              "line": 82,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "raw.githubusercontent.com",
@@ -131003,25 +131009,31 @@
             },
             {
               "evidence": "mappings {",
-              "line": 91,
+              "line": 97,
               "type": "OAUTH_API_MAPPINGS",
               "value": true
             },
             {
               "evidence": "input(name: \"notifyDevices\", type: \"capability.notification\", title: \"Notify Device on Token Failure\", multiple: true, required: false, width: 6, description: \"Devices to notify when the Life360 access token appears expired/revoked. Useful ",
-              "line": 146,
+              "line": 152,
               "type": "CAPABILITY_REFERENCE",
               "value": "notification"
             },
             {
               "evidence": "input(name: \"placeAlertDevices\", type: \"capability.notification\", title: \"Notify Devices\", multiple: true, required: false, submitOnChange: true, width: 6)",
-              "line": 198,
+              "line": 204,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "notification"
+            },
+            {
+              "evidence": "input(name: prefix + \"devices\", type: \"capability.notification\", title: \"Notify Devices\", multiple: true, required: false, submitOnChange: true, width: 6)",
+              "line": 275,
               "type": "CAPABILITY_REFERENCE",
               "value": "notification"
             },
             {
               "evidence": "href name: \"myHref\", url: \"https://joe-page-software.gitbook.io/hubitat-dashboard/tiles/location-life360/life360+#configuration\", title: \"Step-by-step instructions\", style: \"external\", width: 6",
-              "line": 380,
+              "line": 452,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "joe-page-software.gitbook.io",
@@ -131031,85 +131043,85 @@
             },
             {
               "evidence": "createAccessToken()",
-              "line": 538,
+              "line": 619,
               "type": "OAUTH_ACCESS_TOKEN",
               "value": true
             },
             {
               "evidence": "httpGet(params) { response ->",
-              "line": 565,
+              "line": 646,
               "type": "HTTP_CALL",
               "value": "httpGet"
             },
             {
               "evidence": "asynchttpGet(\"handleUserSettingsResponse\", params)",
-              "line": 611,
+              "line": 692,
               "type": "HTTP_CALL",
               "value": "asynchttpGet"
             },
             {
               "evidence": "asynchttpPost(\"handleForceUpdateResponse\", params, [memberId: memberId])",
-              "line": 674,
+              "line": 755,
               "type": "HTTP_CALL",
               "value": "asynchttpPost"
             },
             {
               "evidence": "runIn(FORCE_UPDATE_FETCH_DELAY_SECS, \"fetchLocations\")",
-              "line": 706,
+              "line": 787,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "httpGet(params) {",
-              "line": 726,
+              "line": 807,
               "type": "HTTP_CALL",
               "value": "httpGet"
             },
             {
               "evidence": "httpGet(params) {",
-              "line": 757,
+              "line": 838,
               "type": "HTTP_CALL",
               "value": "httpGet"
             },
             {
               "evidence": "asynchttpGet(\"handleMembersResponse\", params, [periodic: periodic])",
-              "line": 790,
+              "line": 871,
               "type": "HTTP_CALL",
               "value": "asynchttpGet"
             },
             {
               "evidence": "asynchttpGet(\"handleMemberLocationResponse\", params, [memberId: memberId, ctx: ctx, etagSent: tag, sentMs: startMs])",
-              "line": 928,
+              "line": 1009,
               "type": "HTTP_CALL",
               "value": "asynchttpGet"
             },
             {
               "evidence": "// the latter's unschedule() would otherwise cancel the reminder job notify arms.",
-              "line": 1033,
+              "line": 1114,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "// the latter's unschedule() would otherwise cancel the reminder job notify arms.",
-              "line": 1128,
+              "line": 1209,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule(\"sendTokenExpiryReminder\")",
-              "line": 1170,
+              "line": 1251,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(delaySecs, \"sendTokenExpiryReminder\")",
-              "line": 1174,
+              "line": 1255,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "// - https://github.com/pnbruckner/life360/blob/master/life360/const.py#L7",
-              "line": 1215,
+              "line": 1296,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "github.com",
@@ -131119,7 +131131,7 @@
             },
             {
               "evidence": "// - https://github.com/pnbruckner/life360/blob/master/life360/api.py#L46",
-              "line": 1216,
+              "line": 1297,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "github.com",
@@ -131129,7 +131141,7 @@
             },
             {
               "evidence": "\"<div style='margin:0 -16px;color:#ffffff;font-weight: bold;background-color:#8652ff;padding-top: 10px;padding-bottom: 10px;border: 1px solid #000000;box-shadow: 2px 3px #8B8F8F;border-radius: 10px'><image style='padding: 0px 10px 0px 10px;",
-              "line": 1248,
+              "line": 1329,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "raw.githubusercontent.com",
@@ -131139,169 +131151,169 @@
             },
             {
               "evidence": "subscribe(location, 'systemStart', initialize)",
-              "line": 1300,
+              "line": 1381,
               "type": "EVENT_SUBSCRIPTION",
               "value": true
             },
             {
               "evidence": "unschedule(\"sendTokenExpiryReminder\") // clear any pending repeat reminder",
-              "line": 1315,
+              "line": 1396,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "getChildDevices()?.each { dev ->",
-              "line": 1346,
+              "line": 1428,
               "type": "CHILD_DEVICE_ACCESS",
               "value": true
             },
             {
               "evidence": "removeChildDevices(getChildDevices())",
-              "line": 1356,
+              "line": 1438,
               "type": "CHILD_DEVICE_ACCESS",
               "value": true
             },
             {
               "evidence": "// Full clean rebuild: no-arg unschedule() clears every job, including the fast timer; the next slow tick restarts it for movers.",
-              "line": 1374,
+              "line": 1456,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule()",
-              "line": 1375,
+              "line": 1457,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "// Re-arm the repeat reminder JOB if the token is flagged expired — unschedule() above killed",
-              "line": 1378,
+              "line": 1460,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "schedulePlaceFlush() // re-arm held Place Alerts, also killed by unschedule()",
-              "line": 1382,
+              "line": 1464,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "schedule(cronForSecs(baseSecs), handleSlowTimer)",
-              "line": 1394,
+              "line": 1476,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "getChildDevices()?.each { dev -> try { dev.clearTimingStats() } catch (ignored) {} }",
-              "line": 1422,
+              "line": 1504,
               "type": "CHILD_DEVICE_ACCESS",
               "value": true
             },
             {
               "evidence": "getChildDevices()?.each { dev -> // driver rows, summed over every member device",
-              "line": 1435,
+              "line": 1517,
               "type": "CHILD_DEVICE_ACCESS",
               "value": true
             },
             {
               "evidence": "unschedule(\"handleFastTimer\")",
-              "line": 1477,
+              "line": 1559,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "schedule(cronForSecs(dyn), handleFastTimer)",
-              "line": 1478,
+              "line": 1560,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule(\"handleFastTimer\")",
-              "line": 1483,
+              "line": 1565,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "asynchttpGet(\"handleTokenProbeResponse\", params)",
-              "line": 1581,
+              "line": 1663,
               "type": "HTTP_CALL",
               "value": "asynchttpGet"
             },
             {
               "evidence": "unschedule(\"sendTokenExpiryReminder\")",
-              "line": 1602,
+              "line": 1684,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "* can reuse it for orphan pruning instead of walking getChildDevices() a second time.",
-              "line": 1641,
+              "line": 1723,
               "type": "CHILD_DEVICE_ACCESS",
               "value": true
             },
             {
               "evidence": "// hoist getChildDevices() once — avoids O(N²) hub device-list walks",
-              "line": 1647,
+              "line": 1729,
               "type": "CHILD_DEVICE_ACCESS",
               "value": true
             },
             {
               "evidence": "Map childMap = getChildDevices().collectEntries { [it.deviceNetworkId, it] }",
-              "line": 1648,
+              "line": 1730,
               "type": "CHILD_DEVICE_ACCESS",
               "value": true
             },
             {
               "evidence": "addChildDevice(\"jpage4500\", \"Life360+ Driver\", externalId, null, [\"name\": \"Life360 - ${memberName}\", isComponent: false])",
-              "line": 1661,
+              "line": 1743,
               "type": "CHILD_DEVICE_CREATE",
               "value": true
             },
             {
               "evidence": "Map childMap = createChildDevices() ?: getChildDevices().collectEntries { [it.deviceNetworkId, it] }",
-              "line": 1682,
+              "line": 1764,
               "type": "CHILD_DEVICE_ACCESS",
               "value": true
             },
             {
               "evidence": "* unschedule() cancels every job.",
-              "line": 1934,
+              "line": 2048,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(secs, \"flushPlaceAlerts\")",
-              "line": 1940,
+              "line": 2054,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule(\"flushPlaceAlerts\")",
-              "line": 2039,
+              "line": 2365,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "httpGet(params) { response ->",
-              "line": 2069,
+              "line": 2395,
               "type": "HTTP_CALL",
               "value": "httpGet"
             },
             {
               "evidence": "asynchttpGet(\"handlePlacesResponse\", params)",
-              "line": 2101,
+              "line": 2427,
               "type": "HTTP_CALL",
               "value": "asynchttpGet"
             },
             {
               "evidence": "getChildDevices().each { dev ->",
-              "line": 2275,
+              "line": 2601,
               "type": "CHILD_DEVICE_ACCESS",
               "value": true
             },
             {
               "evidence": "<link rel=\"stylesheet\" href=\"https://unpkg.com/leaflet@1.9.4/dist/leaflet.css\"",
-              "line": 2353,
+              "line": 2679,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "unpkg.com",
@@ -131311,7 +131323,7 @@
             },
             {
               "evidence": "<script src=\"https://unpkg.com/leaflet@1.9.4/dist/leaflet.js\"",
-              "line": 2355,
+              "line": 2681,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "unpkg.com",
@@ -131321,7 +131333,7 @@
             },
             {
               "evidence": "L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {",
-              "line": 2366,
+              "line": 2692,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "tile.openstreetmap.org",
@@ -131331,7 +131343,7 @@
             },
             {
               "evidence": "attribution: '&copy; <a href=\"https://www.openstreetmap.org/copyright\">OpenStreetMap</a>'",
-              "line": 2368,
+              "line": 2694,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "www.openstreetmap.org",
@@ -131341,7 +131353,7 @@
             },
             {
               "evidence": "<script async defer src=\"https://maps.googleapis.com/maps/api/js?key=${apiKey}&libraries=marker&callback=initMap&v=weekly\"></script>",
-              "line": 2482,
+              "line": 2808,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "maps.googleapis.com",
@@ -131350,9 +131362,9 @@
               }
             }
           ],
-          "sourceBytes": 125711,
+          "sourceBytes": 142877,
           "sourceFetched": true,
-          "sourceSha256": "d74f8ff73f363437d3a457c9c24787c7ed34d8c1945a4e9ad6ec8b387882f3b6",
+          "sourceSha256": "81ab358fb3293d35642ac6c7b1555ee33f45a215934e4a0e28b78871ac2e45bc",
           "sourceUrl": "https://raw.githubusercontent.com/jpage4500/hubitat-drivers/master/life360/life360_app.groovy"
         }
       ],
@@ -131487,7 +131499,7 @@
       "tags": [
         "Presence & Location"
       ],
-      "version": "5.3.0"
+      "version": "5.4.0"
     },
     {
       "apps": [
@@ -324731,7 +324743,7 @@
       "repoName": "kingpanther13",
       "repoUrl": "https://raw.githubusercontent.com/kingpanther13/Hubitat-local-MCP-server/main/repository.json",
       "tags": [],
-      "version": "6.2.0"
+      "version": "6.2.1"
     },
     {
       "apps": [],
@@ -360276,12 +360288,12 @@
       "author": "mluckolson",
       "category": "Integrations",
       "communityLink": null,
-      "dateReleased": "2026-12-24",
+      "dateReleased": "2026-12-25",
       "description": "Connects an Everything Presence Lite directly to Hubitat, without Home Assistant: motion/occupancy, zones, tracked targets, target counts, light level and CO2. Works with every stock sensor variant. Requires a device without ESPHome API encryption.",
       "documentationLink": "https://github.com/mluckolson/public/blob/main/hubitat/EverythingPresenceLite/README.md",
       "drivers": [
         {
-          "definitionLine": 79,
+          "definitionLine": 84,
           "definitionName": "ESPHome Everything Presence Lite",
           "definitionNamespace": "mluckolson",
           "manifestName": "ESPHome Everything Presence Lite",
@@ -360289,7 +360301,7 @@
           "observations": [
             {
               "evidence": "* https://github.com/EverythingSmartHome/everything-presence-lite",
-              "line": 13,
+              "line": 14,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "github.com",
@@ -360299,7 +360311,7 @@
             },
             {
               "evidence": "importUrl: 'https://raw.githubusercontent.com/mluckolson/public/main/hubitat/EverythingPresenceLite/ESPHome-EverythingPresenceLite.groovy',",
-              "line": 83,
+              "line": 88,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "raw.githubusercontent.com",
@@ -360309,14 +360321,14 @@
             },
             {
               "evidence": "if (logEnable) { runIn(1800, 'logsOff') }",
-              "line": 167,
+              "line": 174,
               "type": "SCHEDULING",
               "value": true
             }
           ],
-          "sourceBytes": 14553,
+          "sourceBytes": 15832,
           "sourceFetched": true,
-          "sourceSha256": "47494295dac675f1b5068ccba301c28fd6a808a8d6242c01d176d66b41f20a32",
+          "sourceSha256": "a2d6ff6253bed8d73c0a30a460796e4543018530e3d0fc94a3a1070600301509",
           "sourceUrl": "https://raw.githubusercontent.com/mluckolson/public/main/hubitat/EverythingPresenceLite/ESPHome-EverythingPresenceLite.groovy"
         }
       ],
@@ -360332,19 +360344,19 @@
         "Motion Control",
         "LAN"
       ],
-      "version": "1.0"
+      "version": "0.9.2"
     },
     {
       "apps": [],
       "author": "mluckolson",
       "category": "Integrations",
       "communityLink": null,
-      "dateReleased": "2026-12-24",
+      "dateReleased": "2026-12-25",
       "description": "Connects an Everything Presence One directly to Hubitat, without Home Assistant: motion/occupancy, PIR, mmWave, temperature, humidity, light level and CO2. Requires a device without ESPHome API encryption.",
       "documentationLink": "https://github.com/mluckolson/public/blob/main/hubitat/EverythingPresenceOne/README.md",
       "drivers": [
         {
-          "definitionLine": 61,
+          "definitionLine": 66,
           "definitionName": "ESPHome Everything Presence One",
           "definitionNamespace": "mluckolson",
           "manifestName": "ESPHome Everything Presence One",
@@ -360352,7 +360364,7 @@
           "observations": [
             {
               "evidence": "* https://github.com/EverythingSmartHome/everything-presence-one",
-              "line": 13,
+              "line": 14,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "github.com",
@@ -360362,7 +360374,7 @@
             },
             {
               "evidence": "importUrl: 'https://raw.githubusercontent.com/mluckolson/public/main/hubitat/EverythingPresenceOne/ESPHome-EverythingPresenceOne.groovy',",
-              "line": 65,
+              "line": 70,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "raw.githubusercontent.com",
@@ -360372,14 +360384,14 @@
             },
             {
               "evidence": "if (logEnable) { runIn(1800, 'logsOff') }",
-              "line": 139,
+              "line": 146,
               "type": "SCHEDULING",
               "value": true
             }
           ],
-          "sourceBytes": 13317,
+          "sourceBytes": 14607,
           "sourceFetched": true,
-          "sourceSha256": "eea1efa560fc2b73c335bb1a06f643988ac8abb263916e40f94a120d3b7f2b40",
+          "sourceSha256": "787056d66f98ef04e718b54eaf34d45f4097198a3206027657b9ffcf54bff122",
           "sourceUrl": "https://raw.githubusercontent.com/mluckolson/public/main/hubitat/EverythingPresenceOne/ESPHome-EverythingPresenceOne.groovy"
         }
       ],
@@ -360395,19 +360407,19 @@
         "Motion Control",
         "LAN"
       ],
-      "version": "1.0"
+      "version": "0.9.2"
     },
     {
       "apps": [],
       "author": "mluckolson",
       "category": "Integrations",
       "communityLink": null,
-      "dateReleased": "2026-11-28",
+      "dateReleased": "2026-12-25",
       "description": "Connects an Everything Presence Pro directly to Hubitat, without Home Assistant: motion/occupancy, PIR, mmWave, zones, target counts, temperature, humidity, light level and relay. Requires a device without ESPHome API encryption.",
       "documentationLink": "https://github.com/mluckolson/public/blob/main/hubitat/EverythingPresencePro/README.md",
       "drivers": [
         {
-          "definitionLine": 75,
+          "definitionLine": 80,
           "definitionName": "ESPHome Everything Presence Pro",
           "definitionNamespace": "mluckolson",
           "manifestName": "ESPHome Everything Presence Pro",
@@ -360415,7 +360427,7 @@
           "observations": [
             {
               "evidence": "* https://github.com/EverythingSmartHome/everything-presence-pro",
-              "line": 15,
+              "line": 16,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "github.com",
@@ -360425,7 +360437,7 @@
             },
             {
               "evidence": "importUrl: 'https://raw.githubusercontent.com/mluckolson/public/main/hubitat/EverythingPresencePro/ESPHome-EverythingPresencePro.groovy',",
-              "line": 79,
+              "line": 84,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "raw.githubusercontent.com",
@@ -360435,14 +360447,14 @@
             },
             {
               "evidence": "if (logEnable) { runIn(1800, 'logsOff') }",
-              "line": 166,
+              "line": 173,
               "type": "SCHEDULING",
               "value": true
             }
           ],
-          "sourceBytes": 15276,
+          "sourceBytes": 16634,
           "sourceFetched": true,
-          "sourceSha256": "940e660300e5aac9a30ade7804ab218fd726ed15c2dd34f3853951b45d83393d",
+          "sourceSha256": "28271377042a64827309afad6cd4d8fde9a977fe50d0636b6303a99ba04c4a35",
           "sourceUrl": "https://raw.githubusercontent.com/mluckolson/public/main/hubitat/EverythingPresencePro/ESPHome-EverythingPresencePro.groovy"
         }
       ],
@@ -360458,7 +360470,7 @@
         "Motion Control",
         "LAN"
       ],
-      "version": "1.1"
+      "version": "0.9.2"
     },
     {
       "apps": [
@@ -391629,7 +391641,7 @@
   "repositoriesFetched": 237,
   "repositoryCount": 238,
   "schemaVersion": "1",
-  "snapshotGenerated": "2026-12-25T06:34:02Z",
+  "snapshotGenerated": "2026-12-26T06:19:03Z",
   "source": "https://raw.githubusercontent.com/HubitatCommunity/hubitat-packagerepositories/master/repositories.json",
   "sourceAnalysisVersion": "1",
   "sourcePassCompleted": true,

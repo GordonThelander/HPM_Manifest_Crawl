@@ -13070,6 +13070,20 @@ window.CONTRIBUTOR_ACTIVITY = {
           "packageId": "hpm:4a095de5-dab8-4462-9c15-0910b0a2dd3c",
           "packageName": "Google Chromecast+",
           "summary": "Google Chromecast+: updated."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:39ff254e2441312dfda26468",
+          "observedAt": "2026-12-26T06:19:03Z",
+          "observedCommit": null,
+          "packageId": "hpm:7562796d-dd9f-42d1-a2ce-cd8caaf1533e",
+          "packageName": "Life360+",
+          "summary": "Life360+: updated."
         }
       ],
       "appCount": 8,
@@ -13088,7 +13102,7 @@ window.CONTRIBUTOR_ACTIVITY = {
       "driverCount": 14,
       "id": "contributor:c440e7a82b5d4f2be238",
       "name": "Joe Page",
-      "observedActivityCount": 26,
+      "observedActivityCount": 27,
       "packages": [
         {
           "appCount": 1,
@@ -13205,7 +13219,7 @@ window.CONTRIBUTOR_ACTIVITY = {
           "name": "Life360+",
           "publisherDate": "2023-05-08",
           "repositoryUrl": "https://raw.githubusercontent.com/jpage4500/hubitat-drivers/master/repository.json",
-          "version": "5.3.0"
+          "version": "5.4.0"
         },
         {
           "appCount": 1,
@@ -25953,6 +25967,48 @@ window.CONTRIBUTOR_ACTIVITY = {
           "packageId": "hpm:c466753e-4a0c-4e87-9bcf-0845c57314d8",
           "packageName": "Everything Presence One (ESPHome)",
           "summary": "Everything Presence One (ESPHome): added."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:4ddb64d6c5e9a45271f59a06",
+          "observedAt": "2026-12-26T06:19:03Z",
+          "observedCommit": null,
+          "packageId": "hpm:67793327-9b9b-4618-8259-ffa5475ee0b2",
+          "packageName": "Everything Presence Lite (ESPHome)",
+          "summary": "Everything Presence Lite (ESPHome): updated."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:5e9256b88c5b5588691fcfa3",
+          "observedAt": "2026-12-26T06:19:03Z",
+          "observedCommit": null,
+          "packageId": "hpm:c466753e-4a0c-4e87-9bcf-0845c57314d8",
+          "packageName": "Everything Presence One (ESPHome)",
+          "summary": "Everything Presence One (ESPHome): updated."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:782783e6160e6da5769df236",
+          "observedAt": "2026-12-26T06:19:03Z",
+          "observedCommit": null,
+          "packageId": "hpm:2ad6d13c-deb4-46fe-bb18-736acfd0fdd7",
+          "packageName": "Everything Presence Pro (ESPHome)",
+          "summary": "Everything Presence Pro (ESPHome): updated."
         }
       ],
       "appCount": 0,
@@ -25967,7 +26023,7 @@ window.CONTRIBUTOR_ACTIVITY = {
       "driverCount": 3,
       "id": "contributor:89f4ec76e24f3c63d866",
       "name": "mluckolson",
-      "observedActivityCount": 3,
+      "observedActivityCount": 6,
       "packages": [
         {
           "appCount": 0,
@@ -25978,9 +26034,9 @@ window.CONTRIBUTOR_ACTIVITY = {
           "id": "hpm:67793327-9b9b-4618-8259-ffa5475ee0b2",
           "manifestUrl": "https://raw.githubusercontent.com/mluckolson/public/main/hubitat/EverythingPresenceLite/packageManifest.json",
           "name": "Everything Presence Lite (ESPHome)",
-          "publisherDate": "2026-12-24",
+          "publisherDate": "2026-12-25",
           "repositoryUrl": "https://raw.githubusercontent.com/mluckolson/public/main/hubitat/repository.json",
-          "version": "1.0"
+          "version": "0.9.2"
         },
         {
           "appCount": 0,
@@ -25991,9 +26047,9 @@ window.CONTRIBUTOR_ACTIVITY = {
           "id": "hpm:c466753e-4a0c-4e87-9bcf-0845c57314d8",
           "manifestUrl": "https://raw.githubusercontent.com/mluckolson/public/main/hubitat/EverythingPresenceOne/packageManifest.json",
           "name": "Everything Presence One (ESPHome)",
-          "publisherDate": "2026-12-24",
+          "publisherDate": "2026-12-25",
           "repositoryUrl": "https://raw.githubusercontent.com/mluckolson/public/main/hubitat/repository.json",
-          "version": "1.0"
+          "version": "0.9.2"
         },
         {
           "appCount": 0,
@@ -26004,9 +26060,9 @@ window.CONTRIBUTOR_ACTIVITY = {
           "id": "hpm:2ad6d13c-deb4-46fe-bb18-736acfd0fdd7",
           "manifestUrl": "https://raw.githubusercontent.com/mluckolson/public/main/hubitat/EverythingPresencePro/packageManifest.json",
           "name": "Everything Presence Pro (ESPHome)",
-          "publisherDate": "2026-11-28",
+          "publisherDate": "2026-12-25",
           "repositoryUrl": "https://raw.githubusercontent.com/mluckolson/public/main/hubitat/repository.json",
-          "version": "1.1"
+          "version": "0.9.2"
         }
       ]
     },
@@ -33536,6 +33592,20 @@ window.CONTRIBUTOR_ACTIVITY = {
           "packageId": "manifest:7afca99889f23291349b",
           "packageName": "MCP Rule Server",
           "summary": "MCP Rule Server: updated."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:7f7735245bb5649d9b5880b7",
+          "observedAt": "2026-12-26T06:19:03Z",
+          "observedCommit": null,
+          "packageId": "manifest:7afca99889f23291349b",
+          "packageName": "MCP Rule Server",
+          "summary": "MCP Rule Server: updated."
         }
       ],
       "appCount": 2,
@@ -33550,7 +33620,7 @@ window.CONTRIBUTOR_ACTIVITY = {
       "driverCount": 0,
       "id": "contributor:d39995a25b561fdfb85a",
       "name": "kingpanther13",
-      "observedActivityCount": 74,
+      "observedActivityCount": 75,
       "packages": [
         {
           "appCount": 2,
@@ -33563,7 +33633,7 @@ window.CONTRIBUTOR_ACTIVITY = {
           "name": "MCP Rule Server",
           "publisherDate": "2026-12-25",
           "repositoryUrl": "https://raw.githubusercontent.com/kingpanther13/Hubitat-local-MCP-server/main/repository.json",
-          "version": "6.2.0"
+          "version": "6.2.1"
         }
       ]
     },
@@ -37109,10 +37179,10 @@ window.CONTRIBUTOR_ACTIVITY = {
   "currentPackageCount": 1037,
   "dataset": "contributor-activity",
   "history": {
-    "attributedEventCount": 1255,
-    "eventCount": 1253,
+    "attributedEventCount": 1260,
+    "eventCount": 1258,
     "firstObservedAt": "2026-08-13T08:50:24Z",
-    "lastObservedAt": "2026-12-25T06:34:02Z"
+    "lastObservedAt": "2026-12-26T06:19:03Z"
   },
   "method": {
     "aliases": "not merged without explicit reviewed evidence",
@@ -37126,7 +37196,7 @@ window.CONTRIBUTOR_ACTIVITY = {
   "observedContributorCount": 287,
   "rankedPackageCount": 1035,
   "schemaVersion": "1.0",
-  "snapshotGenerated": "2026-12-25T06:34:02Z",
+  "snapshotGenerated": "2026-12-26T06:19:03Z",
   "sources": {
     "changes": "package_changes.json",
     "definitions": "definitions.json",
