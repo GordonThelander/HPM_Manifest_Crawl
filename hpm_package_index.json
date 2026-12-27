@@ -66,7 +66,7 @@
       "url": "https://raw.githubusercontent.com/lgkahn/hubitat/master/stg814v4.groovey"
     }
   ],
-  "packageCount": 1037,
+  "packageCount": 1040,
   "packages": [
     {
       "apps": [],
@@ -72988,7 +72988,7 @@
       "author": "Gordon Thelander",
       "category": "Integrations",
       "communityLink": "https://community.hubitat.com/t/release-orbit-b-hyve/168100",
-      "dateReleased": "2026-12-13",
+      "dateReleased": "2026-12-26",
       "description": "Controls Orbit b-hyve irrigation timers through the b-hyve cloud, with one Valve and Switch device per zone and live state over a websocket. Drivers only, no app. Reports battery voltage, signal and rain delay, and corrects missed state every 15 minutes.",
       "documentationLink": "https://github.com/GordonThelander/hubitat-bhyve/blob/main/README.md",
       "drivers": [
@@ -73011,7 +73011,7 @@
             },
             {
               "evidence": "private String apiHost() { \"https://api.orbitbhyve.com\" }",
-              "line": 44,
+              "line": 47,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "api.orbitbhyve.com",
@@ -73021,128 +73021,128 @@
             },
             {
               "evidence": "if (logEnable) runIn(1800, \"logsOff\")",
-              "line": 54,
+              "line": 57,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule()",
-              "line": 64,
+              "line": 67,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runEvery15Minutes(\"watchdog\")",
-              "line": 75,
+              "line": 78,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "try { interfaces.webSocket.close() } catch (e) { }",
-              "line": 93,
+              "line": 96,
               "type": "WEBSOCKET_INTERFACE",
               "value": true
             },
             {
               "evidence": "httpPost([",
-              "line": 102,
+              "line": 105,
               "type": "HTTP_CALL",
               "value": "httpPost"
             },
             {
               "evidence": "httpGet([",
-              "line": 133,
+              "line": 136,
               "type": "HTTP_CALL",
               "value": "httpGet"
             },
             {
               "evidence": "def child = addChildDevice(\"gordonthelander\", \"B-hyve Zone\", dni,",
-              "line": 317,
+              "line": 323,
               "type": "CHILD_DEVICE_CREATE",
               "value": true
             },
             {
               "evidence": "getChildDevices().each { deleteChildDevice(it.deviceNetworkId) }",
-              "line": 329,
+              "line": 335,
               "type": "CHILD_DEVICE_ACCESS",
               "value": true
             },
             {
               "evidence": "interfaces.webSocket.connect(wsHost(),",
-              "line": 342,
+              "line": 348,
               "type": "WEBSOCKET_INTERFACE",
               "value": true
             },
             {
               "evidence": "interfaces.webSocket.sendMessage(JsonOutput.toJson([event: \"app_connection\", orbit_session_token: state.token]))",
-              "line": 359,
+              "line": 365,
               "type": "WEBSOCKET_INTERFACE",
               "value": true
             },
             {
               "evidence": "runIn(25, \"wsPing\")",
-              "line": 361,
+              "line": 367,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(3, \"flushPending\")",
-              "line": 362,
+              "line": 368,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(6, \"refresh\")",
-              "line": 365,
+              "line": 371,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "interfaces.webSocket.sendMessage(JsonOutput.toJson([event: \"ping\"]))",
-              "line": 382,
+              "line": 388,
               "type": "WEBSOCKET_INTERFACE",
               "value": true
             },
             {
               "evidence": "runIn(25, \"wsPing\")",
-              "line": 383,
+              "line": 389,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule(\"wsPing\")",
-              "line": 391,
+              "line": 397,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule(\"wsReconnect\")",
-              "line": 392,
-              "type": "SCHEDULING",
-              "value": true
-            },
-            {
-              "evidence": "runIn(wait, \"wsReconnect\")",
               "line": 398,
               "type": "SCHEDULING",
               "value": true
             },
             {
+              "evidence": "runIn(wait, \"wsReconnect\")",
+              "line": 404,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
               "evidence": "getChildDevices().each { c ->",
-              "line": 492,
+              "line": 498,
               "type": "CHILD_DEVICE_ACCESS",
               "value": true
             },
             {
               "evidence": "interfaces.webSocket.sendMessage(JsonOutput.toJson(payload))",
-              "line": 607,
+              "line": 613,
               "type": "WEBSOCKET_INTERFACE",
               "value": true
             }
           ],
-          "sourceBytes": 24462,
+          "sourceBytes": 25010,
           "sourceFetched": true,
-          "sourceSha256": "78b67bca482edd0c4d2fe73b25fc663712ab6598f8e3ecb8644c3a19b095fe7d",
+          "sourceSha256": "f0e3bd7ba51109f7c2406cbc7af92c5d91dc4020c9c7edad1f70d6e94fb8a1e0",
           "sourceUrl": "https://raw.githubusercontent.com/GordonThelander/hubitat-bhyve/main/drivers/B_hyve_Connector_Driver.groovy"
         },
         {
@@ -73181,7 +73181,7 @@
         "Valves",
         "Cloud"
       ],
-      "version": "1.0.3"
+      "version": "1.0.4"
     },
     {
       "apps": [
@@ -143967,7 +143967,7 @@
       ],
       "manifestFetched": true,
       "manifestUrl": "https://raw.githubusercontent.com/kurtsanders/Hubitat-Ecovacs-GOAT-Mower/main/packageManifest.json",
-      "packageId": null,
+      "packageId": "5c4643f1-889f-402c-8724-d858ff8162a4",
       "packageName": "Ecovacs GOAT A3000 Mower (Home Assistant WebSocket)",
       "repoAuthor": "Kurt Sanders",
       "repoName": "Kurt Sanders (kurtsanders)",
@@ -144079,6 +144079,415 @@
         "Tools & Utilities"
       ],
       "version": "0.1.6"
+    },
+    {
+      "apps": [
+        {
+          "definitionLine": 24,
+          "definitionName": "HA Alexa Devices Manager",
+          "definitionNamespace": "kurtsanders",
+          "manifestName": "HA Alexa Devices Manager",
+          "manifestNamespace": "kurtsanders",
+          "observations": [
+            {
+              "evidence": "* http://www.apache.org/licenses/LICENSE-2.0",
+              "line": 9,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "www.apache.org",
+                "scheme": "http",
+                "url": "http://www.apache.org/licenses/LICENSE-2.0"
+              }
+            },
+            {
+              "evidence": "runIn(1800, \"logsOff\")",
+              "line": 50,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "return \"http://${cleanHost}:${port}\"",
+              "line": 321,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "${cleanhost",
+                "scheme": "http",
+                "url": "http://${cleanHost"
+              }
+            },
+            {
+              "evidence": "httpGet(params) { resp ->",
+              "line": 395,
+              "type": "HTTP_CALL",
+              "value": "httpGet"
+            },
+            {
+              "evidence": "httpPost([",
+              "line": 445,
+              "type": "HTTP_CALL",
+              "value": "httpPost"
+            },
+            {
+              "evidence": "uri: \"http://127.0.0.1:8080\",",
+              "line": 446,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "127.0.0.1",
+                "scheme": "http",
+                "url": "http://127.0.0.1:8080"
+              }
+            },
+            {
+              "evidence": "runIn(1800, \"logsOff\")",
+              "line": 480,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(\"logsOff\")",
+              "line": 482,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule()",
+              "line": 488,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "uri: \"http://127.0.0.1:8080\",",
+              "line": 497,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "127.0.0.1",
+                "scheme": "http",
+                "url": "http://127.0.0.1:8080"
+              }
+            },
+            {
+              "evidence": "httpPost(params) { resp ->",
+              "line": 508,
+              "type": "HTTP_CALL",
+              "value": "httpPost"
+            },
+            {
+              "evidence": "bridge = addChildDevice(\"kurtsanders\", \"HA Alexa Devices Bridge\", dni, [",
+              "line": 539,
+              "type": "CHILD_DEVICE_CREATE",
+              "value": true
+            },
+            {
+              "evidence": "bridge.getChildDevices()?.each { child ->",
+              "line": 564,
+              "type": "CHILD_DEVICE_ACCESS",
+              "value": true
+            },
+            {
+              "evidence": "bridge?.getChildDevices()?.each { child ->",
+              "line": 579,
+              "type": "CHILD_DEVICE_ACCESS",
+              "value": true
+            },
+            {
+              "evidence": "httpPost(params) { resp ->",
+              "line": 765,
+              "type": "HTTP_CALL",
+              "value": "httpPost"
+            },
+            {
+              "evidence": "asynchttpGet(\"handleTestConnResponse\", params, [base: base, hasToken: (token ? true : false)])",
+              "line": 827,
+              "type": "HTTP_CALL",
+              "value": "asynchttpGet"
+            },
+            {
+              "evidence": "asynchttpGet(\"handleScriptCheckResponse\", params, [base: base, scriptEntity: scriptEntity, slug: slug])",
+              "line": 848,
+              "type": "HTTP_CALL",
+              "value": "asynchttpGet"
+            },
+            {
+              "evidence": "asynchttpPost(\"handleAlexaCheckResponse\", params)",
+              "line": 949,
+              "type": "HTTP_CALL",
+              "value": "asynchttpPost"
+            },
+            {
+              "evidence": "asynchttpPost(\"handleTemplateExportResponse\", params)",
+              "line": 1045,
+              "type": "HTTP_CALL",
+              "value": "asynchttpPost"
+            },
+            {
+              "evidence": "bridge.getChildDevices()?.each { child ->",
+              "line": 1139,
+              "type": "CHILD_DEVICE_ACCESS",
+              "value": true
+            }
+          ],
+          "sourceBytes": 52522,
+          "sourceFetched": true,
+          "sourceSha256": "3723325421f0b0ca09c1f66346ebbc492e88762bf2bcc378c6e0232e0ea2721e",
+          "sourceUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/refs/heads/master/resources/apps/HA%20Alexa%20Devices%20Bridge/HA_Alexa_Devices_Manager.groovy"
+        }
+      ],
+      "author": "Kurt Sanders",
+      "category": "Integrations",
+      "communityLink": null,
+      "dateReleased": "2026-12-27",
+      "description": "Local-first, cookie-free Alexa TTS, announcements, voice commands, info skills, sounds, sequence commands, volume control, and physical Do Not Disturb sync for Hubitat Elevation via Home Assistant's native alexa_devices integration. Automatically verifies HA and installs/updates its 7-mode bridge script [v1.2.0] with zero manual YAML required.",
+      "documentationLink": "https://github.com/KurtSanders/HubitatPackages/blob/master/resources/apps/HA%20Alexa%20Devices%20Bridge/README.md",
+      "drivers": [
+        {
+          "definitionLine": 16,
+          "definitionName": "HA Alexa Devices Bridge",
+          "definitionNamespace": "kurtsanders",
+          "manifestName": "HA Alexa Devices Bridge",
+          "manifestNamespace": "kurtsanders",
+          "observations": [
+            {
+              "evidence": "* http://www.apache.org/licenses/LICENSE-2.0",
+              "line": 9,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "www.apache.org",
+                "scheme": "http",
+                "url": "http://www.apache.org/licenses/LICENSE-2.0"
+              }
+            },
+            {
+              "evidence": "input \"haBaseUrl\", \"string\", title: \"Home Assistant Base URL\", defaultValue: \"http://10.0.0.87:8123\", required: true",
+              "line": 40,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "10.0.0.87",
+                "scheme": "http",
+                "url": "http://10.0.0.87:8123"
+              }
+            },
+            {
+              "evidence": "unschedule()",
+              "line": 64,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(\"reconnectWebSocket\")",
+              "line": 69,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(\"pollStates\")",
+              "line": 70,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(1800, \"logsOff\")",
+              "line": 73,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(\"logsOff\")",
+              "line": 75,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "if (pollMin == 5) runEvery5Minutes(\"pollStates\")",
+              "line": 81,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "else if (pollMin == 15) runEvery15Minutes(\"pollStates\")",
+              "line": 82,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "else if (pollMin == 30) runEvery30Minutes(\"pollStates\")",
+              "line": 83,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "if (settings?.logEnable) log.debug \"${device.displayName}: Refreshed (${getChildDevices()?.size() ?: 0} child speakers)\"",
+              "line": 104,
+              "type": "CHILD_DEVICE_ACCESS",
+              "value": true
+            },
+            {
+              "evidence": "int count = getChildDevices()?.size() ?: 0",
+              "line": 119,
+              "type": "CHILD_DEVICE_ACCESS",
+              "value": true
+            },
+            {
+              "evidence": "getChildDevices()?.each { child ->",
+              "line": 151,
+              "type": "CHILD_DEVICE_ACCESS",
+              "value": true
+            },
+            {
+              "evidence": "interfaces.webSocket.close()",
+              "line": 181,
+              "type": "WEBSOCKET_INTERFACE",
+              "value": true
+            },
+            {
+              "evidence": "interfaces.webSocket.connect(wsUrl, pingInterval: 30)",
+              "line": 187,
+              "type": "WEBSOCKET_INTERFACE",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(\"reconnectWebSocket\")",
+              "line": 196,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "interfaces.webSocket.close()",
+              "line": 198,
+              "type": "WEBSOCKET_INTERFACE",
+              "value": true
+            },
+            {
+              "evidence": "runIn(delaySec, \"reconnectWebSocket\")",
+              "line": 212,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "interfaces.webSocket.sendMessage(JsonOutput.toJson([",
+              "line": 237,
+              "type": "WEBSOCKET_INTERFACE",
+              "value": true
+            },
+            {
+              "evidence": "interfaces.webSocket.sendMessage(JsonOutput.toJson(subMsg))",
+              "line": 275,
+              "type": "WEBSOCKET_INTERFACE",
+              "value": true
+            },
+            {
+              "evidence": "asynchttpGet(\"handleStatesPollResponse\", params)",
+              "line": 333,
+              "type": "HTTP_CALL",
+              "value": "asynchttpGet"
+            },
+            {
+              "evidence": "child = addChildDevice(\"kurtsanders\", \"HA Alexa Devices Child\", dni, [",
+              "line": 418,
+              "type": "CHILD_DEVICE_CREATE",
+              "value": true
+            },
+            {
+              "evidence": "httpGet([uri: \"http://127.0.0.1:8080\", path: path, contentType: \"text/plain\", timeout: 10]) { resp ->",
+              "line": 447,
+              "type": "HTTP_CALL",
+              "value": "httpGet"
+            },
+            {
+              "evidence": "httpGet([uri: \"http://127.0.0.1:8080\", path: path, contentType: \"text/plain\", timeout: 10]) { resp ->",
+              "line": 447,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "127.0.0.1",
+                "scheme": "http",
+                "url": "http://127.0.0.1:8080"
+              }
+            },
+            {
+              "evidence": "getChildDevices()?.each { child ->",
+              "line": 550,
+              "type": "CHILD_DEVICE_ACCESS",
+              "value": true
+            },
+            {
+              "evidence": "getChildDevices()?.each { child ->",
+              "line": 569,
+              "type": "CHILD_DEVICE_ACCESS",
+              "value": true
+            },
+            {
+              "evidence": "asynchttpPost(\"handleHaScriptResponse\", params, [action: actionLabel, entity_id: payload.entity_id, slug: slug])",
+              "line": 613,
+              "type": "HTTP_CALL",
+              "value": "asynchttpPost"
+            }
+          ],
+          "sourceBytes": 24453,
+          "sourceFetched": true,
+          "sourceSha256": "4bfe7c1d4c33906dc5873167cf077f7e64b6870b03199b9317f12150f9692dae",
+          "sourceUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/refs/heads/master/resources/apps/HA%20Alexa%20Devices%20Bridge/HA_Alexa_Devices_Bridge.groovy"
+        },
+        {
+          "definitionLine": 44,
+          "definitionName": "HA Alexa Devices Child",
+          "definitionNamespace": "kurtsanders",
+          "manifestName": "HA Alexa Devices Child",
+          "manifestNamespace": "kurtsanders",
+          "observations": [
+            {
+              "evidence": "* http://www.apache.org/licenses/LICENSE-2.0",
+              "line": 9,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "www.apache.org",
+                "scheme": "http",
+                "url": "http://www.apache.org/licenses/LICENSE-2.0"
+              }
+            },
+            {
+              "evidence": "if (settings?.logEnable) runIn(1800, \"logsOff\")",
+              "line": 139,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(2, \"restoreVolumeDelayed\", [data: [vol: rVol]])",
+              "line": 211,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(2, \"restoreVolumeDelayed\", [data: [vol: (restoreVolume as Integer)]])",
+              "line": 306,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "if (prevVol != null) runIn(3, \"restoreVolumeDelayed\", [data: [vol: prevVol]])",
+              "line": 543,
+              "type": "SCHEDULING",
+              "value": true
+            }
+          ],
+          "sourceBytes": 24887,
+          "sourceFetched": true,
+          "sourceSha256": "b2267f932447aa43de558120050a0abb5abb376b77b49257c0c56a5f4a560e8d",
+          "sourceUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/refs/heads/master/resources/apps/HA%20Alexa%20Devices%20Bridge/HA_Alexa_Devices_Child.groovy"
+        }
+      ],
+      "manifestFetched": true,
+      "manifestUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/refs/heads/master/resources/apps/HA%20Alexa%20Devices%20Bridge/packageManifest.json",
+      "packageId": "a6b3c801-2d47-4f0e-8b1c-6d7e0f1a2b3c",
+      "packageName": "HA Alexa Devices Bridge",
+      "repoAuthor": "Kurt Sanders",
+      "repoName": "Kurt Sanders (kurtsanders)",
+      "repoUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/master/repository.json",
+      "tags": [
+        "Integrations",
+        "Notifications",
+        "Voice Assistants",
+        "LAN"
+      ],
+      "version": "1.3.0"
     },
     {
       "apps": [
@@ -314088,8 +314497,8 @@
       "author": "hubitrep",
       "category": "Control",
       "communityLink": null,
-      "dateReleased": "2026-12-05",
-      "description": "Zigbee drivers for Sinopé devices; pick the ones you need: SW2500ZB switch, DM2500ZB dimmer, TH1300ZB / TH1320ZB-04 floor thermostat, VA422xZB water valve with optional flow sensor.",
+      "dateReleased": "2026-12-26",
+      "description": "Zigbee drivers for Sinopé devices; pick the ones you need: SW2500ZB switch, DM2500ZB dimmer, TH1123ZB / TH1124ZB line-voltage thermostat, TH1300ZB / TH1320ZB-04 floor thermostat, VA422xZB water valve with optional flow sensor.",
       "documentationLink": "https://github.com/hubitrep/hubitat/tree/main/sinope",
       "drivers": [
         {
@@ -314253,12 +314662,6 @@
             },
             {
               "evidence": "cmds += zigbee.readAttribute(0x0002, 0x0000) // device temperature",
-              "line": 260,
-              "type": "ZIGBEE_API_REFERENCE",
-              "value": true
-            },
-            {
-              "evidence": "cmds += zigbee.readAttribute(0x0702, 0x0000) // energy (Wh)",
               "line": 261,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
@@ -314372,9 +314775,9 @@
               "value": true
             }
           ],
-          "sourceBytes": 31122,
+          "sourceBytes": 31148,
           "sourceFetched": true,
-          "sourceSha256": "6313403f02c3fd37fa208ff727ef31f6cd1bcbdb75786a4cf01936543fa5eba2",
+          "sourceSha256": "ee81c169c4c3b636be2116c114836ed44620b6d6a8a226b5e8cc1a5b6e7bcc92",
           "sourceUrl": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/sinope/Sinope_SW2500ZB.groovy"
         },
         {
@@ -314550,12 +314953,6 @@
             },
             {
               "evidence": "cmds += zigbee.readAttribute(0x0002, 0x0000) // device temperature",
-              "line": 273,
-              "type": "ZIGBEE_API_REFERENCE",
-              "value": true
-            },
-            {
-              "evidence": "cmds += zigbee.readAttribute(0x0702, 0x0000) // energy (Wh)",
               "line": 274,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
@@ -314705,13 +315102,438 @@
               "value": true
             }
           ],
-          "sourceBytes": 36493,
+          "sourceBytes": 36519,
           "sourceFetched": true,
-          "sourceSha256": "064a2e93a3c70f864350e9b4fecbf2d33c3899855973090b733bf017152a1db6",
+          "sourceSha256": "b2ae77667620fd71f6837e5a5830e58b2a27a4e4906165a742106ad81b130214",
           "sourceUrl": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/sinope/Sinope_DM2500ZB.groovy"
         },
         {
           "definitionLine": 37,
+          "definitionName": "Sinope Thermostat (TH112xZB)",
+          "definitionNamespace": "hubitrep",
+          "manifestName": "Sinope Thermostat (TH112xZB)",
+          "manifestNamespace": "hubitrep",
+          "observations": [
+            {
+              "evidence": "* Source: https://github.com/sacua/SinopeDriverHubitat/blob/main/drivers/TH112xZB_Sinope_Hubitat.groovy",
+              "line": 6,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "github.com",
+                "scheme": "https",
+                "url": "https://github.com/sacua/SinopeDriverHubitat/blob/main/drivers/TH112xZB_Sinope_Hubitat.groovy"
+              }
+            },
+            {
+              "evidence": "* Source: https://github.com/erilaj/hubitat/blob/main/drivers/Sinope/erilaj-Sinope-TH1300ZB.groovy",
+              "line": 7,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "github.com",
+                "scheme": "https",
+                "url": "https://github.com/erilaj/hubitat/blob/main/drivers/Sinope/erilaj-Sinope-TH1300ZB.groovy"
+              }
+            },
+            {
+              "evidence": "* http://www.apache.org/licenses/LICENSE-2.0",
+              "line": 12,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "www.apache.org",
+                "scheme": "http",
+                "url": "http://www.apache.org/licenses/LICENSE-2.0"
+              }
+            },
+            {
+              "evidence": "importUrl: \"https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/sinope/Sinope_TH112xZB.groovy\"",
+              "line": 43,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "raw.githubusercontent.com",
+                "scheme": "https",
+                "url": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/sinope/Sinope_TH112xZB.groovy"
+              }
+            },
+            {
+              "evidence": "unschedule()",
+              "line": 136,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "// unschedule() also cancels a setpoint still in its 500 ms debounce; re-arm it so the command isn't lost.",
+              "line": 137,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(10, 'refreshClockTime')",
+              "line": 145,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(120, 'refreshMaxPower') // after the scale read below, which waits behind the reporting setup",
+              "line": 146,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.configureReporting(0x0201, 0x0000, 0x29, 30, 580, (int) (prefMinTempChange ?: 50)) // local temperature",
+              "line": 150,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.configureReporting(0x0201, 0x0008, 0x20, 59, 590, (int) (prefMinPIChange ?: 5)) // PI heating demand",
+              "line": 151,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.configureReporting(0x0201, 0x0012, 0x29, 15, 3600, 40) // occupied heating setpoint",
+              "line": 152,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.configureReporting(0x0201, 0x001C, 0x30, 1, 3600) // system mode",
+              "line": 153,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "if (isG2Model()) cmds += zigbee.configureReporting(0x0204, 0x0001, 0x30, 1, 0) // keypad lockout (change-of-value only, 1s debounce)",
+              "line": 155,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.configureReporting(0x0702, 0x0000, 0x25, 1800, 3600, (int) (prefMinEnergyChange ?: 10)) // Energy reading",
+              "line": 157,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.configureReporting(0x0B04, 0x050B, 0x29, 30, 600, 100) // measured active power (W)",
+              "line": 160,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0x0B04, constElectricalScaleAttrs.keySet() as List<Integer>)",
+              "line": 163,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0xFF01, 0x0003, [mfgCode: '0x119C']) // firmware number",
+              "line": 164,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0xFF01, 0x0004, [mfgCode: '0x119C']) // firmware version",
+              "line": 165,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.writeAttribute(0x0204, 0x0000, 0x30, 0) // Wr °C on thermostat display",
+              "line": 169,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.writeAttribute(0x0204, 0x0000, 0x30, 1) // Wr °F on thermostat display",
+              "line": 171,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "runIn(1, 'setBacklightMode')",
+              "line": 175,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(1, 'setSecondTempDisplay')",
+              "line": 178,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.writeAttribute(0xFF01, 0x0114, 0x30, 0x0001, [mfgCode: '0x119C'])",
+              "line": 183,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.writeAttribute(0xFF01, 0x0114, 0x30, 0x0000, [mfgCode: '0x119C'])",
+              "line": 186,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.writeAttribute(0xFF01, 0x0011, 0x21, 10800, [mfgCode: '0x119C']) // 3 hour timeout",
+              "line": 191,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.writeAttribute(0xFF01, 0x0011, 0x21, 12, [mfgCode: '0x119C'])",
+              "line": 194,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.writeAttribute(0x0201, 0x0015, 0x29, setpointLimitCelsius100(prefMinHeatingSetpoint as BigDecimal))",
+              "line": 198,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.writeAttribute(0x0201, 0x0016, 0x29, setpointLimitCelsius100(prefMaxHeatingSetpoint as BigDecimal))",
+              "line": 201,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.writeAttribute(0x0201, 0x0401, 0x21, cycleAttr, [mfgCode: '0x119C'])",
+              "line": 207,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "runIn(1800, 'logsOff')",
+              "line": 212,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0x0201, 0x0000) // Read Local Temperature",
+              "line": 222,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0x0201, 0x0008) // Read PI Heating State",
+              "line": 223,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0x0201, 0x0012) // Read Heat Setpoint",
+              "line": 224,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0x0201, 0x001C) // Read System Mode",
+              "line": 225,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0x0204, 0x0000) // Read Temperature Display Mode",
+              "line": 226,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0x0204, 0x0001) // Read Keypad Lockout",
+              "line": 227,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0x0702, 0x0000) // Read energy delivered",
+              "line": 228,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0x0B04, constElectricalScaleAttrs.keySet() as List<Integer>)",
+              "line": 230,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0x0B04, 0x050D) // Read highest power delivered",
+              "line": 232,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0x0B04, 0x050B) // Read thermostat Active power",
+              "line": 233,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0xFF01, 0x0119, [mfgCode: '0x119C']) // Read connected load",
+              "line": 234,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "runIn(10, 'refreshClockTime')",
+              "line": 250,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(12, 'refreshMaxPower')",
+              "line": 251,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.writeAttribute(0x0201, 0x001C, 0x30, 04)",
+              "line": 278,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0x0201, 0x001C)",
+              "line": 279,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.writeAttribute(0x0201, 0x001C, 0x30, 0)",
+              "line": 288,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0x0201, 0x001C)",
+              "line": 289,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "unschedule('applyHeatingSetpoint')",
+              "line": 327,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.writeAttribute(0x0201, 0x0012, 0x29, celsius100)",
+              "line": 349,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0x0201, 0x0012)",
+              "line": 350,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "Map descMap = zigbee.parseDescriptionAsMap(description)",
+              "line": 386,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.writeAttribute(0xFF01, 0x0020, 0x23, currentTimeToDisplay, [mfgCode: '0x119C'])",
+              "line": 637,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.writeAttribute(0xFF01, 0x0071, 0x28, (int) 0, [mfgCode: '0x119C'])",
+              "line": 646,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.writeAttribute(0xFF01, 0x0072, 0x20, (int) Integer.parseInt((prefDynamicRatingPI ?: '255') as String), [mfgCode: '0x119C'])",
+              "line": 647,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.writeAttribute(0xFF01, 0x0071, 0x28, (int) -128, [mfgCode: '0x119C'])",
+              "line": 650,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.writeAttribute(0xFF01, 0x0072, 0x20, (int) 255, [mfgCode: '0x119C'])",
+              "line": 651,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.writeAttribute(0xFF01, 0x0073, 0x20, (int) 255, [mfgCode: '0x119C'])",
+              "line": 652,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.writeAttribute(0x0204, 0x0001, 0x30, 0x01)",
+              "line": 667,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.writeAttribute(0x0204, 0x0001, 0x30, 0x00)",
+              "line": 671,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.writeAttribute(0xFF01, 0x0010, 0x29, outdoorTempDevice, [mfgCode: '0x119C'])",
+              "line": 700,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.writeAttribute(0x0201, 0x0402, 0x30, backlightModeAttr, [mfgCode: '0x119C'])",
+              "line": 715,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "runIn(3*3600, 'refreshClockTime')",
+              "line": 724,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0x0B04, 0x050D) // highest power delivered",
+              "line": 729,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "runIn(12*3600, 'refreshMaxPower')",
+              "line": 731,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.writeAttribute(0xFF01, 0x0012, 0x30, secondDisplaySetting, [mfgCode: '0x119C'])",
+              "line": 741,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "sendHubCommand(hubAction)",
+              "line": 831,
+              "type": "SEND_HUB_COMMAND",
+              "value": true
+            }
+          ],
+          "sourceBytes": 38407,
+          "sourceFetched": true,
+          "sourceSha256": "898d0d366f506267a54d5380ed7c60d68761b0ff8e78d07b64d8308d24a605cb",
+          "sourceUrl": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/sinope/Sinope_TH112xZB.groovy"
+        },
+        {
+          "definitionLine": 38,
           "definitionName": "Sinope Floor Thermostat (TH13X0ZB)",
           "definitionNamespace": "hubitrep",
           "manifestName": "Sinope Floor Thermostat (TH13X0ZB)",
@@ -314769,7 +315591,7 @@
             },
             {
               "evidence": "importUrl: \"https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/sinope/Sinope_TH13X0ZB.groovy\"",
-              "line": 43,
+              "line": 44,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "raw.githubusercontent.com",
@@ -314779,494 +315601,488 @@
             },
             {
               "evidence": "unschedule()",
-              "line": 146,
-              "type": "SCHEDULING",
-              "value": true
-            },
-            {
-              "evidence": "// unschedule() also cancels a setpoint still in its 500 ms debounce; re-arm it so the command isn't lost.",
               "line": 147,
               "type": "SCHEDULING",
               "value": true
             },
             {
+              "evidence": "// unschedule() also cancels a setpoint still in its 500 ms debounce; re-arm it so the command isn't lost.",
+              "line": 148,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
               "evidence": "runIn(1, 'refreshSecondTemp') // the cancelled floor/room read, if one was pending",
-              "line": 149,
+              "line": 150,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(10, 'refreshClockTime')",
-              "line": 156,
-              "type": "SCHEDULING",
-              "value": true
-            },
-            {
-              "evidence": "runIn(12, 'refreshMaxPower')",
               "line": 157,
               "type": "SCHEDULING",
               "value": true
             },
             {
-              "evidence": "cmds += zigbee.configureReporting(0x0201, 0x0000, 0x29, 30, 580, (int) (prefMinTempChange ?: 50)) // local temperature",
-              "line": 160,
-              "type": "ZIGBEE_API_REFERENCE",
+              "evidence": "runIn(12, 'refreshMaxPower')",
+              "line": 158,
+              "type": "SCHEDULING",
               "value": true
             },
             {
-              "evidence": "cmds += zigbee.configureReporting(0x0201, 0x0008, 0x20, 59, 590, (int) (prefMinPIChange ?: 5)) // PI heating demand",
+              "evidence": "cmds += zigbee.configureReporting(0x0201, 0x0000, 0x29, 30, 580, (int) (prefMinTempChange ?: 50)) // local temperature",
               "line": 161,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
-              "evidence": "cmds += zigbee.configureReporting(0x0201, 0x0012, 0x29, 15, 3600, 40) // occupied heating setpoint",
+              "evidence": "cmds += zigbee.configureReporting(0x0201, 0x0008, 0x20, 59, 590, (int) (prefMinPIChange ?: 5)) // PI heating demand",
               "line": 162,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
-              "evidence": "cmds += zigbee.configureReporting(0x0204, 0x0000, 0x30, 1, 0) // temperature display mode (change-of-value only, 1s debounce)",
+              "evidence": "cmds += zigbee.configureReporting(0x0201, 0x0012, 0x29, 15, 3600, 40) // occupied heating setpoint",
               "line": 163,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
-              "evidence": "cmds += zigbee.configureReporting(0x0204, 0x0001, 0x30, 1, 0) // keypad lockout (change-of-value only, 1s debounce)",
+              "evidence": "cmds += zigbee.configureReporting(0x0201, 0x001C, 0x30, 1, 3600) // system mode",
               "line": 164,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
-              "evidence": "cmds += zigbee.configureReporting(0x0702, 0x0000, 0x25, 59, 1799, (int) (prefMinEnergyChange ?: 10)) // Energy reading",
-              "line": 165,
-              "type": "ZIGBEE_API_REFERENCE",
-              "value": true
-            },
-            {
-              "evidence": "cmds += zigbee.configureReporting(0xFF01, 0x0115, 0x30, 10, 3600, 1, [mfgCode: '0x119C']) // gfci status",
-              "line": 166,
-              "type": "ZIGBEE_API_REFERENCE",
-              "value": true
-            },
-            {
-              "evidence": "cmds += zigbee.configureReporting(0xFF01, 0x010C, 0x30, 10, 3600, 1, [mfgCode: '0x119C']) // floor limit status",
+              "evidence": "cmds += zigbee.configureReporting(0x0702, 0x0000, 0x25, 1800, 3600, (int) (prefMinEnergyChange ?: 10)) // Energy reading",
               "line": 167,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
-              "evidence": "cmds += zigbee.configureReporting(0xFF01, 0x0200, 0x1b, 10, 3600, 0x60, [mfgCode: '0x119C']) // device status bitmap — watch bits 5 (floor) + 6 (temp)",
+              "evidence": "cmds += zigbee.configureReporting(0xFF01, 0x0115, 0x30, 10, 3600, 1, [mfgCode: '0x119C']) // gfci status",
               "line": 168,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
-              "evidence": "cmds += zigbee.readAttribute(0xFF01, 0x0003, [mfgCode: '0x119C']) // firmware number",
+              "evidence": "cmds += zigbee.configureReporting(0xFF01, 0x010C, 0x30, 10, 3600, 1, [mfgCode: '0x119C']) // floor limit status",
+              "line": 169,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.configureReporting(0xFF01, 0x0200, 0x1b, 10, 3600, 0x60, [mfgCode: '0x119C']) // device status bitmap — watch bits 5 (floor) + 6 (temp)",
               "line": 170,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
+              "evidence": "cmds += zigbee.readAttribute(0xFF01, 0x0003, [mfgCode: '0x119C']) // firmware number",
+              "line": 172,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
               "evidence": "cmds += zigbee.readAttribute(0xFF01, 0x0004, [mfgCode: '0x119C']) // firmware version",
-              "line": 171,
+              "line": 173,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "cmds += zigbee.writeAttribute(0x0204, 0x0000, 0x30, 0) // Wr °C on thermostat display",
-              "line": 175,
-              "type": "ZIGBEE_API_REFERENCE",
-              "value": true
-            },
-            {
-              "evidence": "cmds += zigbee.writeAttribute(0x0204, 0x0000, 0x30, 1) // Wr °F on thermostat display",
               "line": 177,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
+              "evidence": "cmds += zigbee.writeAttribute(0x0204, 0x0000, 0x30, 1) // Wr °F on thermostat display",
+              "line": 179,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
               "evidence": "runIn(1, 'setBacklightMode')",
-              "line": 181,
+              "line": 183,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(1, 'setSecondTempDisplay')",
-              "line": 184,
+              "line": 186,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "cmds += zigbee.writeAttribute(0xFF01, 0x0114, 0x30, 0x0001, [mfgCode: '0x119C'])",
-              "line": 189,
+              "line": 191,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "cmds += zigbee.writeAttribute(0xFF01, 0x0114, 0x30, 0x0000, [mfgCode: '0x119C'])",
-              "line": 192,
+              "line": 194,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "cmds += zigbee.writeAttribute(0xFF01, 0x0011, 0x21, 10800, [mfgCode: '0x119C']) // 3 hour timeout",
-              "line": 197,
+              "line": 199,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "cmds += zigbee.writeAttribute(0xFF01, 0x0011, 0x21, 12, [mfgCode: '0x119C'])",
-              "line": 200,
+              "line": 202,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "cmds += zigbee.writeAttribute(0xFF01, 0x0105, 0x30, 0x0001, [mfgCode: '0x119C'])",
-              "line": 207,
+              "line": 209,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "cmds += zigbee.writeAttribute(0xFF01, 0x0105, 0x30, 0x0002, [mfgCode: '0x119C'])",
-              "line": 210,
+              "line": 212,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "cmds += zigbee.writeAttribute(0xFF01, 0x010B, 0x30, 0x0001, [mfgCode: '0x119C'])",
-              "line": 216,
+              "line": 218,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "cmds += zigbee.writeAttribute(0xFF01, 0x010B, 0x30, 0x0000, [mfgCode: '0x119C'])",
-              "line": 219,
+              "line": 221,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "cmds += zigbee.writeAttribute(0xFF01, 0x0108, 0x29, maxAirTemperatureValue, [mfgCode: '0x119C'])",
-              "line": 233,
+              "line": 235,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "cmds += zigbee.writeAttribute(0xFF01, 0x0108, 0x29, 0x8000, [mfgCode: '0x119C'])",
-              "line": 236,
+              "line": 238,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "cmds += zigbee.writeAttribute(0xFF01, 0x0109, 0x29, floorLimitMinValue, [mfgCode: '0x119C'])",
-              "line": 249,
-              "type": "ZIGBEE_API_REFERENCE",
-              "value": true
-            },
-            {
-              "evidence": "cmds += zigbee.writeAttribute(0xFF01, 0x0109, 0x29, 0x8000, [mfgCode: '0x119C'])",
               "line": 251,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
+              "evidence": "cmds += zigbee.writeAttribute(0xFF01, 0x0109, 0x29, 0x8000, [mfgCode: '0x119C'])",
+              "line": 253,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
               "evidence": "cmds += zigbee.writeAttribute(0xFF01, 0x010A, 0x29, floorLimitMaxValue, [mfgCode: '0x119C'])",
-              "line": 264,
+              "line": 266,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "cmds += zigbee.writeAttribute(0xFF01, 0x010A, 0x29, 0x8000, [mfgCode: '0x119C'])",
-              "line": 267,
+              "line": 269,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "cmds += zigbee.writeAttribute(0x0201, 0x0015, 0x29, minSetpoint)",
-              "line": 275,
+              "line": 277,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "cmds += zigbee.writeAttribute(0x0201, 0x0016, 0x29, maxSetpoint)",
-              "line": 282,
+              "line": 284,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "cmds += zigbee.writeAttribute(0x0201, 0x0401, 0x21, cycleAttr, [mfgCode: '0x119C'])",
-              "line": 288,
+              "line": 290,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "cmds += zigbee.writeAttribute(0x0201, 0x0010, 0x28, calibTenths)",
-              "line": 298,
+              "line": 300,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "runIn(1800, 'logsOff')",
-              "line": 302,
+              "line": 304,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "cmds += zigbee.readAttribute(0x0201, 0x0000) // Read Local Temperature",
-              "line": 312,
-              "type": "ZIGBEE_API_REFERENCE",
-              "value": true
-            },
-            {
-              "evidence": "cmds += zigbee.readAttribute(0x0201, 0x0008) // Read PI Heating State",
-              "line": 313,
-              "type": "ZIGBEE_API_REFERENCE",
-              "value": true
-            },
-            {
-              "evidence": "cmds += zigbee.readAttribute(0x0201, 0x0012) // Read Heat Setpoint",
               "line": 314,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
-              "evidence": "cmds += zigbee.readAttribute(0x0201, 0x001C) // Read System Mode",
+              "evidence": "cmds += zigbee.readAttribute(0x0201, 0x0008) // Read PI Heating State",
               "line": 315,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
-              "evidence": "cmds += zigbee.readAttribute(0x0204, 0x0000) // Read Temperature Display Mode",
+              "evidence": "cmds += zigbee.readAttribute(0x0201, 0x0012) // Read Heat Setpoint",
               "line": 316,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
-              "evidence": "cmds += zigbee.readAttribute(0x0204, 0x0001) // Read Keypad Lockout",
+              "evidence": "cmds += zigbee.readAttribute(0x0201, 0x001C) // Read System Mode",
               "line": 317,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
-              "evidence": "cmds += zigbee.readAttribute(0x0702, 0x0000) // Read energy delivered",
+              "evidence": "cmds += zigbee.readAttribute(0x0204, 0x0000) // Read Temperature Display Mode",
               "line": 318,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
-              "evidence": "cmds += zigbee.readAttribute(0x0B04, 0x050D) // Read highest power delivered",
+              "evidence": "cmds += zigbee.readAttribute(0x0204, 0x0001) // Read Keypad Lockout",
               "line": 319,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
-              "evidence": "cmds += zigbee.readAttribute(0x0B04, 0x050B) // Read thermostat Active power",
+              "evidence": "cmds += zigbee.readAttribute(0x0702, 0x0000) // Read energy delivered",
               "line": 320,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
-              "evidence": "cmds += zigbee.readAttribute(0x0201, 0x0010) // Read local temperature calibration",
+              "evidence": "cmds += zigbee.readAttribute(0x0B04, 0x050D) // Read highest power delivered",
               "line": 321,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
-              "evidence": "cmds += zigbee.readAttribute(0xFF01, 0x0107, [mfgCode: '0x119C']) // Read floor temperature",
+              "evidence": "cmds += zigbee.readAttribute(0x0B04, 0x050B) // Read thermostat Active power",
               "line": 322,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
-              "evidence": "cmds += zigbee.readAttribute(0xFF01, 0x0200, [mfgCode: '0x119C']) // Read device status bitmap",
+              "evidence": "cmds += zigbee.readAttribute(0x0201, 0x0010) // Read local temperature calibration",
               "line": 323,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
+              "evidence": "cmds += zigbee.readAttribute(0xFF01, 0x0107, [mfgCode: '0x119C']) // Read floor temperature",
+              "line": 324,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0xFF01, 0x0200, [mfgCode: '0x119C']) // Read device status bitmap",
+              "line": 325,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
               "evidence": "runIn(10, 'refreshClockTime')",
-              "line": 339,
+              "line": 341,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(12, 'refreshMaxPower')",
-              "line": 340,
+              "line": 342,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "cmds += zigbee.writeAttribute(0x0201, 0x001C, 0x30, 04, [:], 1000)",
-              "line": 367,
+              "line": 369,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "cmds += zigbee.readAttribute(0x0201, 0x001C)",
-              "line": 368,
+              "line": 370,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "cmds += zigbee.writeAttribute(0x0201, 0x001C, 0x30, 0)",
-              "line": 377,
-              "type": "ZIGBEE_API_REFERENCE",
-              "value": true
-            },
-            {
-              "evidence": "//cmds += zigbee.readAttribute(0x0201, 0x0008)",
-              "line": 378,
-              "type": "ZIGBEE_API_REFERENCE",
-              "value": true
-            },
-            {
-              "evidence": "cmds += zigbee.readAttribute(0x0201, 0x001C)",
               "line": 379,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
+              "evidence": "//cmds += zigbee.readAttribute(0x0201, 0x0008)",
+              "line": 380,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0x0201, 0x001C)",
+              "line": 381,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
               "evidence": "unschedule('applyHeatingSetpoint')",
-              "line": 417,
+              "line": 419,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "cmds += zigbee.writeAttribute(0x0201, 0x0012, 0x29, celsius100)",
-              "line": 439,
+              "line": 441,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "cmds += zigbee.readAttribute(0x0201, 0x0012)",
-              "line": 440,
+              "line": 442,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "Map descMap = zigbee.parseDescriptionAsMap(description)",
-              "line": 476,
+              "line": 478,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "runIn(1, 'refreshSecondTemp') // floor and room temperatures follow each local temperature report",
-              "line": 529,
+              "line": 531,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "cmds += zigbee.writeAttribute(0xFF01, 0x0020, 0x23, currentTimeToDisplay, [mfgCode: '0x119C'])",
-              "line": 786,
+              "line": 788,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "cmds += zigbee.writeAttribute(0xFF01, 0x0071, 0x28, (int) 0, [mfgCode: '0x119C'])",
-              "line": 795,
+              "line": 797,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "cmds += zigbee.writeAttribute(0xFF01, 0x0072, 0x20, (int) Integer.parseInt((prefDynamicRatingPI ?: '255') as String), [mfgCode: '0x119C'])",
-              "line": 796,
+              "line": 798,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "cmds += zigbee.writeAttribute(0xFF01, 0x0071, 0x28, (int) -128, [mfgCode: '0x119C'])",
-              "line": 799,
-              "type": "ZIGBEE_API_REFERENCE",
-              "value": true
-            },
-            {
-              "evidence": "cmds += zigbee.writeAttribute(0xFF01, 0x0072, 0x20, (int) 255, [mfgCode: '0x119C'])",
-              "line": 800,
-              "type": "ZIGBEE_API_REFERENCE",
-              "value": true
-            },
-            {
-              "evidence": "cmds += zigbee.writeAttribute(0xFF01, 0x0073, 0x20, (int) 255, [mfgCode: '0x119C'])",
               "line": 801,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
+              "evidence": "cmds += zigbee.writeAttribute(0xFF01, 0x0072, 0x20, (int) 255, [mfgCode: '0x119C'])",
+              "line": 802,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.writeAttribute(0xFF01, 0x0073, 0x20, (int) 255, [mfgCode: '0x119C'])",
+              "line": 803,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
               "evidence": "cmds += zigbee.writeAttribute(0x0204, 0x0001, 0x30, 0x01)",
-              "line": 816,
+              "line": 818,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "cmds += zigbee.writeAttribute(0x0204, 0x0001, 0x30, 0x00)",
-              "line": 820,
+              "line": 822,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "cmds += zigbee.writeAttribute(0xFF01, 0x0010, 0x29, outdoorTempDevice, [mfgCode: '0x119C'])",
-              "line": 849,
+              "line": 851,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "cmds += zigbee.writeAttribute(0x0201, 0x0402, 0x30, backlightModeAttr, [mfgCode: '0x119C'])",
-              "line": 864,
+              "line": 866,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "runIn(3*3600, 'refreshClockTime')",
-              "line": 873,
+              "line": 875,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "cmds += zigbee.readAttribute(0xFF01, 0x0107, [mfgCode: '0x119C']) // Read Floor Temperature",
-              "line": 878,
+              "line": 880,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "cmds += zigbee.readAttribute(0xFF01, 0x010D, [mfgCode: '0x119C']) // Read Room Temperature",
-              "line": 879,
+              "line": 881,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "cmds += zigbee.readAttribute(0x0B04, 0x050D) //Read highest power delivered",
-              "line": 885,
+              "line": 887,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "runIn(12*3600, 'refreshMaxPower')",
-              "line": 887,
+              "line": 889,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "cmds += zigbee.writeAttribute(0xFF01, 0x0012, 0x30, secondDisplaySetting, [mfgCode: '0x119C'])",
-              "line": 897,
+              "line": 899,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "cmds += zigbee.writeAttribute(0x0201, 0x0401, 0x21, shortCycleAttr, [mfgCode: '0x119C'])",
-              "line": 911,
+              "line": 913,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "sendHubCommand(hubAction)",
-              "line": 993,
+              "line": 995,
               "type": "SEND_HUB_COMMAND",
               "value": true
             }
           ],
-          "sourceBytes": 47406,
+          "sourceBytes": 47501,
           "sourceFetched": true,
-          "sourceSha256": "9ca2df37d27bb5fa7cde6c342c8c62cfdab51efb5c4dbb3faabd872b4810ac2a",
+          "sourceSha256": "dc3cfe3be9ff241da37ee7d96ef5b4a311ace1d330939e5edcfbc30a0bbd156b",
           "sourceUrl": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/sinope/Sinope_TH13X0ZB.groovy"
         },
         {
@@ -315628,15 +316444,819 @@
         "Climate Control",
         "Valves"
       ],
-      "version": "1.0.7"
+      "version": "1.0.9"
     },
     {
       "apps": [],
       "author": "hubitrep",
       "category": "Control",
       "communityLink": null,
-      "dateReleased": "2026-12-05",
-      "description": "Community Hubitat drivers for ThirdReality Zigbee devices — plugs, sensors, and lighting, with full power/energy metering where applicable.",
+      "dateReleased": "2026-12-26",
+      "description": "Zigbee drivers for Stelpro thermostats; pick the ones you need: Ki (STZB402+) and Orléans convectors (ST218), Allia / Hilo HT402.",
+      "documentationLink": "https://github.com/hubitrep/hubitat/tree/main/stelpro",
+      "drivers": [
+        {
+          "definitionLine": 40,
+          "definitionName": "Stelpro Ki and Orleans Zigbee Thermostat",
+          "definitionNamespace": "hubitrep",
+          "manifestName": "Stelpro Ki and Orleans Zigbee Thermostat",
+          "manifestNamespace": "hubitrep",
+          "observations": [
+            {
+              "evidence": "* http://www.apache.org/licenses/LICENSE-2.0",
+              "line": 7,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "www.apache.org",
+                "scheme": "http",
+                "url": "http://www.apache.org/licenses/LICENSE-2.0"
+              }
+            },
+            {
+              "evidence": "* Forked from : https://github.com/Philippe-Charette/Hubitat-Stelpro-Ki-ZigBee-Thermostat/",
+              "line": 14,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "github.com",
+                "scheme": "https",
+                "url": "https://github.com/Philippe-Charette/Hubitat-Stelpro-Ki-ZigBee-Thermostat/"
+              }
+            },
+            {
+              "evidence": "* https://github.com/stelpro/Ki-ZigBee-Thermostat",
+              "line": 19,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "github.com",
+                "scheme": "https",
+                "url": "https://github.com/stelpro/Ki-ZigBee-Thermostat"
+              }
+            },
+            {
+              "evidence": "* Operating state bug fix code from https://github.com/SmartThingsCommunity/SmartThingsPublic (author unknown)",
+              "line": 30,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "github.com",
+                "scheme": "https",
+                "url": "https://github.com/SmartThingsCommunity/SmartThingsPublic"
+              }
+            },
+            {
+              "evidence": "importUrl: \"https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/stelpro/StelproKi.groovy\"",
+              "line": 45,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "raw.githubusercontent.com",
+                "scheme": "https",
+                "url": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/stelpro/StelproKi.groovy"
+              }
+            },
+            {
+              "evidence": "cmds+= zigbee.writeAttribute(0x204, 0x01, 0x30, lockmode, [:], constReadbackDelay) // Write Lock Mode",
+              "line": 114,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds+= zigbee.readAttribute(0x204, 0x01)",
+              "line": 115,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "if (logEnable || traceEnable) runIn(1800, \"logsOff\")",
+              "line": 121,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "if (logEnable || traceEnable) runIn(1800, \"logsOff\")",
+              "line": 141,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.configureReporting(0x201, 0x0000, DataType.INT16, 10, 600, 50) // local temperature",
+              "line": 162,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.configureReporting(0x201, 0x0008, DataType.UINT8, 10, 900, 5) // PI heating demand",
+              "line": 163,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.configureReporting(0x201, 0x0012, DataType.INT16, 1, 0, 50) // occupied heat setpoint",
+              "line": 164,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.configureReporting(0x201, 0x001C, DataType.ENUM8, 1, 0) // system mode",
+              "line": 165,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.configureReporting(0x201, 0x401C, DataType.ENUM8, 1, 0, null, [mfgCode: \"0x1185\"]) // manufacturer specific setpoint mode",
+              "line": 166,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.configureReporting(0x204, 0x0000, DataType.ENUM8, 1, 0) // temperature display mode",
+              "line": 169,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.configureReporting(0x204, 0x0001, DataType.ENUM8, 1, 0) // keypad lockout",
+              "line": 170,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0x201, 0x0000) // Local Temperature",
+              "line": 183,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0x201, 0x0008) // PI Heating State",
+              "line": 184,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0x201, 0x0012) // Heat Setpoint",
+              "line": 185,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0x201, 0x001C) // System Mode",
+              "line": 186,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0x201, 0x401C, [mfgCode: \"0x1185\"]) // Manufacturer-specific System Mode",
+              "line": 187,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0x204, 0x0000) // Temperature Display Mode",
+              "line": 189,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0x204, 0x0001) // Keypad Lockout",
+              "line": 190,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.writeAttribute(0x201, 0x001C, 0x30, 0, [:], constReadbackDelay)",
+              "line": 198,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0x201, 0x001C)",
+              "line": 199,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.writeAttribute(0x201, 0x001C, 0x30, 04, [:], 1000) // MODE",
+              "line": 206,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.writeAttribute(0x201, 0x401C, 0x30, 04, [mfgCode: \"0x1185\"], constReadbackDelay) // SETPOINT MODE",
+              "line": 207,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0x201, 0x001C, [:], constReadbackDelay)",
+              "line": 208,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0x201, 0x401C, [mfgCode: \"0x1185\"])",
+              "line": 209,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.writeAttribute(0x201, 0x001C, 0x30, 04, [:], 1000) // MODE",
+              "line": 216,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.writeAttribute(0x201, 0x401C, 0x30, 05, [mfgCode: \"0x1185\"], constReadbackDelay) // SETPOINT MODE",
+              "line": 217,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0x201, 0x001C, [:], constReadbackDelay)",
+              "line": 218,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0x201, 0x401C, [mfgCode: \"0x1185\"])",
+              "line": 219,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.writeAttribute(0x201, 0x0012, 0x29, celsius100, [:], constReadbackDelay) // Write Heat Setpoint",
+              "line": 281,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0x201, 0x0012)",
+              "line": 282,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "Map descMap = zigbee.parseDescriptionAsMap(description)",
+              "line": 339,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0x0201, 0x0012)",
+              "line": 432,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "sendZigbeeCommands(zigbee.readAttribute(0x201, 0x401C, [mfgCode: \"0x1185\"]))",
+              "line": 470,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "sendHubCommand(new hubitat.device.HubMultiAction(cmds, hubitat.device.Protocol.ZIGBEE))",
+              "line": 596,
+              "type": "SEND_HUB_COMMAND",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0x0201, 0x0008) // PI heat demand",
+              "line": 673,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            }
+          ],
+          "sourceBytes": 33085,
+          "sourceFetched": true,
+          "sourceSha256": "ec7c4e9c19304fc2f2874a1b83eed33ca1f0b44e203a81a553dd922d4c3342d3",
+          "sourceUrl": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/stelpro/StelproKi.groovy"
+        },
+        {
+          "definitionLine": 39,
+          "definitionName": "Stelpro Allia Zigbee Thermostat",
+          "definitionNamespace": "hubitrep",
+          "manifestName": "Stelpro Allia Zigbee Thermostat",
+          "manifestNamespace": "hubitrep",
+          "observations": [
+            {
+              "evidence": "* http://www.apache.org/licenses/LICENSE-2.0",
+              "line": 9,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "www.apache.org",
+                "scheme": "http",
+                "url": "http://www.apache.org/licenses/LICENSE-2.0"
+              }
+            },
+            {
+              "evidence": "* https://www.stelpro.com/wp-content/uploads/produits/documents/INS/INS_SAT402ZB_EN.pdf",
+              "line": 17,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "www.stelpro.com",
+                "scheme": "https",
+                "url": "https://www.stelpro.com/wp-content/uploads/produits/documents/INS/INS_SAT402ZB_EN.pdf"
+              }
+            },
+            {
+              "evidence": "* https://github.com/mboisson/Hubitat-Stelpro-Allia-Thermostat",
+              "line": 20,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "github.com",
+                "scheme": "https",
+                "url": "https://github.com/mboisson/Hubitat-Stelpro-Allia-Thermostat"
+              }
+            },
+            {
+              "evidence": "* https://github.com/Philippe-Charette/Hubitat-Stelpro-Maestro-Thermostat",
+              "line": 23,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "github.com",
+                "scheme": "https",
+                "url": "https://github.com/Philippe-Charette/Hubitat-Stelpro-Maestro-Thermostat"
+              }
+            },
+            {
+              "evidence": "* https://github.com/stelpro/maestro-thermostat",
+              "line": 26,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "github.com",
+                "scheme": "https",
+                "url": "https://github.com/stelpro/maestro-thermostat"
+              }
+            },
+            {
+              "evidence": "importUrl: \"https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/stelpro/StelproAllia.groovy\"",
+              "line": 43,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "raw.githubusercontent.com",
+                "scheme": "https",
+                "url": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/stelpro/StelproAllia.groovy"
+              }
+            },
+            {
+              "evidence": "unschedule()",
+              "line": 149,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "if (debugEnable || traceEnable) runIn(1800, \"logsOff\")",
+              "line": 150,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.configureReporting(0x201, 0x0000, 0x29, 0, reportingSeconds as int, tempChange as int) //Attribute ID 0x0000 = local temperature, Data Type: S16BIT",
+              "line": 179,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.configureReporting(0x201, 0x0008, 0x20, 0, reportingSeconds as int, 5) //Attribute ID 0x0008 = pi heating demand, Data Type: U8BIT",
+              "line": 180,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.configureReporting(0x201, 0x0012, 0x29, 0, reportingSeconds as int, 1) //Attribute ID 0x0012 = occupied heat setpoint, Data Type: S16BIT",
+              "line": 181,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.configureReporting(0x201, 0x4008, 0x23, 0, reportingSeconds as int, powerReport as int) //Attribute ID 0x4008 = power usage, Data Type: UINT32 (device encodes as 0x23, not S16 as Z2M's UINT16 would suggest)",
+              "line": 182,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.configureReporting(0x201, 0x4009, 0x23, 0, reportingSeconds as int, 10) //Attribute ID 0x4009 = energy usage, Data Type: UINT32",
+              "line": 183,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.configureReporting(0x204, 0x0000, 0x30, 0, reportingSeconds as int) //Attribute ID 0x0000 = temperature display mode, Data Type: 8 bits enum",
+              "line": 185,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.configureReporting(0x204, 0x0001, 0x30, 0, reportingSeconds as int) //Attribute ID 0x0001 = keypad lockout, Data Type: 8 bits enum",
+              "line": 186,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0x201, 0x0000) // Local Temperature",
+              "line": 198,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0x201, 0x0008) // PI Heating State",
+              "line": 199,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0x201, 0x0012) // Heat Setpoint",
+              "line": 200,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "// missing a few vendor-specific attributes (see https://www.zigbee2mqtt.io/devices/HT402.html)",
+              "line": 203,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "www.zigbee2mqtt.io",
+                "scheme": "https",
+                "url": "https://www.zigbee2mqtt.io/devices/HT402.html"
+              }
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0x201, 0x4001) // Outdoor temperature",
+              "line": 204,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0x201, 0x4008) // power",
+              "line": 205,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0x201, 0x4009) // energy",
+              "line": 206,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0x204, 0x0000) // Temperature Display Mode",
+              "line": 208,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0x204, 0x0001) // Keypad Lockout",
+              "line": 209,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.writeAttribute(0x201, 0x0012, 0x29, Math.round(celsius * 100) as int)",
+              "line": 337,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0x201, 0x0012)",
+              "line": 338,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.writeAttribute(0x201, 0x0012, 0x29, setpointHundredths(celsius))",
+              "line": 348,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0x201, 0x0012)",
+              "line": 349,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.writeAttribute(0x0204, 0x0001, 0x30, 0x01)",
+              "line": 379,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.writeAttribute(0x0204, 0x0001, 0x30, 0x00)",
+              "line": 383,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0x0204, 0x0001)",
+              "line": 391,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.writeAttribute(0x201, 0x4001, 0x29, celsiusHundredths)",
+              "line": 406,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0x201, 0x4001)",
+              "line": 407,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "Map descMap = zigbee.parseDescriptionAsMap(description)",
+              "line": 420,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "runIn(5, 'refresh')",
+              "line": 501,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(5, 'refresh')",
+              "line": 508,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule('refresh')",
+              "line": 660,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "schedule(\"${rnd.nextInt(59)} ${rnd.nextInt(intervalMin)}-59/${intervalMin} * ? * * *\", 'refresh')",
+              "line": 662,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "sendHubCommand(new hubitat.device.HubMultiAction(cmds, hubitat.device.Protocol.ZIGBEE))",
+              "line": 758,
+              "type": "SEND_HUB_COMMAND",
+              "value": true
+            }
+          ],
+          "sourceBytes": 42040,
+          "sourceFetched": true,
+          "sourceSha256": "fc2ff99aff53457b6da79e421c35d68df659697064bb5d97c09a7c9cd4facd06",
+          "sourceUrl": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/stelpro/StelproAllia.groovy"
+        }
+      ],
+      "manifestFetched": true,
+      "manifestUrl": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/stelpro/packageManifest.json",
+      "packageId": "95b4f361-ca36-4a48-b67f-1766308e30b2",
+      "packageName": "Stelpro Ki, Orléans and Allia Thermostats",
+      "repoAuthor": "hubitrep",
+      "repoName": "hubitrep",
+      "repoUrl": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/repository.json",
+      "tags": [
+        "Zigbee",
+        "Climate Control"
+      ],
+      "version": "1.0.0"
+    },
+    {
+      "apps": [
+        {
+          "definitionLine": 75,
+          "definitionName": "Switch Monitor",
+          "definitionNamespace": "hubitrep",
+          "manifestName": "Switch Monitor",
+          "manifestNamespace": "hubitrep",
+          "observations": [
+            {
+              "evidence": "importUrl: \"https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/SwitchMonitor/SwitchMonitor.groovy\",",
+              "line": 84,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "raw.githubusercontent.com",
+                "scheme": "https",
+                "url": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/SwitchMonitor/SwitchMonitor.groovy"
+              }
+            },
+            {
+              "evidence": "input \"outageIndicatorSwitch\", \"capability.switch\", title: \"Outage indicator switch (ON = outage)\", required: false",
+              "line": 154,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "switch"
+            },
+            {
+              "evidence": "input \"outageIndicatorPower\", \"capability.powerSource\", title: \"Power source device (outage when not on mains)\", required: false",
+              "line": 155,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "powerSource"
+            },
+            {
+              "evidence": "input \"${g}.devices\", \"capability.switch\", title: \"Switches to monitor\", multiple: true, required: false, submitOnChange: true",
+              "line": 190,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "switch"
+            },
+            {
+              "evidence": "input \"${g}.notifyDevices\", \"capability.notification\", title: \"Notification devices\", multiple: true, required: false",
+              "line": 198,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "notification"
+            },
+            {
+              "evidence": "unschedule()",
+              "line": 340,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "if (settings.enableDebug || settings.enableTrace) runIn(1800, \"logsOff\")",
+              "line": 342,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule()",
+              "line": 346,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "gs.loadCheckDueAt = null // unschedule() in updated() dropped the pending check",
+              "line": 367,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "subscribe(devices, \"switch.off\", \"switchDeviatedHandler\")",
+              "line": 389,
+              "type": "EVENT_SUBSCRIPTION",
+              "value": true
+            },
+            {
+              "evidence": "subscribe(devices, \"switch.on\", \"switchRestoredHandler\")",
+              "line": 390,
+              "type": "EVENT_SUBSCRIPTION",
+              "value": true
+            },
+            {
+              "evidence": "subscribe(devices, \"switch.on\", \"switchDeviatedHandler\")",
+              "line": 392,
+              "type": "EVENT_SUBSCRIPTION",
+              "value": true
+            },
+            {
+              "evidence": "subscribe(devices, \"switch.off\", \"switchRestoredHandler\")",
+              "line": 393,
+              "type": "EVENT_SUBSCRIPTION",
+              "value": true
+            },
+            {
+              "evidence": "subscribe(dev, \"power\", \"powerHandler\")",
+              "line": 400,
+              "type": "EVENT_SUBSCRIPTION",
+              "value": true
+            },
+            {
+              "evidence": "subscribe(location, \"systemStart\", \"systemStartHandler\")",
+              "line": 411,
+              "type": "EVENT_SUBSCRIPTION",
+              "value": true
+            },
+            {
+              "evidence": "schedule(\"${rng.nextInt(60)} ${rng.nextInt(30)}/30 * ? * *\", \"recoveryWatchdog\")",
+              "line": 414,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "subscribe(outageIndicatorSwitch, \"switch\", \"outageIndicatorSwitchHandler\")",
+              "line": 417,
+              "type": "EVENT_SUBSCRIPTION",
+              "value": true
+            },
+            {
+              "evidence": "subscribe(outageIndicatorPower, \"powerSource\", \"outageIndicatorPowerHandler\")",
+              "line": 420,
+              "type": "EVENT_SUBSCRIPTION",
+              "value": true
+            },
+            {
+              "evidence": "runIn(1, \"updated\", [misfire: \"ignore\"])",
+              "line": 447,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(STARTUP_REFRESH_DELAY_SECONDS, \"startupCheck\")",
+              "line": 461,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(delaySecs, \"startRecovery\", [data: [groupNum: groupNum], overwrite: false, misfire: \"ignore\"])",
+              "line": 496,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(POST_OUTAGE_REFRESH_DELAY_SECONDS, \"postOutageCheck\", [misfire: \"ignore\"])",
+              "line": 585,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(\"endExpiredPauses\")",
+              "line": 634,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(Math.max(1, (int) Math.ceil((soonest - now()) / 1000.0)), \"endExpiredPauses\", [misfire: \"ignore\"])",
+              "line": 638,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(delaySecs, \"startRecovery\", [data: data, overwrite: false, misfire: \"ignore\"])",
+              "line": 676,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(delay, \"verifyRecovery\", [data: data, overwrite: false, misfire: \"ignore\"])",
+              "line": 851,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(interval, \"attemptRecovery\", [data: data, overwrite: false, misfire: \"ignore\"])",
+              "line": 881,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(Math.max(1, (int) Math.ceil((at - nowMs) / 1000.0)), \"checkLowLoad\", [data: [groupNum: groupNum], overwrite: false])",
+              "line": 968,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(soonestDelaySecs, \"startRecovery\", [data: [groupNum: groupNum], overwrite: false, misfire: \"ignore\"])",
+              "line": 1121,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "app.updateSetting(\"group${g}.devices\", [type: \"capability.switch\", value: settings.switchesOn])",
+              "line": 1145,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "switch"
+            },
+            {
+              "evidence": "app.updateSetting(\"group${g}.devices\", [type: \"capability.switch\", value: settings.switchesOff])",
+              "line": 1157,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "switch"
+            },
+            {
+              "evidence": "if (settings.notifyDevices != null) app.updateSetting(\"${prefix}.notifyDevices\", [type: \"capability.notification\", value: settings.notifyDevices])",
+              "line": 1198,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "notification"
+            }
+          ],
+          "sourceBytes": 66255,
+          "sourceFetched": true,
+          "sourceSha256": "3b5e6148a0fbd652ad7b45769191805bacd3e1525498a3f481052a26f4b1a2b1",
+          "sourceUrl": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/SwitchMonitor/SwitchMonitor.groovy"
+        }
+      ],
+      "author": "hubitrep",
+      "category": "Convenience",
+      "communityLink": null,
+      "dateReleased": "2026-12-26",
+      "description": "Watches switches that must stay on, or off, such as a freezer outlet or a pump: turns them back after a grace period, retries, and notifies you, also when a plug's load drops below a minimum.",
+      "documentationLink": "https://github.com/hubitrep/hubitat/tree/main/SwitchMonitor",
+      "drivers": [],
+      "manifestFetched": true,
+      "manifestUrl": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/SwitchMonitor/packageManifest.json",
+      "packageId": "0936ffd9-8e62-484d-8277-57619dfe4d39",
+      "packageName": "Switch Monitor",
+      "repoAuthor": "hubitrep",
+      "repoName": "hubitrep",
+      "repoUrl": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/repository.json",
+      "tags": [
+        "Automations & Groups",
+        "Monitoring",
+        "Notifications"
+      ],
+      "version": "3.0.9"
+    },
+    {
+      "apps": [],
+      "author": "hubitrep",
+      "category": "Control",
+      "communityLink": null,
+      "dateReleased": "2026-12-26",
+      "description": "Zigbee drivers for ThirdReality devices; pick the ones you need: single and dual smart plugs with power and energy metering, 3RWS18BZ water leak sensor, 3RVS01031Z vibration sensor.",
       "documentationLink": "https://github.com/hubitrep/hubitat/tree/main/thirdreality",
       "drivers": [
         {
@@ -315723,7 +317343,7 @@
               "value": true
             },
             {
-              "evidence": "cmds += zigbee.configureReporting(zigbee.ON_OFF_CLUSTER, ATTR_ON_OFF, DataType.BOOLEAN, 0, 600)",
+              "evidence": "cmds += zigbee.configureReporting(zigbee.ON_OFF_CLUSTER, ATTR_ON_OFF, DataType.BOOLEAN, 0, 3600)",
               "line": 369,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
@@ -315963,9 +317583,9 @@
               "value": true
             }
           ],
-          "sourceBytes": 43021,
+          "sourceBytes": 43026,
           "sourceFetched": true,
-          "sourceSha256": "87bbb9fb6a53fdb8eb543296077825212044badcdb1609da935a76665a7150d1",
+          "sourceSha256": "cff37f7e7c6ab0fe8b47da75cddaecadf4b0cfddf14cc00735afa592c42104ad",
           "sourceUrl": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/thirdreality/ThirdReality_3RSP02028BZ.groovy"
         },
         {
@@ -316253,6 +317873,238 @@
           "sourceFetched": true,
           "sourceSha256": "b8ed1519c3344751bdc6b08a8ad9c51da316f55d7f23aa91fafb1c863064bf4c",
           "sourceUrl": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/thirdreality/ThirdReality_Outlet_Component.groovy"
+        },
+        {
+          "definitionLine": 52,
+          "definitionName": "Third Reality Water Leak Sensor (3RWS18BZ)",
+          "definitionNamespace": "hubitrep",
+          "manifestName": "Third Reality Water Leak Sensor (3RWS18BZ)",
+          "manifestNamespace": "hubitrep",
+          "observations": [
+            {
+              "evidence": "import hubitat.zigbee.clusters.iaszone.ZoneStatus",
+              "line": 32,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "import hubitat.zigbee.zcl.DataType",
+              "line": 33,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "importUrl: \"https://raw.githubusercontent.com/hubitrep/hubitat/main/thirdreality/ThirdReality_3RWS18BZ.groovy\"",
+              "line": 57,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "raw.githubusercontent.com",
+                "scheme": "https",
+                "url": "https://raw.githubusercontent.com/hubitrep/hubitat/main/thirdreality/ThirdReality_3RWS18BZ.groovy"
+              }
+            },
+            {
+              "evidence": "unschedule(\"logsOff\")",
+              "line": 104,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "if (debugEnable || traceEnable) runIn(1800, \"logsOff\")",
+              "line": 105,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(SIREN_TEST_S, \"endSirenTest\")",
+              "line": 142,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "sendZigbeeCommands(zigbee.command(0x0006, 0x01))",
+              "line": 143,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(\"checkHealth\")",
+              "line": 162,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "return zigbee.command(0x0006, 0x00) + zigbee.readAttribute(0x0006, 0x0000)",
+              "line": 198,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.enrollResponse()",
+              "line": 210,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "if (!(state.readsDue as List)?.contains(\"0500/0000\")) cmds += zigbee.readAttribute(0x0500, 0x0000)",
+              "line": 211,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "return zigbee.writeAttribute(CLUSTER_SIREN, attr, DataType.UINT8, wanted, MFG) + zigbee.readAttribute(CLUSTER_SIREN, attr, MFG)",
+              "line": 225,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "ids[0] == CLUSTER_SIREN ? zigbee.readAttribute(ids[0], ids[1], MFG) : zigbee.readAttribute(ids[0], ids[1])",
+              "line": 245,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "sendHubCommand(new HubMultiAction(send, Protocol.ZIGBEE))",
+              "line": 268,
+              "type": "SEND_HUB_COMMAND",
+              "value": true
+            },
+            {
+              "evidence": "ZoneStatus zone = zigbee.parseZoneStatus(description)",
+              "line": 277,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "sendZigbeeCommands(zigbee.enrollResponse().findAll { it.startsWith(\"he raw\") })",
+              "line": 282,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "parseMessage(zigbee.parseDescriptionAsMap(description))",
+              "line": 284,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            }
+          ],
+          "sourceBytes": 18908,
+          "sourceFetched": true,
+          "sourceSha256": "c82f591eea2e8e13ee7c9f3c3e7df1f965066a29883c6ba22781bce33cc3c4b6",
+          "sourceUrl": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/thirdreality/ThirdReality_3RWS18BZ.groovy"
+        },
+        {
+          "definitionLine": 59,
+          "definitionName": "Third Reality Vibration Sensor (3RVS01031Z)",
+          "definitionNamespace": "hubitrep",
+          "manifestName": "Third Reality Vibration Sensor (3RVS01031Z)",
+          "manifestNamespace": "hubitrep",
+          "observations": [
+            {
+              "evidence": "import hubitat.zigbee.zcl.DataType",
+              "line": 35,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "importUrl: \"https://raw.githubusercontent.com/hubitrep/hubitat/main/thirdreality/ThirdReality_3RVS01031Z.groovy\"",
+              "line": 64,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "raw.githubusercontent.com",
+                "scheme": "https",
+                "url": "https://raw.githubusercontent.com/hubitrep/hubitat/main/thirdreality/ThirdReality_3RVS01031Z.groovy"
+              }
+            },
+            {
+              "evidence": "unschedule(\"logsOff\")",
+              "line": 107,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "if (debugEnable || traceEnable) runIn(1800, \"logsOff\")",
+              "line": 108,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(\"checkHealth\")",
+              "line": 137,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "if (state.sends % SENDS_PER_ROUND != 0) runIn(RESEND_S, \"sendDue\")",
+              "line": 179,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "return [\"zdo bind 0x${device.deviceNetworkId} 0x01 0x01 0x0001 {${device.zigbeeId}} {}\".toString()] + zigbee.enrollResponse()",
+              "line": 190,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "return zigbee.writeAttribute(CLUSTER_VIBRATION, ATTR_COOL_DOWN, DataType.UINT16, wanted) +",
+              "line": 195,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "zigbee.readAttribute(CLUSTER_VIBRATION, ATTR_COOL_DOWN)",
+              "line": 196,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "return zigbee.readAttribute(ids[0], ids[1])",
+              "line": 199,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "sendHubCommand(new HubMultiAction(send, Protocol.ZIGBEE))",
+              "line": 220,
+              "type": "SEND_HUB_COMMAND",
+              "value": true
+            },
+            {
+              "evidence": "handleVibration(zigbee.parseZoneStatus(description).isAlarm1Set())",
+              "line": 228,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "sendZigbeeCommands(zigbee.enrollResponse().findAll { it.startsWith(\"he raw\") })",
+              "line": 232,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "parseMessage(zigbee.parseDescriptionAsMap(description))",
+              "line": 234,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "runIn(clearDelay as int, \"endClearDelay\")",
+              "line": 306,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(\"endClearDelay\")",
+              "line": 315,
+              "type": "SCHEDULING",
+              "value": true
+            }
+          ],
+          "sourceBytes": 19526,
+          "sourceFetched": true,
+          "sourceSha256": "42fa37d6d6638111e55d859ec9ae07f3a0875eab8accc741df28f6d4324b78c3",
+          "sourceUrl": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/thirdreality/ThirdReality_3RVS01031Z.groovy"
         }
       ],
       "manifestFetched": true,
@@ -316265,9 +318117,10 @@
       "tags": [
         "Zigbee",
         "Energy Monitoring",
-        "Relays"
+        "Relays",
+        "Water"
       ],
-      "version": "0.2.10"
+      "version": "0.2.12"
     },
     {
       "apps": [],
@@ -324731,7 +326584,7 @@
       "author": "kingpanther13",
       "category": "Integrations",
       "communityLink": "",
-      "dateReleased": "2026-12-25",
+      "dateReleased": "2026-12-26",
       "description": "Native MCP server for Hubitat with built-in rule engine. Control devices and create automations via Claude AI or other MCP clients.",
       "documentationLink": "https://github.com/kingpanther13/Hubitat-local-MCP-server/blob/main/README.md",
       "drivers": [],
@@ -324743,7 +326596,7 @@
       "repoName": "kingpanther13",
       "repoUrl": "https://raw.githubusercontent.com/kingpanther13/Hubitat-local-MCP-server/main/repository.json",
       "tags": [],
-      "version": "6.2.1"
+      "version": "6.2.2"
     },
     {
       "apps": [],
@@ -327116,7 +328969,7 @@
       "author": "Krassimir Kossev",
       "category": "Integrations",
       "communityLink": "https://community.hubitat.com/t/esphome-hubitat/68341",
-      "dateReleased": "2026-03-26",
+      "dateReleased": "2026-12-26",
       "description": "ESPHome Apollo Automation Drivers",
       "documentationLink": "https://github.com/kkossev/Hubitat-ESPHome-Apollo/blob/main/README.md",
       "drivers": [],
@@ -327135,7 +328988,7 @@
         "Multi Sensors",
         "Temperature & Humidity"
       ],
-      "version": "1.0.5"
+      "version": "1.1.0"
     },
     {
       "apps": [],
@@ -340861,9 +342714,9 @@
               "value": true
             }
           ],
-          "sourceBytes": 348907,
+          "sourceBytes": 348909,
           "sourceFetched": true,
-          "sourceSha256": "c2e768ab60765392348fe48eca33020895e10f76acae2803486e395d0db3a3be",
+          "sourceSha256": "2ce7167f1f189b804b36a997cec877c5041c587e3787e4dbe7221df8460e71cd",
           "sourceUrl": "https://raw.githubusercontent.com/kkossev/Hubitat/development/Drivers/Tuya%20Zigbee%20Tank%20Level%20Monitor/Tuya_Zigbee_Tank_Level_Monitor_lib_included.groovy"
         }
       ],
@@ -342029,7 +343882,7 @@
       "documentationLink": "https://github.com/kkossev/Hubitat/wiki/Tuya-Zigbee-mmWave-Sensor",
       "drivers": [
         {
-          "definitionLine": 72,
+          "definitionLine": 73,
           "definitionName": "Tuya Zigbee mmWave Sensor",
           "definitionNamespace": "kkossev",
           "manifestName": "Tuya Zigbee mmWave Sensor",
@@ -342057,7 +343910,7 @@
             },
             {
               "evidence": "@Field static String defaultGitHubURL = 'https://raw.githubusercontent.com/kkossev/Hubitat/development/Drivers/Tuya%20Zigbee%20mmWave%20Sensor/deviceProfilesV4_mmWave.json'",
-              "line": 51,
+              "line": 52,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "raw.githubusercontent.com",
@@ -342067,13 +343920,13 @@
             },
             {
               "evidence": "import hubitat.zigbee.zcl.DataType",
-              "line": 57,
+              "line": 58,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "importUrl: 'https://raw.githubusercontent.com/kkossev/Hubitat/refs/heads/development/Drivers/Tuya%20Zigbee%20mmWave%20Sensor/Tuya_Zigbee_mmWave_Sensor_lib_included.groovy',",
-              "line": 74,
+              "line": 75,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "raw.githubusercontent.com",
@@ -342083,7 +343936,7 @@
             },
             {
               "evidence": "input(name: 'info', type: 'hidden', title: \"<a href='https://github.com/kkossev/Hubitat/wiki/Tuya-Zigbee-mmWave-Sensor' target='_blank'><i>For more info, click on this link to visit the WiKi page</i></a>\")",
-              "line": 159,
+              "line": 160,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "github.com",
@@ -342093,7 +343946,7 @@
             },
             {
               "evidence": "// https://developer.tuya.com/en/docs/iot-device-dev/tuya-zigbee-water-sensor-access-standard?id=K9ik6zvon7orn",
-              "line": 204,
+              "line": 205,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "developer.tuya.com",
@@ -342103,109 +343956,127 @@
             },
             {
               "evidence": "Map zs = zigbee.parseZoneStatusChange(description)",
-              "line": 205,
+              "line": 206,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
+              "evidence": "runIn(2, 'applyNewProfilePreferences', [overwrite: true])",
+              "line": 361,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "if (justAutoDetected) { runIn(2, 'updateAllPreferences', [overwrite: true]) } // Load All Defaults: the settings still hold the old values in this run",
+              "line": 372,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
               "evidence": "runIn(2, customRefresh, [overwrite: true])",
-              "line": 370,
+              "line": 377,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(1, 'updateAllPreferences', [overwrite: true]) // in a new execution, 'settings' are not refreshed in this one",
+              "line": 389,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "String dpValHex = zigbee.convertToHexString(value as int, 2)",
-              "line": 438,
+              "line": 458,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "if (infoLog) { logInfo \"${descText} (bitmap 0x${zigbee.convertToHexString(bitmap & 0xFF, 2)})\" }",
-              "line": 501,
+              "line": 521,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "else { logDebug \"${descText} (bitmap 0x${zigbee.convertToHexString(bitmap & 0xFF, 2)})\" }",
-              "line": 502,
-              "type": "ZIGBEE_API_REFERENCE",
-              "value": true
-            },
-            {
-              "evidence": "logInfo \"setting the enabled detection zones to ${sonoffZonesToString(bm)} (bitmap 0x${zigbee.convertToHexString(bm, 2)})\"",
-              "line": 518,
-              "type": "ZIGBEE_API_REFERENCE",
-              "value": true
-            },
-            {
-              "evidence": "return zigbee.writeAttribute(",
               "line": 522,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
+              "evidence": "logInfo \"setting the enabled detection zones to ${sonoffZonesToString(bm)} (bitmap 0x${zigbee.convertToHexString(bm, 2)})\"",
+              "line": 538,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "return zigbee.writeAttribute(",
+              "line": 542,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
               "evidence": ") + zigbee.readAttribute(",
-              "line": 525,
+              "line": 545,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "sb.append(zigbee.convertToHexString((int)(v & 0xFFL), 2))",
-              "line": 589,
+              "line": 609,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "runIn(SONOFF_LEARNING_DEFAULT_TIMEOUT, 'spatialLearningTimeout', [overwrite: true])",
-              "line": 614,
+              "line": 634,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "return zigbee.command(SONOFF_FC11_CLUSTER, SONOFF_SPATIAL_LEARNING_CMD, ['mfgCode': SONOFF_MFG_CODE], 200, payload)",
-              "line": 615,
+              "line": 635,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "runIn(duration + SONOFF_LEARNING_GRACE, 'spatialLearningTimeout', [overwrite: true])",
-              "line": 647,
+              "line": 667,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule('spatialLearningTimeout')",
-              "line": 656,
+              "line": 676,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "* Note on the 'bind' list : zigbee.configureReporting() already emits its own 'zdo bind' for the",
-              "line": 677,
+              "line": 697,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "String clusterHex = zigbee.convertToHexString(clusterInt, 4)",
-              "line": 703,
+              "line": 723,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "logDebug \"customConfigureDevice: configuring reporting for ${at} dt=0x${zigbee.convertToHexString(dt, 2)} min=${minTime} max=${maxTime} delta=${delta}\"",
-              "line": 720,
+              "line": 740,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "cmds += zigbee.configureReporting(clusterInt, attrInt, dt, minTime, maxTime, delta, opts, 251)",
-              "line": 721,
+              "line": 741,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "//uri = \"http://${location.hub.localIP}:8080/local/deviceProfilesV4_mmWave_TS0601_TUYA_RADAR.json\"",
-              "line": 785,
+              "line": 805,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "${location.hub.localip",
@@ -342215,7 +344086,7 @@
             },
             {
               "evidence": "uri = \"http://${location.hub.localIP}:8080/local/deviceProfilesV4_mmWave.json\"",
-              "line": 786,
+              "line": 806,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "${location.hub.localip",
@@ -342225,13 +344096,13 @@
             },
             {
               "evidence": "httpGet(params) { resp ->",
-              "line": 794,
+              "line": 814,
               "type": "HTTP_CALL",
               "value": "httpGet"
             },
             {
               "evidence": "importUrl: 'https://raw.githubusercontent.com/kkossev/Hubitat/refs/heads/development/Libraries/commonLib.groovy', documentationLink: 'https://github.com/kkossev/Hubitat/wiki/libraries-commonLib', // library marker kkossev.commonLib, line 4",
-              "line": 829,
+              "line": 848,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "github.com",
@@ -342241,7 +344112,7 @@
             },
             {
               "evidence": "importUrl: 'https://raw.githubusercontent.com/kkossev/Hubitat/refs/heads/development/Libraries/commonLib.groovy', documentationLink: 'https://github.com/kkossev/Hubitat/wiki/libraries-commonLib', // library marker kkossev.commonLib, line 4",
-              "line": 829,
+              "line": 848,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "raw.githubusercontent.com",
@@ -342251,7 +344122,7 @@
             },
             {
               "evidence": "* http://www.apache.org/licenses/LICENSE-2.0 // library marker kkossev.commonLib, line 13",
-              "line": 838,
+              "line": 857,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "www.apache.org",
@@ -342261,331 +344132,331 @@
             },
             {
               "evidence": "import hubitat.zigbee.zcl.DataType // library marker kkossev.commonLib, line 57",
-              "line": 882,
+              "line": 901,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "List<String> cmds = zigbee.enrollResponse() + zigbee.readAttribute(0x0500, 0x0000) // library marker kkossev.commonLib, line 173",
-              "line": 998,
+              "line": 1017,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "String clusterHex = descMap.cluster ?: descMap.clusterId ?: zigbee.convertToHexString(descMap.clusterInt as Integer, 4) // library marker kkossev.commonLib, line 214",
-              "line": 1039,
+              "line": 1058,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "String clusterHex = descMap.cluster ?: descMap.clusterId ?: zigbee.convertToHexString(clusterInt, 4) // library marker kkossev.commonLib, line 235",
-              "line": 1060,
+              "line": 1079,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "int status = zigbee.convertHexToInt(descMap.data[0]) // Status: Success (0x00) // library marker kkossev.commonLib, line 409",
-              "line": 1234,
+              "line": 1253,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "//def attr = zigbee.convertHexToInt(descMap.data[3])*256 + zigbee.convertHexToInt(descMap.data[2]) // Attribute: OnOff (0x0000) // library marker kkossev.commonLib, line 410",
-              "line": 1235,
+              "line": 1254,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "//def dataType = zigbee.convertHexToInt(descMap.data[4]) // Data Type: Boolean (0x10) // library marker kkossev.commonLib, line 412",
-              "line": 1237,
+              "line": 1256,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "int min = zigbee.convertHexToInt(descMap.data[6]) * 256 + zigbee.convertHexToInt(descMap.data[5]) // library marker kkossev.commonLib, line 413",
-              "line": 1238,
+              "line": 1257,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "int max = zigbee.convertHexToInt(descMap.data[8] + descMap.data[7]) // library marker kkossev.commonLib, line 414",
-              "line": 1239,
+              "line": 1258,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "delta = zigbee.convertHexToInt(descMap.data[10] + descMap.data[9]) // library marker kkossev.commonLib, line 417",
-              "line": 1242,
+              "line": 1261,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "delta = zigbee.convertHexToInt(descMap.data[9]) // 1-byte reportable change (uint8/int8) // library marker kkossev.commonLib, line 420",
-              "line": 1245,
+              "line": 1264,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "descMap = zigbee.parseDescriptionAsMap(description) // library marker kkossev.commonLib, line 620",
-              "line": 1445,
+              "line": 1464,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "descMap = zigbee.parseDescriptionAsMap(description) // library marker kkossev.commonLib, line 651",
-              "line": 1476,
+              "line": 1495,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "descMap = zigbee.parseDescriptionAsMap(description) // library marker kkossev.commonLib, line 687",
-              "line": 1512,
+              "line": 1531,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "String hexStr = zigbee.convertToHexString(value.toInteger(), 4) // library marker kkossev.commonLib, line 747",
-              "line": 1572,
+              "line": 1591,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "return zigbee.convertToHexString(value.toInteger(), 2) // library marker kkossev.commonLib, line 752",
-              "line": 1577,
+              "line": 1596,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "List<String> cmds = zigbee.command(CLUSTER_TUYA, SETTIME, '0008' + zigbee.convertToHexString((int)(now() / 1000), 8) + zigbee.convertToHexString((int)((now() + offset) / 1000), 8)) // library marker kkossev.commonLib, line 794",
-              "line": 1619,
+              "line": 1638,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "//def transid = zigbee.convertHexToInt(descMap?.data[1]) // \"transid\" is just a \"counter\", a response will have the same transid as the command // library marker kkossev.commonLib, line 815",
-              "line": 1640,
+              "line": 1659,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "int dp = zigbee.convertHexToInt(descMap?.data[2 + i]) // \"dp\" field describes the action/message of a command frame // library marker kkossev.commonLib, line 822",
-              "line": 1647,
+              "line": 1666,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "int dp_id = zigbee.convertHexToInt(descMap?.data[3 + i]) // \"dp_identifier\" is device dependant // library marker kkossev.commonLib, line 823",
-              "line": 1648,
+              "line": 1667,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "int fncmd_len = zigbee.convertHexToInt(descMap?.data[5 + i]) // library marker kkossev.commonLib, line 824",
-              "line": 1649,
+              "line": 1668,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "int dataLength = zigbee.convertHexToInt(_data[5 + index]) // library marker kkossev.commonLib, line 867",
-              "line": 1692,
+              "line": 1711,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "retValue = retValue + power * zigbee.convertHexToInt(_data[index + i + 5]) // library marker kkossev.commonLib, line 871",
-              "line": 1696,
+              "line": 1715,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "String tuyaPayload = PACKET_ID + dp + dp_type + zigbee.convertToHexString((int)(fncmd.length() / 2), 4) + fncmd // library marker kkossev.commonLib, line 895",
-              "line": 1720,
+              "line": 1739,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "// zigbee.command() always leaves the frame control 'disable default response' bit clear, so the frame has to be // library marker kkossev.commonLib, line 898",
-              "line": 1723,
+              "line": 1742,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "String epHex = zigbee.convertToHexString(ep, 2) // library marker kkossev.commonLib, line 902",
-              "line": 1727,
+              "line": 1746,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "String cmdHex = zigbee.convertToHexString(tuyaCmd, 2) // library marker kkossev.commonLib, line 903",
-              "line": 1728,
+              "line": 1747,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "cmds = [\"he raw 0x${device.deviceNetworkId} 0x01 0x${epHex} 0x${zigbee.convertToHexString(CLUSTER_TUYA, 4)} {11 ${getZclSeqNo()} ${cmdHex} ${tuyaPayload}} {0x0104}\", \"delay ${tuyaDelay}\"] // library marker kkossev.commonLib, line 904",
-              "line": 1729,
-              "type": "ZIGBEE_API_REFERENCE",
-              "value": true
-            },
-            {
-              "evidence": "cmds = zigbee.command(CLUSTER_TUYA, tuyaCmd, [destEndpoint :ep], delay = tuyaDelay, tuyaPayload) // library marker kkossev.commonLib, line 907",
-              "line": 1732,
-              "type": "ZIGBEE_API_REFERENCE",
-              "value": true
-            },
-            {
-              "evidence": "// ZCL sequence number for hand-built 'he raw' frames - zigbee.command() manages its own, 'he raw' does not. // library marker kkossev.commonLib, line 913",
-              "line": 1738,
-              "type": "ZIGBEE_API_REFERENCE",
-              "value": true
-            },
-            {
-              "evidence": "return zigbee.convertToHexString(seq, 2) // library marker kkossev.commonLib, line 920",
-              "line": 1745,
-              "type": "ZIGBEE_API_REFERENCE",
-              "value": true
-            },
-            {
-              "evidence": "private String getPACKET_ID() { return zigbee.convertToHexString(new Random().nextInt(65536), 4) } // library marker kkossev.commonLib, line 923",
               "line": 1748,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
-              "evidence": "String dpValHex = dpTypeString == 'DP_TYPE_VALUE' ? zigbee.convertToHexString(dpValue as int, 8) : dpValue // library marker kkossev.commonLib, line 927",
-              "line": 1752,
+              "evidence": "cmds = zigbee.command(CLUSTER_TUYA, tuyaCmd, [destEndpoint :ep], delay = tuyaDelay, tuyaPayload) // library marker kkossev.commonLib, line 907",
+              "line": 1751,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
-              "evidence": "return zigbee.readAttribute(0x0000, [0x0004, 0x000, 0x0001, 0x0005, 0x0007, 0xfffe], [destEndpoint :ep], delay = 200) // library marker kkossev.commonLib, line 937",
-              "line": 1762,
+              "evidence": "// ZCL sequence number for hand-built 'he raw' frames - zigbee.command() manages its own, 'he raw' does not. // library marker kkossev.commonLib, line 913",
+              "line": 1757,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
-              "evidence": "List<String> cmds = zigbee.command(0xEF00, 0x03) // library marker kkossev.commonLib, line 942",
+              "evidence": "return zigbee.convertToHexString(seq, 2) // library marker kkossev.commonLib, line 920",
+              "line": 1764,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "private String getPACKET_ID() { return zigbee.convertToHexString(new Random().nextInt(65536), 4) } // library marker kkossev.commonLib, line 923",
               "line": 1767,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
+              "evidence": "String dpValHex = dpTypeString == 'DP_TYPE_VALUE' ? zigbee.convertToHexString(dpValue as int, 8) : dpValue // library marker kkossev.commonLib, line 927",
+              "line": 1771,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "return zigbee.readAttribute(0x0000, [0x0004, 0x000, 0x0001, 0x0005, 0x0007, 0xfffe], [destEndpoint :ep], delay = 200) // library marker kkossev.commonLib, line 937",
+              "line": 1781,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "List<String> cmds = zigbee.command(0xEF00, 0x03) // library marker kkossev.commonLib, line 942",
+              "line": 1786,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
               "evidence": "runIn(INFO_AUTO_CLEAR_PERIOD, 'clearInfoEvent') // automatically clear the Info attribute after 1 minute // library marker kkossev.commonLib, line 1039",
-              "line": 1864,
+              "line": 1883,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "sendZigbeeCommands(zigbee.readAttribute(zigbee.BASIC_CLUSTER, pingAttr, [destEndpoint: 0x01], 0) ) // library marker kkossev.commonLib, line 1051",
-              "line": 1876,
+              "line": 1895,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "else { sendZigbeeCommands(zigbee.readAttribute(zigbee.BASIC_CLUSTER, pingAttr, [:], 0) ) } // library marker kkossev.commonLib, line 1053",
-              "line": 1878,
+              "line": 1897,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "return zigbee.clusterLookup(cluster.toInteger()) ?: \"private cluster 0x${intToHexStr(cluster.toInteger())}\" // library marker kkossev.commonLib, line 1093",
-              "line": 1918,
+              "line": 1937,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "runIn(delay, 'deviceCommandTimeout') // library marker kkossev.commonLib, line 1102",
-              "line": 1927,
+              "line": 1946,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "// unschedule() is a very time consuming operation : ~ 5 milliseconds per call ! // library marker kkossev.commonLib, line 1105",
-              "line": 1930,
+              "line": 1949,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule('deviceCommandTimeout') // library marker kkossev.commonLib, line 1110",
-              "line": 1935,
+              "line": 1954,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "schedule(cron, 'deviceHealthCheck') // library marker kkossev.commonLib, line 1133",
-              "line": 1958,
+              "line": 1977,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule('deviceHealthCheck') // library marker kkossev.commonLib, line 1138",
-              "line": 1963,
+              "line": 1982,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule('deviceHealthCheck') // library marker kkossev.commonLib, line 1143",
-              "line": 1968,
+              "line": 1987,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule() // library marker kkossev.commonLib, line 1195",
-              "line": 2020,
+              "line": 2039,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(86400, 'logsOff') // library marker kkossev.commonLib, line 1199",
-              "line": 2024,
+              "line": 2043,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(1800, 'traceOff') // library marker kkossev.commonLib, line 1203",
-              "line": 2028,
+              "line": 2047,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(3, 'updated') // library marker kkossev.commonLib, line 1316",
-              "line": 2141,
+              "line": 2160,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(5, 'queryPowerSource') // library marker kkossev.commonLib, line 1317",
-              "line": 2142,
+              "line": 2161,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "sendZigbeeCommands(zigbee.readAttribute(zigbee.BASIC_CLUSTER, 0x0007, [:], 0)) // library marker kkossev.commonLib, line 1321",
-              "line": 2146,
+              "line": 2165,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "allActions.add(new hubitat.device.HubAction(it, hubitat.device.Protocol.ZIGBEE)) // library marker kkossev.commonLib, line 1367",
-              "line": 2192,
+              "line": 2211,
               "type": "HUB_ACTION",
               "value": true
             },
             {
               "evidence": "sendHubCommand(allActions) // library marker kkossev.commonLib, line 1371",
-              "line": 2196,
+              "line": 2215,
               "type": "SEND_HUB_COMMAND",
               "value": true
             },
             {
               "evidence": "httpGet(\"http://${location.hub.localIP}:8080/api/hubitat.xml\") { res -> // library marker kkossev.commonLib, line 1406",
-              "line": 2231,
+              "line": 2250,
               "type": "HTTP_CALL",
               "value": "httpGet"
             },
             {
               "evidence": "httpGet(\"http://${location.hub.localIP}:8080/api/hubitat.xml\") { res -> // library marker kkossev.commonLib, line 1406",
-              "line": 2231,
+              "line": 2250,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "${location.hub.localip",
@@ -342595,25 +344466,25 @@
             },
             {
               "evidence": "unschedule() // library marker kkossev.commonLib, line 1426",
-              "line": 2251,
+              "line": 2270,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(1, 'resetStats') // library marker kkossev.commonLib, line 1434",
-              "line": 2259,
+              "line": 2278,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule() // library marker kkossev.commonLib, line 1454",
-              "line": 2279,
+              "line": 2298,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "log.trace 'Settings:' ; settings.each { it -> log.debug \"${it.key} = ${it.value}\" } // https://community.hubitat.com/t/how-do-i-get-the-datatype-for-an-app-setting/104228/6?u=kkossev // library marker kkossev.commonLib, line 1528",
-              "line": 2353,
+              "line": 2372,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "community.hubitat.com",
@@ -342623,37 +344494,37 @@
             },
             {
               "evidence": "unschedule() ; logInfo 'All scheduled jobs DELETED' // library marker kkossev.commonLib, line 1555",
-              "line": 2380,
+              "line": 2399,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "getChildDevices().each { child -> log.info \"${device.displayName} Deleting ${child.deviceNetworkId}\" ; deleteChildDevice(child.deviceNetworkId) } // library marker kkossev.commonLib, line 1559",
-              "line": 2384,
+              "line": 2403,
               "type": "CHILD_DEVICE_ACCESS",
               "value": true
             },
             {
               "evidence": "//schedule(\"${rnd.nextInt(59)} ${rnd.nextInt(9)}/${intervalMins} * ? * * *\", 'ping') // library marker kkossev.commonLib, line 1581",
-              "line": 2406,
+              "line": 2425,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "try { ver = zigbee.convertHexToInt(application) } // library marker kkossev.commonLib, line 1623",
-              "line": 2448,
+              "line": 2467,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "String str = '0.0.0_' + String.format('%04d', zigbee.convertHexToInt(application.take(2))) // library marker kkossev.commonLib, line 1639",
-              "line": 2464,
+              "line": 2483,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "importUrl: 'https://raw.githubusercontent.com/kkossev/Hubitat/refs/heads/development/Libraries/deviceProfileLib.groovy', documentationLink: 'https://github.com/kkossev/Hubitat/wiki/libraries-deviceProfileLib', // library marker kkossev.devi",
-              "line": 2508,
+              "line": 2527,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "github.com",
@@ -342663,7 +344534,7 @@
             },
             {
               "evidence": "importUrl: 'https://raw.githubusercontent.com/kkossev/Hubitat/refs/heads/development/Libraries/deviceProfileLib.groovy', documentationLink: 'https://github.com/kkossev/Hubitat/wiki/libraries-deviceProfileLib', // library marker kkossev.devi",
-              "line": 2508,
+              "line": 2527,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "raw.githubusercontent.com",
@@ -342673,7 +344544,7 @@
             },
             {
               "evidence": "* http://www.apache.org/licenses/LICENSE-2.0 // library marker kkossev.deviceProfileLibV4, line 13",
-              "line": 2517,
+              "line": 2536,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "www.apache.org",
@@ -342682,80 +344553,80 @@
               }
             },
             {
-              "evidence": "import hubitat.zigbee.clusters.iaszone.ZoneStatus // library marker kkossev.deviceProfileLibV4, line 38",
-              "line": 2542,
+              "evidence": "import hubitat.zigbee.clusters.iaszone.ZoneStatus // library marker kkossev.deviceProfileLibV4, line 39",
+              "line": 2562,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
-              "evidence": "import hubitat.zigbee.zcl.DataType // library marker kkossev.deviceProfileLibV4, line 39",
-              "line": 2543,
+              "evidence": "import hubitat.zigbee.zcl.DataType // library marker kkossev.deviceProfileLibV4, line 40",
+              "line": 2563,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
-              "evidence": "logDebug \"cluster:attribute ${attributesMap.at} is read-write, but no data type (dt) is defined! Assuming 0x${zigbee.convertToHexString(map.dt, 2)}\" // library marker kkossev.deviceProfileLibV4, line 556",
-              "line": 3060,
+              "evidence": "logDebug \"cluster:attribute ${attributesMap.at} is read-write, but no data type (dt) is defined! Assuming 0x${zigbee.convertToHexString(map.dt, 2)}\" // library marker kkossev.deviceProfileLibV4, line 557",
+              "line": 3080,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
-              "evidence": "cmds = zigbee.writeAttribute(map.cluster as int, map.attribute as int, map.dt as int, scaledValue, mapOptions, delay = tuyaDelay) // library marker kkossev.deviceProfileLibV4, line 567",
-              "line": 3071,
+              "evidence": "cmds = zigbee.writeAttribute(map.cluster as int, map.attribute as int, map.dt as int, scaledValue, mapOptions, delay = tuyaDelay) // library marker kkossev.deviceProfileLibV4, line 568",
+              "line": 3091,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
-              "evidence": "cmds = zigbee.writeAttribute(map.cluster as int, map.attribute as int, map.dt as int, scaledValue, [:], delay = tuyaDelay) // library marker kkossev.deviceProfileLibV4, line 570",
-              "line": 3074,
+              "evidence": "cmds = zigbee.writeAttribute(map.cluster as int, map.attribute as int, map.dt as int, scaledValue, [:], delay = tuyaDelay) // library marker kkossev.deviceProfileLibV4, line 571",
+              "line": 3094,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
-              "evidence": "String dp = zigbee.convertToHexString(dpMap.dp, 2) // library marker kkossev.deviceProfileLibV4, line 782",
-              "line": 3286,
+              "evidence": "String dp = zigbee.convertToHexString(dpMap.dp, 2) // library marker kkossev.deviceProfileLibV4, line 783",
+              "line": 3306,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
-              "evidence": "String dpValHex = dpType == DP_TYPE_VALUE ? zigbee.convertToHexString(tuyaValue as int, 8) : zigbee.convertToHexString(tuyaValue as int, 2) // library marker kkossev.deviceProfileLibV4, line 799",
-              "line": 3303,
+              "evidence": "String dpValHex = dpType == DP_TYPE_VALUE ? zigbee.convertToHexString(tuyaValue as int, 8) : zigbee.convertToHexString(tuyaValue as int, 2) // library marker kkossev.deviceProfileLibV4, line 800",
+              "line": 3323,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
-              "evidence": "cmds += zigbee.readAttribute(hubitat.helper.HexUtils.hexStringToInt((map.at).split(':')[0]), hubitat.helper.HexUtils.hexStringToInt((map.at).split(':')[1]), mfgCode, delay = 100) // library marker kkossev.deviceProfileLibV4, line 1194",
-              "line": 3698,
+              "evidence": "cmds += zigbee.readAttribute(hubitat.helper.HexUtils.hexStringToInt((map.at).split(':')[0]), hubitat.helper.HexUtils.hexStringToInt((map.at).split(':')[1]), mfgCode, delay = 100) // library marker kkossev.deviceProfileLibV4, line 1195",
+              "line": 3718,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
-              "evidence": "cmds += zigbee.readAttribute(hubitat.helper.HexUtils.hexStringToInt((map.at).split(':')[0]), hubitat.helper.HexUtils.hexStringToInt((map.at).split(':')[1]), mfgCode, delay = 100) // library marker kkossev.deviceProfileLibV4, line 1219",
-              "line": 3723,
+              "evidence": "cmds += zigbee.readAttribute(hubitat.helper.HexUtils.hexStringToInt((map.at).split(':')[0]), hubitat.helper.HexUtils.hexStringToInt((map.at).split(':')[1]), mfgCode, delay = 100) // library marker kkossev.deviceProfileLibV4, line 1220",
+              "line": 3743,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
-              "evidence": "int dp = zigbee.convertHexToInt(descMap.data[2]) // library marker kkossev.deviceProfileLibV4, line 1297",
-              "line": 3801,
+              "evidence": "int dp = zigbee.convertHexToInt(descMap.data[2]) // library marker kkossev.deviceProfileLibV4, line 1298",
+              "line": 3821,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
-              "evidence": "int dp = zigbee.convertHexToInt(descMap.data[2]) // library marker kkossev.deviceProfileLibV4, line 1313",
-              "line": 3817,
+              "evidence": "int dp = zigbee.convertHexToInt(descMap.data[2]) // library marker kkossev.deviceProfileLibV4, line 1314",
+              "line": 3837,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
-              "evidence": "runIn(2, 'oneTimeUpdateFromGitHub', [data: [fileName: fileName]]) // library marker kkossev.deviceProfileLibV4, line 2008",
-              "line": 4512,
+              "evidence": "runIn(2, 'oneTimeUpdateFromGitHub', [data: [fileName: fileName]]) // library marker kkossev.deviceProfileLibV4, line 2009",
+              "line": 4532,
               "type": "SCHEDULING",
               "value": true
             },
             {
-              "evidence": "String uri = \"http://${location.hub.localIP}:8080/local/${encodedFileName}\" // library marker kkossev.deviceProfileLibV4, line 2034",
-              "line": 4538,
+              "evidence": "String uri = \"http://${location.hub.localIP}:8080/local/${encodedFileName}\" // library marker kkossev.deviceProfileLibV4, line 2035",
+              "line": 4558,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "${location.hub.localip",
@@ -342764,20 +344635,20 @@
               }
             },
             {
-              "evidence": "httpGet(params) { resp -> // library marker kkossev.deviceProfileLibV4, line 2051",
-              "line": 4555,
+              "evidence": "httpGet(params) { resp -> // library marker kkossev.deviceProfileLibV4, line 2052",
+              "line": 4575,
               "type": "HTTP_CALL",
               "value": "httpGet"
             },
             {
-              "evidence": "httpGet(params) { resp -> // library marker kkossev.deviceProfileLibV4, line 2506",
-              "line": 5010,
+              "evidence": "httpGet(params) { resp -> // library marker kkossev.deviceProfileLibV4, line 2507",
+              "line": 5030,
               "type": "HTTP_CALL",
               "value": "httpGet"
             },
             {
               "evidence": "importUrl: 'https://raw.githubusercontent.com/kkossev/Hubitat/refs/heads/development/Libraries/motionLib.groovy', documentationLink: 'https://github.com/kkossev/Hubitat/wiki/libraries-motionLib', // library marker kkossev.motionLib, line 4",
-              "line": 5135,
+              "line": 5153,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "github.com",
@@ -342787,7 +344658,7 @@
             },
             {
               "evidence": "importUrl: 'https://raw.githubusercontent.com/kkossev/Hubitat/refs/heads/development/Libraries/motionLib.groovy', documentationLink: 'https://github.com/kkossev/Hubitat/wiki/libraries-motionLib', // library marker kkossev.motionLib, line 4",
-              "line": 5135,
+              "line": 5153,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "raw.githubusercontent.com",
@@ -342797,19 +344668,19 @@
             },
             {
               "evidence": "runIn(timeout, 'resetToMotionInactive', [overwrite: true]) // library marker kkossev.motionLib, line 55",
-              "line": 5186,
+              "line": 5204,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "//runIn(1, formatAttrib, [overwrite: true]) // library marker kkossev.motionLib, line 86",
-              "line": 5217,
+              "line": 5235,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "importUrl: 'https://raw.githubusercontent.com/kkossev/Hubitat/refs/heads/development/Libraries/batteryLib.groovy', documentationLink: 'https://github.com/kkossev/Hubitat/wiki/libraries-batteryLib', // library marker kkossev.batteryLib, line",
-              "line": 5277,
+              "line": 5295,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "github.com",
@@ -342819,7 +344690,7 @@
             },
             {
               "evidence": "importUrl: 'https://raw.githubusercontent.com/kkossev/Hubitat/refs/heads/development/Libraries/batteryLib.groovy', documentationLink: 'https://github.com/kkossev/Hubitat/wiki/libraries-batteryLib', // library marker kkossev.batteryLib, line",
-              "line": 5277,
+              "line": 5295,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "raw.githubusercontent.com",
@@ -342829,25 +344700,25 @@
             },
             {
               "evidence": "runIn(delayedTime, 'sendDelayedBatteryPercentageEvent', [overwrite: true, data: map]) // library marker kkossev.batteryLib, line 138",
-              "line": 5411,
+              "line": 5429,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "cmds += zigbee.readAttribute(0x0001, 0x0020, [:], delay = 100) // battery voltage // library marker kkossev.batteryLib, line 185",
-              "line": 5458,
+              "line": 5476,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "cmds += zigbee.readAttribute(0x0001, 0x0021, [:], delay = 100) // battery percentage // library marker kkossev.batteryLib, line 186",
-              "line": 5459,
+              "line": 5477,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "importUrl: 'https://raw.githubusercontent.com/kkossev/hubitat/development/libraries/illuminanceLib.groovy', documentationLink: '', // library marker kkossev.illuminanceLib, line 4",
-              "line": 5469,
+              "line": 5487,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "raw.githubusercontent.com",
@@ -342857,7 +344728,7 @@
             },
             {
               "evidence": "* http://www.apache.org/licenses/LICENSE-2.0 // library marker kkossev.illuminanceLib, line 13",
-              "line": 5478,
+              "line": 5496,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "www.apache.org",
@@ -342867,26 +344738,26 @@
             },
             {
               "evidence": "unschedule('sendDelayedIllumEvent') //get rid of stale queued reports // library marker kkossev.illuminanceLib, line 87",
-              "line": 5552,
+              "line": 5570,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(timeRamaining, 'sendDelayedIllumEvent', [overwrite: true, data: eventMap]) // library marker kkossev.illuminanceLib, line 94",
-              "line": 5559,
+              "line": 5577,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "cmds = zigbee.readAttribute(0x0400, 0x0000, [:], delay = 200) // illuminance // library marker kkossev.illuminanceLib, line 148",
-              "line": 5613,
+              "line": 5631,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             }
           ],
-          "sourceBytes": 522620,
+          "sourceBytes": 524690,
           "sourceFetched": true,
-          "sourceSha256": "442a4f201bd41719a6ad1f31648b8459b66fc28e40fb74b80f3b9b36f1c38ab4",
+          "sourceSha256": "e16c54d7e19a2dcbc4454ab9997f524841ed27ab39c5b6ee2060ba9cfa84ea60",
           "sourceUrl": "https://raw.githubusercontent.com/kkossev/Hubitat/development/Drivers/Tuya%20Zigbee%20mmWave%20Sensor/Tuya_Zigbee_mmWave_Sensor_lib_included.groovy"
         }
       ],
@@ -391641,18 +393512,18 @@
   "repositoriesFetched": 237,
   "repositoryCount": 238,
   "schemaVersion": "1",
-  "snapshotGenerated": "2026-12-26T06:19:03Z",
+  "snapshotGenerated": "2026-12-27T06:06:27Z",
   "source": "https://raw.githubusercontent.com/HubitatCommunity/hubitat-packagerepositories/master/repositories.json",
   "sourceAnalysisVersion": "1",
   "sourcePassCompleted": true,
   "sourceStats": {
-    "componentsAttempted": 2553,
+    "componentsAttempted": 2562,
     "componentsFailed": 10,
-    "componentsFetched": 2543,
-    "componentsWithObservations": 2397,
-    "definitionsVerified": 2532,
-    "distinctSourceUrls": 2537,
+    "componentsFetched": 2552,
+    "componentsWithObservations": 2406,
+    "definitionsVerified": 2541,
+    "distinctSourceUrls": 2546,
     "sourceUrlsFailed": 10,
-    "sourceUrlsFetched": 2527
+    "sourceUrlsFetched": 2536
   }
 }

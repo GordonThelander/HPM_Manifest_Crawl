@@ -1,9 +1,9 @@
 # Registry validation report
 
-- Snapshot: `2026-12-26T06:19:03Z`
+- Snapshot: `2026-12-27T06:06:27Z`
 - HPM repositories in master list: **238**
 - Repositories fetched successfully: **237**
-- Packages indexed: **1037**
+- Packages indexed: **1040**
 - Source-definition pass completed: **true**
 - Cache used: No - first/network run; 0 network fetches and zero cache hits.
 - Recorded fetch/parse errors: **13**
@@ -197,7 +197,7 @@ Maker API three-entry false-collision canary: **PASS** if neither `home-assistan
 
 ## G. Unrepresented packages
 
-Total packages not matched by any registry entry: **929**
+Total packages not matched by any registry entry: **932**
 
 Candidate subset below is limited to category `Integrations` or tags containing `LAN` or `Cloud`, as specified.
 
@@ -303,6 +303,7 @@ Candidate subset below is limited to category `Integrations` or tags containing 
 | Kurt Sanders (kurtsanders) | Dywarmic Towel Warmer Integration | Integrations | Monitoring, Bathroom, Pools & Spas, Temperature & Humidity | https://raw.githubusercontent.com/KurtSanders/Hubitat-Dywarmic-Integration/refs/heads/main/packageManifest.json |
 | Kurt Sanders (kurtsanders) | EZsalt Tank Monitoring & Integration | Integrations | Monitoring, Misc. Devices | https://raw.githubusercontent.com/KurtSanders/HubitatPackages/refs/heads/master/resources/apps/EZSalt/packageManifest.json |
 | Kurt Sanders (kurtsanders) | Ecovacs GOAT A3000 Mower (Home Assistant WebSocket) | Integrations | LAN, Monitoring, Integrations, Appliances | https://raw.githubusercontent.com/kurtsanders/Hubitat-Ecovacs-GOAT-Mower/main/packageManifest.json |
+| Kurt Sanders (kurtsanders) | HA Alexa Devices Bridge | Integrations | Integrations, Notifications, Voice Assistants, LAN | https://raw.githubusercontent.com/KurtSanders/HubitatPackages/refs/heads/master/resources/apps/HA%20Alexa%20Devices%20Bridge/packageManifest.json |
 | LGKApps kahn@lgk.com lgkahn-hubitat | Advanced Zwave Dimmer Device Handler | Integrations | Lights & Switches | https://raw.githubusercontent.com/lgkahn/hubitat/master/AdvancedZwaveDimmerV2.json |
 | LGKApps kahn@lgk.com lgkahn-hubitat | Aeon SmartStrip | Integrations | Lights & Switches | https://raw.githubusercontent.com/lgkahn/hubitat/master/AeonSmartStrip.json |
 | LGKApps kahn@lgk.com lgkahn-hubitat | Ct100 Thermastat Device Handler | Integrations | Climate Control | https://raw.githubusercontent.com/lgkahn/hubitat/master/MyCT100.json |
@@ -654,8 +655,8 @@ Candidate subset below is limited to category `Integrations` or tags containing 
 | E. Schema defects | 0 |
 | F1. Duplicate identifiers | 0 |
 | F2. Genuine overlap pairs | 6 |
-| G. Unrepresented packages | 929 |
-| G candidate subset | 421 |
+| G. Unrepresented packages | 932 |
+| G candidate subset | 422 |
 
 ## H. Enrichment summary
 
@@ -665,13 +666,13 @@ The source pass is static and non-executing. Observations are implementation fac
 
 | Measure | Count |
 | --- | --- |
-| Distinct source URLs | 2537 |
-| Source URLs fetched | 2527 |
+| Distinct source URLs | 2546 |
+| Source URLs fetched | 2536 |
 | Source URLs failed | 10 |
-| Components attempted | 2553 |
-| Components fetched | 2543 |
-| Literal definitions verified | 2532 |
-| Components with observations | 2397 |
+| Components attempted | 2562 |
+| Components fetched | 2552 |
+| Literal definitions verified | 2541 |
+| Components with observations | 2406 |
 
 ### Official Hubitat documentation pass
 

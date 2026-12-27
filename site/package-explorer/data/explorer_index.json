@@ -2,7 +2,7 @@
   "counts": {
     "COMMUNITY_APP": 80,
     "COMMUNITY_DRIVER": 536,
-    "HPM_PACKAGE": 1037,
+    "HPM_PACKAGE": 1040,
     "OFFICIAL_DEVICE": 1089
   },
   "dataset": "package-explorer",
@@ -11,7 +11,7 @@
     "claimBoundaries": "Official, community, HPM, source and network evidence remain separately labelled.",
     "remoteContentRenderedAsText": true
   },
-  "recordCount": 2742,
+  "recordCount": 2745,
   "records": [
     {
       "category": "Button Controller Apps",
@@ -35202,7 +35202,7 @@
       "dateReleased": "2026-11-22",
       "definitions": [
         {
-          "id": "definition:b5ad4f7304cf43eb5a8c",
+          "id": "definition:a2e421bcbaf78e158011",
           "identityEvidence": "SOURCE_IDENTITY",
           "kind": "DRIVER",
           "name": "Ecovacs GOAT A3000 Mower WS",
@@ -35251,7 +35251,7 @@
         ],
         "classification": "PASS"
       },
-      "id": "manifest:2d2cb474b2d79e379d00",
+      "id": "hpm:5c4643f1-889f-402c-8724-d858ff8162a4",
       "kinds": [
         "DRIVER"
       ],
@@ -36709,7 +36709,7 @@
       "author": "Krassimir Kossev",
       "category": "Integrations",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-03-26",
+      "dateReleased": "2026-12-26",
       "definitions": [],
       "description": "ESPHome Apollo Automation Drivers",
       "evidence": [
@@ -36779,7 +36779,7 @@
         "Multi Sensors",
         "Temperature & Humidity"
       ],
-      "version": "1.0.5"
+      "version": "1.1.0"
     },
     {
       "author": "Jonathan Bradshaw",
@@ -45668,6 +45668,108 @@
         "Lights & Switches"
       ],
       "version": "1.0.1"
+    },
+    {
+      "author": "Kurt Sanders",
+      "category": "Integrations",
+      "classification": "HPM_PACKAGE_AVAILABLE",
+      "dateReleased": "2026-12-27",
+      "definitions": [
+        {
+          "id": "definition:87b857e1653222bb3615",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "APP",
+          "name": "HA Alexa Devices Manager",
+          "namespace": "kurtsanders",
+          "sourceUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/refs/heads/master/resources/apps/HA%20Alexa%20Devices%20Bridge/HA_Alexa_Devices_Manager.groovy"
+        },
+        {
+          "id": "definition:da063bef20da63901da3",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": "HA Alexa Devices Bridge",
+          "namespace": "kurtsanders",
+          "sourceUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/refs/heads/master/resources/apps/HA%20Alexa%20Devices%20Bridge/HA_Alexa_Devices_Bridge.groovy"
+        },
+        {
+          "id": "definition:19e5f4a9ed727d396940",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": "HA Alexa Devices Child",
+          "namespace": "kurtsanders",
+          "sourceUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/refs/heads/master/resources/apps/HA%20Alexa%20Devices%20Bridge/HA_Alexa_Devices_Child.groovy"
+        }
+      ],
+      "description": "Local-first, cookie-free Alexa TTS, announcements, voice commands, info skills, sounds, sequence commands, volume control, and physical Do Not Disturb sync for Hubitat Elevation via Home Assistant's native alexa_devices integration. Automatically verifies HA and installs/updates its 7-mode bridge script [v1.2.0] with zero manual YAML required.",
+      "evidence": [
+        {
+          "classification": "HPM_PACKAGE_AVAILABLE",
+          "label": "HPM metadata"
+        },
+        {
+          "classification": "SOURCE_IDENTITY_MATCH",
+          "label": "Source identity"
+        }
+      ],
+      "hasDocumentation": true,
+      "health": {
+        "checks": [
+          {
+            "name": "communityLink",
+            "status": "MISSING"
+          },
+          {
+            "name": "definitionIdentity",
+            "status": "MATCH"
+          },
+          {
+            "name": "documentationLink",
+            "status": "PRESENT"
+          },
+          {
+            "name": "httpsTransport",
+            "status": "PASS"
+          },
+          {
+            "name": "manifestFetch",
+            "status": "PASS"
+          },
+          {
+            "name": "sourceFetch",
+            "status": "PASS"
+          }
+        ],
+        "classification": "PASS"
+      },
+      "id": "hpm:a6b3c801-2d47-4f0e-8b1c-6d7e0f1a2b3c",
+      "kinds": [
+        "APP",
+        "DRIVER"
+      ],
+      "links": {
+        "community": null,
+        "documentation": "https://github.com/KurtSanders/HubitatPackages/blob/master/resources/apps/HA%20Alexa%20Devices%20Bridge/README.md",
+        "manifest": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/refs/heads/master/resources/apps/HA%20Alexa%20Devices%20Bridge/packageManifest.json",
+        "repository": "https://github.com/KurtSanders/HubitatPackages"
+      },
+      "name": "HA Alexa Devices Bridge",
+      "network": {
+        "classification": "LAN",
+        "declared": {
+          "cloudTag": false,
+          "lanTag": true
+        },
+        "externalHosts": [],
+        "reviewed": []
+      },
+      "recordType": "HPM_PACKAGE",
+      "tags": [
+        "Integrations",
+        "LAN",
+        "Notifications",
+        "Voice Assistants"
+      ],
+      "version": "1.3.0"
     },
     {
       "author": "Gordon Thelander",
@@ -68994,7 +69096,7 @@
       "author": "kingpanther13",
       "category": "Integrations",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-12-25",
+      "dateReleased": "2026-12-26",
       "definitions": [
         {
           "id": "definition:d758132dcd74db160242",
@@ -69076,7 +69178,7 @@
       },
       "recordType": "HPM_PACKAGE",
       "tags": [],
-      "version": "6.2.1"
+      "version": "6.2.2"
     },
     {
       "author": "Justin Leonard",
@@ -77730,7 +77832,7 @@
       "author": "Gordon Thelander",
       "category": "Integrations",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-12-13",
+      "dateReleased": "2026-12-26",
       "definitions": [
         {
           "id": "definition:09ae911f61a68729daa9",
@@ -77818,7 +77920,7 @@
         "Irrigation",
         "Valves"
       ],
-      "version": "1.0.3"
+      "version": "1.0.4"
     },
     {
       "author": "Kurt Sanders & Dominick Meglio",
@@ -93541,7 +93643,7 @@
       "author": "hubitrep",
       "category": "Control",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-12-05",
+      "dateReleased": "2026-12-26",
       "definitions": [
         {
           "id": "definition:9364c9840d55948ebc42",
@@ -93568,6 +93670,14 @@
           "sourceUrl": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/sinope/Sinope_SW2500ZB.groovy"
         },
         {
+          "id": "definition:503c5f8acce8cd35e5ec",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": "Sinope Thermostat (TH112xZB)",
+          "namespace": "hubitrep",
+          "sourceUrl": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/sinope/Sinope_TH112xZB.groovy"
+        },
+        {
           "id": "definition:fcb1a1c35a83c83be807",
           "identityEvidence": "SOURCE_IDENTITY",
           "kind": "DRIVER",
@@ -93576,7 +93686,7 @@
           "sourceUrl": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/sinope/Sinope_VA422xZB.groovy"
         }
       ],
-      "description": "Zigbee drivers for Sinopé devices; pick the ones you need: SW2500ZB switch, DM2500ZB dimmer, TH1300ZB / TH1320ZB-04 floor thermostat, VA422xZB water valve with optional flow sensor.",
+      "description": "Zigbee drivers for Sinopé devices; pick the ones you need: SW2500ZB switch, DM2500ZB dimmer, TH1123ZB / TH1124ZB line-voltage thermostat, TH1300ZB / TH1320ZB-04 floor thermostat, VA422xZB water valve with optional flow sensor.",
       "evidence": [
         {
           "classification": "HPM_PACKAGE_AVAILABLE",
@@ -93646,7 +93756,7 @@
         "Valves",
         "Zigbee"
       ],
-      "version": "1.0.7"
+      "version": "1.0.9"
     },
     {
       "author": "Russ Vrolyk",
@@ -98488,6 +98598,99 @@
       "version": "1.0"
     },
     {
+      "author": "hubitrep",
+      "category": "Control",
+      "classification": "HPM_PACKAGE_AVAILABLE",
+      "dateReleased": "2026-12-26",
+      "definitions": [
+        {
+          "id": "definition:4b3ef59b7427c01139d0",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": "Stelpro Allia Zigbee Thermostat",
+          "namespace": "hubitrep",
+          "sourceUrl": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/stelpro/StelproAllia.groovy"
+        },
+        {
+          "id": "definition:11572387dcceb372fb72",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": "Stelpro Ki and Orleans Zigbee Thermostat",
+          "namespace": "hubitrep",
+          "sourceUrl": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/stelpro/StelproKi.groovy"
+        }
+      ],
+      "description": "Zigbee drivers for Stelpro thermostats; pick the ones you need: Ki (STZB402+) and Orléans convectors (ST218), Allia / Hilo HT402.",
+      "evidence": [
+        {
+          "classification": "HPM_PACKAGE_AVAILABLE",
+          "label": "HPM metadata"
+        },
+        {
+          "classification": "SOURCE_IDENTITY_MATCH",
+          "label": "Source identity"
+        }
+      ],
+      "hasDocumentation": true,
+      "health": {
+        "checks": [
+          {
+            "name": "communityLink",
+            "status": "MISSING"
+          },
+          {
+            "name": "definitionIdentity",
+            "status": "MATCH"
+          },
+          {
+            "name": "documentationLink",
+            "status": "PRESENT"
+          },
+          {
+            "name": "httpsTransport",
+            "status": "PASS"
+          },
+          {
+            "name": "manifestFetch",
+            "status": "PASS"
+          },
+          {
+            "name": "sourceFetch",
+            "status": "PASS"
+          }
+        ],
+        "classification": "PASS"
+      },
+      "id": "hpm:95b4f361-ca36-4a48-b67f-1766308e30b2",
+      "kinds": [
+        "DRIVER"
+      ],
+      "links": {
+        "community": null,
+        "documentation": "https://github.com/hubitrep/hubitat/tree/main/stelpro",
+        "manifest": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/stelpro/packageManifest.json",
+        "repository": "https://github.com/hubitrep/hubitat"
+      },
+      "name": "Stelpro Ki, Orléans and Allia Thermostats",
+      "network": {
+        "classification": "BOTH",
+        "declared": {
+          "cloudTag": false,
+          "lanTag": false
+        },
+        "externalHosts": [
+          "www.zigbee2mqtt.io"
+        ],
+        "reviewed": []
+      },
+      "recordType": "HPM_PACKAGE",
+      "tags": [
+        "Climate Control",
+        "Zigbee"
+      ],
+      "version": "1.0.0"
+    },
+    {
       "author": "Larry Kahn",
       "category": "Integrations",
       "classification": "HPM_PACKAGE_AVAILABLE",
@@ -99136,6 +99339,90 @@
       "recordType": "HPM_PACKAGE",
       "tags": [],
       "version": "1.7.0"
+    },
+    {
+      "author": "hubitrep",
+      "category": "Convenience",
+      "classification": "HPM_PACKAGE_AVAILABLE",
+      "dateReleased": "2026-12-26",
+      "definitions": [
+        {
+          "id": "definition:8338ea57b76ab11a9f16",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "APP",
+          "name": "Switch Monitor",
+          "namespace": "hubitrep",
+          "sourceUrl": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/SwitchMonitor/SwitchMonitor.groovy"
+        }
+      ],
+      "description": "Watches switches that must stay on, or off, such as a freezer outlet or a pump: turns them back after a grace period, retries, and notifies you, also when a plug's load drops below a minimum.",
+      "evidence": [
+        {
+          "classification": "HPM_PACKAGE_AVAILABLE",
+          "label": "HPM metadata"
+        },
+        {
+          "classification": "SOURCE_IDENTITY_MATCH",
+          "label": "Source identity"
+        }
+      ],
+      "hasDocumentation": true,
+      "health": {
+        "checks": [
+          {
+            "name": "communityLink",
+            "status": "MISSING"
+          },
+          {
+            "name": "definitionIdentity",
+            "status": "MATCH"
+          },
+          {
+            "name": "documentationLink",
+            "status": "PRESENT"
+          },
+          {
+            "name": "httpsTransport",
+            "status": "PASS"
+          },
+          {
+            "name": "manifestFetch",
+            "status": "PASS"
+          },
+          {
+            "name": "sourceFetch",
+            "status": "PASS"
+          }
+        ],
+        "classification": "PASS"
+      },
+      "id": "hpm:0936ffd9-8e62-484d-8277-57619dfe4d39",
+      "kinds": [
+        "APP"
+      ],
+      "links": {
+        "community": null,
+        "documentation": "https://github.com/hubitrep/hubitat/tree/main/SwitchMonitor",
+        "manifest": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/SwitchMonitor/packageManifest.json",
+        "repository": "https://github.com/hubitrep/hubitat"
+      },
+      "name": "Switch Monitor",
+      "network": {
+        "classification": "INSUFFICIENT",
+        "declared": {
+          "cloudTag": false,
+          "lanTag": false
+        },
+        "externalHosts": [],
+        "reviewed": []
+      },
+      "recordType": "HPM_PACKAGE",
+      "tags": [
+        "Automations & Groups",
+        "Monitoring",
+        "Notifications"
+      ],
+      "version": "3.0.9"
     },
     {
       "author": "Jean P. May, Jr.",
@@ -101942,7 +102229,7 @@
       "author": "hubitrep",
       "category": "Control",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-12-05",
+      "dateReleased": "2026-12-26",
       "definitions": [
         {
           "id": "definition:e4a17076d3e605b278d0",
@@ -101967,9 +102254,25 @@
           "name": "Third Reality Outlet (Component)",
           "namespace": "hubitrep",
           "sourceUrl": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/thirdreality/ThirdReality_Outlet_Component.groovy"
+        },
+        {
+          "id": "definition:e18b04eec8ac298ec641",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": "Third Reality Vibration Sensor (3RVS01031Z)",
+          "namespace": "hubitrep",
+          "sourceUrl": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/thirdreality/ThirdReality_3RVS01031Z.groovy"
+        },
+        {
+          "id": "definition:75414e45a8f66e6093f4",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": "Third Reality Water Leak Sensor (3RWS18BZ)",
+          "namespace": "hubitrep",
+          "sourceUrl": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/thirdreality/ThirdReality_3RWS18BZ.groovy"
         }
       ],
-      "description": "Community Hubitat drivers for ThirdReality Zigbee devices - plugs, sensors, and lighting, with full power/energy metering where applicable.",
+      "description": "Zigbee drivers for ThirdReality devices; pick the ones you need: single and dual smart plugs with power and energy metering, 3RWS18BZ water leak sensor, 3RVS01031Z vibration sensor.",
       "evidence": [
         {
           "classification": "HPM_PACKAGE_AVAILABLE",
@@ -102049,9 +102352,10 @@
       "tags": [
         "Energy Monitoring",
         "Relays",
+        "Water",
         "Zigbee"
       ],
-      "version": "0.2.10"
+      "version": "0.2.12"
     },
     {
       "author": "Vartan Horigian",
@@ -144366,5 +144670,5 @@
     }
   ],
   "schemaVersion": "1.0",
-  "snapshotGenerated": "2026-12-26T06:19:03Z"
+  "snapshotGenerated": "2026-12-27T06:06:27Z"
 }

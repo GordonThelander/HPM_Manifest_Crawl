@@ -1,6 +1,6 @@
 {
   "dataset": "community-packages",
-  "packageCount": 1037,
+  "packageCount": 1040,
   "packages": [
     {
       "author": "Konnected Inc.",
@@ -758,6 +758,40 @@
         "Monitoring"
       ],
       "version": "0.1.1"
+    },
+    {
+      "author": "hubitrep",
+      "category": "Convenience",
+      "components": {
+        "apps": [
+          "definition:8338ea57b76ab11a9f16"
+        ],
+        "drivers": []
+      },
+      "dateReleased": "2026-12-26",
+      "description": "Watches switches that must stay on, or off, such as a freezer outlet or a pump: turns them back after a grace period, retries, and notifies you, also when a plug's load drops below a minimum.",
+      "hpmPackageId": "0936ffd9-8e62-484d-8277-57619dfe4d39",
+      "id": "hpm:0936ffd9-8e62-484d-8277-57619dfe4d39",
+      "links": {
+        "community": null,
+        "documentation": "https://github.com/hubitrep/hubitat/tree/main/SwitchMonitor"
+      },
+      "manifest": {
+        "fetched": true,
+        "url": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/SwitchMonitor/packageManifest.json"
+      },
+      "name": "Switch Monitor",
+      "repository": {
+        "author": "hubitrep",
+        "name": "hubitrep",
+        "url": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/repository.json"
+      },
+      "tags": [
+        "Automations & Groups",
+        "Monitoring",
+        "Notifications"
+      ],
+      "version": "3.0.9"
     },
     {
       "author": "Gordon Thelander",
@@ -1703,7 +1737,7 @@
           "definition:d77d2109087728c88fa1"
         ]
       },
-      "dateReleased": "2026-12-13",
+      "dateReleased": "2026-12-26",
       "description": "Controls Orbit b-hyve irrigation timers through the b-hyve cloud, with one Valve and Switch device per zone and live state over a websocket. Drivers only, no app. Reports battery voltage, signal and rain delay, and corrects missed state every 15 minutes.",
       "hpmPackageId": "19396af4-e594-4a02-a644-78d1281b8b39",
       "id": "hpm:19396af4-e594-4a02-a644-78d1281b8b39",
@@ -1726,7 +1760,7 @@
         "Irrigation",
         "Valves"
       ],
-      "version": "1.0.3"
+      "version": "1.0.4"
     },
     {
       "author": "Jean P. May, Jr.",
@@ -6748,6 +6782,41 @@
       "version": null
     },
     {
+      "author": "Kurt Sanders",
+      "category": "Integrations",
+      "components": {
+        "apps": [],
+        "drivers": [
+          "definition:a2e421bcbaf78e158011"
+        ]
+      },
+      "dateReleased": "2026-11-22",
+      "description": "Standalone Hubitat Elevation driver for the Ecovacs GOAT A3000 robotic lawnmower via Home Assistant's local WebSocket API (subscribe_entities), featuring zero-config entity auto-discovery, real-time state push, Imperial/Metric unit conversion, extended diagnostics, and per-zone mowing.",
+      "hpmPackageId": "5c4643f1-889f-402c-8724-d858ff8162a4",
+      "id": "hpm:5c4643f1-889f-402c-8724-d858ff8162a4",
+      "links": {
+        "community": "https://community.hubitat.com/",
+        "documentation": "https://github.com/kurtsanders/Hubitat-Ecovacs-GOAT-Mower/blob/main/README.md"
+      },
+      "manifest": {
+        "fetched": true,
+        "url": "https://raw.githubusercontent.com/kurtsanders/Hubitat-Ecovacs-GOAT-Mower/main/packageManifest.json"
+      },
+      "name": "Ecovacs GOAT A3000 Mower (Home Assistant WebSocket)",
+      "repository": {
+        "author": "Kurt Sanders",
+        "name": "Kurt Sanders (kurtsanders)",
+        "url": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/master/repository.json"
+      },
+      "tags": [
+        "Appliances",
+        "Integrations",
+        "LAN",
+        "Monitoring"
+      ],
+      "version": "1.1.1"
+    },
+    {
       "author": "David Manuel",
       "category": "Integrations",
       "components": {
@@ -10398,12 +10467,14 @@
         "apps": [],
         "drivers": [
           "definition:2b96eea1d6afbdab104a",
+          "definition:75414e45a8f66e6093f4",
           "definition:dc9407ee4f84bba4f8b4",
+          "definition:e18b04eec8ac298ec641",
           "definition:e4a17076d3e605b278d0"
         ]
       },
-      "dateReleased": "2026-12-05",
-      "description": "Community Hubitat drivers for ThirdReality Zigbee devices — plugs, sensors, and lighting, with full power/energy metering where applicable.",
+      "dateReleased": "2026-12-26",
+      "description": "Zigbee drivers for ThirdReality devices; pick the ones you need: single and dual smart plugs with power and energy metering, 3RWS18BZ water leak sensor, 3RVS01031Z vibration sensor.",
       "hpmPackageId": "8a4ad471-ce79-46aa-8d66-6ca1602c8b62",
       "id": "hpm:8a4ad471-ce79-46aa-8d66-6ca1602c8b62",
       "links": {
@@ -10423,9 +10494,10 @@
       "tags": [
         "Energy Monitoring",
         "Relays",
+        "Water",
         "Zigbee"
       ],
-      "version": "0.2.10"
+      "version": "0.2.12"
     },
     {
       "author": "Daniel Segall (dds82)",
@@ -11375,6 +11447,40 @@
       "version": "2.7.4"
     },
     {
+      "author": "hubitrep",
+      "category": "Control",
+      "components": {
+        "apps": [],
+        "drivers": [
+          "definition:11572387dcceb372fb72",
+          "definition:4b3ef59b7427c01139d0"
+        ]
+      },
+      "dateReleased": "2026-12-26",
+      "description": "Zigbee drivers for Stelpro thermostats; pick the ones you need: Ki (STZB402+) and Orléans convectors (ST218), Allia / Hilo HT402.",
+      "hpmPackageId": "95b4f361-ca36-4a48-b67f-1766308e30b2",
+      "id": "hpm:95b4f361-ca36-4a48-b67f-1766308e30b2",
+      "links": {
+        "community": null,
+        "documentation": "https://github.com/hubitrep/hubitat/tree/main/stelpro"
+      },
+      "manifest": {
+        "fetched": true,
+        "url": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/stelpro/packageManifest.json"
+      },
+      "name": "Stelpro Ki, Orléans and Allia Thermostats",
+      "repository": {
+        "author": "hubitrep",
+        "name": "hubitrep",
+        "url": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/repository.json"
+      },
+      "tags": [
+        "Climate Control",
+        "Zigbee"
+      ],
+      "version": "1.0.0"
+    },
+    {
       "author": "jlslate",
       "category": "Convenience",
       "components": {
@@ -11954,7 +12060,7 @@
         "apps": [],
         "drivers": []
       },
-      "dateReleased": "2026-03-26",
+      "dateReleased": "2026-12-26",
       "description": "ESPHome Apollo Automation Drivers",
       "hpmPackageId": "9df87cc8-f25f-4437-969c-e225c338dd30",
       "id": "hpm:9df87cc8-f25f-4437-969c-e225c338dd30",
@@ -11980,7 +12086,7 @@
         "Multi Sensors",
         "Temperature & Humidity"
       ],
-      "version": "1.0.5"
+      "version": "1.1.0"
     },
     {
       "author": "Krassimir Kossev",
@@ -12958,6 +13064,44 @@
         "Zigbee"
       ],
       "version": null
+    },
+    {
+      "author": "Kurt Sanders",
+      "category": "Integrations",
+      "components": {
+        "apps": [
+          "definition:87b857e1653222bb3615"
+        ],
+        "drivers": [
+          "definition:19e5f4a9ed727d396940",
+          "definition:da063bef20da63901da3"
+        ]
+      },
+      "dateReleased": "2026-12-27",
+      "description": "Local-first, cookie-free Alexa TTS, announcements, voice commands, info skills, sounds, sequence commands, volume control, and physical Do Not Disturb sync for Hubitat Elevation via Home Assistant's native alexa_devices integration. Automatically verifies HA and installs/updates its 7-mode bridge script [v1.2.0] with zero manual YAML required.",
+      "hpmPackageId": "a6b3c801-2d47-4f0e-8b1c-6d7e0f1a2b3c",
+      "id": "hpm:a6b3c801-2d47-4f0e-8b1c-6d7e0f1a2b3c",
+      "links": {
+        "community": null,
+        "documentation": "https://github.com/KurtSanders/HubitatPackages/blob/master/resources/apps/HA%20Alexa%20Devices%20Bridge/README.md"
+      },
+      "manifest": {
+        "fetched": true,
+        "url": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/refs/heads/master/resources/apps/HA%20Alexa%20Devices%20Bridge/packageManifest.json"
+      },
+      "name": "HA Alexa Devices Bridge",
+      "repository": {
+        "author": "Kurt Sanders",
+        "name": "Kurt Sanders (kurtsanders)",
+        "url": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/master/repository.json"
+      },
+      "tags": [
+        "Integrations",
+        "LAN",
+        "Notifications",
+        "Voice Assistants"
+      ],
+      "version": "1.3.0"
     },
     {
       "author": "Larry Kahn",
@@ -20050,13 +20194,14 @@
         "apps": [],
         "drivers": [
           "definition:1318e12168396f361586",
+          "definition:503c5f8acce8cd35e5ec",
           "definition:6419525531ce1cb0c826",
           "definition:9364c9840d55948ebc42",
           "definition:fcb1a1c35a83c83be807"
         ]
       },
-      "dateReleased": "2026-12-05",
-      "description": "Zigbee drivers for Sinopé devices; pick the ones you need: SW2500ZB switch, DM2500ZB dimmer, TH1300ZB / TH1320ZB-04 floor thermostat, VA422xZB water valve with optional flow sensor.",
+      "dateReleased": "2026-12-26",
+      "description": "Zigbee drivers for Sinopé devices; pick the ones you need: SW2500ZB switch, DM2500ZB dimmer, TH1123ZB / TH1124ZB line-voltage thermostat, TH1300ZB / TH1320ZB-04 floor thermostat, VA422xZB water valve with optional flow sensor.",
       "hpmPackageId": "ff853417-274c-437b-90fd-c1169a92f43b",
       "id": "hpm:ff853417-274c-437b-90fd-c1169a92f43b",
       "links": {
@@ -20079,7 +20224,7 @@
         "Valves",
         "Zigbee"
       ],
-      "version": "1.0.7"
+      "version": "1.0.9"
     },
     {
       "author": "Josh Lobe",
@@ -22581,41 +22726,6 @@
         "Virtual"
       ],
       "version": "0.1.0.5"
-    },
-    {
-      "author": "Kurt Sanders",
-      "category": "Integrations",
-      "components": {
-        "apps": [],
-        "drivers": [
-          "definition:b5ad4f7304cf43eb5a8c"
-        ]
-      },
-      "dateReleased": "2026-11-22",
-      "description": "Standalone Hubitat Elevation driver for the Ecovacs GOAT A3000 robotic lawnmower via Home Assistant's local WebSocket API (subscribe_entities), featuring zero-config entity auto-discovery, real-time state push, Imperial/Metric unit conversion, extended diagnostics, and per-zone mowing.",
-      "hpmPackageId": null,
-      "id": "manifest:2d2cb474b2d79e379d00",
-      "links": {
-        "community": "https://community.hubitat.com/",
-        "documentation": "https://github.com/kurtsanders/Hubitat-Ecovacs-GOAT-Mower/blob/main/README.md"
-      },
-      "manifest": {
-        "fetched": true,
-        "url": "https://raw.githubusercontent.com/kurtsanders/Hubitat-Ecovacs-GOAT-Mower/main/packageManifest.json"
-      },
-      "name": "Ecovacs GOAT A3000 Mower (Home Assistant WebSocket)",
-      "repository": {
-        "author": "Kurt Sanders",
-        "name": "Kurt Sanders (kurtsanders)",
-        "url": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/master/repository.json"
-      },
-      "tags": [
-        "Appliances",
-        "Integrations",
-        "LAN",
-        "Monitoring"
-      ],
-      "version": "1.1.1"
     },
     {
       "author": "Rayzurbock",
@@ -27218,7 +27328,7 @@
         ],
         "drivers": []
       },
-      "dateReleased": "2026-12-25",
+      "dateReleased": "2026-12-26",
       "description": "Native MCP server for Hubitat with built-in rule engine. Control devices and create automations via Claude AI or other MCP clients.",
       "hpmPackageId": null,
       "id": "manifest:7afca99889f23291349b",
@@ -27237,7 +27347,7 @@
         "url": "https://raw.githubusercontent.com/kingpanther13/Hubitat-local-MCP-server/main/repository.json"
       },
       "tags": [],
-      "version": "6.2.1"
+      "version": "6.2.2"
     },
     {
       "author": "John Goughenour",
@@ -36061,7 +36171,7 @@
     }
   ],
   "schemaVersion": "1.0",
-  "snapshotGenerated": "2026-12-26T06:19:03Z",
+  "snapshotGenerated": "2026-12-27T06:06:27Z",
   "source": {
     "file": "hpm_package_index.json",
     "schemaVersion": "1",

@@ -1,9 +1,9 @@
 window.NETWORK_EVIDENCE = {
   "counts": {
-    "BOTH": 191,
+    "BOTH": 192,
     "CLOUD": 289,
-    "INSUFFICIENT": 330,
-    "LAN": 227
+    "INSUFFICIENT": 331,
+    "LAN": 228
   },
   "dataset": "network-evidence-guide",
   "method": {
@@ -13,7 +13,7 @@ window.NETWORK_EVIDENCE = {
     "observed": "literal external hosts after a source definition and Hubitat LAN primitives found by bounded static analysis",
     "reviewed": "Automation Map dependency conclusions matched using its reviewed rules"
   },
-  "packageCount": 1037,
+  "packageCount": 1040,
   "packages": [
     {
       "author": "Jo Rhett",
@@ -5463,7 +5463,7 @@ window.NETWORK_EVIDENCE = {
       },
       "description": "Standalone Hubitat Elevation driver for the Ecovacs GOAT A3000 robotic lawnmower via Home Assistant's local WebSocket API (subscribe_entities), featuring zero-config entity auto-discovery, real-time state push, Imperial/Metric unit conversion, extended diagnostics, and per-zone mowing.",
       "documentationUrl": "https://github.com/kurtsanders/Hubitat-Ecovacs-GOAT-Mower/blob/main/README.md",
-      "id": "manifest:2d2cb474b2d79e379d00",
+      "id": "hpm:5c4643f1-889f-402c-8724-d858ff8162a4",
       "manifestUrl": "https://raw.githubusercontent.com/kurtsanders/Hubitat-Ecovacs-GOAT-Mower/main/packageManifest.json",
       "name": "Ecovacs GOAT A3000 Mower (Home Assistant WebSocket)",
       "observed": {
@@ -8846,6 +8846,34 @@ window.NETWORK_EVIDENCE = {
       "reviewed": [],
       "tags": [
         "Lights & Switches"
+      ]
+    },
+    {
+      "author": "Kurt Sanders",
+      "category": "Integrations",
+      "classification": "LAN",
+      "communityUrl": null,
+      "declared": {
+        "cloudTag": false,
+        "lanTag": true
+      },
+      "description": "Local-first, cookie-free Alexa TTS, announcements, voice commands, info skills, sounds, sequence commands, volume control, and physical Do Not Disturb sync for Hubitat Elevation via Home Assistant's native alexa_devices integration. Automatically verifies HA and installs/updates its 7-mode bridge script [v1.2.0] with zero manual YAML required.",
+      "documentationUrl": "https://github.com/KurtSanders/HubitatPackages/blob/master/resources/apps/HA%20Alexa%20Devices%20Bridge/README.md",
+      "id": "hpm:a6b3c801-2d47-4f0e-8b1c-6d7e0f1a2b3c",
+      "manifestUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/refs/heads/master/resources/apps/HA%20Alexa%20Devices%20Bridge/packageManifest.json",
+      "name": "HA Alexa Devices Bridge",
+      "observed": {
+        "externalHosts": [],
+        "lanPrimitives": [],
+        "sourceFilesAnalysed": 3,
+        "urlLiteralCount": 8
+      },
+      "reviewed": [],
+      "tags": [
+        "Integrations",
+        "LAN",
+        "Notifications",
+        "Voice Assistants"
       ]
     },
     {
@@ -23276,7 +23304,7 @@ window.NETWORK_EVIDENCE = {
         "cloudTag": false,
         "lanTag": false
       },
-      "description": "Zigbee drivers for Sinopé devices; pick the ones you need: SW2500ZB switch, DM2500ZB dimmer, TH1300ZB / TH1320ZB-04 floor thermostat, VA422xZB water valve with optional flow sensor.",
+      "description": "Zigbee drivers for Sinopé devices; pick the ones you need: SW2500ZB switch, DM2500ZB dimmer, TH1123ZB / TH1124ZB line-voltage thermostat, TH1300ZB / TH1320ZB-04 floor thermostat, VA422xZB water valve with optional flow sensor.",
       "documentationUrl": "https://github.com/hubitrep/hubitat/tree/main/sinope",
       "id": "hpm:ff853417-274c-437b-90fd-c1169a92f43b",
       "manifestUrl": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/sinope/packageManifest.json",
@@ -23288,8 +23316,8 @@ window.NETWORK_EVIDENCE = {
         "lanPrimitives": [
           "SEND_HUB_COMMAND"
         ],
-        "sourceFilesAnalysed": 4,
-        "urlLiteralCount": 18
+        "sourceFilesAnalysed": 5,
+        "urlLiteralCount": 22
       },
       "reviewed": [],
       "tags": [
@@ -24842,6 +24870,36 @@ window.NETWORK_EVIDENCE = {
       ]
     },
     {
+      "author": "hubitrep",
+      "category": "Control",
+      "classification": "BOTH",
+      "communityUrl": null,
+      "declared": {
+        "cloudTag": false,
+        "lanTag": false
+      },
+      "description": "Zigbee drivers for Stelpro thermostats; pick the ones you need: Ki (STZB402+) and Orléans convectors (ST218), Allia / Hilo HT402.",
+      "documentationUrl": "https://github.com/hubitrep/hubitat/tree/main/stelpro",
+      "id": "hpm:95b4f361-ca36-4a48-b67f-1766308e30b2",
+      "manifestUrl": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/stelpro/packageManifest.json",
+      "name": "Stelpro Ki, Orléans and Allia Thermostats",
+      "observed": {
+        "externalHosts": [
+          "www.zigbee2mqtt.io"
+        ],
+        "lanPrimitives": [
+          "SEND_HUB_COMMAND"
+        ],
+        "sourceFilesAnalysed": 2,
+        "urlLiteralCount": 12
+      },
+      "reviewed": [],
+      "tags": [
+        "Climate Control",
+        "Zigbee"
+      ]
+    },
+    {
       "author": "Larry Kahn",
       "category": "Integrations",
       "classification": "INSUFFICIENT",
@@ -25042,6 +25100,33 @@ window.NETWORK_EVIDENCE = {
       },
       "reviewed": [],
       "tags": []
+    },
+    {
+      "author": "hubitrep",
+      "category": "Convenience",
+      "classification": "INSUFFICIENT",
+      "communityUrl": null,
+      "declared": {
+        "cloudTag": false,
+        "lanTag": false
+      },
+      "description": "Watches switches that must stay on, or off, such as a freezer outlet or a pump: turns them back after a grace period, retries, and notifies you, also when a plug's load drops below a minimum.",
+      "documentationUrl": "https://github.com/hubitrep/hubitat/tree/main/SwitchMonitor",
+      "id": "hpm:0936ffd9-8e62-484d-8277-57619dfe4d39",
+      "manifestUrl": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/SwitchMonitor/packageManifest.json",
+      "name": "Switch Monitor",
+      "observed": {
+        "externalHosts": [],
+        "lanPrimitives": [],
+        "sourceFilesAnalysed": 1,
+        "urlLiteralCount": 1
+      },
+      "reviewed": [],
+      "tags": [
+        "Automations & Groups",
+        "Monitoring",
+        "Notifications"
+      ]
     },
     {
       "author": "Jean P. May, Jr.",
@@ -25863,7 +25948,7 @@ window.NETWORK_EVIDENCE = {
         "cloudTag": false,
         "lanTag": false
       },
-      "description": "Community Hubitat drivers for ThirdReality Zigbee devices - plugs, sensors, and lighting, with full power/energy metering where applicable.",
+      "description": "Zigbee drivers for ThirdReality devices; pick the ones you need: single and dual smart plugs with power and energy metering, 3RWS18BZ water leak sensor, 3RVS01031Z vibration sensor.",
       "documentationUrl": "https://github.com/hubitrep/hubitat/tree/main/thirdreality",
       "id": "hpm:8a4ad471-ce79-46aa-8d66-6ca1602c8b62",
       "manifestUrl": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/thirdreality/packageManifest.json",
@@ -25873,8 +25958,8 @@ window.NETWORK_EVIDENCE = {
         "lanPrimitives": [
           "SEND_HUB_COMMAND"
         ],
-        "sourceFilesAnalysed": 3,
-        "urlLiteralCount": 3
+        "sourceFilesAnalysed": 5,
+        "urlLiteralCount": 5
       },
       "reviewed": [
         {
@@ -25895,6 +25980,7 @@ window.NETWORK_EVIDENCE = {
       "tags": [
         "Energy Monitoring",
         "Relays",
+        "Water",
         "Zigbee"
       ]
     },
@@ -31240,5 +31326,5 @@ window.NETWORK_EVIDENCE = {
     }
   ],
   "schemaVersion": "1.0",
-  "snapshotGenerated": "2026-12-26T06:19:03Z"
+  "snapshotGenerated": "2026-12-27T06:06:27Z"
 };

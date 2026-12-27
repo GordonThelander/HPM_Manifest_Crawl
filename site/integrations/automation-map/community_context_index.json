@@ -4,7 +4,7 @@
     "browserOnly": true,
     "uploadsHubInventory": false
   },
-  "recordCount": 528,
+  "recordCount": 530,
   "records": [
     {
       "author": null,
@@ -2012,6 +2012,40 @@
       "packageName": "Smarter Humidity Fan",
       "qualityFlags": [],
       "summary": "Control an exhaust fan in response to changes in relative humidity from a sensor."
+    },
+    {
+      "author": "hubitrep",
+      "authority": "HPM_PACKAGE",
+      "definitionIdentities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "Switch Monitor",
+          "namespace": "hubitrep"
+        }
+      ],
+      "displayName": "Switch Monitor",
+      "evidenceChecks": {
+        "communityLink": "MISSING",
+        "definitionIdentity": "MATCH",
+        "documentationLink": "PRESENT",
+        "httpsTransport": "PASS",
+        "manifestFetch": "PASS",
+        "sourceFetch": "PASS"
+      },
+      "id": "hpm:0936ffd9-8e62-484d-8277-57619dfe4d39",
+      "kind": "APP",
+      "lifecycleFlags": [],
+      "links": {
+        "documentation": "https://github.com/hubitrep/hubitat/tree/main/SwitchMonitor",
+        "source": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/SwitchMonitor/SwitchMonitor.groovy"
+      },
+      "networkEvidence": {
+        "classification": "INSUFFICIENT",
+        "reviewed": false
+      },
+      "packageName": "Switch Monitor",
+      "qualityFlags": [],
+      "summary": "Watches switches that must stay on, or off, such as a freezer outlet or a pump: turns them back after a grace period, retries, and notifies you, also when a plug's load drops below a minimum."
     },
     {
       "author": "Gordon Thelander",
@@ -7251,6 +7285,40 @@
       "packageName": "Samsung TV Remote (hubitrep)",
       "qualityFlags": [],
       "summary": "Samsung Tizen TVs (2016 and later) over the LAN: power, keys, apps, presets, Frame art mode and optional SmartThings, with an optional tester app. Based on Dave Gutheinz's driver."
+    },
+    {
+      "author": "Kurt Sanders",
+      "authority": "HPM_PACKAGE",
+      "definitionIdentities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "HA Alexa Devices Manager",
+          "namespace": "kurtsanders"
+        }
+      ],
+      "displayName": "HA Alexa Devices Bridge",
+      "evidenceChecks": {
+        "communityLink": "MISSING",
+        "definitionIdentity": "MATCH",
+        "documentationLink": "PRESENT",
+        "httpsTransport": "PASS",
+        "manifestFetch": "PASS",
+        "sourceFetch": "PASS"
+      },
+      "id": "hpm:a6b3c801-2d47-4f0e-8b1c-6d7e0f1a2b3c",
+      "kind": "APP",
+      "lifecycleFlags": [],
+      "links": {
+        "documentation": "https://github.com/KurtSanders/HubitatPackages/blob/master/resources/apps/HA%20Alexa%20Devices%20Bridge/README.md",
+        "source": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/refs/heads/master/resources/apps/HA%20Alexa%20Devices%20Bridge/HA_Alexa_Devices_Manager.groovy"
+      },
+      "networkEvidence": {
+        "classification": "INSUFFICIENT",
+        "reviewed": false
+      },
+      "packageName": "HA Alexa Devices Bridge",
+      "qualityFlags": [],
+      "summary": "Local-first, cookie-free Alexa TTS, announcements, voice commands, info skills, sounds, sequence commands, volume control, and physical Do Not Disturb sync for Hubitat Elevation via Home Assistant's native alexa_devices integration. Automatically verifies HA and installs/updates its 7-mode bridge sc"
     },
     {
       "author": "Larry Kahn",
@@ -17933,5 +18001,5 @@
     }
   ],
   "schemaVersion": "1.0",
-  "snapshotGenerated": "2026-12-26T06:19:03Z"
+  "snapshotGenerated": "2026-12-27T06:06:27Z"
 }

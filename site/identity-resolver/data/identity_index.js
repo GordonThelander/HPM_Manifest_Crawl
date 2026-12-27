@@ -1557,7 +1557,7 @@ window.IDENTITY_INDEX = {
     }
   ],
   "dataset": "identity-resolver",
-  "definitionCount": 2553,
+  "definitionCount": 2562,
   "definitions": [
     {
       "id": "definition:00e3747a40065d2c0645",
@@ -7850,6 +7850,26 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://raw.githubusercontent.com/MikeBishop/hubitat-virtual-prestage/main/contained-motion-parent.groovy"
     },
     {
+      "id": "definition:8338ea57b76ab11a9f16",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "Switch Monitor",
+          "namespace": "hubitrep"
+        }
+      ],
+      "kind": "APP",
+      "package": {
+        "author": "hubitrep",
+        "communityUrl": null,
+        "documentationUrl": "https://github.com/hubitrep/hubitat/tree/main/SwitchMonitor",
+        "id": "hpm:0936ffd9-8e62-484d-8277-57619dfe4d39",
+        "manifestUrl": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/SwitchMonitor/packageManifest.json",
+        "name": "Switch Monitor"
+      },
+      "sourceUrl": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/SwitchMonitor/SwitchMonitor.groovy"
+    },
+    {
       "id": "definition:836e4b01e47781d61772",
       "identities": [
         {
@@ -7993,6 +8013,26 @@ window.IDENTITY_INDEX = {
         "name": "Reliable Locks"
       },
       "sourceUrl": "https://raw.githubusercontent.com/joelwetzel/Hubitat-Reliable-Locks/master/ReliableLocksInstance.groovy"
+    },
+    {
+      "id": "definition:87b857e1653222bb3615",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "HA Alexa Devices Manager",
+          "namespace": "kurtsanders"
+        }
+      ],
+      "kind": "APP",
+      "package": {
+        "author": "Kurt Sanders",
+        "communityUrl": null,
+        "documentationUrl": "https://github.com/KurtSanders/HubitatPackages/blob/master/resources/apps/HA%20Alexa%20Devices%20Bridge/README.md",
+        "id": "hpm:a6b3c801-2d47-4f0e-8b1c-6d7e0f1a2b3c",
+        "manifestUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/refs/heads/master/resources/apps/HA%20Alexa%20Devices%20Bridge/packageManifest.json",
+        "name": "HA Alexa Devices Bridge"
+      },
+      "sourceUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/refs/heads/master/resources/apps/HA%20Alexa%20Devices%20Bridge/HA_Alexa_Devices_Manager.groovy"
     },
     {
       "id": "definition:87c293431c3281ad5821",
@@ -16415,6 +16455,26 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://raw.githubusercontent.com/mluckolson/public/main/hubitat/EverythingPresenceOne/ESPHome-EverythingPresenceOne.groovy"
     },
     {
+      "id": "definition:11572387dcceb372fb72",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "Stelpro Ki and Orleans Zigbee Thermostat",
+          "namespace": "hubitrep"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "hubitrep",
+        "communityUrl": null,
+        "documentationUrl": "https://github.com/hubitrep/hubitat/tree/main/stelpro",
+        "id": "hpm:95b4f361-ca36-4a48-b67f-1766308e30b2",
+        "manifestUrl": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/stelpro/packageManifest.json",
+        "name": "Stelpro Ki, Orléans and Allia Thermostats"
+      },
+      "sourceUrl": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/stelpro/StelproKi.groovy"
+    },
+    {
       "id": "definition:1169a9f6115ca8696cdf",
       "identities": [
         {
@@ -17888,6 +17948,26 @@ window.IDENTITY_INDEX = {
         "name": "Dreo Integration"
       },
       "sourceUrl": "https://raw.githubusercontent.com/classic-dave/hubitat-dreo/main/drivers/dreo_humidifier.groovy"
+    },
+    {
+      "id": "definition:19e5f4a9ed727d396940",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "HA Alexa Devices Child",
+          "namespace": "kurtsanders"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Kurt Sanders",
+        "communityUrl": null,
+        "documentationUrl": "https://github.com/KurtSanders/HubitatPackages/blob/master/resources/apps/HA%20Alexa%20Devices%20Bridge/README.md",
+        "id": "hpm:a6b3c801-2d47-4f0e-8b1c-6d7e0f1a2b3c",
+        "manifestUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/refs/heads/master/resources/apps/HA%20Alexa%20Devices%20Bridge/packageManifest.json",
+        "name": "HA Alexa Devices Bridge"
+      },
+      "sourceUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/refs/heads/master/resources/apps/HA%20Alexa%20Devices%20Bridge/HA_Alexa_Devices_Child.groovy"
     },
     {
       "id": "definition:19ec8984a40c00f6d3a2",
@@ -24690,6 +24770,26 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://raw.githubusercontent.com/djdizzyd/hubitat/master/Drivers/RGBGenie/zwave-touch-panel.groovy"
     },
     {
+      "id": "definition:4b3ef59b7427c01139d0",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "Stelpro Allia Zigbee Thermostat",
+          "namespace": "hubitrep"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "hubitrep",
+        "communityUrl": null,
+        "documentationUrl": "https://github.com/hubitrep/hubitat/tree/main/stelpro",
+        "id": "hpm:95b4f361-ca36-4a48-b67f-1766308e30b2",
+        "manifestUrl": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/stelpro/packageManifest.json",
+        "name": "Stelpro Ki, Orléans and Allia Thermostats"
+      },
+      "sourceUrl": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/stelpro/StelproAllia.groovy"
+    },
+    {
       "id": "definition:4b6344e52c7726a9c967",
       "identities": [
         {
@@ -25738,6 +25838,26 @@ window.IDENTITY_INDEX = {
         "name": "ddwrt-router-driver"
       },
       "sourceUrl": "https://raw.githubusercontent.com/neiljackson1984/SmartThingsNeil/master/packages/ddwrt-router-driver/build/ddwrt-router.driver.groovy"
+    },
+    {
+      "id": "definition:503c5f8acce8cd35e5ec",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "Sinope Thermostat (TH112xZB)",
+          "namespace": "hubitrep"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "hubitrep",
+        "communityUrl": null,
+        "documentationUrl": "https://github.com/hubitrep/hubitat/tree/main/sinope",
+        "id": "hpm:ff853417-274c-437b-90fd-c1169a92f43b",
+        "manifestUrl": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/sinope/packageManifest.json",
+        "name": "Sinopé Drivers"
+      },
+      "sourceUrl": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/sinope/Sinope_TH112xZB.groovy"
     },
     {
       "id": "definition:50559cb273da5ce2d652",
@@ -31913,6 +32033,26 @@ window.IDENTITY_INDEX = {
         "name": "SmartHQ GE Appliances Integration"
       },
       "sourceUrl": "https://raw.githubusercontent.com/craigde/hubitat-SmartHQ/main/devices/smartHQ_laundry"
+    },
+    {
+      "id": "definition:75414e45a8f66e6093f4",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "Third Reality Water Leak Sensor (3RWS18BZ)",
+          "namespace": "hubitrep"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "hubitrep",
+        "communityUrl": null,
+        "documentationUrl": "https://github.com/hubitrep/hubitat/tree/main/thirdreality",
+        "id": "hpm:8a4ad471-ce79-46aa-8d66-6ca1602c8b62",
+        "manifestUrl": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/thirdreality/packageManifest.json",
+        "name": "ThirdReality Zigbee Drivers"
+      },
+      "sourceUrl": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/thirdreality/ThirdReality_3RWS18BZ.groovy"
     },
     {
       "id": "definition:7542e3dc4faaf1201618",
@@ -38785,6 +38925,26 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://github.com/Mavrrick/Hubitat-by-Mavrrick/raw/main/Govee/v2/Mavrrick.Goveev2SocketsDriverComponent.groovy"
     },
     {
+      "id": "definition:a2e421bcbaf78e158011",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "Ecovacs GOAT A3000 Mower WS",
+          "namespace": "kurtsanders"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Kurt Sanders",
+        "communityUrl": "https://community.hubitat.com/",
+        "documentationUrl": "https://github.com/kurtsanders/Hubitat-Ecovacs-GOAT-Mower/blob/main/README.md",
+        "id": "hpm:5c4643f1-889f-402c-8724-d858ff8162a4",
+        "manifestUrl": "https://raw.githubusercontent.com/kurtsanders/Hubitat-Ecovacs-GOAT-Mower/main/packageManifest.json",
+        "name": "Ecovacs GOAT A3000 Mower (Home Assistant WebSocket)"
+      },
+      "sourceUrl": "https://raw.githubusercontent.com/kurtsanders/Hubitat-Ecovacs-GOAT-Mower/main/drivers/Ecovacs_GOAT_A3000_Mower_WS.groovy"
+    },
+    {
       "id": "definition:a2fe95961898fc41a634",
       "identities": [
         {
@@ -42123,26 +42283,6 @@ window.IDENTITY_INDEX = {
         "name": "Unifi Drivers"
       },
       "sourceUrl": "https://www.drdsnell.com/projects/hubitat/drivers/UnifiNetworkChild-RPS.groovy"
-    },
-    {
-      "id": "definition:b5ad4f7304cf43eb5a8c",
-      "identities": [
-        {
-          "basis": "sourceIdentity",
-          "name": "Ecovacs GOAT A3000 Mower WS",
-          "namespace": "kurtsanders"
-        }
-      ],
-      "kind": "DRIVER",
-      "package": {
-        "author": "Kurt Sanders",
-        "communityUrl": "https://community.hubitat.com/",
-        "documentationUrl": "https://github.com/kurtsanders/Hubitat-Ecovacs-GOAT-Mower/blob/main/README.md",
-        "id": "manifest:2d2cb474b2d79e379d00",
-        "manifestUrl": "https://raw.githubusercontent.com/kurtsanders/Hubitat-Ecovacs-GOAT-Mower/main/packageManifest.json",
-        "name": "Ecovacs GOAT A3000 Mower (Home Assistant WebSocket)"
-      },
-      "sourceUrl": "https://raw.githubusercontent.com/kurtsanders/Hubitat-Ecovacs-GOAT-Mower/main/drivers/Ecovacs_GOAT_A3000_Mower_WS.groovy"
     },
     {
       "id": "definition:b5b0930abc799ebf2ca9",
@@ -48415,6 +48555,26 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://raw.githubusercontent.com/imnotbob/webCoRE/hubitat-patches/devicetypes/ady624/webcore-graph.src/webcore-graph.groovy"
     },
     {
+      "id": "definition:da063bef20da63901da3",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "HA Alexa Devices Bridge",
+          "namespace": "kurtsanders"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Kurt Sanders",
+        "communityUrl": null,
+        "documentationUrl": "https://github.com/KurtSanders/HubitatPackages/blob/master/resources/apps/HA%20Alexa%20Devices%20Bridge/README.md",
+        "id": "hpm:a6b3c801-2d47-4f0e-8b1c-6d7e0f1a2b3c",
+        "manifestUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/refs/heads/master/resources/apps/HA%20Alexa%20Devices%20Bridge/packageManifest.json",
+        "name": "HA Alexa Devices Bridge"
+      },
+      "sourceUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/refs/heads/master/resources/apps/HA%20Alexa%20Devices%20Bridge/HA_Alexa_Devices_Bridge.groovy"
+    },
+    {
       "id": "definition:da10e25bc4099a821b82",
       "identities": [
         {
@@ -49573,6 +49733,26 @@ window.IDENTITY_INDEX = {
         "name": "hubitat_SmartHQ"
       },
       "sourceUrl": "https://raw.githubusercontent.com/tomwpublic/hubitat_SmartHQ/main/smartHQ_system"
+    },
+    {
+      "id": "definition:e18b04eec8ac298ec641",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "Third Reality Vibration Sensor (3RVS01031Z)",
+          "namespace": "hubitrep"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "hubitrep",
+        "communityUrl": null,
+        "documentationUrl": "https://github.com/hubitrep/hubitat/tree/main/thirdreality",
+        "id": "hpm:8a4ad471-ce79-46aa-8d66-6ca1602c8b62",
+        "manifestUrl": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/thirdreality/packageManifest.json",
+        "name": "ThirdReality Zigbee Drivers"
+      },
+      "sourceUrl": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/thirdreality/ThirdReality_3RVS01031Z.groovy"
     },
     {
       "id": "definition:e19ef5ea897dfbaf48a0",
@@ -54183,5 +54363,5 @@ window.IDENTITY_INDEX = {
     "uploadsHubInventory": false
   },
   "schemaVersion": "1.0",
-  "snapshotGenerated": "2026-12-26T06:19:03Z"
+  "snapshotGenerated": "2026-12-27T06:06:27Z"
 };

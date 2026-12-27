@@ -1,9 +1,19 @@
 # HPM package changes - weekly digest
 
-Latest observation: `2026-12-26T06:19:03Z`.
+Latest observation: `2026-12-27T06:06:27Z`.
 
-**63 package change(s):** added 22, declared definitions changed 4, removed 1, source location changed 4, updated 37
+**67 package change(s):** added 24, declared definitions changed 4, removed 2, source location changed 5, updated 39
 
+- [ThirdReality Zigbee Drivers: updated, changed source location, changed declared definitions.](https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/thirdreality/packageManifest.json)
+- [Switch Monitor: added.](https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/SwitchMonitor/packageManifest.json)
+- [Stelpro Ki, Orléans and Allia Thermostats: added.](https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/stelpro/packageManifest.json)
+- [Sinopé Drivers: updated, changed source location, changed declared definitions.](https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/sinope/packageManifest.json)
+- [Orbit B-hyve: updated.](https://raw.githubusercontent.com/GordonThelander/hubitat-bhyve/main/packageManifest.json)
+- [MCP Rule Server: updated.](https://raw.githubusercontent.com/kingpanther13/Hubitat-local-MCP-server/main/packageManifest.json)
+- [HA Alexa Devices Bridge: added.](https://raw.githubusercontent.com/KurtSanders/HubitatPackages/refs/heads/master/resources/apps/HA%20Alexa%20Devices%20Bridge/packageManifest.json)
+- [Ecovacs GOAT A3000 Mower (Home Assistant WebSocket): removed.](https://raw.githubusercontent.com/kurtsanders/Hubitat-Ecovacs-GOAT-Mower/main/packageManifest.json)
+- [Ecovacs GOAT A3000 Mower (Home Assistant WebSocket): added.](https://raw.githubusercontent.com/kurtsanders/Hubitat-Ecovacs-GOAT-Mower/main/packageManifest.json)
+- [ESPHome Apollo Automation Drivers: updated.](https://raw.githubusercontent.com/kkossev/Hubitat-ESPHome-Apollo/main/apolloManifest.json)
 - [MCP Rule Server: updated.](https://raw.githubusercontent.com/kingpanther13/Hubitat-local-MCP-server/main/packageManifest.json)
 - [Life360+: updated.](https://raw.githubusercontent.com/jpage4500/hubitat-drivers/master/life360/packageManifest.json)
 - [Everything Presence Pro (ESPHome): updated.](https://raw.githubusercontent.com/mluckolson/public/main/hubitat/EverythingPresencePro/packageManifest.json)
@@ -61,11 +71,5 @@ Latest observation: `2026-12-26T06:19:03Z`.
 - [Harmony-NG Hub Parent: added.](https://raw.githubusercontent.com/shadowjig/shadowjig-hubitat-integrations/main/drivers/harmony-ng-hubitat/packageManifest.json)
 - [Aqara P100 Multi-State Sensor: updated.](https://raw.githubusercontent.com/kkossev/Hubitat/development/Drivers/Aqara%20P100%20Multi-State%20Sensor/packageManifest.json)
 - [Ambient Weather Station: updated.](https://raw.githubusercontent.com/KurtSanders/STAmbientWeather/master/hubitat/packageManifest.json)
-- [iAqualink Enhanced (Thaeropath): added.](https://raw.githubusercontent.com/thaeropath/iaqualink-hubitat-integration/main/packageManifest.json)
-- [Zigbee Driver for Sinope device: changed declared definitions.](https://raw.githubusercontent.com/sacua/SinopeDriverHubitat/main/drivers/packageManifest.json)
-- [Third Reality Custom Drivers: updated, changed source location, changed declared definitions.](https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/third_reality_custom_drivers_packaging/packageManifest.json)
-- [Hub Inspector: updated.](https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/HubInspector/packageManifest.json)
-- [Holiday Lighting Plus: added.](https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Holiday%20Lighting%20Plus/packageManifest.json)
-- [Advanced Hue Hub Integration: updated.](https://raw.githubusercontent.com/apwelsh/hubitat/master/hue/packageManifest.json)
 
 [Browse the complete changelog](https://github.com/GordonThelander/HPM_Manifest_Crawl/tree/main/site/package-feed)
