@@ -1,9 +1,36 @@
 # HPM package changes - weekly digest
 
-Latest observation: `2026-12-27T06:06:27Z`.
+Latest observation: `2026-12-28T07:02:16Z`.
 
-**67 package change(s):** added 24, declared definitions changed 4, removed 2, source location changed 5, updated 39
+**87 package change(s):** added 25, declared definitions changed 7, manifest changed 2, removed 12, source location changed 10, updated 48
 
+- [zigbee-graph: removed.](https://codeberg.org/dan-danache/hubitat/raw/branch/main/zigbee-graph-app/packageManifest.json)
+- [Zigbee Map: removed.](https://codeberg.org/dan-danache/hubitat/raw/branch/main/zigbee-map-app/packageManifest.json)
+- [Watchtower: removed.](https://codeberg.org/dan-danache/hubitat/raw/branch/main/watchtower-app/packageManifest.json)
+- [ThirdReality Zigbee Drivers: updated, changed source location, changed declared definitions.](https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/thirdreality/packageManifest.json)
+- [Stelpro Ki, Orléans and Allia Thermostats: updated.](https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/stelpro/packageManifest.json)
+- [Sonos Advanced Controller: updated, changed source location.](https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json)
+- [SmartFilterPro Thermostat Bridge: updated, changed source location.](https://raw.githubusercontent.com/smartfilterpro/smartfilterpro-hubitat-app/main/packageManifest.json)
+- [Sinopé Drivers: updated.](https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/sinope/packageManifest.json)
+- [Roomba (Rest980 Enhanced): added.](https://raw.githubusercontent.com/rjl77/hubitat-roomba/main/drivers/roomba-rest980/packageManifest.json)
+- [MCP Rule Server: updated.](https://raw.githubusercontent.com/kingpanther13/Hubitat-local-MCP-server/main/packageManifest.json)
+- [Lumos: removed.](https://codeberg.org/dan-danache/hubitat/raw/branch/main/lumos-app/packageManifest.json)
+- [LGTV with webOS: removed.](https://codeberg.org/dan-danache/hubitat/raw/branch/main/lgtv-drivers/packageManifest.json)
+- [IKEA Zigbee drivers: removed.](https://codeberg.org/dan-danache/hubitat/raw/branch/main/ikea-zigbee-drivers/packageManifest.json)
+- [Hubitat drivers for NodOn smart devices.: removed.](https://codeberg.org/dan-danache/hubitat/raw/branch/main/nodon-drivers/packageManifest.json)
+- [Hub-a-Dashery: removed.](https://codeberg.org/dan-danache/hubitat/raw/branch/main/hub-a-dashery-app/packageManifest.json)
+- [Hub Network Mapper: added.](https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Network_Mapper/main/packageManifest.json)
+- [Hub Metric Grapher: updated, changed manifest location, changed source location, changed declared definitions.](https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Metric_Grapher/main/packageManifest.json)
+- [Hub Flow Builder: updated.](https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Flow_Builder/main/packageManifest.json)
+- [Hub Device Grapher: updated, changed manifest location, changed source location, changed declared definitions.](https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Device_Grapher/main/packageManifest.json)
+- [Hub Bulk Updater: updated.](https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Bulk_Updater/main/packageManifest.json)
+- [Hub Battery Monitor: updated.](https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Battery_Monitor/main/packageManifest.json)
+- [Home Dashboard: added.](https://raw.githubusercontent.com/offtohavasu/Hubitat-Home-Dashboard---Core/main/packageManifest.json)
+- [HA Alexa Devices Bridge: updated.](https://raw.githubusercontent.com/KurtSanders/HubitatPackages/refs/heads/master/resources/apps/HA%20Alexa%20Devices%20Bridge/packageManifest.json)
+- [File Manager+: updated.](https://raw.githubusercontent.com/jpage4500/hubitat-drivers/master/file-manager-app/packageManifest.json)
+- [EMS-ESP Gateway: removed.](https://codeberg.org/dan-danache/hubitat/raw/branch/main/ems-esp-driver/packageManifest.json)
+- [Dashboard Widgets: removed.](https://codeberg.org/dan-danache/hubitat/raw/branch/main/dashboard-widgets-driver/packageManifest.json)
+- [Bambu Lab Integration: updated.](https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Bambu%20Lab%20Integration/packagemanifest.json)
 - [ThirdReality Zigbee Drivers: updated, changed source location, changed declared definitions.](https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/thirdreality/packageManifest.json)
 - [Switch Monitor: added.](https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/SwitchMonitor/packageManifest.json)
 - [Stelpro Ki, Orléans and Allia Thermostats: added.](https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/stelpro/packageManifest.json)
@@ -64,12 +91,5 @@ Latest observation: `2026-12-27T06:06:27Z`.
 - [Lotto 645 Winning Numbers: added.](https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/lotto645/packageManifest.json)
 - [Homey Bridge: added.](https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/homey-bridge/packageManifest.json)
 - [Automation Map: updated.](https://raw.githubusercontent.com/GordonThelander/hubitat-automation-map/main/packageManifest.json)
-- [Tuya Zigbee Valve: updated.](https://raw.githubusercontent.com/kkossev/Hubitat/development/Drivers/Tuya%20Zigbee%20Valve/packageManifest.json)
-- [Roborock Integration: updated.](https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Roborock%20Integration/packageManifest.json)
-- [MyAir (Advantage Air): added.](https://raw.githubusercontent.com/GordonThelander/hubitat-myair/main/packageManifest.json)
-- [Hub Inspector: updated.](https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/HubInspector/packageManifest.json)
-- [Harmony-NG Hub Parent: added.](https://raw.githubusercontent.com/shadowjig/shadowjig-hubitat-integrations/main/drivers/harmony-ng-hubitat/packageManifest.json)
-- [Aqara P100 Multi-State Sensor: updated.](https://raw.githubusercontent.com/kkossev/Hubitat/development/Drivers/Aqara%20P100%20Multi-State%20Sensor/packageManifest.json)
-- [Ambient Weather Station: updated.](https://raw.githubusercontent.com/KurtSanders/STAmbientWeather/master/hubitat/packageManifest.json)
 
 [Browse the complete changelog](https://github.com/GordonThelander/HPM_Manifest_Crawl/tree/main/site/package-feed)

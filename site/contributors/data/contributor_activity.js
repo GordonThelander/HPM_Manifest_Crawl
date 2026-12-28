@@ -8309,6 +8309,50 @@ window.CONTRIBUTOR_ACTIVITY = {
           "packageId": "hpm:8a4ad471-ce79-46aa-8d66-6ca1602c8b62",
           "packageName": "ThirdReality Zigbee Drivers",
           "summary": "ThirdReality Zigbee Drivers: updated, changed source location, changed declared definitions."
+        },
+        {
+          "category": "Control",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:0e6a8dcc7510aa0d4796af04",
+          "observedAt": "2026-12-28T07:02:16Z",
+          "observedCommit": null,
+          "packageId": "hpm:95b4f361-ca36-4a48-b67f-1766308e30b2",
+          "packageName": "Stelpro Ki, Orléans and Allia Thermostats",
+          "summary": "Stelpro Ki, Orléans and Allia Thermostats: updated."
+        },
+        {
+          "category": "Control",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:3d7cd19f81d476bae92e7253",
+          "observedAt": "2026-12-28T07:02:16Z",
+          "observedCommit": null,
+          "packageId": "hpm:ff853417-274c-437b-90fd-c1169a92f43b",
+          "packageName": "Sinopé Drivers",
+          "summary": "Sinopé Drivers: updated."
+        },
+        {
+          "category": "Control",
+          "changeTypes": [
+            "DECLARED_DEFINITIONS_CHANGED",
+            "SOURCE_LOCATION_CHANGED",
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:8f327ec6e1ff19aeb30de8e6",
+          "observedAt": "2026-12-28T07:02:16Z",
+          "observedCommit": null,
+          "packageId": "hpm:8a4ad471-ce79-46aa-8d66-6ca1602c8b62",
+          "packageName": "ThirdReality Zigbee Drivers",
+          "summary": "ThirdReality Zigbee Drivers: updated, changed source location, changed declared definitions."
         }
       ],
       "appCount": 7,
@@ -8332,10 +8376,10 @@ window.CONTRIBUTOR_ACTIVITY = {
       ],
       "currentPackageCount": 13,
       "currentRank": 14,
-      "driverCount": 21,
+      "driverCount": 22,
       "id": "contributor:7875859b9cf29ece5325",
       "name": "hubitrep",
-      "observedActivityCount": 80,
+      "observedActivityCount": 83,
       "packages": [
         {
           "appCount": 1,
@@ -8450,9 +8494,9 @@ window.CONTRIBUTOR_ACTIVITY = {
           "id": "hpm:ff853417-274c-437b-90fd-c1169a92f43b",
           "manifestUrl": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/sinope/packageManifest.json",
           "name": "Sinopé Drivers",
-          "publisherDate": "2026-12-26",
+          "publisherDate": "2026-12-27",
           "repositoryUrl": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/repository.json",
-          "version": "1.0.9"
+          "version": "1.0.12"
         },
         {
           "appCount": 0,
@@ -8463,9 +8507,9 @@ window.CONTRIBUTOR_ACTIVITY = {
           "id": "hpm:95b4f361-ca36-4a48-b67f-1766308e30b2",
           "manifestUrl": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/stelpro/packageManifest.json",
           "name": "Stelpro Ki, Orléans and Allia Thermostats",
-          "publisherDate": "2026-12-26",
+          "publisherDate": "2026-12-27",
           "repositoryUrl": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/repository.json",
-          "version": "1.0.0"
+          "version": "1.0.2"
         },
         {
           "appCount": 1,
@@ -8485,13 +8529,13 @@ window.CONTRIBUTOR_ACTIVITY = {
           "category": "Control",
           "communityUrl": null,
           "documentationUrl": "https://github.com/hubitrep/hubitat/tree/main/thirdreality",
-          "driverCount": 5,
+          "driverCount": 6,
           "id": "hpm:8a4ad471-ce79-46aa-8d66-6ca1602c8b62",
           "manifestUrl": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/thirdreality/packageManifest.json",
           "name": "ThirdReality Zigbee Drivers",
-          "publisherDate": "2026-12-26",
+          "publisherDate": "2026-12-27",
           "repositoryUrl": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/repository.json",
-          "version": "0.2.12"
+          "version": "0.2.14"
         },
         {
           "appCount": 0,
@@ -10653,6 +10697,20 @@ window.CONTRIBUTOR_ACTIVITY = {
           "packageId": "manifest:2198e51ff4278066f040",
           "packageName": "Roborock Integration",
           "summary": "Roborock Integration: updated."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:3c00010a2dae150c62b02dd7",
+          "observedAt": "2026-12-28T07:02:16Z",
+          "observedCommit": null,
+          "packageId": "manifest:41c3b69efbd540726777",
+          "packageName": "Bambu Lab Integration",
+          "summary": "Bambu Lab Integration: updated."
         }
       ],
       "appCount": 10,
@@ -10683,7 +10741,7 @@ window.CONTRIBUTOR_ACTIVITY = {
       "driverCount": 22,
       "id": "contributor:7eb31971c1852a991d3b",
       "name": "jdthomas24",
-      "observedActivityCount": 96,
+      "observedActivityCount": 97,
       "packages": [
         {
           "appCount": 1,
@@ -10701,15 +10759,15 @@ window.CONTRIBUTOR_ACTIVITY = {
         {
           "appCount": 1,
           "category": "Integrations",
-          "communityUrl": null,
+          "communityUrl": "https://community.hubitat.com/t/168025",
           "documentationUrl": "https://github.com/jdthomas24/Hubitat-Apps-Drivers/tree/main/Bambu%20Lab%20Integration",
           "driverCount": 2,
           "id": "manifest:41c3b69efbd540726777",
           "manifestUrl": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Bambu%20Lab%20Integration/packagemanifest.json",
           "name": "Bambu Lab Integration",
-          "publisherDate": "2026-12-11",
+          "publisherDate": "2026-12-27",
           "repositoryUrl": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps/refs/heads/main/repo.json",
-          "version": "1.0.2"
+          "version": "1.0.3"
         },
         {
           "appCount": 1,
@@ -11210,6 +11268,20 @@ window.CONTRIBUTOR_ACTIVITY = {
           "packageId": "manifest:2d2cb474b2d79e379d00",
           "packageName": "Ecovacs GOAT A3000 Mower (Home Assistant WebSocket)",
           "summary": "Ecovacs GOAT A3000 Mower (Home Assistant WebSocket): removed."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:7a97bd90773c636fce9d03f3",
+          "observedAt": "2026-12-28T07:02:16Z",
+          "observedCommit": null,
+          "packageId": "hpm:a6b3c801-2d47-4f0e-8b1c-6d7e0f1a2b3c",
+          "packageName": "HA Alexa Devices Bridge",
+          "summary": "HA Alexa Devices Bridge: updated."
         }
       ],
       "appCount": 10,
@@ -11232,7 +11304,7 @@ window.CONTRIBUTOR_ACTIVITY = {
       "driverCount": 15,
       "id": "contributor:076e5477ab8ec37a09b7",
       "name": "Kurt Sanders",
-      "observedActivityCount": 26,
+      "observedActivityCount": 27,
       "packages": [
         {
           "appCount": 1,
@@ -11375,7 +11447,7 @@ window.CONTRIBUTOR_ACTIVITY = {
           "name": "HA Alexa Devices Bridge",
           "publisherDate": "2026-12-27",
           "repositoryUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/master/repository.json",
-          "version": "1.3.0"
+          "version": "1.5.1"
         },
         {
           "appCount": 1,
@@ -13243,6 +13315,20 @@ window.CONTRIBUTOR_ACTIVITY = {
           "packageId": "hpm:7562796d-dd9f-42d1-a2ce-cd8caaf1533e",
           "packageName": "Life360+",
           "summary": "Life360+: updated."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:fabaddb0ffc408291c9b32b5",
+          "observedAt": "2026-12-28T07:02:16Z",
+          "observedCommit": null,
+          "packageId": "hpm:4c7902e3-c9e2-4d3c-aea0-94e046ca5545",
+          "packageName": "File Manager+",
+          "summary": "File Manager+: updated."
         }
       ],
       "appCount": 8,
@@ -13261,7 +13347,7 @@ window.CONTRIBUTOR_ACTIVITY = {
       "driverCount": 14,
       "id": "contributor:c440e7a82b5d4f2be238",
       "name": "Joe Page",
-      "observedActivityCount": 27,
+      "observedActivityCount": 28,
       "packages": [
         {
           "appCount": 1,
@@ -13285,9 +13371,9 @@ window.CONTRIBUTOR_ACTIVITY = {
           "id": "hpm:4c7902e3-c9e2-4d3c-aea0-94e046ca5545",
           "manifestUrl": "https://raw.githubusercontent.com/jpage4500/hubitat-drivers/master/file-manager-app/packageManifest.json",
           "name": "File Manager+",
-          "publisherDate": "2026-12-14",
+          "publisherDate": "2026-12-26",
           "repositoryUrl": "https://raw.githubusercontent.com/jpage4500/hubitat-drivers/master/repository.json",
-          "version": "1.0.10"
+          "version": "1.0.11"
         },
         {
           "appCount": 1,
@@ -14831,1043 +14917,6 @@ window.CONTRIBUTOR_ACTIVITY = {
         {
           "category": "Utility",
           "changeTypes": [
-            "BROKEN",
-            "DECLARED_DEFINITIONS_CHANGED",
-            "SOURCE_LOCATION_CHANGED",
-            "UPDATED"
-          ],
-          "declarationRole": "PREVIOUS_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:0cb600c96e82b249d6f6d700",
-          "observedAt": "2026-09-04T01:55:09Z",
-          "observedCommit": null,
-          "packageId": "hpm:832237ca-d029-4c3f-8a4b-9933efd00f21",
-          "packageName": "LGTV with webOS",
-          "summary": "LGTV with webOS: updated, changed source location, changed declared definitions, became unavailable."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "DECLARED_DEFINITIONS_CHANGED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:275d4e8c83af3c14cbf98ca5",
-          "observedAt": "2026-09-04T01:55:09Z",
-          "observedCommit": null,
-          "packageId": "hpm:8a5cfb88-1fda-4082-978f-fcaa1e680741",
-          "packageName": "Hubitat drivers for NodOn smart devices.",
-          "summary": "Hubitat drivers for NodOn smart devices.: changed declared definitions."
-        },
-        {
-          "category": "Control",
-          "changeTypes": [
-            "DECLARED_DEFINITIONS_CHANGED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:e60858589aed5d11490f2687",
-          "observedAt": "2026-09-04T01:55:09Z",
-          "observedCommit": null,
-          "packageId": "hpm:a3f40cb1-ae2d-4a93-9e0c-f831634651c3",
-          "packageName": "IKEA Zigbee drivers",
-          "summary": "IKEA Zigbee drivers: changed declared definitions."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "BROKEN",
-            "DECLARED_DEFINITIONS_CHANGED",
-            "SOURCE_LOCATION_CHANGED",
-            "UPDATED"
-          ],
-          "declarationRole": "PREVIOUS_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:f7f5d1732f51a86d4f062af9",
-          "observedAt": "2026-09-04T01:55:09Z",
-          "observedCommit": null,
-          "packageId": "hpm:f59b9884-f802-4eff-9aaf-e018e9ee55ed",
-          "packageName": "EMS-ESP Gateway",
-          "summary": "EMS-ESP Gateway: updated, changed source location, changed declared definitions, became unavailable."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "DECLARED_DEFINITIONS_CHANGED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:5c28ea22d40770b678677e67",
-          "observedAt": "2026-09-05T01:56:19Z",
-          "observedCommit": null,
-          "packageId": "hpm:8a5cfb88-1fda-4082-978f-fcaa1e680741",
-          "packageName": "Hubitat drivers for NodOn smart devices.",
-          "summary": "Hubitat drivers for NodOn smart devices.: changed declared definitions."
-        },
-        {
-          "category": "Control",
-          "changeTypes": [
-            "DECLARED_DEFINITIONS_CHANGED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:b0d217cdc36e20dd1d665b7d",
-          "observedAt": "2026-09-05T01:56:19Z",
-          "observedCommit": null,
-          "packageId": "hpm:a3f40cb1-ae2d-4a93-9e0c-f831634651c3",
-          "packageName": "IKEA Zigbee drivers",
-          "summary": "IKEA Zigbee drivers: changed declared definitions."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "DECLARED_DEFINITIONS_CHANGED",
-            "RESTORED",
-            "SOURCE_LOCATION_CHANGED",
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:b5c076d2960ef40d64077f93",
-          "observedAt": "2026-09-05T01:56:19Z",
-          "observedCommit": null,
-          "packageId": "hpm:f59b9884-f802-4eff-9aaf-e018e9ee55ed",
-          "packageName": "EMS-ESP Gateway",
-          "summary": "EMS-ESP Gateway: updated, changed source location, changed declared definitions, was restored."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "DECLARED_DEFINITIONS_CHANGED",
-            "RESTORED",
-            "SOURCE_LOCATION_CHANGED",
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:cd5733332aaa84a9656af3cf",
-          "observedAt": "2026-09-05T01:56:19Z",
-          "observedCommit": null,
-          "packageId": "hpm:832237ca-d029-4c3f-8a4b-9933efd00f21",
-          "packageName": "LGTV with webOS",
-          "summary": "LGTV with webOS: updated, changed source location, changed declared definitions, was restored."
-        },
-        {
-          "category": "Control",
-          "changeTypes": [
-            "REMOVED"
-          ],
-          "declarationRole": "PREVIOUS_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:460e157dcd0117a6e69a1437",
-          "observedAt": "2026-09-12T02:04:38Z",
-          "observedCommit": null,
-          "packageId": "hpm:a3f40cb1-ae2d-4a93-9e0c-f831634651c3",
-          "packageName": "IKEA Zigbee drivers",
-          "summary": "IKEA Zigbee drivers: removed."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "REMOVED"
-          ],
-          "declarationRole": "PREVIOUS_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:89f6a414725e818e47cda692",
-          "observedAt": "2026-09-12T02:04:38Z",
-          "observedCommit": null,
-          "packageId": "hpm:4e186d70-b8b5-4069-8ae4-f6a5c25ca734",
-          "packageName": "zigbee-graph",
-          "summary": "zigbee-graph: removed."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "REMOVED"
-          ],
-          "declarationRole": "PREVIOUS_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:94989872379158d264ffa116",
-          "observedAt": "2026-09-12T02:04:38Z",
-          "observedCommit": null,
-          "packageId": "hpm:3762a0c1-b4dd-4e61-a521-04e36d8eadde",
-          "packageName": "Watchtower",
-          "summary": "Watchtower: removed."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "REMOVED"
-          ],
-          "declarationRole": "PREVIOUS_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:c0f405ec7a080001eacd963a",
-          "observedAt": "2026-09-12T02:04:38Z",
-          "observedCommit": null,
-          "packageId": "hpm:f59b9884-f802-4eff-9aaf-e018e9ee55ed",
-          "packageName": "EMS-ESP Gateway",
-          "summary": "EMS-ESP Gateway: removed."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "REMOVED"
-          ],
-          "declarationRole": "PREVIOUS_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:c1c4170d107f0ad935165e9d",
-          "observedAt": "2026-09-12T02:04:38Z",
-          "observedCommit": null,
-          "packageId": "hpm:e33f5425-15a2-48f5-8abb-887a3a41b3d6",
-          "packageName": "Hub-a-Dashery",
-          "summary": "Hub-a-Dashery: removed."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "REMOVED"
-          ],
-          "declarationRole": "PREVIOUS_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:d6a6cb2541cd0a32f14eb807",
-          "observedAt": "2026-09-12T02:04:38Z",
-          "observedCommit": null,
-          "packageId": "hpm:8a5cfb88-1fda-4082-978f-fcaa1e680741",
-          "packageName": "Hubitat drivers for NodOn smart devices.",
-          "summary": "Hubitat drivers for NodOn smart devices.: removed."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "REMOVED"
-          ],
-          "declarationRole": "PREVIOUS_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:f15644cbfc0f7638fe6fe4d6",
-          "observedAt": "2026-09-12T02:04:38Z",
-          "observedCommit": null,
-          "packageId": "hpm:46ce50b6-6513-4ae9-b4a3-1d392294b35f",
-          "packageName": "Zigbee Map",
-          "summary": "Zigbee Map: removed."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "REMOVED"
-          ],
-          "declarationRole": "PREVIOUS_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:f56b65a332d13a10db71b036",
-          "observedAt": "2026-09-12T02:04:38Z",
-          "observedCommit": null,
-          "packageId": "hpm:832237ca-d029-4c3f-8a4b-9933efd00f21",
-          "packageName": "LGTV with webOS",
-          "summary": "LGTV with webOS: removed."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "ADDED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:0ed2b752940dcc43e42f3bf1",
-          "observedAt": "2026-09-13T01:59:30Z",
-          "observedCommit": null,
-          "packageId": "hpm:e33f5425-15a2-48f5-8abb-887a3a41b3d6",
-          "packageName": "Hub-a-Dashery",
-          "summary": "Hub-a-Dashery: added."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "ADDED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:30da565c8567af47d45d47b5",
-          "observedAt": "2026-09-13T01:59:30Z",
-          "observedCommit": null,
-          "packageId": "hpm:8a5cfb88-1fda-4082-978f-fcaa1e680741",
-          "packageName": "Hubitat drivers for NodOn smart devices.",
-          "summary": "Hubitat drivers for NodOn smart devices.: added."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "ADDED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:6b824112f49e2f3aabfc4da0",
-          "observedAt": "2026-09-13T01:59:30Z",
-          "observedCommit": null,
-          "packageId": "hpm:f59b9884-f802-4eff-9aaf-e018e9ee55ed",
-          "packageName": "EMS-ESP Gateway",
-          "summary": "EMS-ESP Gateway: added."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "ADDED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:6bb177c44eda893c644d5edc",
-          "observedAt": "2026-09-13T01:59:30Z",
-          "observedCommit": null,
-          "packageId": "hpm:3762a0c1-b4dd-4e61-a521-04e36d8eadde",
-          "packageName": "Watchtower",
-          "summary": "Watchtower: added."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "ADDED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:7e423ecf9c110076821db07d",
-          "observedAt": "2026-09-13T01:59:30Z",
-          "observedCommit": null,
-          "packageId": "hpm:4e186d70-b8b5-4069-8ae4-f6a5c25ca734",
-          "packageName": "zigbee-graph",
-          "summary": "zigbee-graph: added."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "ADDED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:8b52ccd6df8200f484f1fb80",
-          "observedAt": "2026-09-13T01:59:30Z",
-          "observedCommit": null,
-          "packageId": "hpm:832237ca-d029-4c3f-8a4b-9933efd00f21",
-          "packageName": "LGTV with webOS",
-          "summary": "LGTV with webOS: added."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "ADDED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:aabd2343655547f8b5956e70",
-          "observedAt": "2026-09-13T01:59:30Z",
-          "observedCommit": null,
-          "packageId": "hpm:46ce50b6-6513-4ae9-b4a3-1d392294b35f",
-          "packageName": "Zigbee Map",
-          "summary": "Zigbee Map: added."
-        },
-        {
-          "category": "Control",
-          "changeTypes": [
-            "ADDED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:b52fbbe1a5cfe2c332836455",
-          "observedAt": "2026-09-13T01:59:30Z",
-          "observedCommit": null,
-          "packageId": "hpm:a3f40cb1-ae2d-4a93-9e0c-f831634651c3",
-          "packageName": "IKEA Zigbee drivers",
-          "summary": "IKEA Zigbee drivers: added."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "DECLARED_DEFINITIONS_CHANGED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:19a7acb910455d463c8b6dfd",
-          "observedAt": "2026-09-16T03:36:32Z",
-          "observedCommit": null,
-          "packageId": "hpm:832237ca-d029-4c3f-8a4b-9933efd00f21",
-          "packageName": "LGTV with webOS",
-          "summary": "LGTV with webOS: changed declared definitions."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "DECLARED_DEFINITIONS_CHANGED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:482e5848dea450626ca98bf9",
-          "observedAt": "2026-09-16T03:36:32Z",
-          "observedCommit": null,
-          "packageId": "hpm:8a5cfb88-1fda-4082-978f-fcaa1e680741",
-          "packageName": "Hubitat drivers for NodOn smart devices.",
-          "summary": "Hubitat drivers for NodOn smart devices.: changed declared definitions."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "DECLARED_DEFINITIONS_CHANGED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:754a6549a6958625aedd3b88",
-          "observedAt": "2026-09-16T03:36:32Z",
-          "observedCommit": null,
-          "packageId": "hpm:e33f5425-15a2-48f5-8abb-887a3a41b3d6",
-          "packageName": "Hub-a-Dashery",
-          "summary": "Hub-a-Dashery: changed declared definitions."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "DECLARED_DEFINITIONS_CHANGED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:91db91c4262660c38a4d2dc8",
-          "observedAt": "2026-09-16T03:36:32Z",
-          "observedCommit": null,
-          "packageId": "hpm:46ce50b6-6513-4ae9-b4a3-1d392294b35f",
-          "packageName": "Zigbee Map",
-          "summary": "Zigbee Map: changed declared definitions."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "DECLARED_DEFINITIONS_CHANGED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:d67c7b50756481e49126dd1c",
-          "observedAt": "2026-09-16T03:36:32Z",
-          "observedCommit": null,
-          "packageId": "hpm:f59b9884-f802-4eff-9aaf-e018e9ee55ed",
-          "packageName": "EMS-ESP Gateway",
-          "summary": "EMS-ESP Gateway: changed declared definitions."
-        },
-        {
-          "category": "Control",
-          "changeTypes": [
-            "DECLARED_DEFINITIONS_CHANGED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:f7fe4c905ce8c2dc290c59f5",
-          "observedAt": "2026-09-16T03:36:32Z",
-          "observedCommit": null,
-          "packageId": "hpm:a3f40cb1-ae2d-4a93-9e0c-f831634651c3",
-          "packageName": "IKEA Zigbee drivers",
-          "summary": "IKEA Zigbee drivers: changed declared definitions."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "SOURCE_LOCATION_CHANGED",
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:1d7e7790c3b0658764b602ad",
-          "observedAt": "2026-10-23T05:06:22Z",
-          "observedCommit": null,
-          "packageId": "hpm:3762a0c1-b4dd-4e61-a521-04e36d8eadde",
-          "packageName": "Watchtower",
-          "summary": "Watchtower: updated, changed source location."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "REMOVED"
-          ],
-          "declarationRole": "PREVIOUS_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:1f4674dd14d9192962a4d898",
-          "observedAt": "2026-11-18T07:45:28Z",
-          "observedCommit": null,
-          "packageId": "hpm:f59b9884-f802-4eff-9aaf-e018e9ee55ed",
-          "packageName": "EMS-ESP Gateway",
-          "summary": "EMS-ESP Gateway: removed."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "REMOVED"
-          ],
-          "declarationRole": "PREVIOUS_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:4effd7642f4ff2e6b1672a78",
-          "observedAt": "2026-11-18T07:45:28Z",
-          "observedCommit": null,
-          "packageId": "hpm:46ce50b6-6513-4ae9-b4a3-1d392294b35f",
-          "packageName": "Zigbee Map",
-          "summary": "Zigbee Map: removed."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "REMOVED"
-          ],
-          "declarationRole": "PREVIOUS_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:67d9b9111444afe676f0cdf3",
-          "observedAt": "2026-11-18T07:45:28Z",
-          "observedCommit": null,
-          "packageId": "hpm:e33f5425-15a2-48f5-8abb-887a3a41b3d6",
-          "packageName": "Hub-a-Dashery",
-          "summary": "Hub-a-Dashery: removed."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "REMOVED"
-          ],
-          "declarationRole": "PREVIOUS_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:b531107d89cb581b0deae7b7",
-          "observedAt": "2026-11-18T07:45:28Z",
-          "observedCommit": null,
-          "packageId": "hpm:3762a0c1-b4dd-4e61-a521-04e36d8eadde",
-          "packageName": "Watchtower",
-          "summary": "Watchtower: removed."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "REMOVED"
-          ],
-          "declarationRole": "PREVIOUS_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:c7d997887fdb3a5f47e7a28e",
-          "observedAt": "2026-11-18T07:45:28Z",
-          "observedCommit": null,
-          "packageId": "hpm:832237ca-d029-4c3f-8a4b-9933efd00f21",
-          "packageName": "LGTV with webOS",
-          "summary": "LGTV with webOS: removed."
-        },
-        {
-          "category": "Control",
-          "changeTypes": [
-            "REMOVED"
-          ],
-          "declarationRole": "PREVIOUS_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:cb80cdf6f8df9da95eb09805",
-          "observedAt": "2026-11-18T07:45:28Z",
-          "observedCommit": null,
-          "packageId": "hpm:a3f40cb1-ae2d-4a93-9e0c-f831634651c3",
-          "packageName": "IKEA Zigbee drivers",
-          "summary": "IKEA Zigbee drivers: removed."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "REMOVED"
-          ],
-          "declarationRole": "PREVIOUS_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:f1714e0977bd8479bf97396c",
-          "observedAt": "2026-11-18T07:45:28Z",
-          "observedCommit": null,
-          "packageId": "hpm:8a5cfb88-1fda-4082-978f-fcaa1e680741",
-          "packageName": "Hubitat drivers for NodOn smart devices.",
-          "summary": "Hubitat drivers for NodOn smart devices.: removed."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "REMOVED"
-          ],
-          "declarationRole": "PREVIOUS_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:fac927f6c4712528e340f38a",
-          "observedAt": "2026-11-18T07:45:28Z",
-          "observedCommit": null,
-          "packageId": "hpm:4e186d70-b8b5-4069-8ae4-f6a5c25ca734",
-          "packageName": "zigbee-graph",
-          "summary": "zigbee-graph: removed."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "ADDED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:0caac1c177f2f8d03b0aaad4",
-          "observedAt": "2026-11-19T07:41:11Z",
-          "observedCommit": null,
-          "packageId": "hpm:46ce50b6-6513-4ae9-b4a3-1d392294b35f",
-          "packageName": "Zigbee Map",
-          "summary": "Zigbee Map: added."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "ADDED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:486dd4da176f960fe78277bb",
-          "observedAt": "2026-11-19T07:41:11Z",
-          "observedCommit": null,
-          "packageId": "hpm:e33f5425-15a2-48f5-8abb-887a3a41b3d6",
-          "packageName": "Hub-a-Dashery",
-          "summary": "Hub-a-Dashery: added."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "ADDED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:583bc46a7be9f895e6af85ee",
-          "observedAt": "2026-11-19T07:41:11Z",
-          "observedCommit": null,
-          "packageId": "hpm:4e186d70-b8b5-4069-8ae4-f6a5c25ca734",
-          "packageName": "zigbee-graph",
-          "summary": "zigbee-graph: added."
-        },
-        {
-          "category": "Control",
-          "changeTypes": [
-            "ADDED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:74490a9f4031b59180589db9",
-          "observedAt": "2026-11-19T07:41:11Z",
-          "observedCommit": null,
-          "packageId": "hpm:a3f40cb1-ae2d-4a93-9e0c-f831634651c3",
-          "packageName": "IKEA Zigbee drivers",
-          "summary": "IKEA Zigbee drivers: added."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "ADDED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:78103a32ad3ffc1b3b3c04af",
-          "observedAt": "2026-11-19T07:41:11Z",
-          "observedCommit": null,
-          "packageId": "hpm:8a5cfb88-1fda-4082-978f-fcaa1e680741",
-          "packageName": "Hubitat drivers for NodOn smart devices.",
-          "summary": "Hubitat drivers for NodOn smart devices.: added."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "ADDED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:c23113506cbb7f33dd0a2394",
-          "observedAt": "2026-11-19T07:41:11Z",
-          "observedCommit": null,
-          "packageId": "hpm:3762a0c1-b4dd-4e61-a521-04e36d8eadde",
-          "packageName": "Watchtower",
-          "summary": "Watchtower: added."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "ADDED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:c507dafab92cbad24797ab80",
-          "observedAt": "2026-11-19T07:41:11Z",
-          "observedCommit": null,
-          "packageId": "hpm:832237ca-d029-4c3f-8a4b-9933efd00f21",
-          "packageName": "LGTV with webOS",
-          "summary": "LGTV with webOS: added."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "ADDED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:c5f35469442a852ed4293dd6",
-          "observedAt": "2026-11-19T07:41:11Z",
-          "observedCommit": null,
-          "packageId": "hpm:f59b9884-f802-4eff-9aaf-e018e9ee55ed",
-          "packageName": "EMS-ESP Gateway",
-          "summary": "EMS-ESP Gateway: added."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "SOURCE_LOCATION_CHANGED",
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:a4042381b6bf923edefd7d98",
-          "observedAt": "2026-11-25T08:54:56Z",
-          "observedCommit": null,
-          "packageId": "hpm:46ce50b6-6513-4ae9-b4a3-1d392294b35f",
-          "packageName": "Zigbee Map",
-          "summary": "Zigbee Map: updated, changed source location."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "REMOVED"
-          ],
-          "declarationRole": "PREVIOUS_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:2fc23957808e1c82d17ef251",
-          "observedAt": "2026-12-07T08:39:21Z",
-          "observedCommit": null,
-          "packageId": "hpm:8a5cfb88-1fda-4082-978f-fcaa1e680741",
-          "packageName": "Hubitat drivers for NodOn smart devices.",
-          "summary": "Hubitat drivers for NodOn smart devices.: removed."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "REMOVED"
-          ],
-          "declarationRole": "PREVIOUS_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:3fec1aaaddf41620b938dfff",
-          "observedAt": "2026-12-07T08:39:21Z",
-          "observedCommit": null,
-          "packageId": "hpm:832237ca-d029-4c3f-8a4b-9933efd00f21",
-          "packageName": "LGTV with webOS",
-          "summary": "LGTV with webOS: removed."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "REMOVED"
-          ],
-          "declarationRole": "PREVIOUS_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:43d2af8be344d86659e29d19",
-          "observedAt": "2026-12-07T08:39:21Z",
-          "observedCommit": null,
-          "packageId": "hpm:3762a0c1-b4dd-4e61-a521-04e36d8eadde",
-          "packageName": "Watchtower",
-          "summary": "Watchtower: removed."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "REMOVED"
-          ],
-          "declarationRole": "PREVIOUS_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:6db6b3abbd923e261f048dc5",
-          "observedAt": "2026-12-07T08:39:21Z",
-          "observedCommit": null,
-          "packageId": "hpm:f59b9884-f802-4eff-9aaf-e018e9ee55ed",
-          "packageName": "EMS-ESP Gateway",
-          "summary": "EMS-ESP Gateway: removed."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "REMOVED"
-          ],
-          "declarationRole": "PREVIOUS_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:780ac4c1d3dcaa4dc51f4928",
-          "observedAt": "2026-12-07T08:39:21Z",
-          "observedCommit": null,
-          "packageId": "hpm:e33f5425-15a2-48f5-8abb-887a3a41b3d6",
-          "packageName": "Hub-a-Dashery",
-          "summary": "Hub-a-Dashery: removed."
-        },
-        {
-          "category": "Control",
-          "changeTypes": [
-            "REMOVED"
-          ],
-          "declarationRole": "PREVIOUS_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:d123125dc5a41e06bf59406d",
-          "observedAt": "2026-12-07T08:39:21Z",
-          "observedCommit": null,
-          "packageId": "hpm:a3f40cb1-ae2d-4a93-9e0c-f831634651c3",
-          "packageName": "IKEA Zigbee drivers",
-          "summary": "IKEA Zigbee drivers: removed."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "REMOVED"
-          ],
-          "declarationRole": "PREVIOUS_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:db807a835ee0a38007372f14",
-          "observedAt": "2026-12-07T08:39:21Z",
-          "observedCommit": null,
-          "packageId": "hpm:4e186d70-b8b5-4069-8ae4-f6a5c25ca734",
-          "packageName": "zigbee-graph",
-          "summary": "zigbee-graph: removed."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "REMOVED"
-          ],
-          "declarationRole": "PREVIOUS_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:f24bd8b58f073aa595aba2d8",
-          "observedAt": "2026-12-07T08:39:21Z",
-          "observedCommit": null,
-          "packageId": "hpm:46ce50b6-6513-4ae9-b4a3-1d392294b35f",
-          "packageName": "Zigbee Map",
-          "summary": "Zigbee Map: removed."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "ADDED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:07a3a5a961ecd996366b7763",
-          "observedAt": "2026-12-08T11:03:21Z",
-          "observedCommit": null,
-          "packageId": "hpm:4e186d70-b8b5-4069-8ae4-f6a5c25ca734",
-          "packageName": "zigbee-graph",
-          "summary": "zigbee-graph: added."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "ADDED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:4a2461b643a8c24504a9b3b0",
-          "observedAt": "2026-12-08T11:03:21Z",
-          "observedCommit": null,
-          "packageId": "hpm:3762a0c1-b4dd-4e61-a521-04e36d8eadde",
-          "packageName": "Watchtower",
-          "summary": "Watchtower: added."
-        },
-        {
-          "category": "Control",
-          "changeTypes": [
-            "ADDED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:509c00194a5357a4684da519",
-          "observedAt": "2026-12-08T11:03:21Z",
-          "observedCommit": null,
-          "packageId": "hpm:a3f40cb1-ae2d-4a93-9e0c-f831634651c3",
-          "packageName": "IKEA Zigbee drivers",
-          "summary": "IKEA Zigbee drivers: added."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "ADDED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:924907d48ed69dd2154ffa92",
-          "observedAt": "2026-12-08T11:03:21Z",
-          "observedCommit": null,
-          "packageId": "hpm:f59b9884-f802-4eff-9aaf-e018e9ee55ed",
-          "packageName": "EMS-ESP Gateway",
-          "summary": "EMS-ESP Gateway: added."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "ADDED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:9b7e5b726ed7432be4ff9556",
-          "observedAt": "2026-12-08T11:03:21Z",
-          "observedCommit": null,
-          "packageId": "hpm:8a5cfb88-1fda-4082-978f-fcaa1e680741",
-          "packageName": "Hubitat drivers for NodOn smart devices.",
-          "summary": "Hubitat drivers for NodOn smart devices.: added."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "ADDED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:c2b657284284d773ba7b57f2",
-          "observedAt": "2026-12-08T11:03:21Z",
-          "observedCommit": null,
-          "packageId": "hpm:e33f5425-15a2-48f5-8abb-887a3a41b3d6",
-          "packageName": "Hub-a-Dashery",
-          "summary": "Hub-a-Dashery: added."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "ADDED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:ce64335b856366a620aec5e9",
-          "observedAt": "2026-12-08T11:03:21Z",
-          "observedCommit": null,
-          "packageId": "hpm:832237ca-d029-4c3f-8a4b-9933efd00f21",
-          "packageName": "LGTV with webOS",
-          "summary": "LGTV with webOS: added."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "ADDED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:f2d783527cdb159b5ae2a7c9",
-          "observedAt": "2026-12-08T11:03:21Z",
-          "observedCommit": null,
-          "packageId": "hpm:46ce50b6-6513-4ae9-b4a3-1d392294b35f",
-          "packageName": "Zigbee Map",
-          "summary": "Zigbee Map: added."
-        }
-      ],
-      "appCount": 4,
-      "categories": [
-        {
-          "name": "Control",
-          "packageCount": 1
-        },
-        {
-          "name": "Utility",
-          "packageCount": 7
-        }
-      ],
-      "currentPackageCount": 8,
-      "currentRank": 29,
-      "driverCount": 37,
-      "id": "contributor:55e837becfd98e51d47d",
-      "name": "Dan Danache (@dandanache)",
-      "observedActivityCount": 64,
-      "packages": [
-        {
-          "appCount": 0,
-          "category": "Utility",
-          "communityUrl": "https://community.hubitat.com/t/release-ems-esp-gateway/150098",
-          "documentationUrl": "https://codeberg.org/dan-danache/hubitat/src/branch/main/ems-esp-driver/README.md",
-          "driverCount": 4,
-          "id": "hpm:f59b9884-f802-4eff-9aaf-e018e9ee55ed",
-          "manifestUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/ems-esp-driver/packageManifest.json",
-          "name": "EMS-ESP Gateway",
-          "publisherDate": "2025-02-12",
-          "repositoryUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/repository.json",
-          "version": "1.0.0"
-        },
-        {
-          "appCount": 1,
-          "category": "Utility",
-          "communityUrl": "https://community.hubitat.com/t/release-hub-a-dashery-app/134375",
-          "documentationUrl": "https://codeberg.org/dan-danache/hubitat/src/branch/main/hub-a-dashery-app/README.md",
-          "driverCount": 0,
-          "id": "hpm:e33f5425-15a2-48f5-8abb-887a3a41b3d6",
-          "manifestUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/hub-a-dashery-app/packageManifest.json",
-          "name": "Hub-a-Dashery",
-          "publisherDate": "2024-03-04",
-          "repositoryUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/repository.json",
-          "version": "1.3.0"
-        },
-        {
-          "appCount": 0,
-          "category": "Utility",
-          "communityUrl": "https://community.hubitat.com/t/release-nodon-zigbee-drivers/141365",
-          "documentationUrl": "https://codeberg.org/dan-danache/hubitat/src/branch/main/nodon-drivers/README.md",
-          "driverCount": 6,
-          "id": "hpm:8a5cfb88-1fda-4082-978f-fcaa1e680741",
-          "manifestUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/nodon-drivers/packageManifest.json",
-          "name": "Hubitat drivers for NodOn smart devices.",
-          "publisherDate": "2025-02-12",
-          "repositoryUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/repository.json",
-          "version": "1.2.0"
-        },
-        {
-          "appCount": 0,
-          "category": "Control",
-          "communityUrl": "https://community.hubitat.com/t/release-ikea-zigbee-drivers/123853",
-          "documentationUrl": "https://codeberg.org/dan-danache/hubitat/src/branch/main/ikea-zigbee-drivers/README.md",
-          "driverCount": 23,
-          "id": "hpm:a3f40cb1-ae2d-4a93-9e0c-f831634651c3",
-          "manifestUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/ikea-zigbee-drivers/packageManifest.json",
-          "name": "IKEA Zigbee drivers",
-          "publisherDate": "2026-06-10",
-          "repositoryUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/repository.json",
-          "version": "5.8.1"
-        },
-        {
-          "appCount": 0,
-          "category": "Utility",
-          "communityUrl": "https://community.hubitat.com/t/release-lgtv-with-webos/148892",
-          "documentationUrl": "https://codeberg.org/dan-danache/hubitat/src/branch/main/lgtv-drivers/README.md",
-          "driverCount": 2,
-          "id": "hpm:832237ca-d029-4c3f-8a4b-9933efd00f21",
-          "manifestUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/lgtv-drivers/packageManifest.json",
-          "name": "LGTV with webOS",
-          "publisherDate": "2025-11-12",
-          "repositoryUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/repository.json",
-          "version": "1.8.3"
-        },
-        {
-          "appCount": 1,
-          "category": "Utility",
-          "communityUrl": "https://community.hubitat.com/t/release-watchtower-long-term-metrics-app/141505",
-          "documentationUrl": "https://codeberg.org/dan-danache/hubitat/src/branch/main/watchtower-app/README.md",
-          "driverCount": 1,
-          "id": "hpm:3762a0c1-b4dd-4e61-a521-04e36d8eadde",
-          "manifestUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/watchtower-app/packageManifest.json",
-          "name": "Watchtower",
-          "publisherDate": "2026-10-22",
-          "repositoryUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/repository.json",
-          "version": "4.3.0"
-        },
-        {
-          "appCount": 1,
-          "category": "Utility",
-          "communityUrl": "https://community.hubitat.com/t/release-zigbee-map-app/133888",
-          "documentationUrl": "https://codeberg.org/dan-danache/hubitat/src/branch/main/zigbee-map-app/README.md",
-          "driverCount": 1,
-          "id": "hpm:46ce50b6-6513-4ae9-b4a3-1d392294b35f",
-          "manifestUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/zigbee-map-app/packageManifest.json",
-          "name": "Zigbee Map",
-          "publisherDate": "2026-11-24",
-          "repositoryUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/repository.json",
-          "version": "3.0.5"
-        },
-        {
-          "appCount": 1,
-          "category": "Utility",
-          "communityUrl": "https://community.hubitat.com/t/zigbee-visual-render-for-getchildandrouteinfo/119074",
-          "documentationUrl": "https://codeberg.org/dan-danache/hubitat/src/branch/main/zigbee-graph-app/README.md",
-          "driverCount": 0,
-          "id": "hpm:4e186d70-b8b5-4069-8ae4-f6a5c25ca734",
-          "manifestUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/zigbee-graph-app/packageManifest.json",
-          "name": "zigbee-graph",
-          "publisherDate": "2023-06-30",
-          "repositoryUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/repository.json",
-          "version": "2.3.0"
-        }
-      ]
-    },
-    {
-      "activity": [
-        {
-          "category": "Utility",
-          "changeTypes": [
             "UPDATED"
           ],
           "declarationRole": "CURRENT_DECLARATION",
@@ -15938,7 +14987,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 8,
-      "currentRank": 30,
+      "currentRank": 29,
       "driverCount": 13,
       "id": "contributor:db009efbf00416082894",
       "name": "Derek Osborn",
@@ -16068,7 +15117,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 8,
-      "currentRank": 31,
+      "currentRank": 30,
       "driverCount": 7,
       "id": "contributor:e84338d48f0466eadd9a",
       "name": "Ernie Miller",
@@ -16209,7 +15258,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 8,
-      "currentRank": 32,
+      "currentRank": 31,
       "driverCount": 13,
       "id": "contributor:b2afb39a78bdad4d7d29",
       "name": "Justin Leonard",
@@ -16528,7 +15577,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 7,
-      "currentRank": 33,
+      "currentRank": 32,
       "driverCount": 34,
       "id": "contributor:8fa49887fd5ee7f96752",
       "name": "Albert Mulder",
@@ -16670,7 +15719,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 7,
-      "currentRank": 34,
+      "currentRank": 33,
       "driverCount": 8,
       "id": "contributor:f1895a717b4477ee631c",
       "name": "Aniva",
@@ -16808,7 +15857,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 7,
-      "currentRank": 35,
+      "currentRank": 34,
       "driverCount": 4,
       "id": "contributor:0f0655b75747be44393e",
       "name": "csteele",
@@ -17494,7 +16543,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 7,
-      "currentRank": 36,
+      "currentRank": 35,
       "driverCount": 12,
       "id": "contributor:eeb2e858a103a96d7ff9",
       "name": "Gordon Thelander",
@@ -17630,7 +16679,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 7,
-      "currentRank": 37,
+      "currentRank": 36,
       "driverCount": 11,
       "id": "contributor:d322f323ee1e799e2f34",
       "name": "Robert Morris",
@@ -17747,7 +16796,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 6,
-      "currentRank": 38,
+      "currentRank": 37,
       "driverCount": 5,
       "id": "contributor:01b31c19dd0b37a99e0a",
       "name": "Aaron Ward",
@@ -17936,7 +16985,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 6,
-      "currentRank": 39,
+      "currentRank": 38,
       "driverCount": 6,
       "id": "contributor:a7aeeff26266da38f362",
       "name": "Boguslaw Wojcik (@bogus.wojcik)",
@@ -18531,7 +17580,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 6,
-      "currentRank": 40,
+      "currentRank": 39,
       "driverCount": 4,
       "id": "contributor:34f08322d454ddb6c2eb",
       "name": "Chris Ogden",
@@ -18656,7 +17705,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 6,
-      "currentRank": 41,
+      "currentRank": 40,
       "driverCount": 8,
       "id": "contributor:31607033023aad2d38db",
       "name": "cjcharles0",
@@ -18863,7 +17912,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 6,
-      "currentRank": 42,
+      "currentRank": 41,
       "driverCount": 18,
       "id": "contributor:56df602a3780b5728c97",
       "name": "Craig Dewar",
@@ -19188,7 +18237,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 6,
-      "currentRank": 43,
+      "currentRank": 42,
       "driverCount": 7,
       "id": "contributor:9421d6940089773abfd2",
       "name": "David LaPorte",
@@ -19439,7 +18488,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 6,
-      "currentRank": 44,
+      "currentRank": 43,
       "driverCount": 8,
       "id": "contributor:cab465e8481008331040",
       "name": "Jeff Lupien",
@@ -19576,7 +18625,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 6,
-      "currentRank": 45,
+      "currentRank": 44,
       "driverCount": 7,
       "id": "contributor:86028124404a96d1cf5b",
       "name": "jlslate",
@@ -19680,7 +18729,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 6,
-      "currentRank": 46,
+      "currentRank": 45,
       "driverCount": 22,
       "id": "contributor:bcd042fa7e6ace6666ba",
       "name": "Jonathan Bradshaw",
@@ -19895,7 +18944,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 6,
-      "currentRank": 47,
+      "currentRank": 46,
       "driverCount": 56,
       "id": "contributor:9cc5054c6895052a301d",
       "name": "Mavrrick",
@@ -19978,6 +19027,578 @@ window.CONTRIBUTOR_ACTIVITY = {
           "publisherDate": "2025-6-25",
           "repositoryUrl": "https://raw.githubusercontent.com/Mavrrick/Hubitat-by-Mavrrick/main/repository.json",
           "version": "1.0.2"
+        }
+      ]
+    },
+    {
+      "activity": [
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:79294f3feb3959afd5e23bab",
+          "observedAt": "2026-12-01T16:19:12Z",
+          "observedCommit": null,
+          "packageId": "hpm:e4b5f6a7-0c1d-4243-bd5e-6f7a8b9c0d04",
+          "packageName": "Hub Metric Graphing",
+          "summary": "Hub Metric Graphing: added."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:e9b7e58ba7fe11203c09342d",
+          "observedAt": "2026-12-01T16:19:12Z",
+          "observedCommit": null,
+          "packageId": "hpm:b7e8c9d0-3f4a-4576-aa8b-9c0d1e2f3a07",
+          "packageName": "Hub Sensor Graphing",
+          "summary": "Hub Sensor Graphing: added."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:0f0b832f2a51b480ddd2b441",
+          "observedAt": "2026-12-02T21:46:19Z",
+          "observedCommit": null,
+          "packageId": "hpm:e4b5f6a7-0c1d-4243-bd5e-6f7a8b9c0d04",
+          "packageName": "Hub Metric Graphing",
+          "summary": "Hub Metric Graphing: updated."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "DECLARED_DEFINITIONS_CHANGED",
+            "MANIFEST_CHANGED",
+            "SOURCE_LOCATION_CHANGED",
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:dd58c757c33f7296aa19c808",
+          "observedAt": "2026-12-02T21:46:19Z",
+          "observedCommit": null,
+          "packageId": "hpm:b7e8c9d0-3f4a-4576-aa8b-9c0d1e2f3a07",
+          "packageName": "Hub Device Graphing",
+          "summary": "Hub Device Graphing: updated, changed manifest location, changed source location, changed declared definitions."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "DECLARED_DEFINITIONS_CHANGED",
+            "SOURCE_LOCATION_CHANGED",
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:3f69fc449872e521deaf1c76",
+          "observedAt": "2026-12-05T08:06:37Z",
+          "observedCommit": null,
+          "packageId": "hpm:e4b5f6a7-0c1d-4243-bd5e-6f7a8b9c0d04",
+          "packageName": "Hub Metric Graphing",
+          "summary": "Hub Metric Graphing: updated, changed source location, changed declared definitions."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "DECLARED_DEFINITIONS_CHANGED",
+            "SOURCE_LOCATION_CHANGED",
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:a19f7aeaebe5c5165e71d782",
+          "observedAt": "2026-12-05T08:06:37Z",
+          "observedCommit": null,
+          "packageId": "hpm:b7e8c9d0-3f4a-4576-aa8b-9c0d1e2f3a07",
+          "packageName": "Hub Device Graphing",
+          "summary": "Hub Device Graphing: updated, changed source location, changed declared definitions."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:055cb39e597d18f09b55d149",
+          "observedAt": "2026-12-07T08:39:21Z",
+          "observedCommit": null,
+          "packageId": "hpm:e4b5f6a7-0c1d-4243-bd5e-6f7a8b9c0d04",
+          "packageName": "Hub Metric Graphing",
+          "summary": "Hub Metric Graphing: updated."
+        },
+        {
+          "category": "Convenience",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:7b3553e26737809f68ff3311",
+          "observedAt": "2026-12-07T08:39:21Z",
+          "observedCommit": null,
+          "packageId": "hpm:a9c4d1e2-6b7f-4839-9d0a-1b2c3d4e5f10",
+          "packageName": "Hub Flow Builder",
+          "summary": "Hub Flow Builder: added."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:ed334ccb3319ebd23522ba30",
+          "observedAt": "2026-12-07T08:39:21Z",
+          "observedCommit": null,
+          "packageId": "hpm:b7e8c9d0-3f4a-4576-aa8b-9c0d1e2f3a07",
+          "packageName": "Hub Device Graphing",
+          "summary": "Hub Device Graphing: updated."
+        },
+        {
+          "category": "Convenience",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:c9d13c8910a40f0c74117f47",
+          "observedAt": "2026-12-08T11:03:21Z",
+          "observedCommit": null,
+          "packageId": "hpm:a9c4d1e2-6b7f-4839-9d0a-1b2c3d4e5f10",
+          "packageName": "Hub Flow Builder",
+          "summary": "Hub Flow Builder: updated."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:b0c5c92774fb893ee625722f",
+          "observedAt": "2026-12-10T14:39:08Z",
+          "observedCommit": null,
+          "packageId": "hpm:e4b5f6a7-0c1d-4243-bd5e-6f7a8b9c0d04",
+          "packageName": "Hub Metric Graphing",
+          "summary": "Hub Metric Graphing: updated."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:d6abb2bf3ff23bba231fedfe",
+          "observedAt": "2026-12-10T14:39:08Z",
+          "observedCommit": null,
+          "packageId": "hpm:b7e8c9d0-3f4a-4576-aa8b-9c0d1e2f3a07",
+          "packageName": "Hub Device Graphing",
+          "summary": "Hub Device Graphing: updated."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:0edb2f9b43a7ba7b3aa02daf",
+          "observedAt": "2026-12-15T19:42:06Z",
+          "observedCommit": null,
+          "packageId": "hpm:c3d4e5f6-7a8b-4910-8c2d-3e4f5a6b7c08",
+          "packageName": "Hub Bulk Updater",
+          "summary": "Hub Bulk Updater: added."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:38cf0cf40cd67edb246f7036",
+          "observedAt": "2026-12-15T19:42:06Z",
+          "observedCommit": null,
+          "packageId": "hpm:b7e8c9d0-3f4a-4576-aa8b-9c0d1e2f3a07",
+          "packageName": "Hub Device Graphing",
+          "summary": "Hub Device Graphing: updated."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:3c2738d29344a0b329da7f3c",
+          "observedAt": "2026-12-15T19:42:06Z",
+          "observedCommit": null,
+          "packageId": "hpm:e4b5f6a7-0c1d-4243-bd5e-6f7a8b9c0d04",
+          "packageName": "Hub Metric Graphing",
+          "summary": "Hub Metric Graphing: updated."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:ada3dba4ce39b626fc304ce2",
+          "observedAt": "2026-12-15T19:42:06Z",
+          "observedCommit": null,
+          "packageId": "hpm:f1a2b3c4-9d8e-4712-8a6b-5c4d3e2f1a09",
+          "packageName": "Hub Battery Monitor",
+          "summary": "Hub Battery Monitor: added."
+        },
+        {
+          "category": "Convenience",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:c70595bbb641873fb2c0d651",
+          "observedAt": "2026-12-15T19:42:06Z",
+          "observedCommit": null,
+          "packageId": "hpm:a9c4d1e2-6b7f-4839-9d0a-1b2c3d4e5f10",
+          "packageName": "Hub Flow Builder",
+          "summary": "Hub Flow Builder: updated."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:024abea22fad4bf10050f5ba",
+          "observedAt": "2026-12-18T05:40:46Z",
+          "observedCommit": null,
+          "packageId": "hpm:f1a2b3c4-9d8e-4712-8a6b-5c4d3e2f1a09",
+          "packageName": "Hub Battery Monitor",
+          "summary": "Hub Battery Monitor: updated."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:18590beab372bc527cb5db87",
+          "observedAt": "2026-12-18T05:40:46Z",
+          "observedCommit": null,
+          "packageId": "hpm:a9c4d1e2-6b7f-4839-9d0a-1b2c3d4e5f10",
+          "packageName": "Hub Flow Builder",
+          "summary": "Hub Flow Builder: updated."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:1e5d924f1b1611130e3d245b",
+          "observedAt": "2026-12-18T05:40:46Z",
+          "observedCommit": null,
+          "packageId": "hpm:b7e8c9d0-3f4a-4576-aa8b-9c0d1e2f3a07",
+          "packageName": "Hub Device Graphing",
+          "summary": "Hub Device Graphing: updated."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:596a2db1787def9c75f22bff",
+          "observedAt": "2026-12-18T05:40:46Z",
+          "observedCommit": null,
+          "packageId": "hpm:c3d4e5f6-7a8b-4910-8c2d-3e4f5a6b7c08",
+          "packageName": "Hub Bulk Updater",
+          "summary": "Hub Bulk Updater: updated."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:732db60eeb57e1b25ed51909",
+          "observedAt": "2026-12-18T05:40:46Z",
+          "observedCommit": null,
+          "packageId": "hpm:e4b5f6a7-0c1d-4243-bd5e-6f7a8b9c0d04",
+          "packageName": "Hub Metric Graphing",
+          "summary": "Hub Metric Graphing: updated."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:16db1f97cb28342fca463b59",
+          "observedAt": "2026-12-24T06:27:13Z",
+          "observedCommit": null,
+          "packageId": "hpm:a9c4d1e2-6b7f-4839-9d0a-1b2c3d4e5f10",
+          "packageName": "Hub Flow Builder",
+          "summary": "Hub Flow Builder: updated."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:213e037af024645f4dee2cc2",
+          "observedAt": "2026-12-24T06:27:13Z",
+          "observedCommit": null,
+          "packageId": "hpm:b7e8c9d0-3f4a-4576-aa8b-9c0d1e2f3a07",
+          "packageName": "Hub Device Graphing",
+          "summary": "Hub Device Graphing: updated."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:3456393c46b15c58708af1d7",
+          "observedAt": "2026-12-24T06:27:13Z",
+          "observedCommit": null,
+          "packageId": "hpm:f1a2b3c4-9d8e-4712-8a6b-5c4d3e2f1a09",
+          "packageName": "Hub Battery Monitor",
+          "summary": "Hub Battery Monitor: updated."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:a0621129ddca274bacea1a39",
+          "observedAt": "2026-12-24T06:27:13Z",
+          "observedCommit": null,
+          "packageId": "hpm:c3d4e5f6-7a8b-4910-8c2d-3e4f5a6b7c08",
+          "packageName": "Hub Bulk Updater",
+          "summary": "Hub Bulk Updater: updated."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:f2aca8163e98facd815f534a",
+          "observedAt": "2026-12-24T06:27:13Z",
+          "observedCommit": null,
+          "packageId": "hpm:e4b5f6a7-0c1d-4243-bd5e-6f7a8b9c0d04",
+          "packageName": "Hub Metric Graphing",
+          "summary": "Hub Metric Graphing: updated."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "DECLARED_DEFINITIONS_CHANGED",
+            "MANIFEST_CHANGED",
+            "SOURCE_LOCATION_CHANGED",
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:24252eb7adbeb8bd1e37516e",
+          "observedAt": "2026-12-28T07:02:16Z",
+          "observedCommit": null,
+          "packageId": "hpm:e4b5f6a7-0c1d-4243-bd5e-6f7a8b9c0d04",
+          "packageName": "Hub Metric Grapher",
+          "summary": "Hub Metric Grapher: updated, changed manifest location, changed source location, changed declared definitions."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:6b0dff5bfaf1f6da391e4f9d",
+          "observedAt": "2026-12-28T07:02:16Z",
+          "observedCommit": null,
+          "packageId": "hpm:f1a2b3c4-9d8e-4712-8a6b-5c4d3e2f1a09",
+          "packageName": "Hub Battery Monitor",
+          "summary": "Hub Battery Monitor: updated."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "DECLARED_DEFINITIONS_CHANGED",
+            "MANIFEST_CHANGED",
+            "SOURCE_LOCATION_CHANGED",
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:c30c22d426c675f7d073f2c8",
+          "observedAt": "2026-12-28T07:02:16Z",
+          "observedCommit": null,
+          "packageId": "hpm:b7e8c9d0-3f4a-4576-aa8b-9c0d1e2f3a07",
+          "packageName": "Hub Device Grapher",
+          "summary": "Hub Device Grapher: updated, changed manifest location, changed source location, changed declared definitions."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:db80e7e8fd6d45b422e9c355",
+          "observedAt": "2026-12-28T07:02:16Z",
+          "observedCommit": null,
+          "packageId": "hpm:c3d4e5f6-7a8b-4910-8c2d-3e4f5a6b7c08",
+          "packageName": "Hub Bulk Updater",
+          "summary": "Hub Bulk Updater: updated."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:de59d855e076e12e713e6f84",
+          "observedAt": "2026-12-28T07:02:16Z",
+          "observedCommit": null,
+          "packageId": "hpm:6d8f2a14-3c9b-47e1-9a52-881144229902",
+          "packageName": "Hub Network Mapper",
+          "summary": "Hub Network Mapper: added."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:f1af4dd23779e4639eb5da22",
+          "observedAt": "2026-12-28T07:02:16Z",
+          "observedCommit": null,
+          "packageId": "hpm:a9c4d1e2-6b7f-4839-9d0a-1b2c3d4e5f10",
+          "packageName": "Hub Flow Builder",
+          "summary": "Hub Flow Builder: updated."
+        }
+      ],
+      "appCount": 9,
+      "categories": [
+        {
+          "name": "Utility",
+          "packageCount": 6
+        }
+      ],
+      "currentPackageCount": 6,
+      "currentRank": 47,
+      "driverCount": 0,
+      "id": "contributor:b18f7f8f012699c56c91",
+      "name": "Rasmus Christiansen",
+      "observedActivityCount": 33,
+      "packages": [
+        {
+          "appCount": 1,
+          "category": "Utility",
+          "communityUrl": "https://community.hubitat.com/t/release-hub-battery-monitor-modern-ui2-battery-table-drain-trends-forecasts-alerts/168330",
+          "documentationUrl": "https://github.com/rcconsult-hubitat/Hub_Battery_Monitor#readme",
+          "driverCount": 0,
+          "id": "hpm:f1a2b3c4-9d8e-4712-8a6b-5c4d3e2f1a09",
+          "manifestUrl": "https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Battery_Monitor/main/packageManifest.json",
+          "name": "Hub Battery Monitor",
+          "publisherDate": "2026-12-27",
+          "repositoryUrl": "https://raw.githubusercontent.com/rcconsult-hubitat/HPM/main/repository.json",
+          "version": "1.1.3"
+        },
+        {
+          "appCount": 1,
+          "category": "Utility",
+          "communityUrl": "https://community.hubitat.com/t/release-hub-bulk-updater-modern-ui2-matrix-to-compare-bulk-edit-preferences-states-rooms/168331",
+          "documentationUrl": "https://github.com/rcconsult-hubitat/Hub_Bulk_Updater#readme",
+          "driverCount": 0,
+          "id": "hpm:c3d4e5f6-7a8b-4910-8c2d-3e4f5a6b7c08",
+          "manifestUrl": "https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Bulk_Updater/main/packageManifest.json",
+          "name": "Hub Bulk Updater",
+          "publisherDate": "2026-12-27",
+          "repositoryUrl": "https://raw.githubusercontent.com/rcconsult-hubitat/HPM/main/repository.json",
+          "version": "1.0.2"
+        },
+        {
+          "appCount": 2,
+          "category": "Utility",
+          "communityUrl": "https://community.hubitat.com/t/release-hub-device-grapher-modern-ui2-local-multi-year-device-sensor-charts-for-dashboards/168332",
+          "documentationUrl": "https://github.com/rcconsult-hubitat/Hub_Device_Grapher#readme",
+          "driverCount": 0,
+          "id": "hpm:b7e8c9d0-3f4a-4576-aa8b-9c0d1e2f3a07",
+          "manifestUrl": "https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Device_Grapher/main/packageManifest.json",
+          "name": "Hub Device Grapher",
+          "publisherDate": "2026-12-27",
+          "repositoryUrl": "https://raw.githubusercontent.com/rcconsult-hubitat/HPM/main/repository.json",
+          "version": "1.3.3"
+        },
+        {
+          "appCount": 2,
+          "category": "Utility",
+          "communityUrl": "https://community.hubitat.com/t/release-hub-flow-builder-modern-ui2-visual-flow-canvas-simulator-41-source-importer-mcp/168334",
+          "documentationUrl": "https://github.com/rcconsult-hubitat/Hub_Flow_Builder#readme",
+          "driverCount": 0,
+          "id": "hpm:a9c4d1e2-6b7f-4839-9d0a-1b2c3d4e5f10",
+          "manifestUrl": "https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Flow_Builder/main/packageManifest.json",
+          "name": "Hub Flow Builder",
+          "publisherDate": "2026-12-27",
+          "repositoryUrl": "https://raw.githubusercontent.com/rcconsult-hubitat/HPM/main/repository.json",
+          "version": "1.2.3"
+        },
+        {
+          "appCount": 2,
+          "category": "Utility",
+          "communityUrl": "https://community.hubitat.com/t/release-hub-metric-grapher-modern-ui2-zero-driver-hub-memory-cpu-db-system-event-charts/168333",
+          "documentationUrl": "https://github.com/rcconsult-hubitat/Hub_Metric_Grapher#readme",
+          "driverCount": 0,
+          "id": "hpm:e4b5f6a7-0c1d-4243-bd5e-6f7a8b9c0d04",
+          "manifestUrl": "https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Metric_Grapher/main/packageManifest.json",
+          "name": "Hub Metric Grapher",
+          "publisherDate": "2026-12-27",
+          "repositoryUrl": "https://raw.githubusercontent.com/rcconsult-hubitat/HPM/main/repository.json",
+          "version": "1.4.2"
+        },
+        {
+          "appCount": 1,
+          "category": "Utility",
+          "communityUrl": "https://community.hubitat.com/t/release-hub-network-mapper-modern-ui2-zigbee-z-wave-matter-lan-multi-hub-topology-explorer/168405",
+          "documentationUrl": "https://github.com/rcconsult-hubitat/Hub_Network_Mapper#readme",
+          "driverCount": 0,
+          "id": "hpm:6d8f2a14-3c9b-47e1-9a52-881144229902",
+          "manifestUrl": "https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Network_Mapper/main/packageManifest.json",
+          "name": "Hub Network Mapper",
+          "publisherDate": "2026-12-27",
+          "repositoryUrl": "https://raw.githubusercontent.com/rcconsult-hubitat/HPM/main/repository.json",
+          "version": "1.0.0"
         }
       ]
     },
@@ -21293,6 +20914,21 @@ window.CONTRIBUTOR_ACTIVITY = {
           "packageId": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
           "packageName": "Sonos Advanced Controller",
           "summary": "Sonos Advanced Controller: updated, changed source location, changed declared definitions."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "SOURCE_LOCATION_CHANGED",
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:0e93f15cb52843869335cfb9",
+          "observedAt": "2026-12-28T07:02:16Z",
+          "observedCommit": null,
+          "packageId": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
+          "packageName": "Sonos Advanced Controller",
+          "summary": "Sonos Advanced Controller: updated, changed source location."
         }
       ],
       "appCount": 8,
@@ -21323,7 +20959,7 @@ window.CONTRIBUTOR_ACTIVITY = {
       "driverCount": 17,
       "id": "contributor:2a573f71ae22762e7fa8",
       "name": "Daniel Winks",
-      "observedActivityCount": 29,
+      "observedActivityCount": 30,
       "packages": [
         {
           "appCount": 1,
@@ -21373,9 +21009,9 @@ window.CONTRIBUTOR_ACTIVITY = {
           "id": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
           "manifestUrl": "https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json",
           "name": "Sonos Advanced Controller",
-          "publisherDate": "2026-12-22",
+          "publisherDate": "2026-12-27",
           "repositoryUrl": "https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/repository.json",
-          "version": "0.21.0"
+          "version": "0.22.0"
         },
         {
           "appCount": 0,
@@ -21888,475 +21524,6 @@ window.CONTRIBUTOR_ACTIVITY = {
       ]
     },
     {
-      "activity": [
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "ADDED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:79294f3feb3959afd5e23bab",
-          "observedAt": "2026-12-01T16:19:12Z",
-          "observedCommit": null,
-          "packageId": "hpm:e4b5f6a7-0c1d-4243-bd5e-6f7a8b9c0d04",
-          "packageName": "Hub Metric Graphing",
-          "summary": "Hub Metric Graphing: added."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "ADDED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:e9b7e58ba7fe11203c09342d",
-          "observedAt": "2026-12-01T16:19:12Z",
-          "observedCommit": null,
-          "packageId": "hpm:b7e8c9d0-3f4a-4576-aa8b-9c0d1e2f3a07",
-          "packageName": "Hub Sensor Graphing",
-          "summary": "Hub Sensor Graphing: added."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:0f0b832f2a51b480ddd2b441",
-          "observedAt": "2026-12-02T21:46:19Z",
-          "observedCommit": null,
-          "packageId": "hpm:e4b5f6a7-0c1d-4243-bd5e-6f7a8b9c0d04",
-          "packageName": "Hub Metric Graphing",
-          "summary": "Hub Metric Graphing: updated."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "DECLARED_DEFINITIONS_CHANGED",
-            "MANIFEST_CHANGED",
-            "SOURCE_LOCATION_CHANGED",
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:dd58c757c33f7296aa19c808",
-          "observedAt": "2026-12-02T21:46:19Z",
-          "observedCommit": null,
-          "packageId": "hpm:b7e8c9d0-3f4a-4576-aa8b-9c0d1e2f3a07",
-          "packageName": "Hub Device Graphing",
-          "summary": "Hub Device Graphing: updated, changed manifest location, changed source location, changed declared definitions."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "DECLARED_DEFINITIONS_CHANGED",
-            "SOURCE_LOCATION_CHANGED",
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:3f69fc449872e521deaf1c76",
-          "observedAt": "2026-12-05T08:06:37Z",
-          "observedCommit": null,
-          "packageId": "hpm:e4b5f6a7-0c1d-4243-bd5e-6f7a8b9c0d04",
-          "packageName": "Hub Metric Graphing",
-          "summary": "Hub Metric Graphing: updated, changed source location, changed declared definitions."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "DECLARED_DEFINITIONS_CHANGED",
-            "SOURCE_LOCATION_CHANGED",
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:a19f7aeaebe5c5165e71d782",
-          "observedAt": "2026-12-05T08:06:37Z",
-          "observedCommit": null,
-          "packageId": "hpm:b7e8c9d0-3f4a-4576-aa8b-9c0d1e2f3a07",
-          "packageName": "Hub Device Graphing",
-          "summary": "Hub Device Graphing: updated, changed source location, changed declared definitions."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:055cb39e597d18f09b55d149",
-          "observedAt": "2026-12-07T08:39:21Z",
-          "observedCommit": null,
-          "packageId": "hpm:e4b5f6a7-0c1d-4243-bd5e-6f7a8b9c0d04",
-          "packageName": "Hub Metric Graphing",
-          "summary": "Hub Metric Graphing: updated."
-        },
-        {
-          "category": "Convenience",
-          "changeTypes": [
-            "ADDED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:7b3553e26737809f68ff3311",
-          "observedAt": "2026-12-07T08:39:21Z",
-          "observedCommit": null,
-          "packageId": "hpm:a9c4d1e2-6b7f-4839-9d0a-1b2c3d4e5f10",
-          "packageName": "Hub Flow Builder",
-          "summary": "Hub Flow Builder: added."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:ed334ccb3319ebd23522ba30",
-          "observedAt": "2026-12-07T08:39:21Z",
-          "observedCommit": null,
-          "packageId": "hpm:b7e8c9d0-3f4a-4576-aa8b-9c0d1e2f3a07",
-          "packageName": "Hub Device Graphing",
-          "summary": "Hub Device Graphing: updated."
-        },
-        {
-          "category": "Convenience",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:c9d13c8910a40f0c74117f47",
-          "observedAt": "2026-12-08T11:03:21Z",
-          "observedCommit": null,
-          "packageId": "hpm:a9c4d1e2-6b7f-4839-9d0a-1b2c3d4e5f10",
-          "packageName": "Hub Flow Builder",
-          "summary": "Hub Flow Builder: updated."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:b0c5c92774fb893ee625722f",
-          "observedAt": "2026-12-10T14:39:08Z",
-          "observedCommit": null,
-          "packageId": "hpm:e4b5f6a7-0c1d-4243-bd5e-6f7a8b9c0d04",
-          "packageName": "Hub Metric Graphing",
-          "summary": "Hub Metric Graphing: updated."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:d6abb2bf3ff23bba231fedfe",
-          "observedAt": "2026-12-10T14:39:08Z",
-          "observedCommit": null,
-          "packageId": "hpm:b7e8c9d0-3f4a-4576-aa8b-9c0d1e2f3a07",
-          "packageName": "Hub Device Graphing",
-          "summary": "Hub Device Graphing: updated."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "ADDED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:0edb2f9b43a7ba7b3aa02daf",
-          "observedAt": "2026-12-15T19:42:06Z",
-          "observedCommit": null,
-          "packageId": "hpm:c3d4e5f6-7a8b-4910-8c2d-3e4f5a6b7c08",
-          "packageName": "Hub Bulk Updater",
-          "summary": "Hub Bulk Updater: added."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:38cf0cf40cd67edb246f7036",
-          "observedAt": "2026-12-15T19:42:06Z",
-          "observedCommit": null,
-          "packageId": "hpm:b7e8c9d0-3f4a-4576-aa8b-9c0d1e2f3a07",
-          "packageName": "Hub Device Graphing",
-          "summary": "Hub Device Graphing: updated."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:3c2738d29344a0b329da7f3c",
-          "observedAt": "2026-12-15T19:42:06Z",
-          "observedCommit": null,
-          "packageId": "hpm:e4b5f6a7-0c1d-4243-bd5e-6f7a8b9c0d04",
-          "packageName": "Hub Metric Graphing",
-          "summary": "Hub Metric Graphing: updated."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "ADDED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:ada3dba4ce39b626fc304ce2",
-          "observedAt": "2026-12-15T19:42:06Z",
-          "observedCommit": null,
-          "packageId": "hpm:f1a2b3c4-9d8e-4712-8a6b-5c4d3e2f1a09",
-          "packageName": "Hub Battery Monitor",
-          "summary": "Hub Battery Monitor: added."
-        },
-        {
-          "category": "Convenience",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:c70595bbb641873fb2c0d651",
-          "observedAt": "2026-12-15T19:42:06Z",
-          "observedCommit": null,
-          "packageId": "hpm:a9c4d1e2-6b7f-4839-9d0a-1b2c3d4e5f10",
-          "packageName": "Hub Flow Builder",
-          "summary": "Hub Flow Builder: updated."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:024abea22fad4bf10050f5ba",
-          "observedAt": "2026-12-18T05:40:46Z",
-          "observedCommit": null,
-          "packageId": "hpm:f1a2b3c4-9d8e-4712-8a6b-5c4d3e2f1a09",
-          "packageName": "Hub Battery Monitor",
-          "summary": "Hub Battery Monitor: updated."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:18590beab372bc527cb5db87",
-          "observedAt": "2026-12-18T05:40:46Z",
-          "observedCommit": null,
-          "packageId": "hpm:a9c4d1e2-6b7f-4839-9d0a-1b2c3d4e5f10",
-          "packageName": "Hub Flow Builder",
-          "summary": "Hub Flow Builder: updated."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:1e5d924f1b1611130e3d245b",
-          "observedAt": "2026-12-18T05:40:46Z",
-          "observedCommit": null,
-          "packageId": "hpm:b7e8c9d0-3f4a-4576-aa8b-9c0d1e2f3a07",
-          "packageName": "Hub Device Graphing",
-          "summary": "Hub Device Graphing: updated."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:596a2db1787def9c75f22bff",
-          "observedAt": "2026-12-18T05:40:46Z",
-          "observedCommit": null,
-          "packageId": "hpm:c3d4e5f6-7a8b-4910-8c2d-3e4f5a6b7c08",
-          "packageName": "Hub Bulk Updater",
-          "summary": "Hub Bulk Updater: updated."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:732db60eeb57e1b25ed51909",
-          "observedAt": "2026-12-18T05:40:46Z",
-          "observedCommit": null,
-          "packageId": "hpm:e4b5f6a7-0c1d-4243-bd5e-6f7a8b9c0d04",
-          "packageName": "Hub Metric Graphing",
-          "summary": "Hub Metric Graphing: updated."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:16db1f97cb28342fca463b59",
-          "observedAt": "2026-12-24T06:27:13Z",
-          "observedCommit": null,
-          "packageId": "hpm:a9c4d1e2-6b7f-4839-9d0a-1b2c3d4e5f10",
-          "packageName": "Hub Flow Builder",
-          "summary": "Hub Flow Builder: updated."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:213e037af024645f4dee2cc2",
-          "observedAt": "2026-12-24T06:27:13Z",
-          "observedCommit": null,
-          "packageId": "hpm:b7e8c9d0-3f4a-4576-aa8b-9c0d1e2f3a07",
-          "packageName": "Hub Device Graphing",
-          "summary": "Hub Device Graphing: updated."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:3456393c46b15c58708af1d7",
-          "observedAt": "2026-12-24T06:27:13Z",
-          "observedCommit": null,
-          "packageId": "hpm:f1a2b3c4-9d8e-4712-8a6b-5c4d3e2f1a09",
-          "packageName": "Hub Battery Monitor",
-          "summary": "Hub Battery Monitor: updated."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:a0621129ddca274bacea1a39",
-          "observedAt": "2026-12-24T06:27:13Z",
-          "observedCommit": null,
-          "packageId": "hpm:c3d4e5f6-7a8b-4910-8c2d-3e4f5a6b7c08",
-          "packageName": "Hub Bulk Updater",
-          "summary": "Hub Bulk Updater: updated."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "UPDATED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:f2aca8163e98facd815f534a",
-          "observedAt": "2026-12-24T06:27:13Z",
-          "observedCommit": null,
-          "packageId": "hpm:e4b5f6a7-0c1d-4243-bd5e-6f7a8b9c0d04",
-          "packageName": "Hub Metric Graphing",
-          "summary": "Hub Metric Graphing: updated."
-        }
-      ],
-      "appCount": 8,
-      "categories": [
-        {
-          "name": "Utility",
-          "packageCount": 5
-        }
-      ],
-      "currentPackageCount": 5,
-      "currentRank": 60,
-      "driverCount": 0,
-      "id": "contributor:b18f7f8f012699c56c91",
-      "name": "Rasmus Christiansen",
-      "observedActivityCount": 27,
-      "packages": [
-        {
-          "appCount": 1,
-          "category": "Utility",
-          "communityUrl": "https://community.hubitat.com/t/release-hub-battery-monitor-modern-ui2-battery-table-drain-trends-forecasts-alerts/168330",
-          "documentationUrl": "https://github.com/rcconsult-hubitat/Hub_Battery_Monitor#readme",
-          "driverCount": 0,
-          "id": "hpm:f1a2b3c4-9d8e-4712-8a6b-5c4d3e2f1a09",
-          "manifestUrl": "https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Battery_Monitor/main/packageManifest.json",
-          "name": "Hub Battery Monitor",
-          "publisherDate": "2026-12-23",
-          "repositoryUrl": "https://raw.githubusercontent.com/rcconsult-hubitat/HPM/main/repository.json",
-          "version": "1.1.1"
-        },
-        {
-          "appCount": 1,
-          "category": "Utility",
-          "communityUrl": "https://community.hubitat.com/t/release-hub-bulk-updater-modern-ui2-matrix-to-compare-bulk-edit-preferences-states-rooms/168331",
-          "documentationUrl": "https://github.com/rcconsult-hubitat/Hub_Bulk_Updater#readme",
-          "driverCount": 0,
-          "id": "hpm:c3d4e5f6-7a8b-4910-8c2d-3e4f5a6b7c08",
-          "manifestUrl": "https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Bulk_Updater/main/packageManifest.json",
-          "name": "Hub Bulk Updater",
-          "publisherDate": "2026-12-17",
-          "repositoryUrl": "https://raw.githubusercontent.com/rcconsult-hubitat/HPM/main/repository.json",
-          "version": "1.0.1"
-        },
-        {
-          "appCount": 2,
-          "category": "Utility",
-          "communityUrl": "https://community.hubitat.com/t/release-hub-device-graphing-modern-ui2-local-multi-year-device-sensor-charts-for-dashboards/168332",
-          "documentationUrl": "https://github.com/rcconsult-hubitat/Hub_Device_Graphing#readme",
-          "driverCount": 0,
-          "id": "hpm:b7e8c9d0-3f4a-4576-aa8b-9c0d1e2f3a07",
-          "manifestUrl": "https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Device_Graphing/main/packageManifest.json",
-          "name": "Hub Device Graphing",
-          "publisherDate": "2026-12-17",
-          "repositoryUrl": "https://raw.githubusercontent.com/rcconsult-hubitat/HPM/main/repository.json",
-          "version": "1.3.2"
-        },
-        {
-          "appCount": 2,
-          "category": "Utility",
-          "communityUrl": "https://community.hubitat.com/t/release-hub-flow-builder-modern-ui2-visual-flow-canvas-simulator-41-source-importer-mcp/168334",
-          "documentationUrl": "https://github.com/rcconsult-hubitat/Hub_Flow_Builder#readme",
-          "driverCount": 0,
-          "id": "hpm:a9c4d1e2-6b7f-4839-9d0a-1b2c3d4e5f10",
-          "manifestUrl": "https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Flow_Builder/main/packageManifest.json",
-          "name": "Hub Flow Builder",
-          "publisherDate": "2026-12-23",
-          "repositoryUrl": "https://raw.githubusercontent.com/rcconsult-hubitat/HPM/main/repository.json",
-          "version": "1.2.2"
-        },
-        {
-          "appCount": 2,
-          "category": "Utility",
-          "communityUrl": "https://community.hubitat.com/t/release-hub-metric-graphing-modern-ui2-zero-driver-hub-memory-cpu-db-system-event-charts/168333",
-          "documentationUrl": "https://github.com/rcconsult-hubitat/Hub_Metric_Graphing#readme",
-          "driverCount": 0,
-          "id": "hpm:e4b5f6a7-0c1d-4243-bd5e-6f7a8b9c0d04",
-          "manifestUrl": "https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Metric_Graphing/main/packageManifest.json",
-          "name": "Hub Metric Graphing",
-          "publisherDate": "2026-12-17",
-          "repositoryUrl": "https://raw.githubusercontent.com/rcconsult-hubitat/HPM/main/repository.json",
-          "version": "1.4.1"
-        }
-      ]
-    },
-    {
       "activity": [],
       "appCount": 4,
       "categories": [
@@ -22366,7 +21533,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 5,
-      "currentRank": 61,
+      "currentRank": 60,
       "driverCount": 1,
       "id": "contributor:eab1426393d8d85b1a21",
       "name": "Schwark Satyavolu",
@@ -22449,7 +21616,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 5,
-      "currentRank": 62,
+      "currentRank": 61,
       "driverCount": 4,
       "id": "contributor:481420db54aa06c573e6",
       "name": "TRATO",
@@ -22589,7 +21756,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 5,
-      "currentRank": 63,
+      "currentRank": 62,
       "driverCount": 6,
       "id": "contributor:25f18c19b276b4da951e",
       "name": "Vartan Horigian",
@@ -22680,7 +21847,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 4,
-      "currentRank": 64,
+      "currentRank": 63,
       "driverCount": 3,
       "id": "contributor:444e3baa77df0efb4f8a",
       "name": "Amos Yuen",
@@ -22754,7 +21921,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 4,
-      "currentRank": 65,
+      "currentRank": 64,
       "driverCount": 3,
       "id": "contributor:c1a1d3aec78894857022",
       "name": "Andrew Nunes",
@@ -23016,7 +22183,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 4,
-      "currentRank": 66,
+      "currentRank": 65,
       "driverCount": 8,
       "id": "contributor:d76fe297915816119376",
       "name": "Brent Rossow",
@@ -23090,7 +22257,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 4,
-      "currentRank": 67,
+      "currentRank": 66,
       "driverCount": 8,
       "id": "contributor:bc95cd261e6e9cb4d1bc",
       "name": "David Kilgore",
@@ -23197,7 +22364,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 4,
-      "currentRank": 68,
+      "currentRank": 67,
       "driverCount": 14,
       "id": "contributor:5077082f1f4545730ee3",
       "name": "Gary J. Milne",
@@ -23416,7 +22583,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 4,
-      "currentRank": 69,
+      "currentRank": 68,
       "driverCount": 6,
       "id": "contributor:a3f4f2d680c55697cfed",
       "name": "Heatvent",
@@ -23679,7 +22846,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 4,
-      "currentRank": 70,
+      "currentRank": 69,
       "driverCount": 6,
       "id": "contributor:cfc84bc507432c7b472f",
       "name": "Jamie Curnow",
@@ -23806,7 +22973,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 4,
-      "currentRank": 71,
+      "currentRank": 70,
       "driverCount": 5,
       "id": "contributor:2d75732690e3beab6f20",
       "name": "Konnected Inc.",
@@ -23905,7 +23072,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 4,
-      "currentRank": 72,
+      "currentRank": 71,
       "driverCount": 4,
       "id": "contributor:e41b0335a4f175b441dc",
       "name": "Matthew Scott",
@@ -23979,7 +23146,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 4,
-      "currentRank": 73,
+      "currentRank": 72,
       "driverCount": 13,
       "id": "contributor:4b5193dd133034da237d",
       "name": "Mike Coffey",
@@ -24053,7 +23220,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 4,
-      "currentRank": 74,
+      "currentRank": 73,
       "driverCount": 5,
       "id": "contributor:d5b99369301700849f5b",
       "name": "Neil Jackson",
@@ -24123,7 +23290,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 4,
-      "currentRank": 75,
+      "currentRank": 74,
       "driverCount": 8,
       "id": "contributor:9f8392a98b2ce28e0b43",
       "name": "ritchierich",
@@ -24320,7 +23487,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 4,
-      "currentRank": 76,
+      "currentRank": 75,
       "driverCount": 4,
       "id": "contributor:f3da15a034710d97b293",
       "name": "Supun Vidana Pathiranage",
@@ -24394,7 +23561,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 3,
-      "currentRank": 77,
+      "currentRank": 76,
       "driverCount": 4,
       "id": "contributor:cee983d8e6b96e6ef325",
       "name": "Anthony S.",
@@ -24451,7 +23618,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 3,
-      "currentRank": 78,
+      "currentRank": 77,
       "driverCount": 6,
       "id": "contributor:3596f1682995837f7b07",
       "name": "Barry A. Burke",
@@ -24663,7 +23830,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 3,
-      "currentRank": 79,
+      "currentRank": 78,
       "driverCount": 4,
       "id": "contributor:cfda4322e2d7cd482f51",
       "name": "brossow",
@@ -24870,7 +24037,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 3,
-      "currentRank": 80,
+      "currentRank": 79,
       "driverCount": 4,
       "id": "contributor:3172af7815418f7a47a9",
       "name": "CSteele",
@@ -24931,7 +24098,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 3,
-      "currentRank": 81,
+      "currentRank": 80,
       "driverCount": 2,
       "id": "contributor:7eaa23ee69b0bbfe4bfd",
       "name": "Dale Coghlan",
@@ -25021,7 +24188,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 3,
-      "currentRank": 82,
+      "currentRank": 81,
       "driverCount": 25,
       "id": "contributor:611aae72a99d4d1b12ed",
       "name": "David Gutheinz",
@@ -25121,7 +24288,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 3,
-      "currentRank": 83,
+      "currentRank": 82,
       "driverCount": 5,
       "id": "contributor:5915c6fdaa7f64cc648f",
       "name": "David Manuel",
@@ -25254,7 +24421,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 3,
-      "currentRank": 84,
+      "currentRank": 83,
       "driverCount": 3,
       "id": "contributor:76f08fecfe8559caf77b",
       "name": "Eduardo Simioni",
@@ -25442,7 +24609,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 3,
-      "currentRank": 85,
+      "currentRank": 84,
       "driverCount": 5,
       "id": "contributor:46597a8da5c59b361028",
       "name": "Ephrayim (evdev)",
@@ -25549,7 +24716,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 3,
-      "currentRank": 86,
+      "currentRank": 85,
       "driverCount": 33,
       "id": "contributor:95ddb4398df47ba60e65",
       "name": "Eric Maycock",
@@ -25625,7 +24792,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 3,
-      "currentRank": 87,
+      "currentRank": 86,
       "driverCount": 2,
       "id": "contributor:88882392d6898bc22a6d",
       "name": "Hugo Haas",
@@ -25733,7 +24900,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 3,
-      "currentRank": 88,
+      "currentRank": 87,
       "driverCount": 3,
       "id": "contributor:42fdbcba847c381cc99e",
       "name": "John Goughenour",
@@ -25833,7 +25000,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 3,
-      "currentRank": 89,
+      "currentRank": 88,
       "driverCount": 4,
       "id": "contributor:9311c76fc09a45386899",
       "name": "ke7lvb",
@@ -25909,7 +25076,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 3,
-      "currentRank": 90,
+      "currentRank": 89,
       "driverCount": 9,
       "id": "contributor:bbb6c748da75b7a64027",
       "name": "lnjustin",
@@ -25989,7 +25156,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 3,
-      "currentRank": 91,
+      "currentRank": 90,
       "driverCount": 4,
       "id": "contributor:a188cfb1e97ae0f2a405",
       "name": "Maxime Boissonneault",
@@ -26050,7 +25217,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 3,
-      "currentRank": 92,
+      "currentRank": 91,
       "driverCount": 5,
       "id": "contributor:afc5281b69164b2c8703",
       "name": "mbarone",
@@ -26192,7 +25359,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 3,
-      "currentRank": 93,
+      "currentRank": 92,
       "driverCount": 3,
       "id": "contributor:89f4ec76e24f3c63d866",
       "name": "mluckolson",
@@ -26253,7 +25420,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 3,
-      "currentRank": 94,
+      "currentRank": 93,
       "driverCount": 2,
       "id": "contributor:604f2d17b722196e6463",
       "name": "napalmcsr",
@@ -26385,7 +25552,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 3,
-      "currentRank": 95,
+      "currentRank": 94,
       "driverCount": 0,
       "id": "contributor:4e016dfbc3de1b805171",
       "name": "Rayzurbock",
@@ -26442,7 +25609,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 3,
-      "currentRank": 96,
+      "currentRank": 95,
       "driverCount": 3,
       "id": "contributor:9200a92024c29bccc586",
       "name": "rboer",
@@ -26514,7 +25681,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 3,
-      "currentRank": 97,
+      "currentRank": 96,
       "driverCount": 10,
       "id": "contributor:b2d6fbf7040ea5ad041c",
       "name": "rbyrbt",
@@ -26571,7 +25738,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 3,
-      "currentRank": 98,
+      "currentRank": 97,
       "driverCount": 5,
       "id": "contributor:53a53f00b449aaf2d22d",
       "name": "Rob Alfonso",
@@ -26899,7 +26066,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 3,
-      "currentRank": 99,
+      "currentRank": 98,
       "driverCount": 82,
       "id": "contributor:b1b4211137432b0ceaab",
       "name": "Snell",
@@ -26989,7 +26156,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 3,
-      "currentRank": 100,
+      "currentRank": 99,
       "driverCount": 4,
       "id": "contributor:7cda830d4d904d53f9d0",
       "name": "Tim Yuhl (@WindowWasher)",
@@ -27046,7 +26213,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 3,
-      "currentRank": 101,
+      "currentRank": 100,
       "driverCount": 22,
       "id": "contributor:d4595ee7d9bca0d6c072",
       "name": "winnie",
@@ -27103,7 +26270,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 2,
-      "currentRank": 102,
+      "currentRank": 101,
       "driverCount": 2,
       "id": "contributor:77a1b275b7acf1be10cc",
       "name": "Adrian Caramaliu",
@@ -27147,7 +26314,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 2,
-      "currentRank": 103,
+      "currentRank": 102,
       "driverCount": 2,
       "id": "contributor:75749fcdad8887b09066",
       "name": "Alex Jones",
@@ -27195,7 +26362,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 2,
-      "currentRank": 104,
+      "currentRank": 103,
       "driverCount": 2,
       "id": "contributor:68ce3e1b8f8813127398",
       "name": "Arn Burkhoff",
@@ -27239,7 +26406,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 2,
-      "currentRank": 105,
+      "currentRank": 104,
       "driverCount": 8,
       "id": "contributor:775bf2ab0bf177bbaffc",
       "name": "Ben Deitch",
@@ -27283,7 +26450,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 2,
-      "currentRank": 106,
+      "currentRank": 105,
       "driverCount": 8,
       "id": "contributor:f68da10e1701ffa06598",
       "name": "Brad Sileo",
@@ -27331,7 +26498,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 2,
-      "currentRank": 107,
+      "currentRank": 106,
       "driverCount": 2,
       "id": "contributor:eeb747b7ce6ce8418f96",
       "name": "DarwinsDen",
@@ -27379,7 +26546,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 2,
-      "currentRank": 108,
+      "currentRank": 107,
       "driverCount": 12,
       "id": "contributor:efdfd6ed92c6c1fdcd2d",
       "name": "Don Caton",
@@ -27480,7 +26647,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 2,
-      "currentRank": 109,
+      "currentRank": 108,
       "driverCount": 10,
       "id": "contributor:8a225868193c504b5768",
       "name": "Eric Meddaugh",
@@ -27587,7 +26754,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 2,
-      "currentRank": 110,
+      "currentRank": 109,
       "driverCount": 0,
       "id": "contributor:00cff02ab0439d29be03",
       "name": "Evan Callia",
@@ -27646,7 +26813,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 2,
-      "currentRank": 111,
+      "currentRank": 110,
       "driverCount": 2,
       "id": "contributor:c4be56c4dce3fefe382b",
       "name": "Graf Technology, LLC",
@@ -27734,7 +26901,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 2,
-      "currentRank": 112,
+      "currentRank": 111,
       "driverCount": 2,
       "id": "contributor:dcf98a910bf5ad9db8ce",
       "name": "howarddavidp",
@@ -27853,7 +27020,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 2,
-      "currentRank": 113,
+      "currentRank": 112,
       "driverCount": 5,
       "id": "contributor:2e27511c37ef40f54621",
       "name": "imnot_bob",
@@ -27954,7 +27121,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 2,
-      "currentRank": 114,
+      "currentRank": 113,
       "driverCount": 1,
       "id": "contributor:d8c3769404dea0e2a6e7",
       "name": "J.R. Farrar",
@@ -28083,7 +27250,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 2,
-      "currentRank": 115,
+      "currentRank": 114,
       "driverCount": 4,
       "id": "contributor:966d9f08e15e82945d11",
       "name": "Jason Mok/Brian Beaird/Barry Burke/RBoy Apps/Dominick Meglio",
@@ -28146,7 +27313,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 2,
-      "currentRank": 116,
+      "currentRank": 115,
       "driverCount": 0,
       "id": "contributor:16bf70f5e60c5b3a0f43",
       "name": "Jed Brown",
@@ -28223,7 +27390,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 2,
-      "currentRank": 117,
+      "currentRank": 116,
       "driverCount": 1,
       "id": "contributor:277a73f66831fc1424af",
       "name": "Jeffrey D. Chapman",
@@ -28324,7 +27491,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 2,
-      "currentRank": 118,
+      "currentRank": 117,
       "driverCount": 5,
       "id": "contributor:99cc3e4701ceba5e3539",
       "name": "Jeremy Coates (jercoates)",
@@ -28368,7 +27535,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 2,
-      "currentRank": 119,
+      "currentRank": 118,
       "driverCount": 6,
       "id": "contributor:fedf3ceedc1273b3d69d",
       "name": "JoKneeMo <https://github.com/JoKneeMo>",
@@ -28412,7 +27579,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 2,
-      "currentRank": 120,
+      "currentRank": 119,
       "driverCount": 1,
       "id": "contributor:8877f3f9cde1f2b8e13b",
       "name": "Kevin LaFramboise (@krlaframboise)",
@@ -28485,7 +27652,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 2,
-      "currentRank": 121,
+      "currentRank": 120,
       "driverCount": 2,
       "id": "contributor:9b3159c24cdaba381613",
       "name": "kkossev",
@@ -28574,7 +27741,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 2,
-      "currentRank": 122,
+      "currentRank": 121,
       "driverCount": 5,
       "id": "contributor:cfe7eb8fa1d840424f18",
       "name": "Mathew Beall",
@@ -28618,7 +27785,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 2,
-      "currentRank": 123,
+      "currentRank": 122,
       "driverCount": 1,
       "id": "contributor:648248be560395b56188",
       "name": "Matt Hammond",
@@ -28666,7 +27833,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 2,
-      "currentRank": 124,
+      "currentRank": 123,
       "driverCount": 0,
       "id": "contributor:15ac50b026e59a5f76a0",
       "name": "Mattias Fornander (@mfornander)",
@@ -28714,7 +27881,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 2,
-      "currentRank": 125,
+      "currentRank": 124,
       "driverCount": 1,
       "id": "contributor:cfdd150d04c77fcf99ed",
       "name": "Miles Budnek",
@@ -28774,7 +27941,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 2,
-      "currentRank": 126,
+      "currentRank": 125,
       "driverCount": 2,
       "id": "contributor:a8001880109c362a9fdb",
       "name": "n3!",
@@ -28818,7 +27985,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 2,
-      "currentRank": 127,
+      "currentRank": 126,
       "driverCount": 1,
       "id": "contributor:9563f49fca68d622c285",
       "name": "Nelson Clark",
@@ -28862,7 +28029,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 2,
-      "currentRank": 128,
+      "currentRank": 127,
       "driverCount": 3,
       "id": "contributor:5264454bcf8a55a617b7",
       "name": "Paul Hutton",
@@ -28906,7 +28073,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 2,
-      "currentRank": 129,
+      "currentRank": 128,
       "driverCount": 2,
       "id": "contributor:e5e37caad93a2e4bba53",
       "name": "Ramdev Shallem",
@@ -28950,7 +28117,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 2,
-      "currentRank": 130,
+      "currentRank": 129,
       "driverCount": 1,
       "id": "contributor:08e115ea52313bdb2dd1",
       "name": "Randall Norviel",
@@ -28994,7 +28161,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 2,
-      "currentRank": 131,
+      "currentRank": 130,
       "driverCount": 2,
       "id": "contributor:d38d404a45ce4a1ae211",
       "name": "Raul Martin Rodriguez",
@@ -29042,7 +28209,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 2,
-      "currentRank": 132,
+      "currentRank": 131,
       "driverCount": 3,
       "id": "contributor:27b96c198c53592f4b6d",
       "name": "Simon Burke",
@@ -29086,7 +28253,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 2,
-      "currentRank": 133,
+      "currentRank": 132,
       "driverCount": 2,
       "id": "contributor:f7092c2563f96d8ebd93",
       "name": "StarkTemplar",
@@ -29134,7 +28301,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 2,
-      "currentRank": 134,
+      "currentRank": 133,
       "driverCount": 5,
       "id": "contributor:ddb8a7b385656aadd452",
       "name": "Taylor Brown(@thecloudtaylor)",
@@ -29178,7 +28345,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 2,
-      "currentRank": 135,
+      "currentRank": 134,
       "driverCount": 2,
       "id": "contributor:272f8a5abd3191f1acd8",
       "name": "Tim Dodd",
@@ -29222,7 +28389,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 2,
-      "currentRank": 136,
+      "currentRank": 135,
       "driverCount": 0,
       "id": "contributor:bc915e335e56e9ef122e",
       "name": "Tony Fleisher",
@@ -29295,7 +28462,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 2,
-      "currentRank": 137,
+      "currentRank": 136,
       "driverCount": 3,
       "id": "contributor:052eda442afd1ae5d69d",
       "name": "vision9074",
@@ -29343,7 +28510,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 2,
-      "currentRank": 138,
+      "currentRank": 137,
       "driverCount": 0,
       "id": "contributor:3ee480dcc6d55fba0b2b",
       "name": "Wesley M. Conner",
@@ -29430,7 +28597,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 2,
-      "currentRank": 139,
+      "currentRank": 138,
       "driverCount": 5,
       "id": "contributor:ba3ff7cff9a8f45b1481",
       "name": "youzer-name",
@@ -29474,7 +28641,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 2,
-      "currentRank": 140,
+      "currentRank": 139,
       "driverCount": 3,
       "id": "contributor:3353abab317cbb5e1bb8",
       "name": "ZRanger1(JEM)",
@@ -29518,7 +28685,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 141,
+      "currentRank": 140,
       "driverCount": 3,
       "id": "contributor:9ebc2f114646e8498d7b",
       "name": "Alex Lee Yuk Cheung & Dominick Meglio",
@@ -29549,7 +28716,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 142,
+      "currentRank": 141,
       "driverCount": 1,
       "id": "contributor:4766d18cb719a716cbf8",
       "name": "Andrew Webster",
@@ -29595,7 +28762,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 143,
+      "currentRank": 142,
       "driverCount": 0,
       "id": "contributor:11c0ba5a3766990c3f78",
       "name": "Armand Peter Welsh",
@@ -29626,7 +28793,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 144,
+      "currentRank": 143,
       "driverCount": 3,
       "id": "contributor:4d3ada00f82d743d4d94",
       "name": "Art Ardolino",
@@ -29657,7 +28824,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 145,
+      "currentRank": 144,
       "driverCount": 1,
       "id": "contributor:0ea2ec854ddf7b93c7b0",
       "name": "Awth Wathje",
@@ -29688,7 +28855,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 146,
+      "currentRank": 145,
       "driverCount": 0,
       "id": "contributor:01a00cf264f0269f2f9d",
       "name": "Azfar Khandoker",
@@ -29719,7 +28886,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 147,
+      "currentRank": 146,
       "driverCount": 2,
       "id": "contributor:abfea55b690ec9fc7954",
       "name": "Ben Castellucci",
@@ -29750,7 +28917,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 148,
+      "currentRank": 147,
       "driverCount": 0,
       "id": "contributor:ab2cfb4edbe468b4048b",
       "name": "Bill Fleming",
@@ -29852,7 +29019,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 149,
+      "currentRank": 148,
       "driverCount": 2,
       "id": "contributor:593f46d943aec70bf3c1",
       "name": "BPTWorld",
@@ -29883,7 +29050,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 150,
+      "currentRank": 149,
       "driverCount": 2,
       "id": "contributor:12297751d692f8e9771a",
       "name": "Brad sileo",
@@ -29914,7 +29081,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 151,
+      "currentRank": 150,
       "driverCount": 4,
       "id": "contributor:0a685eaad17dc8ff51ea",
       "name": "Brian Blank",
@@ -29974,7 +29141,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 152,
+      "currentRank": 151,
       "driverCount": 1,
       "id": "contributor:72cbe6eb80a4e0144048",
       "name": "C Steele",
@@ -30005,7 +29172,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 153,
+      "currentRank": 152,
       "driverCount": 2,
       "id": "contributor:be521bd53f9af1d49653",
       "name": "Chaue Shen",
@@ -30051,7 +29218,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 154,
+      "currentRank": 153,
       "driverCount": 1,
       "id": "contributor:3fc5dead1997ca8a5a71",
       "name": "Chris Busch",
@@ -30082,7 +29249,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 155,
+      "currentRank": 154,
       "driverCount": 0,
       "id": "contributor:4646e34aa7acceb37645",
       "name": "Chris Sader",
@@ -30128,7 +29295,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 156,
+      "currentRank": 155,
       "driverCount": 1,
       "id": "contributor:23e5237d8847b5d003b2",
       "name": "chrismartino",
@@ -30260,7 +29427,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 157,
+      "currentRank": 156,
       "driverCount": 2,
       "id": "contributor:0f00650a7998f2493444",
       "name": "Christer Lundin",
@@ -30291,7 +29458,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 158,
+      "currentRank": 157,
       "driverCount": 6,
       "id": "contributor:97379ae0ebbba3b46803",
       "name": "christi999",
@@ -30353,7 +29520,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 159,
+      "currentRank": 158,
       "driverCount": 5,
       "id": "contributor:950fb77d3da2b8017206",
       "name": "classic-dave",
@@ -30384,7 +29551,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 160,
+      "currentRank": 159,
       "driverCount": 25,
       "id": "contributor:21e5b5d816783343eed8",
       "name": "codahq",
@@ -30415,7 +29582,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 161,
+      "currentRank": 160,
       "driverCount": 3,
       "id": "contributor:0287c8a40062f2e26bf1",
       "name": "corinuss",
@@ -30446,7 +29613,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 162,
+      "currentRank": 161,
       "driverCount": 0,
       "id": "contributor:f86b4b4a5d12cdaf148c",
       "name": "Craig Romei",
@@ -30550,7 +29717,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 163,
+      "currentRank": 162,
       "driverCount": 12,
       "id": "contributor:3a08db153771d4ffc1fc",
       "name": "craigde",
@@ -30581,7 +29748,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 164,
+      "currentRank": 163,
       "driverCount": 1,
       "id": "contributor:963ced0da3610aa44c93",
       "name": "cSteele",
@@ -30612,7 +29779,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 165,
+      "currentRank": 164,
       "driverCount": 1,
       "id": "contributor:65bee55a0af809e76900",
       "name": "Curtis Ide",
@@ -30658,7 +29825,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 166,
+      "currentRank": 165,
       "driverCount": 23,
       "id": "contributor:cf8d966c34c95a70525e",
       "name": "Dan Cox (level99 fork); Niklas Gustafsson (original upstream)",
@@ -30680,238 +29847,6 @@ window.CONTRIBUTOR_ACTIVITY = {
       ]
     },
     {
-      "activity": [
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "REMOVED"
-          ],
-          "declarationRole": "PREVIOUS_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:b67b7a3d5b299e6f953e3a94",
-          "observedAt": "2026-09-12T02:04:38Z",
-          "observedCommit": null,
-          "packageId": "hpm:23b507e6-22ac-4a4e-bcda-f1969c174cd6",
-          "packageName": "Lumos",
-          "summary": "Lumos: removed."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "ADDED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:1702eef93c64cfbd6cc55265",
-          "observedAt": "2026-09-13T01:59:30Z",
-          "observedCommit": null,
-          "packageId": "hpm:23b507e6-22ac-4a4e-bcda-f1969c174cd6",
-          "packageName": "Lumos",
-          "summary": "Lumos: added."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "REMOVED"
-          ],
-          "declarationRole": "PREVIOUS_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:6ceef4bbdacdd991f36f218d",
-          "observedAt": "2026-11-18T07:45:28Z",
-          "observedCommit": null,
-          "packageId": "hpm:23b507e6-22ac-4a4e-bcda-f1969c174cd6",
-          "packageName": "Lumos",
-          "summary": "Lumos: removed."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "ADDED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:9bbebf0b838016d7902293f6",
-          "observedAt": "2026-11-19T07:41:11Z",
-          "observedCommit": null,
-          "packageId": "hpm:23b507e6-22ac-4a4e-bcda-f1969c174cd6",
-          "packageName": "Lumos",
-          "summary": "Lumos: added."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "REMOVED"
-          ],
-          "declarationRole": "PREVIOUS_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:81e26083bc1e3e6d73455beb",
-          "observedAt": "2026-12-07T08:39:21Z",
-          "observedCommit": null,
-          "packageId": "hpm:23b507e6-22ac-4a4e-bcda-f1969c174cd6",
-          "packageName": "Lumos",
-          "summary": "Lumos: removed."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "ADDED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:dca508e3ed7c6429941fef59",
-          "observedAt": "2026-12-08T11:03:21Z",
-          "observedCommit": null,
-          "packageId": "hpm:23b507e6-22ac-4a4e-bcda-f1969c174cd6",
-          "packageName": "Lumos",
-          "summary": "Lumos: added."
-        }
-      ],
-      "appCount": 2,
-      "categories": [
-        {
-          "name": "Utility",
-          "packageCount": 1
-        }
-      ],
-      "currentPackageCount": 1,
-      "currentRank": 167,
-      "driverCount": 0,
-      "id": "contributor:09c2c1f1bae09e1e8a55",
-      "name": "Dan Danache",
-      "observedActivityCount": 6,
-      "packages": [
-        {
-          "appCount": 2,
-          "category": "Utility",
-          "communityUrl": "https://community.hubitat.com/t/release-zigbee-map-app/133888",
-          "documentationUrl": "https://codeberg.org/dan-danache/hubitat/src/branch/main/lumos-app/README.md",
-          "driverCount": 0,
-          "id": "hpm:23b507e6-22ac-4a4e-bcda-f1969c174cd6",
-          "manifestUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/lumos-app/packageManifest.json",
-          "name": "Lumos",
-          "publisherDate": "2025-01-24",
-          "repositoryUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/repository.json",
-          "version": "1.1.0"
-        }
-      ]
-    },
-    {
-      "activity": [
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "REMOVED"
-          ],
-          "declarationRole": "PREVIOUS_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:daf2d27ef2de8a3b9ff6c3a2",
-          "observedAt": "2026-09-12T02:04:38Z",
-          "observedCommit": null,
-          "packageId": "hpm:4e07f242-914a-41c3-914d-3aba4fcc4540",
-          "packageName": "Dashboard Widgets",
-          "summary": "Dashboard Widgets: removed."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "ADDED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:0fe10105010943f0068da7d5",
-          "observedAt": "2026-09-13T01:59:30Z",
-          "observedCommit": null,
-          "packageId": "hpm:4e07f242-914a-41c3-914d-3aba4fcc4540",
-          "packageName": "Dashboard Widgets",
-          "summary": "Dashboard Widgets: added."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "REMOVED"
-          ],
-          "declarationRole": "PREVIOUS_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:16236dcdd69b14bb92d5d6a7",
-          "observedAt": "2026-11-18T07:45:28Z",
-          "observedCommit": null,
-          "packageId": "hpm:4e07f242-914a-41c3-914d-3aba4fcc4540",
-          "packageName": "Dashboard Widgets",
-          "summary": "Dashboard Widgets: removed."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "ADDED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:98149cd28450ab00d9250019",
-          "observedAt": "2026-11-19T07:41:11Z",
-          "observedCommit": null,
-          "packageId": "hpm:4e07f242-914a-41c3-914d-3aba4fcc4540",
-          "packageName": "Dashboard Widgets",
-          "summary": "Dashboard Widgets: added."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "REMOVED"
-          ],
-          "declarationRole": "PREVIOUS_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:e6bedb83dffae943ac12aec7",
-          "observedAt": "2026-12-07T08:39:21Z",
-          "observedCommit": null,
-          "packageId": "hpm:4e07f242-914a-41c3-914d-3aba4fcc4540",
-          "packageName": "Dashboard Widgets",
-          "summary": "Dashboard Widgets: removed."
-        },
-        {
-          "category": "Utility",
-          "changeTypes": [
-            "ADDED"
-          ],
-          "declarationRole": "CURRENT_DECLARATION",
-          "evidenceUrl": null,
-          "id": "change:783cbb0b0201dce561d177bd",
-          "observedAt": "2026-12-08T11:03:21Z",
-          "observedCommit": null,
-          "packageId": "hpm:4e07f242-914a-41c3-914d-3aba4fcc4540",
-          "packageName": "Dashboard Widgets",
-          "summary": "Dashboard Widgets: added."
-        }
-      ],
-      "appCount": 0,
-      "categories": [
-        {
-          "name": "Utility",
-          "packageCount": 1
-        }
-      ],
-      "currentPackageCount": 1,
-      "currentRank": 168,
-      "driverCount": 1,
-      "id": "contributor:e2a1a9d6497ce82b1a2a",
-      "name": "Dan Danache (@agamemnon.dandanache)",
-      "observedActivityCount": 6,
-      "packages": [
-        {
-          "appCount": 0,
-          "category": "Utility",
-          "communityUrl": "https://community.hubitat.com/t/zigbee-visual-render-for-getchildandrouteinfo/119074",
-          "documentationUrl": "https://codeberg.org/dan-danache/hubitat/src/branch/main/dashboard-widgets-driver/README.md",
-          "driverCount": 1,
-          "id": "hpm:4e07f242-914a-41c3-914d-3aba4fcc4540",
-          "manifestUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/dashboard-widgets-driver/packageManifest.json",
-          "name": "Dashboard Widgets",
-          "publisherDate": "2023-08-02",
-          "repositoryUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/repository.json",
-          "version": "1.5.0"
-        }
-      ]
-    },
-    {
       "activity": [],
       "appCount": 0,
       "categories": [
@@ -30921,7 +29856,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 169,
+      "currentRank": 166,
       "driverCount": 1,
       "id": "contributor:5504c4083f20d7fff23c",
       "name": "dan.t",
@@ -30952,7 +29887,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 170,
+      "currentRank": 167,
       "driverCount": 1,
       "id": "contributor:69c45f22c0dcdce7b384",
       "name": "Daniel Segall",
@@ -30998,7 +29933,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 171,
+      "currentRank": 168,
       "driverCount": 1,
       "id": "contributor:7c75a97dcda364d1907d",
       "name": "Daniel Segall (dds82)",
@@ -31029,7 +29964,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 172,
+      "currentRank": 169,
       "driverCount": 2,
       "id": "contributor:9613ac904c1d28e3c88b",
       "name": "dbadge",
@@ -31060,7 +29995,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 173,
+      "currentRank": 170,
       "driverCount": 2,
       "id": "contributor:a73ba7cf0dd8592adedb",
       "name": "Dominick Meglio & Eric Maycock",
@@ -31091,7 +30026,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 174,
+      "currentRank": 171,
       "driverCount": 3,
       "id": "contributor:6dde8f2290059440a172",
       "name": "Doug Beard/Brian Wilson",
@@ -31122,7 +30057,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 175,
+      "currentRank": 172,
       "driverCount": 0,
       "id": "contributor:8b932b1c49d1bf9d8d84",
       "name": "Doug Renze",
@@ -31168,7 +30103,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 176,
+      "currentRank": 173,
       "driverCount": 3,
       "id": "contributor:debcb46e339968cfedb3",
       "name": "Electrified-Home",
@@ -31242,7 +30177,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 177,
+      "currentRank": 174,
       "driverCount": 0,
       "id": "contributor:b8d898940c7c1f7508b9",
       "name": "Ephrayim",
@@ -31278,6 +30213,21 @@ window.CONTRIBUTOR_ACTIVITY = {
           "packageId": "manifest:13662367cfd1a859628d",
           "packageName": "SmartFilterPro Thermostat Bridge",
           "summary": "SmartFilterPro Thermostat Bridge: added."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "SOURCE_LOCATION_CHANGED",
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:664dedfebe74e419ff44bc00",
+          "observedAt": "2026-12-28T07:02:16Z",
+          "observedCommit": null,
+          "packageId": "manifest:13662367cfd1a859628d",
+          "packageName": "SmartFilterPro Thermostat Bridge",
+          "summary": "SmartFilterPro Thermostat Bridge: updated, changed source location."
         }
       ],
       "appCount": 1,
@@ -31288,11 +30238,11 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 178,
+      "currentRank": 175,
       "driverCount": 2,
       "id": "contributor:3d3699628bcbfe3284d0",
       "name": "Eric Hanfman",
-      "observedActivityCount": 1,
+      "observedActivityCount": 2,
       "packages": [
         {
           "appCount": 1,
@@ -31303,9 +30253,9 @@ window.CONTRIBUTOR_ACTIVITY = {
           "id": "manifest:13662367cfd1a859628d",
           "manifestUrl": "https://raw.githubusercontent.com/smartfilterpro/smartfilterpro-hubitat-app/main/packageManifest.json",
           "name": "SmartFilterPro Thermostat Bridge",
-          "publisherDate": "2026-12-24",
+          "publisherDate": "2026-12-28",
           "repositoryUrl": "https://raw.githubusercontent.com/smartfilterpro/smartfilterpro-hubitat-app/main/repository.json",
-          "version": "1.0.16"
+          "version": "1.0.17"
         }
       ]
     },
@@ -31319,7 +30269,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 179,
+      "currentRank": 176,
       "driverCount": 1,
       "id": "contributor:0024ce686cf2b9971ab0",
       "name": "Erik Dasque",
@@ -31393,7 +30343,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 180,
+      "currentRank": 177,
       "driverCount": 5,
       "id": "contributor:9f18513ee222efc16581",
       "name": "evdev",
@@ -31424,7 +30374,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 181,
+      "currentRank": 178,
       "driverCount": 1,
       "id": "contributor:02e680d2174ca39bf1b2",
       "name": "Garth Braithwaite",
@@ -31455,7 +30405,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 182,
+      "currentRank": 179,
       "driverCount": 1,
       "id": "contributor:6fe9cca284a6cd968a93",
       "name": "Greg Billings",
@@ -31697,7 +30647,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 183,
+      "currentRank": 180,
       "driverCount": 0,
       "id": "contributor:a7a60ab44fd79a4a32f3",
       "name": "Haven",
@@ -31777,7 +30727,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 184,
+      "currentRank": 181,
       "driverCount": 0,
       "id": "contributor:7740a32ebcc0ba4a339f",
       "name": "HERMES Automation",
@@ -31837,7 +30787,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 185,
+      "currentRank": 182,
       "driverCount": 2,
       "id": "contributor:ca187f5f846e7468a8a8",
       "name": "Hubitat Eight Sleep Project",
@@ -31941,7 +30891,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 186,
+      "currentRank": 183,
       "driverCount": 1,
       "id": "contributor:7b12dd21d2d7392d3573",
       "name": "hubitrep (original by Dave Gutheinz)",
@@ -32001,7 +30951,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 187,
+      "currentRank": 184,
       "driverCount": 9,
       "id": "contributor:5caa224e199583883eb3",
       "name": "Ionut Turturica",
@@ -32032,7 +30982,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 188,
+      "currentRank": 185,
       "driverCount": 0,
       "id": "contributor:cf5e8049fefaa570c4d9",
       "name": "J M Pierce / Schwark Satyavolu",
@@ -32134,7 +31084,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 189,
+      "currentRank": 186,
       "driverCount": 0,
       "id": "contributor:35b6f68997baedd17771",
       "name": "Jaime Botero",
@@ -32180,7 +31130,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 190,
+      "currentRank": 187,
       "driverCount": 8,
       "id": "contributor:c3f9a7ee66c12128ad5b",
       "name": "Jake Lehner",
@@ -32211,7 +31161,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 191,
+      "currentRank": 188,
       "driverCount": 1,
       "id": "contributor:375253e4778f3449fa8e",
       "name": "James Schlackman",
@@ -32242,7 +31192,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 192,
+      "currentRank": 189,
       "driverCount": 1,
       "id": "contributor:eea2f53f4e1237c2af11",
       "name": "Jean Bilodeau",
@@ -32273,7 +31223,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 193,
+      "currentRank": 190,
       "driverCount": 0,
       "id": "contributor:69e9feb5f1aecf17f309",
       "name": "Jeffrey Zimmerman",
@@ -32319,7 +31269,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 194,
+      "currentRank": 191,
       "driverCount": 1,
       "id": "contributor:7047e358d2fc2d1555a3",
       "name": "Jeremy (jercoates)",
@@ -32350,7 +31300,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 195,
+      "currentRank": 192,
       "driverCount": 1,
       "id": "contributor:2852527b01a3fbe70078",
       "name": "Jeremy Kister (@jkister)",
@@ -32381,7 +31331,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 196,
+      "currentRank": 193,
       "driverCount": 0,
       "id": "contributor:38c5b7de7aac86d2aafa",
       "name": "Jessica Jones",
@@ -32412,7 +31362,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 197,
+      "currentRank": 194,
       "driverCount": 1,
       "id": "contributor:a6e77f2d2954c6204042",
       "name": "Jo Rhett",
@@ -32443,7 +31393,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 198,
+      "currentRank": 195,
       "driverCount": 1,
       "id": "contributor:9f6d718a9b1d17aafa2f",
       "name": "johndc7",
@@ -32474,7 +31424,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 199,
+      "currentRank": 196,
       "driverCount": 1,
       "id": "contributor:3eb770d22e7227d73006",
       "name": "Joseph Kregloh",
@@ -32505,7 +31455,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 200,
+      "currentRank": 197,
       "driverCount": 0,
       "id": "contributor:0587eeef5b080fa89a15",
       "name": "Josh Lobe",
@@ -32536,7 +31486,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 201,
+      "currentRank": 198,
       "driverCount": 1,
       "id": "contributor:26e490d18a65f88f4250",
       "name": "Josh Rosenberg",
@@ -32596,7 +31546,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 202,
+      "currentRank": 199,
       "driverCount": 0,
       "id": "contributor:441cf02dbecb34d45a37",
       "name": "joyfulhouse",
@@ -32627,7 +31577,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 203,
+      "currentRank": 200,
       "driverCount": 0,
       "id": "contributor:f912b2e7a868e750e809",
       "name": "Ken Washington",
@@ -32658,7 +31608,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 204,
+      "currentRank": 201,
       "driverCount": 1,
       "id": "contributor:00ab3c63e8e20d3e210e",
       "name": "Kestutis Triponis",
@@ -32705,7 +31655,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 205,
+      "currentRank": 202,
       "driverCount": 2,
       "id": "contributor:3ebf80c7fec559a9ad8c",
       "name": "Kevin Kahl",
@@ -33793,6 +32743,20 @@ window.CONTRIBUTOR_ACTIVITY = {
           "packageId": "manifest:7afca99889f23291349b",
           "packageName": "MCP Rule Server",
           "summary": "MCP Rule Server: updated."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:c5f4953dd394409ebe4a515e",
+          "observedAt": "2026-12-28T07:02:16Z",
+          "observedCommit": null,
+          "packageId": "manifest:7afca99889f23291349b",
+          "packageName": "MCP Rule Server",
+          "summary": "MCP Rule Server: updated."
         }
       ],
       "appCount": 2,
@@ -33803,11 +32767,11 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 206,
+      "currentRank": 203,
       "driverCount": 0,
       "id": "contributor:d39995a25b561fdfb85a",
       "name": "kingpanther13",
-      "observedActivityCount": 76,
+      "observedActivityCount": 77,
       "packages": [
         {
           "appCount": 2,
@@ -33818,9 +32782,9 @@ window.CONTRIBUTOR_ACTIVITY = {
           "id": "manifest:7afca99889f23291349b",
           "manifestUrl": "https://raw.githubusercontent.com/kingpanther13/Hubitat-local-MCP-server/main/packageManifest.json",
           "name": "MCP Rule Server",
-          "publisherDate": "2026-12-26",
+          "publisherDate": "2026-12-28",
           "repositoryUrl": "https://raw.githubusercontent.com/kingpanther13/Hubitat-local-MCP-server/main/repository.json",
-          "version": "6.2.2"
+          "version": "6.2.4"
         }
       ]
     },
@@ -33849,7 +32813,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 207,
+      "currentRank": 204,
       "driverCount": 7,
       "id": "contributor:39b935752d16d75f71f8",
       "name": "Kirk Rader and Jamie Curnow",
@@ -33896,7 +32860,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 208,
+      "currentRank": 205,
       "driverCount": 1,
       "id": "contributor:049ac82534a5d71e7d35",
       "name": "Krassimir kkossev",
@@ -33927,7 +32891,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 209,
+      "currentRank": 206,
       "driverCount": 1,
       "id": "contributor:17107ae9c8fb20832ab8",
       "name": "Kris Linquist",
@@ -33958,7 +32922,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 210,
+      "currentRank": 207,
       "driverCount": 2,
       "id": "contributor:6c9e08e5ef89cdd60a12",
       "name": "Kurt Sanders & Dominick Meglio",
@@ -33989,7 +32953,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 211,
+      "currentRank": 208,
       "driverCount": 1,
       "id": "contributor:fd56c2959df2a69c544f",
       "name": "lgkahn",
@@ -34020,7 +32984,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 212,
+      "currentRank": 209,
       "driverCount": 0,
       "id": "contributor:dce2816d52d102318698",
       "name": "lnustin",
@@ -34150,7 +33114,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 213,
+      "currentRank": 210,
       "driverCount": 2,
       "id": "contributor:87306824ba4899e14679",
       "name": "Lyle Pakula",
@@ -34212,7 +33176,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 214,
+      "currentRank": 211,
       "driverCount": 14,
       "id": "contributor:cd320960655cae36770e",
       "name": "Mads Kristensen",
@@ -34243,7 +33207,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 215,
+      "currentRank": 212,
       "driverCount": 3,
       "id": "contributor:7b3e3701ffc874471808",
       "name": "Marco Felicio (maffpt@gmail.com)",
@@ -34274,7 +33238,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 216,
+      "currentRank": 213,
       "driverCount": 1,
       "id": "contributor:12248add050220fe79f8",
       "name": "Mark Weninger/Joe Page",
@@ -34305,7 +33269,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 217,
+      "currentRank": 214,
       "driverCount": 1,
       "id": "contributor:28ed5c51a64fe36062e5",
       "name": "Martin Kura, kkossev",
@@ -34421,7 +33385,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 218,
+      "currentRank": 215,
       "driverCount": 1,
       "id": "contributor:11858a934cc929a87591",
       "name": "Matt Palermo",
@@ -34452,7 +33416,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 219,
+      "currentRank": 216,
       "driverCount": 1,
       "id": "contributor:fa92690f22b34aad9937",
       "name": "Matthew Petro (@matthewpetro)",
@@ -34483,7 +33447,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 220,
+      "currentRank": 217,
       "driverCount": 5,
       "id": "contributor:95ea6b3a390693791087",
       "name": "mclass",
@@ -34514,7 +33478,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 221,
+      "currentRank": 218,
       "driverCount": 4,
       "id": "contributor:77c71ee34b7bc0399d08",
       "name": "Michael van Dam",
@@ -34574,7 +33538,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 222,
+      "currentRank": 219,
       "driverCount": 1,
       "id": "contributor:28cacb11e32812b5fe4f",
       "name": "Mike Maxwell",
@@ -34605,7 +33569,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 223,
+      "currentRank": 220,
       "driverCount": 0,
       "id": "contributor:20e25452fadd27337ba0",
       "name": "mrmikeface",
@@ -34636,7 +33600,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 224,
+      "currentRank": 221,
       "driverCount": 1,
       "id": "contributor:5bb854beb33ab506edff",
       "name": "Muxa, kkossev",
@@ -34667,7 +33631,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 225,
+      "currentRank": 222,
       "driverCount": 1,
       "id": "contributor:377c43626ed83efa4068",
       "name": "Nathan Spencer & Dominick Meglio",
@@ -34727,7 +33691,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 226,
+      "currentRank": 223,
       "driverCount": 8,
       "id": "contributor:4df8ce971e4d183757d7",
       "name": "Nu Tech Software Solutions, Inc. & Dominick Meglio",
@@ -34758,7 +33722,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 227,
+      "currentRank": 224,
       "driverCount": 1,
       "id": "contributor:74234e98afe7498fb5da",
       "name": "null",
@@ -34789,7 +33753,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 228,
+      "currentRank": 225,
       "driverCount": 1,
       "id": "contributor:e76933a157abbe15e5be",
       "name": "obeisser",
@@ -34820,7 +33784,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 229,
+      "currentRank": 226,
       "driverCount": 4,
       "id": "contributor:2f17695622d65646cef1",
       "name": "Patrick Wogan",
@@ -34851,7 +33815,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 230,
+      "currentRank": 227,
       "driverCount": 3,
       "id": "contributor:4bf2a2d9be0309577ffd",
       "name": "Paul Harrison",
@@ -34882,7 +33846,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 231,
+      "currentRank": 228,
       "driverCount": 2,
       "id": "contributor:e63f3bf26ba8da9464b8",
       "name": "Pedro Andrade",
@@ -34913,7 +33877,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 232,
+      "currentRank": 229,
       "driverCount": 0,
       "id": "contributor:807b36e9795cc15d6844",
       "name": "pentalingual",
@@ -34944,7 +33908,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 233,
+      "currentRank": 230,
       "driverCount": 2,
       "id": "contributor:d2494d7c187d7a41092f",
       "name": "Rangner FG",
@@ -34975,7 +33939,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 234,
+      "currentRank": 231,
       "driverCount": 1,
       "id": "contributor:5b89a0e4515b72e61e65",
       "name": "Reid Baldwin",
@@ -35021,7 +33985,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 235,
+      "currentRank": 232,
       "driverCount": 1,
       "id": "contributor:ebccf1c767568e25bf35",
       "name": "Ricardo Nogueira Garcia (based on Bryan Copeland)",
@@ -35067,7 +34031,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 236,
+      "currentRank": 233,
       "driverCount": 4,
       "id": "contributor:36756ab6908c1d7a4af5",
       "name": "Ricardo Nogueira Garcia (based on Jonathan Bradshaw)",
@@ -35127,7 +34091,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 237,
+      "currentRank": 234,
       "driverCount": 1,
       "id": "contributor:c5864bbeb58102920ce0",
       "name": "Ricardo Nogueira Garcia (based on keltymd)",
@@ -35173,7 +34137,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 238,
+      "currentRank": 235,
       "driverCount": 1,
       "id": "contributor:d1d2fcffb065447207e1",
       "name": "Ricardo Nogueira Garcia (based on SmartThings)",
@@ -35263,7 +34227,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 239,
+      "currentRank": 236,
       "driverCount": 1,
       "id": "contributor:d27989952c94368a22e2",
       "name": "Ricardo Nogueira Garcia (based on VH/TRATO)",
@@ -35285,6 +34249,52 @@ window.CONTRIBUTOR_ACTIVITY = {
       ]
     },
     {
+      "activity": [
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:737fbe0db85fb07dd091a857",
+          "observedAt": "2026-12-28T07:02:16Z",
+          "observedCommit": null,
+          "packageId": "hpm:edfc9e30-fb38-4356-9825-ab2115a5a392",
+          "packageName": "Roomba (Rest980 Enhanced)",
+          "summary": "Roomba (Rest980 Enhanced): added."
+        }
+      ],
+      "appCount": 0,
+      "categories": [
+        {
+          "name": "Integrations",
+          "packageCount": 1
+        }
+      ],
+      "currentPackageCount": 1,
+      "currentRank": 237,
+      "driverCount": 1,
+      "id": "contributor:94c81500623fba077a24",
+      "name": "rjl77 and Ricardo Nogueira Garcia",
+      "observedActivityCount": 1,
+      "packages": [
+        {
+          "appCount": 0,
+          "category": "Integrations",
+          "communityUrl": null,
+          "documentationUrl": "https://github.com/rjl77/hubitat-roomba/tree/main/drivers/roomba-rest980#readme",
+          "driverCount": 1,
+          "id": "hpm:edfc9e30-fb38-4356-9825-ab2115a5a392",
+          "manifestUrl": "https://raw.githubusercontent.com/rjl77/hubitat-roomba/main/drivers/roomba-rest980/packageManifest.json",
+          "name": "Roomba (Rest980 Enhanced)",
+          "publisherDate": "2026-12-27",
+          "repositoryUrl": "https://raw.githubusercontent.com/rjl77/hubitat-roomba/main/drivers/roomba-rest980/repository.json",
+          "version": "1.8.0"
+        }
+      ]
+    },
+    {
       "activity": [],
       "appCount": 0,
       "categories": [
@@ -35294,7 +34304,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 240,
+      "currentRank": 238,
       "driverCount": 1,
       "id": "contributor:9e17b87b33cf8da4a30b",
       "name": "rnoia",
@@ -35355,7 +34365,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 241,
+      "currentRank": 239,
       "driverCount": 1,
       "id": "contributor:db31653beddb2aaf9669",
       "name": "Rob Cummings",
@@ -35386,7 +34396,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 242,
+      "currentRank": 240,
       "driverCount": 9,
       "id": "contributor:207f87a235ac732860cd",
       "name": "Robert Alan Heyes",
@@ -35417,7 +34427,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 243,
+      "currentRank": 241,
       "driverCount": 1,
       "id": "contributor:2713e60259607ad1d8d5",
       "name": "Rory Jaffe",
@@ -35448,7 +34458,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 244,
+      "currentRank": 242,
       "driverCount": 1,
       "id": "contributor:d63affda83dc7c1a55d8",
       "name": "Russ Vrolyk",
@@ -35479,7 +34489,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 245,
+      "currentRank": 243,
       "driverCount": 4,
       "id": "contributor:076da9d03b43ba975391",
       "name": "Russell Goldin",
@@ -35510,7 +34520,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 246,
+      "currentRank": 244,
       "driverCount": 1,
       "id": "contributor:4a7d6073f179ab7191e1",
       "name": "Ryan DeShone",
@@ -35556,7 +34566,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 247,
+      "currentRank": 245,
       "driverCount": 2,
       "id": "contributor:65e9a0efe7c0653af109",
       "name": "sab0276",
@@ -35602,7 +34612,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 248,
+      "currentRank": 246,
       "driverCount": 6,
       "id": "contributor:43c34218d903c1a35bab",
       "name": "Samuel C. Auclair",
@@ -35633,7 +34643,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 249,
+      "currentRank": 247,
       "driverCount": 0,
       "id": "contributor:ab6643ba51d3bf8019f0",
       "name": "Scott Wade",
@@ -35664,7 +34674,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 250,
+      "currentRank": 248,
       "driverCount": 1,
       "id": "contributor:57401b590fa288e5a075",
       "name": "Scottma61 (Original) / Aniva (Patch)",
@@ -35710,7 +34720,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 251,
+      "currentRank": 249,
       "driverCount": 1,
       "id": "contributor:841e9ea5dd885feee4f0",
       "name": "shadowjig",
@@ -35803,7 +34813,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 252,
+      "currentRank": 250,
       "driverCount": 68,
       "id": "contributor:45735072cb5a4e1fb32b",
       "name": "ShellyUSA, Daniel Winks",
@@ -35849,7 +34859,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 253,
+      "currentRank": 251,
       "driverCount": 1,
       "id": "contributor:84a41b081d41fa54529d",
       "name": "signal15",
@@ -35880,7 +34890,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 254,
+      "currentRank": 252,
       "driverCount": 1,
       "id": "contributor:9a379d8493ec287521d5",
       "name": "SORS",
@@ -35927,7 +34937,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 255,
+      "currentRank": 253,
       "driverCount": 30,
       "id": "contributor:1737c8cdf203372ca660",
       "name": "Steven Barcus",
@@ -35958,7 +34968,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 256,
+      "currentRank": 254,
       "driverCount": 3,
       "id": "contributor:680be587ba5a94d69204",
       "name": "Steven Dale",
@@ -35989,7 +34999,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 257,
+      "currentRank": 255,
       "driverCount": 0,
       "id": "contributor:f0065c1f45bf6b1d5d58",
       "name": "Taylor Vierrether",
@@ -36020,7 +35030,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 258,
+      "currentRank": 256,
       "driverCount": 1,
       "id": "contributor:4b3cb752336fd2bd01a2",
       "name": "Terrel Allen",
@@ -36066,7 +35076,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 259,
+      "currentRank": 257,
       "driverCount": 5,
       "id": "contributor:96c859134b5d1c13a528",
       "name": "Thaeropath (based on Vyrolan's iAqualink-Hubitat)",
@@ -36097,7 +35107,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 260,
+      "currentRank": 258,
       "driverCount": 0,
       "id": "contributor:8ee4ab3e718eeb57eeae",
       "name": "TheBearMay",
@@ -36143,7 +35153,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 261,
+      "currentRank": 259,
       "driverCount": 1,
       "id": "contributor:70e9f5530d45c42c4744",
       "name": "TheCase",
@@ -36174,7 +35184,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 262,
+      "currentRank": 260,
       "driverCount": 0,
       "id": "contributor:7d5afc77b7d9fd6886a3",
       "name": "TheDanHealy",
@@ -36205,7 +35215,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 263,
+      "currentRank": 261,
       "driverCount": 2,
       "id": "contributor:aded9e2c5c57232eae75",
       "name": "Thomas Howard",
@@ -36236,7 +35246,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 264,
+      "currentRank": 262,
       "driverCount": 3,
       "id": "contributor:11674668553ffcc8770c",
       "name": "tinkorswim",
@@ -36310,7 +35320,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 265,
+      "currentRank": 263,
       "driverCount": 3,
       "id": "contributor:35dc5aff06542b2c6a54",
       "name": "Tobey Ljungberg",
@@ -36341,7 +35351,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 266,
+      "currentRank": 264,
       "driverCount": 6,
       "id": "contributor:f79b56140024d7668fa8",
       "name": "Todd",
@@ -36372,7 +35382,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 267,
+      "currentRank": 265,
       "driverCount": 1,
       "id": "contributor:bd2f6cbc2a8bc5dfec77",
       "name": "TR-Systems",
@@ -36403,7 +35413,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 268,
+      "currentRank": 266,
       "driverCount": 1,
       "id": "contributor:fe417dbbfca8a5140013",
       "name": "Travis Tomka",
@@ -36505,7 +35515,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 269,
+      "currentRank": 267,
       "driverCount": 1,
       "id": "contributor:2e46c4122819bb72fd5c",
       "name": "Trunzoc/Sleuth",
@@ -36536,7 +35546,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 270,
+      "currentRank": 268,
       "driverCount": 1,
       "id": "contributor:c0169b8774e9ef9eb1c9",
       "name": "uDevel",
@@ -36567,7 +35577,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 271,
+      "currentRank": 269,
       "driverCount": 0,
       "id": "contributor:0d7795bd85122e9c9ea5",
       "name": "UltronOfSpace",
@@ -36598,7 +35608,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 272,
+      "currentRank": 270,
       "driverCount": 1,
       "id": "contributor:3cfe986a247c5ae9cd27",
       "name": "Victor Santana",
@@ -36658,7 +35668,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 273,
+      "currentRank": 271,
       "driverCount": 1,
       "id": "contributor:43e3c3b9a75a2dd734a3",
       "name": "viertaxa",
@@ -36689,7 +35699,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 274,
+      "currentRank": 272,
       "driverCount": 1,
       "id": "contributor:0fc0469097552eede65b",
       "name": "Vincent van Didden",
@@ -36720,7 +35730,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 275,
+      "currentRank": 273,
       "driverCount": 5,
       "id": "contributor:ca4823a0a208aa6ab9ea",
       "name": "Vyrolan",
@@ -36751,7 +35761,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 276,
+      "currentRank": 274,
       "driverCount": 1,
       "id": "contributor:10b1e9e1c48029622d09",
       "name": "WalksOnAir",
@@ -36782,7 +35792,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 277,
+      "currentRank": 275,
       "driverCount": 3,
       "id": "contributor:7d9c33a19dcfd53b7eac",
       "name": "WarlockWeary + Claude AI + ChatGPT + Grok",
@@ -36842,7 +35852,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 278,
+      "currentRank": 276,
       "driverCount": 1,
       "id": "contributor:9fea13bdd5881e51b7bc",
       "name": "waterboysh",
@@ -36930,7 +35940,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 279,
+      "currentRank": 277,
       "driverCount": 2,
       "id": "contributor:6db542f5b830daa06a83",
       "name": "WBEVAN",
@@ -37052,7 +36062,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 280,
+      "currentRank": 278,
       "driverCount": 41,
       "id": "contributor:bd0f62eeeda2c2cbcd20",
       "name": "ymerj",
@@ -37083,7 +36093,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 281,
+      "currentRank": 279,
       "driverCount": 2,
       "id": "contributor:a3f57f1ce6aff5b0d6c6",
       "name": "Yonatan Striem Amit",
@@ -37105,6 +36115,52 @@ window.CONTRIBUTOR_ACTIVITY = {
       ]
     },
     {
+      "activity": [
+        {
+          "category": "Control",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:33aa3be89429f5c0ef7760ed",
+          "observedAt": "2026-12-28T07:02:16Z",
+          "observedCommit": null,
+          "packageId": "manifest:b414fa775e39c80157e4",
+          "packageName": "Home Dashboard",
+          "summary": "Home Dashboard: added."
+        }
+      ],
+      "appCount": 1,
+      "categories": [
+        {
+          "name": "Control",
+          "packageCount": 1
+        }
+      ],
+      "currentPackageCount": 1,
+      "currentRank": 280,
+      "driverCount": 1,
+      "id": "contributor:701a9c5a213d775a9432",
+      "name": "YOUR NAME",
+      "observedActivityCount": 1,
+      "packages": [
+        {
+          "appCount": 1,
+          "category": "Control",
+          "communityUrl": null,
+          "documentationUrl": null,
+          "driverCount": 1,
+          "id": "manifest:b414fa775e39c80157e4",
+          "manifestUrl": "https://raw.githubusercontent.com/offtohavasu/Hubitat-Home-Dashboard---Core/main/packageManifest.json",
+          "name": "Home Dashboard",
+          "publisherDate": "2026-12-18",
+          "repositoryUrl": "https://raw.githubusercontent.com/offtohavasu/hubitat-packages/main/repository.json",
+          "version": "0.27.1"
+        }
+      ]
+    },
+    {
       "activity": [],
       "appCount": 0,
       "categories": [
@@ -37114,7 +36170,7 @@ window.CONTRIBUTOR_ACTIVITY = {
         }
       ],
       "currentPackageCount": 1,
-      "currentRank": 282,
+      "currentRank": 281,
       "driverCount": 1,
       "id": "contributor:045e192d454d71c69590",
       "name": "Zac Shenker",
@@ -37201,6 +36257,1263 @@ window.CONTRIBUTOR_ACTIVITY = {
       "id": "contributor:eeb1e037295a90970703",
       "name": "Bryan Turcotte (@bptworld)",
       "observedActivityCount": 2,
+      "packages": []
+    },
+    {
+      "activity": [
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "REMOVED"
+          ],
+          "declarationRole": "PREVIOUS_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:b67b7a3d5b299e6f953e3a94",
+          "observedAt": "2026-09-12T02:04:38Z",
+          "observedCommit": null,
+          "packageId": "hpm:23b507e6-22ac-4a4e-bcda-f1969c174cd6",
+          "packageName": "Lumos",
+          "summary": "Lumos: removed."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:1702eef93c64cfbd6cc55265",
+          "observedAt": "2026-09-13T01:59:30Z",
+          "observedCommit": null,
+          "packageId": "hpm:23b507e6-22ac-4a4e-bcda-f1969c174cd6",
+          "packageName": "Lumos",
+          "summary": "Lumos: added."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "REMOVED"
+          ],
+          "declarationRole": "PREVIOUS_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:6ceef4bbdacdd991f36f218d",
+          "observedAt": "2026-11-18T07:45:28Z",
+          "observedCommit": null,
+          "packageId": "hpm:23b507e6-22ac-4a4e-bcda-f1969c174cd6",
+          "packageName": "Lumos",
+          "summary": "Lumos: removed."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:9bbebf0b838016d7902293f6",
+          "observedAt": "2026-11-19T07:41:11Z",
+          "observedCommit": null,
+          "packageId": "hpm:23b507e6-22ac-4a4e-bcda-f1969c174cd6",
+          "packageName": "Lumos",
+          "summary": "Lumos: added."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "REMOVED"
+          ],
+          "declarationRole": "PREVIOUS_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:81e26083bc1e3e6d73455beb",
+          "observedAt": "2026-12-07T08:39:21Z",
+          "observedCommit": null,
+          "packageId": "hpm:23b507e6-22ac-4a4e-bcda-f1969c174cd6",
+          "packageName": "Lumos",
+          "summary": "Lumos: removed."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:dca508e3ed7c6429941fef59",
+          "observedAt": "2026-12-08T11:03:21Z",
+          "observedCommit": null,
+          "packageId": "hpm:23b507e6-22ac-4a4e-bcda-f1969c174cd6",
+          "packageName": "Lumos",
+          "summary": "Lumos: added."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "REMOVED"
+          ],
+          "declarationRole": "PREVIOUS_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:5cc95cdd1b4cb6378fdc7196",
+          "observedAt": "2026-12-28T07:02:16Z",
+          "observedCommit": null,
+          "packageId": "hpm:23b507e6-22ac-4a4e-bcda-f1969c174cd6",
+          "packageName": "Lumos",
+          "summary": "Lumos: removed."
+        }
+      ],
+      "appCount": 0,
+      "categories": [],
+      "currentPackageCount": 0,
+      "currentRank": null,
+      "driverCount": 0,
+      "id": "contributor:09c2c1f1bae09e1e8a55",
+      "name": "Dan Danache",
+      "observedActivityCount": 7,
+      "packages": []
+    },
+    {
+      "activity": [
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "REMOVED"
+          ],
+          "declarationRole": "PREVIOUS_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:daf2d27ef2de8a3b9ff6c3a2",
+          "observedAt": "2026-09-12T02:04:38Z",
+          "observedCommit": null,
+          "packageId": "hpm:4e07f242-914a-41c3-914d-3aba4fcc4540",
+          "packageName": "Dashboard Widgets",
+          "summary": "Dashboard Widgets: removed."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:0fe10105010943f0068da7d5",
+          "observedAt": "2026-09-13T01:59:30Z",
+          "observedCommit": null,
+          "packageId": "hpm:4e07f242-914a-41c3-914d-3aba4fcc4540",
+          "packageName": "Dashboard Widgets",
+          "summary": "Dashboard Widgets: added."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "REMOVED"
+          ],
+          "declarationRole": "PREVIOUS_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:16236dcdd69b14bb92d5d6a7",
+          "observedAt": "2026-11-18T07:45:28Z",
+          "observedCommit": null,
+          "packageId": "hpm:4e07f242-914a-41c3-914d-3aba4fcc4540",
+          "packageName": "Dashboard Widgets",
+          "summary": "Dashboard Widgets: removed."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:98149cd28450ab00d9250019",
+          "observedAt": "2026-11-19T07:41:11Z",
+          "observedCommit": null,
+          "packageId": "hpm:4e07f242-914a-41c3-914d-3aba4fcc4540",
+          "packageName": "Dashboard Widgets",
+          "summary": "Dashboard Widgets: added."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "REMOVED"
+          ],
+          "declarationRole": "PREVIOUS_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:e6bedb83dffae943ac12aec7",
+          "observedAt": "2026-12-07T08:39:21Z",
+          "observedCommit": null,
+          "packageId": "hpm:4e07f242-914a-41c3-914d-3aba4fcc4540",
+          "packageName": "Dashboard Widgets",
+          "summary": "Dashboard Widgets: removed."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:783cbb0b0201dce561d177bd",
+          "observedAt": "2026-12-08T11:03:21Z",
+          "observedCommit": null,
+          "packageId": "hpm:4e07f242-914a-41c3-914d-3aba4fcc4540",
+          "packageName": "Dashboard Widgets",
+          "summary": "Dashboard Widgets: added."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "REMOVED"
+          ],
+          "declarationRole": "PREVIOUS_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:baf8ed8c8bd763e31429ec98",
+          "observedAt": "2026-12-28T07:02:16Z",
+          "observedCommit": null,
+          "packageId": "hpm:4e07f242-914a-41c3-914d-3aba4fcc4540",
+          "packageName": "Dashboard Widgets",
+          "summary": "Dashboard Widgets: removed."
+        }
+      ],
+      "appCount": 0,
+      "categories": [],
+      "currentPackageCount": 0,
+      "currentRank": null,
+      "driverCount": 0,
+      "id": "contributor:e2a1a9d6497ce82b1a2a",
+      "name": "Dan Danache (@agamemnon.dandanache)",
+      "observedActivityCount": 7,
+      "packages": []
+    },
+    {
+      "activity": [
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "BROKEN",
+            "DECLARED_DEFINITIONS_CHANGED",
+            "SOURCE_LOCATION_CHANGED",
+            "UPDATED"
+          ],
+          "declarationRole": "PREVIOUS_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:0cb600c96e82b249d6f6d700",
+          "observedAt": "2026-09-04T01:55:09Z",
+          "observedCommit": null,
+          "packageId": "hpm:832237ca-d029-4c3f-8a4b-9933efd00f21",
+          "packageName": "LGTV with webOS",
+          "summary": "LGTV with webOS: updated, changed source location, changed declared definitions, became unavailable."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "DECLARED_DEFINITIONS_CHANGED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:275d4e8c83af3c14cbf98ca5",
+          "observedAt": "2026-09-04T01:55:09Z",
+          "observedCommit": null,
+          "packageId": "hpm:8a5cfb88-1fda-4082-978f-fcaa1e680741",
+          "packageName": "Hubitat drivers for NodOn smart devices.",
+          "summary": "Hubitat drivers for NodOn smart devices.: changed declared definitions."
+        },
+        {
+          "category": "Control",
+          "changeTypes": [
+            "DECLARED_DEFINITIONS_CHANGED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:e60858589aed5d11490f2687",
+          "observedAt": "2026-09-04T01:55:09Z",
+          "observedCommit": null,
+          "packageId": "hpm:a3f40cb1-ae2d-4a93-9e0c-f831634651c3",
+          "packageName": "IKEA Zigbee drivers",
+          "summary": "IKEA Zigbee drivers: changed declared definitions."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "BROKEN",
+            "DECLARED_DEFINITIONS_CHANGED",
+            "SOURCE_LOCATION_CHANGED",
+            "UPDATED"
+          ],
+          "declarationRole": "PREVIOUS_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:f7f5d1732f51a86d4f062af9",
+          "observedAt": "2026-09-04T01:55:09Z",
+          "observedCommit": null,
+          "packageId": "hpm:f59b9884-f802-4eff-9aaf-e018e9ee55ed",
+          "packageName": "EMS-ESP Gateway",
+          "summary": "EMS-ESP Gateway: updated, changed source location, changed declared definitions, became unavailable."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "DECLARED_DEFINITIONS_CHANGED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:5c28ea22d40770b678677e67",
+          "observedAt": "2026-09-05T01:56:19Z",
+          "observedCommit": null,
+          "packageId": "hpm:8a5cfb88-1fda-4082-978f-fcaa1e680741",
+          "packageName": "Hubitat drivers for NodOn smart devices.",
+          "summary": "Hubitat drivers for NodOn smart devices.: changed declared definitions."
+        },
+        {
+          "category": "Control",
+          "changeTypes": [
+            "DECLARED_DEFINITIONS_CHANGED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:b0d217cdc36e20dd1d665b7d",
+          "observedAt": "2026-09-05T01:56:19Z",
+          "observedCommit": null,
+          "packageId": "hpm:a3f40cb1-ae2d-4a93-9e0c-f831634651c3",
+          "packageName": "IKEA Zigbee drivers",
+          "summary": "IKEA Zigbee drivers: changed declared definitions."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "DECLARED_DEFINITIONS_CHANGED",
+            "RESTORED",
+            "SOURCE_LOCATION_CHANGED",
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:b5c076d2960ef40d64077f93",
+          "observedAt": "2026-09-05T01:56:19Z",
+          "observedCommit": null,
+          "packageId": "hpm:f59b9884-f802-4eff-9aaf-e018e9ee55ed",
+          "packageName": "EMS-ESP Gateway",
+          "summary": "EMS-ESP Gateway: updated, changed source location, changed declared definitions, was restored."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "DECLARED_DEFINITIONS_CHANGED",
+            "RESTORED",
+            "SOURCE_LOCATION_CHANGED",
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:cd5733332aaa84a9656af3cf",
+          "observedAt": "2026-09-05T01:56:19Z",
+          "observedCommit": null,
+          "packageId": "hpm:832237ca-d029-4c3f-8a4b-9933efd00f21",
+          "packageName": "LGTV with webOS",
+          "summary": "LGTV with webOS: updated, changed source location, changed declared definitions, was restored."
+        },
+        {
+          "category": "Control",
+          "changeTypes": [
+            "REMOVED"
+          ],
+          "declarationRole": "PREVIOUS_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:460e157dcd0117a6e69a1437",
+          "observedAt": "2026-09-12T02:04:38Z",
+          "observedCommit": null,
+          "packageId": "hpm:a3f40cb1-ae2d-4a93-9e0c-f831634651c3",
+          "packageName": "IKEA Zigbee drivers",
+          "summary": "IKEA Zigbee drivers: removed."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "REMOVED"
+          ],
+          "declarationRole": "PREVIOUS_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:89f6a414725e818e47cda692",
+          "observedAt": "2026-09-12T02:04:38Z",
+          "observedCommit": null,
+          "packageId": "hpm:4e186d70-b8b5-4069-8ae4-f6a5c25ca734",
+          "packageName": "zigbee-graph",
+          "summary": "zigbee-graph: removed."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "REMOVED"
+          ],
+          "declarationRole": "PREVIOUS_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:94989872379158d264ffa116",
+          "observedAt": "2026-09-12T02:04:38Z",
+          "observedCommit": null,
+          "packageId": "hpm:3762a0c1-b4dd-4e61-a521-04e36d8eadde",
+          "packageName": "Watchtower",
+          "summary": "Watchtower: removed."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "REMOVED"
+          ],
+          "declarationRole": "PREVIOUS_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:c0f405ec7a080001eacd963a",
+          "observedAt": "2026-09-12T02:04:38Z",
+          "observedCommit": null,
+          "packageId": "hpm:f59b9884-f802-4eff-9aaf-e018e9ee55ed",
+          "packageName": "EMS-ESP Gateway",
+          "summary": "EMS-ESP Gateway: removed."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "REMOVED"
+          ],
+          "declarationRole": "PREVIOUS_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:c1c4170d107f0ad935165e9d",
+          "observedAt": "2026-09-12T02:04:38Z",
+          "observedCommit": null,
+          "packageId": "hpm:e33f5425-15a2-48f5-8abb-887a3a41b3d6",
+          "packageName": "Hub-a-Dashery",
+          "summary": "Hub-a-Dashery: removed."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "REMOVED"
+          ],
+          "declarationRole": "PREVIOUS_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:d6a6cb2541cd0a32f14eb807",
+          "observedAt": "2026-09-12T02:04:38Z",
+          "observedCommit": null,
+          "packageId": "hpm:8a5cfb88-1fda-4082-978f-fcaa1e680741",
+          "packageName": "Hubitat drivers for NodOn smart devices.",
+          "summary": "Hubitat drivers for NodOn smart devices.: removed."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "REMOVED"
+          ],
+          "declarationRole": "PREVIOUS_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:f15644cbfc0f7638fe6fe4d6",
+          "observedAt": "2026-09-12T02:04:38Z",
+          "observedCommit": null,
+          "packageId": "hpm:46ce50b6-6513-4ae9-b4a3-1d392294b35f",
+          "packageName": "Zigbee Map",
+          "summary": "Zigbee Map: removed."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "REMOVED"
+          ],
+          "declarationRole": "PREVIOUS_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:f56b65a332d13a10db71b036",
+          "observedAt": "2026-09-12T02:04:38Z",
+          "observedCommit": null,
+          "packageId": "hpm:832237ca-d029-4c3f-8a4b-9933efd00f21",
+          "packageName": "LGTV with webOS",
+          "summary": "LGTV with webOS: removed."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:0ed2b752940dcc43e42f3bf1",
+          "observedAt": "2026-09-13T01:59:30Z",
+          "observedCommit": null,
+          "packageId": "hpm:e33f5425-15a2-48f5-8abb-887a3a41b3d6",
+          "packageName": "Hub-a-Dashery",
+          "summary": "Hub-a-Dashery: added."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:30da565c8567af47d45d47b5",
+          "observedAt": "2026-09-13T01:59:30Z",
+          "observedCommit": null,
+          "packageId": "hpm:8a5cfb88-1fda-4082-978f-fcaa1e680741",
+          "packageName": "Hubitat drivers for NodOn smart devices.",
+          "summary": "Hubitat drivers for NodOn smart devices.: added."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:6b824112f49e2f3aabfc4da0",
+          "observedAt": "2026-09-13T01:59:30Z",
+          "observedCommit": null,
+          "packageId": "hpm:f59b9884-f802-4eff-9aaf-e018e9ee55ed",
+          "packageName": "EMS-ESP Gateway",
+          "summary": "EMS-ESP Gateway: added."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:6bb177c44eda893c644d5edc",
+          "observedAt": "2026-09-13T01:59:30Z",
+          "observedCommit": null,
+          "packageId": "hpm:3762a0c1-b4dd-4e61-a521-04e36d8eadde",
+          "packageName": "Watchtower",
+          "summary": "Watchtower: added."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:7e423ecf9c110076821db07d",
+          "observedAt": "2026-09-13T01:59:30Z",
+          "observedCommit": null,
+          "packageId": "hpm:4e186d70-b8b5-4069-8ae4-f6a5c25ca734",
+          "packageName": "zigbee-graph",
+          "summary": "zigbee-graph: added."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:8b52ccd6df8200f484f1fb80",
+          "observedAt": "2026-09-13T01:59:30Z",
+          "observedCommit": null,
+          "packageId": "hpm:832237ca-d029-4c3f-8a4b-9933efd00f21",
+          "packageName": "LGTV with webOS",
+          "summary": "LGTV with webOS: added."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:aabd2343655547f8b5956e70",
+          "observedAt": "2026-09-13T01:59:30Z",
+          "observedCommit": null,
+          "packageId": "hpm:46ce50b6-6513-4ae9-b4a3-1d392294b35f",
+          "packageName": "Zigbee Map",
+          "summary": "Zigbee Map: added."
+        },
+        {
+          "category": "Control",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:b52fbbe1a5cfe2c332836455",
+          "observedAt": "2026-09-13T01:59:30Z",
+          "observedCommit": null,
+          "packageId": "hpm:a3f40cb1-ae2d-4a93-9e0c-f831634651c3",
+          "packageName": "IKEA Zigbee drivers",
+          "summary": "IKEA Zigbee drivers: added."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "DECLARED_DEFINITIONS_CHANGED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:19a7acb910455d463c8b6dfd",
+          "observedAt": "2026-09-16T03:36:32Z",
+          "observedCommit": null,
+          "packageId": "hpm:832237ca-d029-4c3f-8a4b-9933efd00f21",
+          "packageName": "LGTV with webOS",
+          "summary": "LGTV with webOS: changed declared definitions."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "DECLARED_DEFINITIONS_CHANGED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:482e5848dea450626ca98bf9",
+          "observedAt": "2026-09-16T03:36:32Z",
+          "observedCommit": null,
+          "packageId": "hpm:8a5cfb88-1fda-4082-978f-fcaa1e680741",
+          "packageName": "Hubitat drivers for NodOn smart devices.",
+          "summary": "Hubitat drivers for NodOn smart devices.: changed declared definitions."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "DECLARED_DEFINITIONS_CHANGED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:754a6549a6958625aedd3b88",
+          "observedAt": "2026-09-16T03:36:32Z",
+          "observedCommit": null,
+          "packageId": "hpm:e33f5425-15a2-48f5-8abb-887a3a41b3d6",
+          "packageName": "Hub-a-Dashery",
+          "summary": "Hub-a-Dashery: changed declared definitions."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "DECLARED_DEFINITIONS_CHANGED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:91db91c4262660c38a4d2dc8",
+          "observedAt": "2026-09-16T03:36:32Z",
+          "observedCommit": null,
+          "packageId": "hpm:46ce50b6-6513-4ae9-b4a3-1d392294b35f",
+          "packageName": "Zigbee Map",
+          "summary": "Zigbee Map: changed declared definitions."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "DECLARED_DEFINITIONS_CHANGED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:d67c7b50756481e49126dd1c",
+          "observedAt": "2026-09-16T03:36:32Z",
+          "observedCommit": null,
+          "packageId": "hpm:f59b9884-f802-4eff-9aaf-e018e9ee55ed",
+          "packageName": "EMS-ESP Gateway",
+          "summary": "EMS-ESP Gateway: changed declared definitions."
+        },
+        {
+          "category": "Control",
+          "changeTypes": [
+            "DECLARED_DEFINITIONS_CHANGED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:f7fe4c905ce8c2dc290c59f5",
+          "observedAt": "2026-09-16T03:36:32Z",
+          "observedCommit": null,
+          "packageId": "hpm:a3f40cb1-ae2d-4a93-9e0c-f831634651c3",
+          "packageName": "IKEA Zigbee drivers",
+          "summary": "IKEA Zigbee drivers: changed declared definitions."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "SOURCE_LOCATION_CHANGED",
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:1d7e7790c3b0658764b602ad",
+          "observedAt": "2026-10-23T05:06:22Z",
+          "observedCommit": null,
+          "packageId": "hpm:3762a0c1-b4dd-4e61-a521-04e36d8eadde",
+          "packageName": "Watchtower",
+          "summary": "Watchtower: updated, changed source location."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "REMOVED"
+          ],
+          "declarationRole": "PREVIOUS_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:1f4674dd14d9192962a4d898",
+          "observedAt": "2026-11-18T07:45:28Z",
+          "observedCommit": null,
+          "packageId": "hpm:f59b9884-f802-4eff-9aaf-e018e9ee55ed",
+          "packageName": "EMS-ESP Gateway",
+          "summary": "EMS-ESP Gateway: removed."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "REMOVED"
+          ],
+          "declarationRole": "PREVIOUS_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:4effd7642f4ff2e6b1672a78",
+          "observedAt": "2026-11-18T07:45:28Z",
+          "observedCommit": null,
+          "packageId": "hpm:46ce50b6-6513-4ae9-b4a3-1d392294b35f",
+          "packageName": "Zigbee Map",
+          "summary": "Zigbee Map: removed."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "REMOVED"
+          ],
+          "declarationRole": "PREVIOUS_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:67d9b9111444afe676f0cdf3",
+          "observedAt": "2026-11-18T07:45:28Z",
+          "observedCommit": null,
+          "packageId": "hpm:e33f5425-15a2-48f5-8abb-887a3a41b3d6",
+          "packageName": "Hub-a-Dashery",
+          "summary": "Hub-a-Dashery: removed."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "REMOVED"
+          ],
+          "declarationRole": "PREVIOUS_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:b531107d89cb581b0deae7b7",
+          "observedAt": "2026-11-18T07:45:28Z",
+          "observedCommit": null,
+          "packageId": "hpm:3762a0c1-b4dd-4e61-a521-04e36d8eadde",
+          "packageName": "Watchtower",
+          "summary": "Watchtower: removed."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "REMOVED"
+          ],
+          "declarationRole": "PREVIOUS_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:c7d997887fdb3a5f47e7a28e",
+          "observedAt": "2026-11-18T07:45:28Z",
+          "observedCommit": null,
+          "packageId": "hpm:832237ca-d029-4c3f-8a4b-9933efd00f21",
+          "packageName": "LGTV with webOS",
+          "summary": "LGTV with webOS: removed."
+        },
+        {
+          "category": "Control",
+          "changeTypes": [
+            "REMOVED"
+          ],
+          "declarationRole": "PREVIOUS_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:cb80cdf6f8df9da95eb09805",
+          "observedAt": "2026-11-18T07:45:28Z",
+          "observedCommit": null,
+          "packageId": "hpm:a3f40cb1-ae2d-4a93-9e0c-f831634651c3",
+          "packageName": "IKEA Zigbee drivers",
+          "summary": "IKEA Zigbee drivers: removed."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "REMOVED"
+          ],
+          "declarationRole": "PREVIOUS_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:f1714e0977bd8479bf97396c",
+          "observedAt": "2026-11-18T07:45:28Z",
+          "observedCommit": null,
+          "packageId": "hpm:8a5cfb88-1fda-4082-978f-fcaa1e680741",
+          "packageName": "Hubitat drivers for NodOn smart devices.",
+          "summary": "Hubitat drivers for NodOn smart devices.: removed."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "REMOVED"
+          ],
+          "declarationRole": "PREVIOUS_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:fac927f6c4712528e340f38a",
+          "observedAt": "2026-11-18T07:45:28Z",
+          "observedCommit": null,
+          "packageId": "hpm:4e186d70-b8b5-4069-8ae4-f6a5c25ca734",
+          "packageName": "zigbee-graph",
+          "summary": "zigbee-graph: removed."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:0caac1c177f2f8d03b0aaad4",
+          "observedAt": "2026-11-19T07:41:11Z",
+          "observedCommit": null,
+          "packageId": "hpm:46ce50b6-6513-4ae9-b4a3-1d392294b35f",
+          "packageName": "Zigbee Map",
+          "summary": "Zigbee Map: added."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:486dd4da176f960fe78277bb",
+          "observedAt": "2026-11-19T07:41:11Z",
+          "observedCommit": null,
+          "packageId": "hpm:e33f5425-15a2-48f5-8abb-887a3a41b3d6",
+          "packageName": "Hub-a-Dashery",
+          "summary": "Hub-a-Dashery: added."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:583bc46a7be9f895e6af85ee",
+          "observedAt": "2026-11-19T07:41:11Z",
+          "observedCommit": null,
+          "packageId": "hpm:4e186d70-b8b5-4069-8ae4-f6a5c25ca734",
+          "packageName": "zigbee-graph",
+          "summary": "zigbee-graph: added."
+        },
+        {
+          "category": "Control",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:74490a9f4031b59180589db9",
+          "observedAt": "2026-11-19T07:41:11Z",
+          "observedCommit": null,
+          "packageId": "hpm:a3f40cb1-ae2d-4a93-9e0c-f831634651c3",
+          "packageName": "IKEA Zigbee drivers",
+          "summary": "IKEA Zigbee drivers: added."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:78103a32ad3ffc1b3b3c04af",
+          "observedAt": "2026-11-19T07:41:11Z",
+          "observedCommit": null,
+          "packageId": "hpm:8a5cfb88-1fda-4082-978f-fcaa1e680741",
+          "packageName": "Hubitat drivers for NodOn smart devices.",
+          "summary": "Hubitat drivers for NodOn smart devices.: added."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:c23113506cbb7f33dd0a2394",
+          "observedAt": "2026-11-19T07:41:11Z",
+          "observedCommit": null,
+          "packageId": "hpm:3762a0c1-b4dd-4e61-a521-04e36d8eadde",
+          "packageName": "Watchtower",
+          "summary": "Watchtower: added."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:c507dafab92cbad24797ab80",
+          "observedAt": "2026-11-19T07:41:11Z",
+          "observedCommit": null,
+          "packageId": "hpm:832237ca-d029-4c3f-8a4b-9933efd00f21",
+          "packageName": "LGTV with webOS",
+          "summary": "LGTV with webOS: added."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:c5f35469442a852ed4293dd6",
+          "observedAt": "2026-11-19T07:41:11Z",
+          "observedCommit": null,
+          "packageId": "hpm:f59b9884-f802-4eff-9aaf-e018e9ee55ed",
+          "packageName": "EMS-ESP Gateway",
+          "summary": "EMS-ESP Gateway: added."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "SOURCE_LOCATION_CHANGED",
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:a4042381b6bf923edefd7d98",
+          "observedAt": "2026-11-25T08:54:56Z",
+          "observedCommit": null,
+          "packageId": "hpm:46ce50b6-6513-4ae9-b4a3-1d392294b35f",
+          "packageName": "Zigbee Map",
+          "summary": "Zigbee Map: updated, changed source location."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "REMOVED"
+          ],
+          "declarationRole": "PREVIOUS_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:2fc23957808e1c82d17ef251",
+          "observedAt": "2026-12-07T08:39:21Z",
+          "observedCommit": null,
+          "packageId": "hpm:8a5cfb88-1fda-4082-978f-fcaa1e680741",
+          "packageName": "Hubitat drivers for NodOn smart devices.",
+          "summary": "Hubitat drivers for NodOn smart devices.: removed."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "REMOVED"
+          ],
+          "declarationRole": "PREVIOUS_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:3fec1aaaddf41620b938dfff",
+          "observedAt": "2026-12-07T08:39:21Z",
+          "observedCommit": null,
+          "packageId": "hpm:832237ca-d029-4c3f-8a4b-9933efd00f21",
+          "packageName": "LGTV with webOS",
+          "summary": "LGTV with webOS: removed."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "REMOVED"
+          ],
+          "declarationRole": "PREVIOUS_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:43d2af8be344d86659e29d19",
+          "observedAt": "2026-12-07T08:39:21Z",
+          "observedCommit": null,
+          "packageId": "hpm:3762a0c1-b4dd-4e61-a521-04e36d8eadde",
+          "packageName": "Watchtower",
+          "summary": "Watchtower: removed."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "REMOVED"
+          ],
+          "declarationRole": "PREVIOUS_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:6db6b3abbd923e261f048dc5",
+          "observedAt": "2026-12-07T08:39:21Z",
+          "observedCommit": null,
+          "packageId": "hpm:f59b9884-f802-4eff-9aaf-e018e9ee55ed",
+          "packageName": "EMS-ESP Gateway",
+          "summary": "EMS-ESP Gateway: removed."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "REMOVED"
+          ],
+          "declarationRole": "PREVIOUS_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:780ac4c1d3dcaa4dc51f4928",
+          "observedAt": "2026-12-07T08:39:21Z",
+          "observedCommit": null,
+          "packageId": "hpm:e33f5425-15a2-48f5-8abb-887a3a41b3d6",
+          "packageName": "Hub-a-Dashery",
+          "summary": "Hub-a-Dashery: removed."
+        },
+        {
+          "category": "Control",
+          "changeTypes": [
+            "REMOVED"
+          ],
+          "declarationRole": "PREVIOUS_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:d123125dc5a41e06bf59406d",
+          "observedAt": "2026-12-07T08:39:21Z",
+          "observedCommit": null,
+          "packageId": "hpm:a3f40cb1-ae2d-4a93-9e0c-f831634651c3",
+          "packageName": "IKEA Zigbee drivers",
+          "summary": "IKEA Zigbee drivers: removed."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "REMOVED"
+          ],
+          "declarationRole": "PREVIOUS_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:db807a835ee0a38007372f14",
+          "observedAt": "2026-12-07T08:39:21Z",
+          "observedCommit": null,
+          "packageId": "hpm:4e186d70-b8b5-4069-8ae4-f6a5c25ca734",
+          "packageName": "zigbee-graph",
+          "summary": "zigbee-graph: removed."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "REMOVED"
+          ],
+          "declarationRole": "PREVIOUS_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:f24bd8b58f073aa595aba2d8",
+          "observedAt": "2026-12-07T08:39:21Z",
+          "observedCommit": null,
+          "packageId": "hpm:46ce50b6-6513-4ae9-b4a3-1d392294b35f",
+          "packageName": "Zigbee Map",
+          "summary": "Zigbee Map: removed."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:07a3a5a961ecd996366b7763",
+          "observedAt": "2026-12-08T11:03:21Z",
+          "observedCommit": null,
+          "packageId": "hpm:4e186d70-b8b5-4069-8ae4-f6a5c25ca734",
+          "packageName": "zigbee-graph",
+          "summary": "zigbee-graph: added."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:4a2461b643a8c24504a9b3b0",
+          "observedAt": "2026-12-08T11:03:21Z",
+          "observedCommit": null,
+          "packageId": "hpm:3762a0c1-b4dd-4e61-a521-04e36d8eadde",
+          "packageName": "Watchtower",
+          "summary": "Watchtower: added."
+        },
+        {
+          "category": "Control",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:509c00194a5357a4684da519",
+          "observedAt": "2026-12-08T11:03:21Z",
+          "observedCommit": null,
+          "packageId": "hpm:a3f40cb1-ae2d-4a93-9e0c-f831634651c3",
+          "packageName": "IKEA Zigbee drivers",
+          "summary": "IKEA Zigbee drivers: added."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:924907d48ed69dd2154ffa92",
+          "observedAt": "2026-12-08T11:03:21Z",
+          "observedCommit": null,
+          "packageId": "hpm:f59b9884-f802-4eff-9aaf-e018e9ee55ed",
+          "packageName": "EMS-ESP Gateway",
+          "summary": "EMS-ESP Gateway: added."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:9b7e5b726ed7432be4ff9556",
+          "observedAt": "2026-12-08T11:03:21Z",
+          "observedCommit": null,
+          "packageId": "hpm:8a5cfb88-1fda-4082-978f-fcaa1e680741",
+          "packageName": "Hubitat drivers for NodOn smart devices.",
+          "summary": "Hubitat drivers for NodOn smart devices.: added."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:c2b657284284d773ba7b57f2",
+          "observedAt": "2026-12-08T11:03:21Z",
+          "observedCommit": null,
+          "packageId": "hpm:e33f5425-15a2-48f5-8abb-887a3a41b3d6",
+          "packageName": "Hub-a-Dashery",
+          "summary": "Hub-a-Dashery: added."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:ce64335b856366a620aec5e9",
+          "observedAt": "2026-12-08T11:03:21Z",
+          "observedCommit": null,
+          "packageId": "hpm:832237ca-d029-4c3f-8a4b-9933efd00f21",
+          "packageName": "LGTV with webOS",
+          "summary": "LGTV with webOS: added."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "ADDED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:f2d783527cdb159b5ae2a7c9",
+          "observedAt": "2026-12-08T11:03:21Z",
+          "observedCommit": null,
+          "packageId": "hpm:46ce50b6-6513-4ae9-b4a3-1d392294b35f",
+          "packageName": "Zigbee Map",
+          "summary": "Zigbee Map: added."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "REMOVED"
+          ],
+          "declarationRole": "PREVIOUS_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:17d923e6c7a96dc6cc0f9f55",
+          "observedAt": "2026-12-28T07:02:16Z",
+          "observedCommit": null,
+          "packageId": "hpm:3762a0c1-b4dd-4e61-a521-04e36d8eadde",
+          "packageName": "Watchtower",
+          "summary": "Watchtower: removed."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "REMOVED"
+          ],
+          "declarationRole": "PREVIOUS_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:18d4cbc454fd434a6ff749b1",
+          "observedAt": "2026-12-28T07:02:16Z",
+          "observedCommit": null,
+          "packageId": "hpm:f59b9884-f802-4eff-9aaf-e018e9ee55ed",
+          "packageName": "EMS-ESP Gateway",
+          "summary": "EMS-ESP Gateway: removed."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "REMOVED"
+          ],
+          "declarationRole": "PREVIOUS_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:962a30fb9194de9a844c9d60",
+          "observedAt": "2026-12-28T07:02:16Z",
+          "observedCommit": null,
+          "packageId": "hpm:e33f5425-15a2-48f5-8abb-887a3a41b3d6",
+          "packageName": "Hub-a-Dashery",
+          "summary": "Hub-a-Dashery: removed."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "REMOVED"
+          ],
+          "declarationRole": "PREVIOUS_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:9f1add8315a50768461d83ce",
+          "observedAt": "2026-12-28T07:02:16Z",
+          "observedCommit": null,
+          "packageId": "hpm:46ce50b6-6513-4ae9-b4a3-1d392294b35f",
+          "packageName": "Zigbee Map",
+          "summary": "Zigbee Map: removed."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "REMOVED"
+          ],
+          "declarationRole": "PREVIOUS_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:c133391ed786c46688eb7aee",
+          "observedAt": "2026-12-28T07:02:16Z",
+          "observedCommit": null,
+          "packageId": "hpm:4e186d70-b8b5-4069-8ae4-f6a5c25ca734",
+          "packageName": "zigbee-graph",
+          "summary": "zigbee-graph: removed."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "REMOVED"
+          ],
+          "declarationRole": "PREVIOUS_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:e2a7638dc7c5c68453182bf6",
+          "observedAt": "2026-12-28T07:02:16Z",
+          "observedCommit": null,
+          "packageId": "hpm:8a5cfb88-1fda-4082-978f-fcaa1e680741",
+          "packageName": "Hubitat drivers for NodOn smart devices.",
+          "summary": "Hubitat drivers for NodOn smart devices.: removed."
+        },
+        {
+          "category": "Control",
+          "changeTypes": [
+            "REMOVED"
+          ],
+          "declarationRole": "PREVIOUS_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:ec0e1cab74c71cb946bb9aac",
+          "observedAt": "2026-12-28T07:02:16Z",
+          "observedCommit": null,
+          "packageId": "hpm:a3f40cb1-ae2d-4a93-9e0c-f831634651c3",
+          "packageName": "IKEA Zigbee drivers",
+          "summary": "IKEA Zigbee drivers: removed."
+        },
+        {
+          "category": "Utility",
+          "changeTypes": [
+            "REMOVED"
+          ],
+          "declarationRole": "PREVIOUS_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:f7700dac39e997cbbda43163",
+          "observedAt": "2026-12-28T07:02:16Z",
+          "observedCommit": null,
+          "packageId": "hpm:832237ca-d029-4c3f-8a4b-9933efd00f21",
+          "packageName": "LGTV with webOS",
+          "summary": "LGTV with webOS: removed."
+        }
+      ],
+      "appCount": 0,
+      "categories": [],
+      "currentPackageCount": 0,
+      "currentRank": null,
+      "driverCount": 0,
+      "id": "contributor:55e837becfd98e51d47d",
+      "name": "Dan Danache (@dandanache)",
+      "observedActivityCount": 72,
       "packages": []
     },
     {
@@ -37362,14 +37675,14 @@ window.CONTRIBUTOR_ACTIVITY = {
       "packages": []
     }
   ],
-  "currentContributorCount": 282,
-  "currentPackageCount": 1040,
+  "currentContributorCount": 281,
+  "currentPackageCount": 1033,
   "dataset": "contributor-activity",
   "history": {
-    "attributedEventCount": 1270,
-    "eventCount": 1268,
+    "attributedEventCount": 1297,
+    "eventCount": 1295,
     "firstObservedAt": "2026-08-13T08:50:24Z",
-    "lastObservedAt": "2026-12-27T06:06:27Z"
+    "lastObservedAt": "2026-12-28T07:02:16Z"
   },
   "method": {
     "aliases": "not merged without explicit reviewed evidence",
@@ -37380,10 +37693,10 @@ window.CONTRIBUTOR_ACTIVITY = {
     "publisherDates": "publisher-declared package release dates, shown separately from observed activity",
     "ranking": "unique packages in the current successful community package snapshot"
   },
-  "observedContributorCount": 287,
-  "rankedPackageCount": 1038,
+  "observedContributorCount": 289,
+  "rankedPackageCount": 1031,
   "schemaVersion": "1.0",
-  "snapshotGenerated": "2026-12-27T06:06:27Z",
+  "snapshotGenerated": "2026-12-28T07:02:16Z",
   "sources": {
     "changes": "package_changes.json",
     "definitions": "definitions.json",

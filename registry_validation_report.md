@@ -1,12 +1,12 @@
 # Registry validation report
 
-- Snapshot: `2026-12-27T06:06:27Z`
-- HPM repositories in master list: **238**
-- Repositories fetched successfully: **237**
-- Packages indexed: **1040**
+- Snapshot: `2026-12-28T07:02:16Z`
+- HPM repositories in master list: **240**
+- Repositories fetched successfully: **238**
+- Packages indexed: **1033**
 - Source-definition pass completed: **true**
 - Cache used: No - first/network run; 0 network fetches and zero cache hits.
-- Recorded fetch/parse errors: **13**
+- Recorded fetch/parse errors: **14**
 
 ## A. Dead rules
 
@@ -137,7 +137,7 @@ Live-HPM note: no HPM package currently matches the canary substring.
 | --- | --- | --- | --- | --- |
 | shelly-native | Shelly Integration | driverName | Shelly | 10 |
 | shelly-mqtt | Shelly MQTT Variant | driverName | Shelly | 10 |
-| ring | Ring Integration | driverName | Ring | 19 |
+| ring | Ring Integration | driverName | Ring | 17 |
 | matter-bridge | Matter Bridge / Controller | driverName | Matter | 7 |
 
 ## D. Entries with no dependencies
@@ -197,7 +197,7 @@ Maker API three-entry false-collision canary: **PASS** if neither `home-assistan
 
 ## G. Unrepresented packages
 
-Total packages not matched by any registry entry: **932**
+Total packages not matched by any registry entry: **927**
 
 Candidate subset below is limited to category `Integrations` or tags containing `LAN` or `Cloud`, as specified.
 
@@ -244,8 +244,6 @@ Candidate subset below is limited to category `Integrations` or tags containing 
 | Community Code | WLED Driver | Integrations | LAN, Lights & Switches, Automations & Groups | https://www.hubitatcommunity.com/hpm/WLEDDriver/packageManifest.json |
 | Dale Coghlan (@dcoghlan) | Actron Connect Integration | Integrations | Cloud, Temperature & Humidity, Climate Control | https://raw.githubusercontent.com/dcoghlan/hubitat/main/Actron_Connect_Integration/packageManifest.json |
 | Dan Cox (level99) | Levoit Air Purifiers, Humidifiers, and Fans | Integrations | Cloud, Air Quality, Humidifier, Air Purifier, Fan | https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/levoitManifest.json |
-| Dan Danache | EMS-ESP Gateway | Utility | Climate Control, LAN | https://codeberg.org/dan-danache/hubitat/raw/branch/main/ems-esp-driver/packageManifest.json |
-| Dan Danache | LGTV with webOS | Utility | Appliances, LAN, Multimedia | https://codeberg.org/dan-danache/hubitat/raw/branch/main/lgtv-drivers/packageManifest.json |
 | Dan Healy (TheDanHealy) | Rental Automator | Integrations | Alarm Systems, Automations & Groups, Locks, Tools & Utilities | https://raw.githubusercontent.com/TheDanHealy/hubitat-rental-automator/main/packageManifest.json |
 | Daniel Winks | Gemini Text Rewriter | Utilities | Tools & Utilities, Cloud | https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/GeminiTextRewriter/packageManifest.json |
 | DarwinsDen | Tesla Powerwall Manager | Integrations | Energy Monitoring | https://raw.githubusercontent.com/DarwinsDen/Tesla-Powerwall-Manager/main/packageManifest.json |
@@ -374,6 +372,7 @@ Candidate subset below is limited to category `Integrations` or tags containing 
 | Ramdev Shallem | PC Controller | Control | Multimedia, Misc. Devices, LAN, Tools & Utilities | https://raw.githubusercontent.com/gilshallem/Hubitat/main/HPM/cc_package.json |
 | Ramdev Shallem | WakeOnLan | Control | Multimedia, Misc. Devices, LAN, Tools & Utilities | https://raw.githubusercontent.com/gilshallem/Hubitat/main/HPM/wol_package.json |
 | Rangner FG (@rfg81) | Sinope Neviweb Hub GT125 | Integrations | Climate Control | https://raw.githubusercontent.com/claudegel/Hubitat-sinope-GT125/main/packageManifest.json |
+| Rasmus Christiansen | Hub Network Mapper | Utility | Dashboards, LAN, Matter, Monitoring, Repeaters & Extenders, Tools & Utilities, Zigbee, ZWave | https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Network_Mapper/main/packageManifest.json |
 | Raul Martin Rodriguez (luarmr) | Virtual ip presence sensor | Utility | Cloud, LAN, Monitoring, Presence & Location | https://raw.githubusercontent.com/luarmr/hubitat/main/drivers/virtual_ip_presence_sensor/packageManifest.json |
 | Rayzurbock | Muse Bridge | Integrations |  | https://raw.githubusercontent.com/rayzurbock/hubitat-muse-bridge/main/packageManifest.json |
 | Rene Boer | Aeotec Home Energy Meter 8 (3 clamp) Driver | Integrations | Energy Monitoring, ZWave | https://raw.githubusercontent.com/reneboer/Hubitat/main/Aeotec/packageManifestHEM8.json |
@@ -598,6 +597,7 @@ Candidate subset below is limited to category `Integrations` or tags containing 
 | ritchierich | Plivo SMS and Voice Notifications | Integrations | LAN, Notifications | https://raw.githubusercontent.com/mlritchie/Hubitat/master/Drivers/Plivo%20SMS/packageManifest.json |
 | ritchierich | Textbelt SMS Notifications | Integrations | LAN, Notifications | https://raw.githubusercontent.com/mlritchie/Hubitat/refs/heads/master/Drivers/Textbelt%20SMS/packageManifest.json |
 | ritchierich | Twilio SMS and Voice Notifications | Integrations | LAN, Notifications | https://raw.githubusercontent.com/mlritchie/Hubitat/master/Drivers/Twilio%20SMS/packageManifest.json |
+| rjl77 | Roomba (Rest980 Enhanced) | Integrations | LAN, Appliances | https://raw.githubusercontent.com/rjl77/hubitat-roomba/main/drivers/roomba-rest980/packageManifest.json |
 | shadowjig | Harmony-NG Hub Parent | Integrations | LAN, IR & RF, Multimedia | https://raw.githubusercontent.com/shadowjig/shadowjig-hubitat-integrations/main/drivers/harmony-ng-hubitat/packageManifest.json |
 | spinrag | Cloudflare DNS Updater | Utility | Cloud, Tools & Utilities | https://raw.githubusercontent.com/spinrag/hubitat/main/cloudflareDnsUpdater/packageManifest.json |
 | spinrag | DMS Monitor (Dead Man's Snitch) | Utility | Monitoring, Cloud, Tools & Utilities | https://raw.githubusercontent.com/spinrag/hubitat/main/dmsMonitor/packageManifest.json |
@@ -633,6 +633,7 @@ Candidate subset below is limited to category `Integrations` or tags containing 
 | manifest | https://raw.githubusercontent.com/GaryMilne/Hubitat-TileBuilder/main/packageManifestTileBuilder.json | JSON parse error: JSONDecodeError: Illegal trailing comma before end of object: line 61 column 139 (char 3182) |
 | manifest | https://raw.githubusercontent.com/HubitatCommunity/Hubitat-BetterLaundryMonitor/master/docs/Hubitat-BetterLaundryMonitor.json | JSON parse error: JSONDecodeError: Invalid control character at: line 3 column 89 (char 139) |
 | repository | http://hubconnect.hubitatcommunity.com/HPM/HubConnectManifest.json | non-HTTPS URL rejected: http://hubconnect.hubitatcommunity.com/HPM/HubConnectManifest.json |
+| repository | https://codeberg.org/dan-danache/hubitat/raw/branch/main/repository.json | The read operation timed out |
 | source | https://raw.githubusercontent.com/JeffreyZimms/Home-Environment-Aggregator/main/Home_Environment_Aggregator_and_Logic.groovy | HTTP 404 |
 | source | https://raw.githubusercontent.com/brianblank/HubitatHaywardAquaConnect/main/src/driver-HaywardTemperatureSensor.groovy | UTF-8 decode error: 'utf-8' codec can't decode byte 0xb0 in position 599: invalid start byte |
 | source | https://raw.githubusercontent.com/dcmeglio/hubitat-petnet/master/apps/Petnet_Integration.groovy | HTTP 404 |
@@ -655,7 +656,7 @@ Candidate subset below is limited to category `Integrations` or tags containing 
 | E. Schema defects | 0 |
 | F1. Duplicate identifiers | 0 |
 | F2. Genuine overlap pairs | 6 |
-| G. Unrepresented packages | 932 |
+| G. Unrepresented packages | 927 |
 | G candidate subset | 422 |
 
 ## H. Enrichment summary
@@ -666,13 +667,13 @@ The source pass is static and non-executing. Observations are implementation fac
 
 | Measure | Count |
 | --- | --- |
-| Distinct source URLs | 2546 |
-| Source URLs fetched | 2536 |
+| Distinct source URLs | 2507 |
+| Source URLs fetched | 2497 |
 | Source URLs failed | 10 |
-| Components attempted | 2562 |
-| Components fetched | 2552 |
-| Literal definitions verified | 2541 |
-| Components with observations | 2406 |
+| Components attempted | 2523 |
+| Components fetched | 2513 |
+| Literal definitions verified | 2502 |
+| Components with observations | 2367 |
 
 ### Official Hubitat documentation pass
 
