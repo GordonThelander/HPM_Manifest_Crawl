@@ -1,9 +1,37 @@
 # HPM package changes - weekly digest
 
-Latest observation: `2026-12-28T07:02:16Z`.
+Latest observation: `2026-12-29T07:28:29Z`.
 
-**87 package change(s):** added 25, declared definitions changed 7, manifest changed 2, removed 12, source location changed 10, updated 48
+**103 package change(s):** added 25, declared definitions changed 7, manifest changed 2, removed 12, source location changed 11, updated 64
 
+- [zigbee-graph: added.](https://codeberg.org/dan-danache/hubitat/raw/branch/main/zigbee-graph-app/packageManifest.json)
+- [Zigbee Map: added.](https://codeberg.org/dan-danache/hubitat/raw/branch/main/zigbee-map-app/packageManifest.json)
+- [Watchtower: added.](https://codeberg.org/dan-danache/hubitat/raw/branch/main/watchtower-app/packageManifest.json)
+- [Tuya Scene Switch TS004F: updated.](https://raw.githubusercontent.com/kkossev/Hubitat/development/Drivers/Tuya%20TS004F/packageManifest.json)
+- [Sonos Advanced Controller: updated, changed source location.](https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json)
+- [Shelly Plug US Gen4 (Zigbee): updated.](https://raw.githubusercontent.com/chsbusch-dot/hubitat-shelly-gen4-zigbee/main/packageManifest.json)
+- [Samsung Tizen TV Control: updated.](https://raw.githubusercontent.com/hugoh/samsung-tizen-tv-control/main/hubitat/packageManifest.json)
+- [Samsung TV Remote (hubitrep): updated.](https://raw.githubusercontent.com/hubitrep/SamsungTvRemote/main/packageManifest.json)
+- [Lumos: added.](https://codeberg.org/dan-danache/hubitat/raw/branch/main/lumos-app/packageManifest.json)
+- [LGTV with webOS: added.](https://codeberg.org/dan-danache/hubitat/raw/branch/main/lgtv-drivers/packageManifest.json)
+- [Inovelli Drivers (Gen 2): updated.](https://raw.githubusercontent.com/InovelliUSA/Hubitat/master/Drivers/driversG2.json)
+- [IKEA Zigbee drivers: added.](https://codeberg.org/dan-danache/hubitat/raw/branch/main/ikea-zigbee-drivers/packageManifest.json)
+- [Hubitat drivers for NodOn smart devices.: added.](https://codeberg.org/dan-danache/hubitat/raw/branch/main/nodon-drivers/packageManifest.json)
+- [Hub-a-Dashery: added.](https://codeberg.org/dan-danache/hubitat/raw/branch/main/hub-a-dashery-app/packageManifest.json)
+- [Hub Network Mapper: updated.](https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Network_Mapper/main/packageManifest.json)
+- [Hub Metric Grapher: updated.](https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Metric_Grapher/main/packageManifest.json)
+- [Hub Flow Builder: updated.](https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Flow_Builder/main/packageManifest.json)
+- [Hub Device Grapher: updated.](https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Device_Grapher/main/packageManifest.json)
+- [Hub Bulk Updater: updated.](https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Bulk_Updater/main/packageManifest.json)
+- [Hub Battery Monitor: updated.](https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Battery_Monitor/main/packageManifest.json)
+- [Garge Door Opener blaQ (GDOv2-Q): updated.](https://raw.githubusercontent.com/konnected-io/konnected-hubitat/master/package-gdov2q.json)
+- [Garage Door Opener v1 (GDOv1-S): updated.](https://raw.githubusercontent.com/konnected-io/konnected-hubitat/master/package-gdov1s.json)
+- [Garage Door Opener White (GDOv2-S): updated.](https://raw.githubusercontent.com/konnected-io/konnected-hubitat/master/package-gdov2s.json)
+- [ESPHome Integration Library and Example Drivers: updated.](https://raw.githubusercontent.com/bradsjm/hubitat-public/main/ESPHome/packageManifest.json)
+- [EMS-ESP Gateway: added.](https://codeberg.org/dan-danache/hubitat/raw/branch/main/ems-esp-driver/packageManifest.json)
+- [Dashboard Widgets: added.](https://codeberg.org/dan-danache/hubitat/raw/branch/main/dashboard-widgets-driver/packageManifest.json)
+- [Alarm Panel (universal): updated.](https://raw.githubusercontent.com/konnected-io/konnected-hubitat/refs/heads/master/package-alarm-panel.json)
+- [Air Things View Plus API Integration: updated.](https://raw.githubusercontent.com/thebearmay/hubitat/main/manifests/airThingsManifest.json)
 - [zigbee-graph: removed.](https://codeberg.org/dan-danache/hubitat/raw/branch/main/zigbee-graph-app/packageManifest.json)
 - [Zigbee Map: removed.](https://codeberg.org/dan-danache/hubitat/raw/branch/main/zigbee-map-app/packageManifest.json)
 - [Watchtower: removed.](https://codeberg.org/dan-danache/hubitat/raw/branch/main/watchtower-app/packageManifest.json)
@@ -79,17 +107,5 @@ Latest observation: `2026-12-28T07:02:16Z`.
 - [Google Chromecast+: updated.](https://raw.githubusercontent.com/jpage4500/hubitat-drivers/master/google-chromecast-plus/packageManifest.json)
 - [Centralite Pearl Zigbee Thermostat: updated.](https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/centralite_pearl_thermostat/packageManifest.json)
 - [Awair Omni Local: added.](https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/awair-omni-local/packageManifest.json)
-- [WAN Failover Monitor: added.](https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/wan-failover-monitor/packageManifest.json)
-- [VARRAM Mealle Feeder: added.](https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/varram-mealle/packageManifest.json)
-- [Tuya Zigbee Curtain Motor: added.](https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/tuya-curtain-motor/packageManifest.json)
-- [Tuya Zigbee Bed Presence Sensor: added.](https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/tuya-bed-presence/packageManifest.json)
-- [Solity Doorlock (Cloud): added.](https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/solity-doorlock-cloud/packageManifest.json)
-- [Samsung Soundbar Local: added.](https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/samsung-soundbar-local/packageManifest.json)
-- [Navien Smart Mat (On-Hub): added.](https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/navien-mate/onhub-mode/packageManifest.json)
-- [Navien Smart Mat (Bridge): added.](https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/navien-mate/bridge-mode/packageManifest.json)
-- [MCP Rule Server: updated.](https://raw.githubusercontent.com/kingpanther13/Hubitat-local-MCP-server/main/packageManifest.json)
-- [Lotto 645 Winning Numbers: added.](https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/lotto645/packageManifest.json)
-- [Homey Bridge: added.](https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/homey-bridge/packageManifest.json)
-- [Automation Map: updated.](https://raw.githubusercontent.com/GordonThelander/hubitat-automation-map/main/packageManifest.json)
 
 [Browse the complete changelog](https://github.com/GordonThelander/HPM_Manifest_Crawl/tree/main/site/package-feed)

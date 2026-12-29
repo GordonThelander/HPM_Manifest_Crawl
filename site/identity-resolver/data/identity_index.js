@@ -433,23 +433,7 @@ window.IDENTITY_INDEX = {
     },
     {
       "evidence": "COMMUNITY_APP_LISTED",
-      "hpmMatches": [
-        {
-          "basis": [
-            "EXACT_LINK"
-          ],
-          "packageId": "hpm:23b507e6-22ac-4a4e-bcda-f1969c174cd6",
-          "packageName": "Lumos"
-        },
-        {
-          "basis": [
-            "EXACT_LINK",
-            "EXACT_NAME"
-          ],
-          "packageId": "hpm:46ce50b6-6513-4ae9-b4a3-1d392294b35f",
-          "packageName": "Zigbee Map"
-        }
-      ],
+      "hpmMatches": [],
       "id": "community-app:22d9c1d7e2597e342ec5",
       "kind": "APP",
       "lifecycleFlags": [],
@@ -1123,15 +1107,7 @@ window.IDENTITY_INDEX = {
     },
     {
       "evidence": "COMMUNITY_APP_LISTED",
-      "hpmMatches": [
-        {
-          "basis": [
-            "EXACT_LINK"
-          ],
-          "packageId": "hpm:3762a0c1-b4dd-4e61-a521-04e36d8eadde",
-          "packageName": "Watchtower"
-        }
-      ],
+      "hpmMatches": [],
       "id": "community-app:b7525ab8164d671dbde7",
       "kind": "APP",
       "lifecycleFlags": [],
@@ -1557,7 +1533,7 @@ window.IDENTITY_INDEX = {
     }
   ],
   "dataset": "identity-resolver",
-  "definitionCount": 2523,
+  "definitionCount": 2567,
   "definitions": [
     {
       "id": "definition:00e3747a40065d2c0645",
@@ -2388,6 +2364,26 @@ window.IDENTITY_INDEX = {
         "name": "Double Tap to the Max"
       },
       "sourceUrl": "https://raw.githubusercontent.com/joelwetzel/DoubleTapToTheMax/main/doubleTapToTheMax-app.groovy"
+    },
+    {
+      "id": "definition:12aa3d7a3793ac77e4a7",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "Sonos Advanced Controller - Discovery & Management",
+          "namespace": "dwinks"
+        }
+      ],
+      "kind": "APP",
+      "package": {
+        "author": "Daniel Winks",
+        "communityUrl": null,
+        "documentationUrl": null,
+        "id": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
+        "manifestUrl": "https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json",
+        "name": "Sonos Advanced Controller"
+      },
+      "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.22.1/SonosAdvancedDiscoveryApp.groovy"
     },
     {
       "id": "definition:12b1a2c097eed0173d98",
@@ -3820,26 +3816,6 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://raw.githubusercontent.com/madskristensen/hubitat-drivers/main/apps/away-lights/away-lights.groovy"
     },
     {
-      "id": "definition:2d5921ef111e6483fead",
-      "identities": [
-        {
-          "basis": "sourceIdentity",
-          "name": "Sonos Advanced Controller",
-          "namespace": "dwinks"
-        }
-      ],
-      "kind": "APP",
-      "package": {
-        "author": "Daniel Winks",
-        "communityUrl": null,
-        "documentationUrl": null,
-        "id": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
-        "manifestUrl": "https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json",
-        "name": "Sonos Advanced Controller"
-      },
-      "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.22.0/SonosAdvancedApp.groovy"
-    },
-    {
       "id": "definition:2dc00c325293a6740c95",
       "identities": [
         {
@@ -3943,26 +3919,6 @@ window.IDENTITY_INDEX = {
         "name": "Fan Thermostat"
       },
       "sourceUrl": "https://raw.githubusercontent.com/mbudnek/hubitat-fan-thermostat/master/fan-thermostat-parent.groovy"
-    },
-    {
-      "id": "definition:2f6ea7d358f52e160ff2",
-      "identities": [
-        {
-          "basis": "sourceIdentity",
-          "name": "Sonos Advanced Controller - Favorites",
-          "namespace": "dwinks"
-        }
-      ],
-      "kind": "APP",
-      "package": {
-        "author": "Daniel Winks",
-        "communityUrl": null,
-        "documentationUrl": null,
-        "id": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
-        "manifestUrl": "https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json",
-        "name": "Sonos Advanced Controller"
-      },
-      "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.22.0/SonosAdvancedFavoritesApp.groovy"
     },
     {
       "id": "definition:302369aebc4caaf5a377",
@@ -4715,26 +4671,6 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://raw.githubusercontent.com/MFornander/Hubitat/master/apps/SwitchDashboard/SwitchDashboard-child.groovy"
     },
     {
-      "id": "definition:3fcd72a943bd46b254bf",
-      "identities": [
-        {
-          "basis": "sourceIdentity",
-          "name": "Sonos Advanced Controller - Discovery & Management",
-          "namespace": "dwinks"
-        }
-      ],
-      "kind": "APP",
-      "package": {
-        "author": "Daniel Winks",
-        "communityUrl": null,
-        "documentationUrl": null,
-        "id": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
-        "manifestUrl": "https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json",
-        "name": "Sonos Advanced Controller"
-      },
-      "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.22.0/SonosAdvancedDiscoveryApp.groovy"
-    },
-    {
       "id": "definition:3fdcaad9fc4d9a58c376",
       "identities": [
         {
@@ -5048,6 +4984,31 @@ window.IDENTITY_INDEX = {
         "name": "HTTP Presence Helper"
       },
       "sourceUrl": "https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/Apps/HttpPresenceHelper.groovy"
+    },
+    {
+      "id": "definition:461a28598907abc7322a",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "${APP_NAME} ${APP_VERSION}",
+          "namespace": "dandanache"
+        },
+        {
+          "basis": "manifestIdentity",
+          "name": "Watchtower",
+          "namespace": "dandanache"
+        }
+      ],
+      "kind": "APP",
+      "package": {
+        "author": "Dan Danache (@dandanache)",
+        "communityUrl": "https://community.hubitat.com/t/release-watchtower-long-term-metrics-app/141505",
+        "documentationUrl": "https://codeberg.org/dan-danache/hubitat/src/branch/main/watchtower-app/README.md",
+        "id": "hpm:3762a0c1-b4dd-4e61-a521-04e36d8eadde",
+        "manifestUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/watchtower-app/packageManifest.json",
+        "name": "Watchtower"
+      },
+      "sourceUrl": "https://codeberg.org/dan-danache/hubitat/raw/tag/watchtower-app_4.3.0/watchtower-app/watchtower.groovy"
     },
     {
       "id": "definition:46846ec9764d5e90e43e",
@@ -6210,26 +6171,6 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://raw.githubusercontent.com/mboisson/Hubitat-Advanced-Broadlink-Remote/main/Advanced_Broadlink_Remote-Child.groovy"
     },
     {
-      "id": "definition:607ccaa7c4fc6e5c9f2d",
-      "identities": [
-        {
-          "basis": "sourceIdentity",
-          "name": "Sonos Advanced Controller - Presets",
-          "namespace": "dwinks"
-        }
-      ],
-      "kind": "APP",
-      "package": {
-        "author": "Daniel Winks",
-        "communityUrl": null,
-        "documentationUrl": null,
-        "id": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
-        "manifestUrl": "https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json",
-        "name": "Sonos Advanced Controller"
-      },
-      "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.22.0/SonosAdvancedPresetsApp.groovy"
-    },
-    {
       "id": "definition:607de68f05d7ae976e4d",
       "identities": [
         {
@@ -6848,6 +6789,26 @@ window.IDENTITY_INDEX = {
         "name": "HubiGraphs"
       },
       "sourceUrl": "https://raw.githubusercontent.com/tchoward/Hubitat/master/hubigraph_bar_graph.groovy"
+    },
+    {
+      "id": "definition:6bf4ea35914f094586e3",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "Hub-a-Dashery",
+          "namespace": "dandanache"
+        }
+      ],
+      "kind": "APP",
+      "package": {
+        "author": "Dan Danache (@dandanache)",
+        "communityUrl": "https://community.hubitat.com/t/release-hub-a-dashery-app/134375",
+        "documentationUrl": "https://codeberg.org/dan-danache/hubitat/src/branch/main/hub-a-dashery-app/README.md",
+        "id": "hpm:e33f5425-15a2-48f5-8abb-887a3a41b3d6",
+        "manifestUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/hub-a-dashery-app/packageManifest.json",
+        "name": "Hub-a-Dashery"
+      },
+      "sourceUrl": "https://codeberg.org/dan-danache/hubitat/raw/tag/hub-a-dashery_1.3.0/hub-a-dashery-app/hub-a-dashery.groovy"
     },
     {
       "id": "definition:6c55c134d3b356c3b563",
@@ -7495,6 +7456,26 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://raw.githubusercontent.com/pharrison5/Hubitat/refs/heads/main/UnfoldedCircleIntegration/UnfoldedCircleRemote3App.groovy"
     },
     {
+      "id": "definition:7c7b4767d06b78031d1f",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "Zigbee Graph",
+          "namespace": "dandanache"
+        }
+      ],
+      "kind": "APP",
+      "package": {
+        "author": "Dan Danache (@dandanache)",
+        "communityUrl": "https://community.hubitat.com/t/zigbee-visual-render-for-getchildandrouteinfo/119074",
+        "documentationUrl": "https://codeberg.org/dan-danache/hubitat/src/branch/main/zigbee-graph-app/README.md",
+        "id": "hpm:4e186d70-b8b5-4069-8ae4-f6a5c25ca734",
+        "manifestUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/zigbee-graph-app/packageManifest.json",
+        "name": "zigbee-graph"
+      },
+      "sourceUrl": "https://codeberg.org/dan-danache/hubitat/raw/tag/zigbee-graph-app_2.3.0/zigbee-graph-app/zigbee-graph.groovy"
+    },
+    {
       "id": "definition:7c7cd8d1b294e2461754",
       "identities": [
         {
@@ -8108,6 +8089,31 @@ window.IDENTITY_INDEX = {
         "name": "SmartHQ GE Appliances Integration"
       },
       "sourceUrl": "https://raw.githubusercontent.com/craigde/hubitat-SmartHQ/main/apps/smartHQ_app"
+    },
+    {
+      "id": "definition:8be7492e9c6826d8e773",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "Lumos Automation 1.1.0",
+          "namespace": "dandanache"
+        },
+        {
+          "basis": "manifestIdentity",
+          "name": "Lumos Automation",
+          "namespace": "dandanache"
+        }
+      ],
+      "kind": "APP",
+      "package": {
+        "author": "Dan Danache",
+        "communityUrl": "https://community.hubitat.com/t/release-zigbee-map-app/133888",
+        "documentationUrl": "https://codeberg.org/dan-danache/hubitat/src/branch/main/lumos-app/README.md",
+        "id": "hpm:23b507e6-22ac-4a4e-bcda-f1969c174cd6",
+        "manifestUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/lumos-app/packageManifest.json",
+        "name": "Lumos"
+      },
+      "sourceUrl": "https://codeberg.org/dan-danache/hubitat/raw/tag/lumos-app_1.1.0/lumos-app/lumos-automation.groovy"
     },
     {
       "id": "definition:8c0eade066477364f109",
@@ -9600,6 +9606,26 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://raw.githubusercontent.com/thebearmay/hubitat/refs/heads/main/apps/appDevIdLogger.groovy"
     },
     {
+      "id": "definition:a77696b6b051c917fafc",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "Sonos Advanced Controller",
+          "namespace": "dwinks"
+        }
+      ],
+      "kind": "APP",
+      "package": {
+        "author": "Daniel Winks",
+        "communityUrl": null,
+        "documentationUrl": null,
+        "id": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
+        "manifestUrl": "https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json",
+        "name": "Sonos Advanced Controller"
+      },
+      "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.22.1/SonosAdvancedApp.groovy"
+    },
+    {
       "id": "definition:a8337c99e990d3add1eb",
       "identities": [
         {
@@ -10720,6 +10746,31 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://raw.githubusercontent.com/thebearmay/hubitat/main/apps/devDataDisp.groovy"
     },
     {
+      "id": "definition:be7c2c28287ebb4ef5db",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "Lumos 1.1.0",
+          "namespace": "dandanache"
+        },
+        {
+          "basis": "manifestIdentity",
+          "name": "Lumos",
+          "namespace": "dandanache"
+        }
+      ],
+      "kind": "APP",
+      "package": {
+        "author": "Dan Danache",
+        "communityUrl": "https://community.hubitat.com/t/release-zigbee-map-app/133888",
+        "documentationUrl": "https://codeberg.org/dan-danache/hubitat/src/branch/main/lumos-app/README.md",
+        "id": "hpm:23b507e6-22ac-4a4e-bcda-f1969c174cd6",
+        "manifestUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/lumos-app/packageManifest.json",
+        "name": "Lumos"
+      },
+      "sourceUrl": "https://codeberg.org/dan-danache/hubitat/raw/tag/lumos-app_1.1.0/lumos-app/lumos.groovy"
+    },
+    {
       "id": "definition:be9c154586f7dfeebc36",
       "identities": [
         {
@@ -11230,6 +11281,26 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://raw.githubusercontent.com/KurtSanders/Hubitat-Fun-Api-Responses/refs/heads/main/groovy/Fun%20Api%20Responses%20App.groovy"
     },
     {
+      "id": "definition:cb2e89f4c96f83ab6132",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "Sonos Advanced Controller - Presets",
+          "namespace": "dwinks"
+        }
+      ],
+      "kind": "APP",
+      "package": {
+        "author": "Daniel Winks",
+        "communityUrl": null,
+        "documentationUrl": null,
+        "id": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
+        "manifestUrl": "https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json",
+        "name": "Sonos Advanced Controller"
+      },
+      "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.22.1/SonosAdvancedPresetsApp.groovy"
+    },
+    {
       "id": "definition:cb3628708fb71997b5d2",
       "identities": [
         {
@@ -11733,26 +11804,6 @@ window.IDENTITY_INDEX = {
         "name": "Envisalink for Vista Ademco/20p Alarm System"
       },
       "sourceUrl": "https://raw.githubusercontent.com/bdwilson/hubitat_envisalink/master/hubitat_envisalink_integration_application.groovy"
-    },
-    {
-      "id": "definition:d5befc9a8a5d4d4fa27b",
-      "identities": [
-        {
-          "basis": "sourceIdentity",
-          "name": "Sonos Advanced Controller - Playlists",
-          "namespace": "dwinks"
-        }
-      ],
-      "kind": "APP",
-      "package": {
-        "author": "Daniel Winks",
-        "communityUrl": null,
-        "documentationUrl": null,
-        "id": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
-        "manifestUrl": "https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json",
-        "name": "Sonos Advanced Controller"
-      },
-      "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.22.0/SonosAdvancedPlaylistsApp.groovy"
     },
     {
       "id": "definition:d6cc574a53e65813ddc2",
@@ -12280,6 +12331,26 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://raw.githubusercontent.com/tomwpublic/hubitat_boseSoundTouch/master/boseSoundTouchDiscovery"
     },
     {
+      "id": "definition:e09bff8eabb6d2aa2929",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "Sonos Advanced Controller - Favorites",
+          "namespace": "dwinks"
+        }
+      ],
+      "kind": "APP",
+      "package": {
+        "author": "Daniel Winks",
+        "communityUrl": null,
+        "documentationUrl": null,
+        "id": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
+        "manifestUrl": "https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json",
+        "name": "Sonos Advanced Controller"
+      },
+      "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.22.1/SonosAdvancedFavoritesApp.groovy"
+    },
+    {
       "id": "definition:e0e7a629034d53565e22",
       "identities": [
         {
@@ -12298,6 +12369,31 @@ window.IDENTITY_INDEX = {
         "name": "Pihole Integration"
       },
       "sourceUrl": "https://raw.githubusercontent.com/vision9074/hubitat-pihole-integration/main/PiholeIntegration.groovy"
+    },
+    {
+      "id": "definition:e2fcc64f1484245dd302",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "${APP_NAME} ${APP_VERSION}",
+          "namespace": "dandanache"
+        },
+        {
+          "basis": "manifestIdentity",
+          "name": "Zigbee Map",
+          "namespace": "dandanache"
+        }
+      ],
+      "kind": "APP",
+      "package": {
+        "author": "Dan Danache (@dandanache)",
+        "communityUrl": "https://community.hubitat.com/t/release-zigbee-map-app/133888",
+        "documentationUrl": "https://codeberg.org/dan-danache/hubitat/src/branch/main/zigbee-map-app/README.md",
+        "id": "hpm:46ce50b6-6513-4ae9-b4a3-1d392294b35f",
+        "manifestUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/zigbee-map-app/packageManifest.json",
+        "name": "Zigbee Map"
+      },
+      "sourceUrl": "https://codeberg.org/dan-danache/hubitat/raw/tag/zigbee-map_3.0.5/zigbee-map-app/zigbee-map.groovy"
     },
     {
       "id": "definition:e394ef4a1f1d45b0828a",
@@ -12543,6 +12639,26 @@ window.IDENTITY_INDEX = {
         "name": "Denon HEOS Integration"
       },
       "sourceUrl": "https://raw.githubusercontent.com/dcmeglio/hubitat-heos/master/apps/Denon_HEOS_Integration.groovy"
+    },
+    {
+      "id": "definition:e89fe3f0c4a59a00e5eb",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "Sonos Advanced Controller - Playlists",
+          "namespace": "dwinks"
+        }
+      ],
+      "kind": "APP",
+      "package": {
+        "author": "Daniel Winks",
+        "communityUrl": null,
+        "documentationUrl": null,
+        "id": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
+        "manifestUrl": "https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json",
+        "name": "Sonos Advanced Controller"
+      },
+      "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.22.1/SonosAdvancedPlaylistsApp.groovy"
     },
     {
       "id": "definition:e8b0f5914c5fe2c75b9b",
@@ -16025,6 +16141,26 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://raw.githubusercontent.com/craigde/hubitat-SmartHQ/main/devices/smartHQ_toasterOven"
     },
     {
+      "id": "definition:0eefb0ee0887eed12615",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "IKEA Symfonisk Sound Remote Gen2 (E2123)",
+          "namespace": "dandanache"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Dan Danache (@dandanache)",
+        "communityUrl": "https://community.hubitat.com/t/release-ikea-zigbee-drivers/123853",
+        "documentationUrl": "https://codeberg.org/dan-danache/hubitat/src/branch/main/ikea-zigbee-drivers/README.md",
+        "id": "hpm:a3f40cb1-ae2d-4a93-9e0c-f831634651c3",
+        "manifestUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/ikea-zigbee-drivers/packageManifest.json",
+        "name": "IKEA Zigbee drivers"
+      },
+      "sourceUrl": "https://codeberg.org/dan-danache/hubitat/raw/tag/ikea-zigbee-drivers_5.8.1/ikea-zigbee-drivers/Ikea_E2123.groovy"
+    },
+    {
       "id": "definition:0f852756f9dd04ce531f",
       "identities": [
         {
@@ -18840,6 +18976,26 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://raw.githubusercontent.com/graftechnology/hubitat-ntfy-notification-driver/main/drivers/graftechnology/ntfy-notifier.groovy"
     },
     {
+      "id": "definition:22997f9ac476dd440194",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "Sonos Advanced Battery Status",
+          "namespace": "dwinks"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Daniel Winks",
+        "communityUrl": null,
+        "documentationUrl": null,
+        "id": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
+        "manifestUrl": "https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json",
+        "name": "Sonos Advanced Controller"
+      },
+      "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.22.1/SonosAdvBatteryStats.groovy"
+    },
+    {
       "id": "definition:22d989e0bdcc62ad5c05",
       "identities": [
         {
@@ -19088,6 +19244,26 @@ window.IDENTITY_INDEX = {
         "name": "Netatmo - Velux"
       },
       "sourceUrl": "https://raw.githubusercontent.com/syepes/Hubitat/master/Drivers/Netatmo/Netatmo%20-%20Velux%20-%20Shutter.groovy"
+    },
+    {
+      "id": "definition:24ab2e1363c2a9ac9e28",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "IKEA RGB-Only Light",
+          "namespace": "dandanache"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Dan Danache (@dandanache)",
+        "communityUrl": "https://community.hubitat.com/t/release-ikea-zigbee-drivers/123853",
+        "documentationUrl": "https://codeberg.org/dan-danache/hubitat/src/branch/main/ikea-zigbee-drivers/README.md",
+        "id": "hpm:a3f40cb1-ae2d-4a93-9e0c-f831634651c3",
+        "manifestUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/ikea-zigbee-drivers/packageManifest.json",
+        "name": "IKEA Zigbee drivers"
+      },
+      "sourceUrl": "https://codeberg.org/dan-danache/hubitat/raw/tag/ikea-zigbee-drivers_5.8.1/ikea-zigbee-drivers/Ikea_RGBO-Light.groovy"
     },
     {
       "id": "definition:24bae57e9d9a430b67b0",
@@ -19473,6 +19649,26 @@ window.IDENTITY_INDEX = {
         "name": "Home Assistant Device Bridge"
       },
       "sourceUrl": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/HADBgenericComponentThermostat.groovy"
+    },
+    {
+      "id": "definition:28adb4f464de2570670d",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "Watchtower Events",
+          "namespace": "dandanache"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Dan Danache (@dandanache)",
+        "communityUrl": "https://community.hubitat.com/t/release-watchtower-long-term-metrics-app/141505",
+        "documentationUrl": "https://codeberg.org/dan-danache/hubitat/src/branch/main/watchtower-app/README.md",
+        "id": "hpm:3762a0c1-b4dd-4e61-a521-04e36d8eadde",
+        "manifestUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/watchtower-app/packageManifest.json",
+        "name": "Watchtower"
+      },
+      "sourceUrl": "https://codeberg.org/dan-danache/hubitat/raw/tag/watchtower-app_4.3.0/watchtower-app/watchtower-events.groovy"
     },
     {
       "id": "definition:28c83650da4adc8da612",
@@ -20975,6 +21171,26 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://raw.githubusercontent.com/RamSet/hubitat/refs/heads/main/drivers/homekit-light/homekit-light.groovy"
     },
     {
+      "id": "definition:322c837d712112ba98de",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "EMS-ESP - Gateway",
+          "namespace": "dandanache"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Dan Danache (@dandanache)",
+        "communityUrl": "https://community.hubitat.com/t/release-ems-esp-gateway/150098",
+        "documentationUrl": "https://codeberg.org/dan-danache/hubitat/src/branch/main/ems-esp-driver/README.md",
+        "id": "hpm:f59b9884-f802-4eff-9aaf-e018e9ee55ed",
+        "manifestUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/ems-esp-driver/packageManifest.json",
+        "name": "EMS-ESP Gateway"
+      },
+      "sourceUrl": "https://codeberg.org/dan-danache/hubitat/raw/tag/ems-esp_1.0.0/ems-esp-driver/ems-esp-gateway.groovy"
+    },
+    {
       "id": "definition:324d9b8deddba8336a58",
       "identities": [
         {
@@ -22035,26 +22251,6 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://raw.githubusercontent.com/RamSet/hubitat/refs/heads/main/drivers/homekit-garage-door/homekit-garage-door.groovy"
     },
     {
-      "id": "definition:3991448bbe74f9ed9e33",
-      "identities": [
-        {
-          "basis": "sourceIdentity",
-          "name": "Sonos Advanced Preset",
-          "namespace": "dwinks"
-        }
-      ],
-      "kind": "DRIVER",
-      "package": {
-        "author": "Daniel Winks",
-        "communityUrl": null,
-        "documentationUrl": null,
-        "id": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
-        "manifestUrl": "https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json",
-        "name": "Sonos Advanced Controller"
-      },
-      "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.22.0/SonosAdvPreset.groovy"
-    },
-    {
       "id": "definition:39949fc3c0f84a5cbd94",
       "identities": [
         {
@@ -22293,6 +22489,26 @@ window.IDENTITY_INDEX = {
         "name": "UnifiConnectAPI"
       },
       "sourceUrl": "https://www.drdsnell.com/projects/hubitat/drivers/UnifiConnectChild-UC-Display.groovy"
+    },
+    {
+      "id": "definition:3ae1bc6dfe5c02e3e855",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "LGTV with webOS",
+          "namespace": "dandanache"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Dan Danache (@dandanache)",
+        "communityUrl": "https://community.hubitat.com/t/release-lgtv-with-webos/148892",
+        "documentationUrl": "https://codeberg.org/dan-danache/hubitat/src/branch/main/lgtv-drivers/README.md",
+        "id": "hpm:832237ca-d029-4c3f-8a4b-9933efd00f21",
+        "manifestUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/lgtv-drivers/packageManifest.json",
+        "name": "LGTV with webOS"
+      },
+      "sourceUrl": "https://codeberg.org/dan-danache/hubitat/raw/tag/lgtv_1.8.3/lgtv-drivers/lgtv-with-webos.groovy"
     },
     {
       "id": "definition:3b629ffb8650a531099a",
@@ -22640,6 +22856,26 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://raw.githubusercontent.com/dJOS1475/Synology-SRM-Integration/refs/heads/main/drivers/SynologySRMRouter.groovy"
     },
     {
+      "id": "definition:3e042b047a8fd2323a07",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "IKEA Badring Water Leakage Sensor (E2202)",
+          "namespace": "dandanache"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Dan Danache (@dandanache)",
+        "communityUrl": "https://community.hubitat.com/t/release-ikea-zigbee-drivers/123853",
+        "documentationUrl": "https://codeberg.org/dan-danache/hubitat/src/branch/main/ikea-zigbee-drivers/README.md",
+        "id": "hpm:a3f40cb1-ae2d-4a93-9e0c-f831634651c3",
+        "manifestUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/ikea-zigbee-drivers/packageManifest.json",
+        "name": "IKEA Zigbee drivers"
+      },
+      "sourceUrl": "https://codeberg.org/dan-danache/hubitat/raw/tag/ikea-zigbee-drivers_5.8.1/ikea-zigbee-drivers/Ikea_E2202.groovy"
+    },
+    {
       "id": "definition:3e0801915b2bdcbba184",
       "identities": [
         {
@@ -22758,6 +22994,26 @@ window.IDENTITY_INDEX = {
         "name": "Aqualink-Driver"
       },
       "sourceUrl": "https://raw.githubusercontent.com/mikec85/hubitatdrivers/master/aqualink/aqualink-driver-child-temps.groovy"
+    },
+    {
+      "id": "definition:3f257dc2b1cb3697b5e9",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "IKEA Tradfri On/Off Switch (E1743)",
+          "namespace": "dandanache"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Dan Danache (@dandanache)",
+        "communityUrl": "https://community.hubitat.com/t/release-ikea-zigbee-drivers/123853",
+        "documentationUrl": "https://codeberg.org/dan-danache/hubitat/src/branch/main/ikea-zigbee-drivers/README.md",
+        "id": "hpm:a3f40cb1-ae2d-4a93-9e0c-f831634651c3",
+        "manifestUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/ikea-zigbee-drivers/packageManifest.json",
+        "name": "IKEA Zigbee drivers"
+      },
+      "sourceUrl": "https://codeberg.org/dan-danache/hubitat/raw/tag/ikea-zigbee-drivers_5.8.1/ikea-zigbee-drivers/Ikea_E1743.groovy"
     },
     {
       "id": "definition:3f4d9586588d1761454c",
@@ -24120,6 +24376,26 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://raw.githubusercontent.com/bloodtick/Hubitat/main/hubiThingsReplica/devices/replicaDimmer.groovy"
     },
     {
+      "id": "definition:4815782b47927df6c453",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "NodOn Roller Shutter Relay Switch (SIN-4-RS-20)",
+          "namespace": "dandanache"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Dan Danache (@dandanache)",
+        "communityUrl": "https://community.hubitat.com/t/release-nodon-zigbee-drivers/141365",
+        "documentationUrl": "https://codeberg.org/dan-danache/hubitat/src/branch/main/nodon-drivers/README.md",
+        "id": "hpm:8a5cfb88-1fda-4082-978f-fcaa1e680741",
+        "manifestUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/nodon-drivers/packageManifest.json",
+        "name": "Hubitat drivers for NodOn smart devices."
+      },
+      "sourceUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/nodon-drivers/NodOn_SIN-4-RS-20.groovy"
+    },
+    {
       "id": "definition:487296543eb1ef74ee66",
       "identities": [
         {
@@ -25113,6 +25389,26 @@ window.IDENTITY_INDEX = {
         "name": "Somfy ZRTSI"
       },
       "sourceUrl": "https://github.com/augoisms/hubitat/raw/master/somfy-zrtsi/somfy-zrtsi.driver.groovy"
+    },
+    {
+      "id": "definition:4dd1d0547cdac90d83ea",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "EMS-ESP - Gas Burner Component",
+          "namespace": "dandanache"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Dan Danache (@dandanache)",
+        "communityUrl": "https://community.hubitat.com/t/release-ems-esp-gateway/150098",
+        "documentationUrl": "https://codeberg.org/dan-danache/hubitat/src/branch/main/ems-esp-driver/README.md",
+        "id": "hpm:f59b9884-f802-4eff-9aaf-e018e9ee55ed",
+        "manifestUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/ems-esp-driver/packageManifest.json",
+        "name": "EMS-ESP Gateway"
+      },
+      "sourceUrl": "https://codeberg.org/dan-danache/hubitat/raw/tag/ems-esp_1.0.0/ems-esp-driver/component/ems-esp-gasburner.groovy"
     },
     {
       "id": "definition:4dd79499aea011e29966",
@@ -26730,6 +27026,26 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/Drivers/Levoit/LevoitClassic300S.groovy"
     },
     {
+      "id": "definition:57a5a5f4d5ba410878f2",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "Sonos Advanced Preset",
+          "namespace": "dwinks"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Daniel Winks",
+        "communityUrl": null,
+        "documentationUrl": null,
+        "id": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
+        "manifestUrl": "https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json",
+        "name": "Sonos Advanced Controller"
+      },
+      "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.22.1/SonosAdvPreset.groovy"
+    },
+    {
       "id": "definition:57c9e38c20e5ff02df37",
       "identities": [
         {
@@ -26915,6 +27231,26 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://raw.githubusercontent.com/mboisson/Hubitat-Advanced-Broadlink-Remote/main/Advanced_Broadlink_Remote-Device.groovy"
     },
     {
+      "id": "definition:589e55d83b557554d42c",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "IKEA Somrig Shortcut Button (E2213)",
+          "namespace": "dandanache"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Dan Danache (@dandanache)",
+        "communityUrl": "https://community.hubitat.com/t/release-ikea-zigbee-drivers/123853",
+        "documentationUrl": "https://codeberg.org/dan-danache/hubitat/src/branch/main/ikea-zigbee-drivers/README.md",
+        "id": "hpm:a3f40cb1-ae2d-4a93-9e0c-f831634651c3",
+        "manifestUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/ikea-zigbee-drivers/packageManifest.json",
+        "name": "IKEA Zigbee drivers"
+      },
+      "sourceUrl": "https://codeberg.org/dan-danache/hubitat/raw/tag/ikea-zigbee-drivers_5.8.1/ikea-zigbee-drivers/Ikea_E2213.groovy"
+    },
+    {
       "id": "definition:58d3570fd8755609fb6f",
       "identities": [
         {
@@ -26933,6 +27269,26 @@ window.IDENTITY_INDEX = {
         "name": "Amber Electric Integration for Hubitat"
       },
       "sourceUrl": "https://raw.githubusercontent.com/dJOS1475/Amber-Electric---Hubitat-Driver/main/Amber_Driver.groovy"
+    },
+    {
+      "id": "definition:58efba0226f60814cd41",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "IKEA Tretakt Smart Plug (E2204)",
+          "namespace": "dandanache"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Dan Danache (@dandanache)",
+        "communityUrl": "https://community.hubitat.com/t/release-ikea-zigbee-drivers/123853",
+        "documentationUrl": "https://codeberg.org/dan-danache/hubitat/src/branch/main/ikea-zigbee-drivers/README.md",
+        "id": "hpm:a3f40cb1-ae2d-4a93-9e0c-f831634651c3",
+        "manifestUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/ikea-zigbee-drivers/packageManifest.json",
+        "name": "IKEA Zigbee drivers"
+      },
+      "sourceUrl": "https://codeberg.org/dan-danache/hubitat/raw/tag/ikea-zigbee-drivers_5.8.1/ikea-zigbee-drivers/Ikea_E2204.groovy"
     },
     {
       "id": "definition:590ecbec929ae2faa461",
@@ -27175,6 +27531,26 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/solity-doorlock-cloud/drivers/solity-doorlock-cloud.groovy"
     },
     {
+      "id": "definition:5a61efa10a5cd25f0efb",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "Zigbee Map Helper",
+          "namespace": "dandanache"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Dan Danache (@dandanache)",
+        "communityUrl": "https://community.hubitat.com/t/release-zigbee-map-app/133888",
+        "documentationUrl": "https://codeberg.org/dan-danache/hubitat/src/branch/main/zigbee-map-app/README.md",
+        "id": "hpm:46ce50b6-6513-4ae9-b4a3-1d392294b35f",
+        "manifestUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/zigbee-map-app/packageManifest.json",
+        "name": "Zigbee Map"
+      },
+      "sourceUrl": "https://codeberg.org/dan-danache/hubitat/raw/tag/zigbee-map_3.0.5/zigbee-map-app/zigbee-map-helper.groovy"
+    },
+    {
       "id": "definition:5a77f429fd248929982a",
       "identities": [
         {
@@ -27313,6 +27689,26 @@ window.IDENTITY_INDEX = {
         "name": "HubiThings Replica [DEPRECATED]"
       },
       "sourceUrl": "https://raw.githubusercontent.com/bloodtick/Hubitat/main/hubiThingsReplica/devices/replicaSmartThingsHub.groovy"
+    },
+    {
+      "id": "definition:5b25e08565a5a61ccfa8",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "NodOn Multifunction Relay Switch (SIN-4-1-20)",
+          "namespace": "dandanache"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Dan Danache (@dandanache)",
+        "communityUrl": "https://community.hubitat.com/t/release-nodon-zigbee-drivers/141365",
+        "documentationUrl": "https://codeberg.org/dan-danache/hubitat/src/branch/main/nodon-drivers/README.md",
+        "id": "hpm:8a5cfb88-1fda-4082-978f-fcaa1e680741",
+        "manifestUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/nodon-drivers/packageManifest.json",
+        "name": "Hubitat drivers for NodOn smart devices."
+      },
+      "sourceUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/nodon-drivers/NodOn_SIN-4-1-20.groovy"
     },
     {
       "id": "definition:5b2d7a7f9d0551fc981b",
@@ -27638,26 +28034,6 @@ window.IDENTITY_INDEX = {
         "name": "hubitat_SmartHQ"
       },
       "sourceUrl": "https://raw.githubusercontent.com/tomwpublic/hubitat_SmartHQ/main/devices/smartHQ_microwave"
-    },
-    {
-      "id": "definition:5cc825f52c635106d2bb",
-      "identities": [
-        {
-          "basis": "sourceIdentity",
-          "name": "Sonos Advanced Snapshot",
-          "namespace": "dwinks"
-        }
-      ],
-      "kind": "DRIVER",
-      "package": {
-        "author": "Daniel Winks",
-        "communityUrl": null,
-        "documentationUrl": null,
-        "id": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
-        "manifestUrl": "https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json",
-        "name": "Sonos Advanced Controller"
-      },
-      "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.22.0/SonosAdvSnapshot.groovy"
     },
     {
       "id": "definition:5cc9723fffb9c6735feb",
@@ -28083,6 +28459,26 @@ window.IDENTITY_INDEX = {
         "name": "hubitat_myLeviton"
       },
       "sourceUrl": "https://raw.githubusercontent.com/tomwpublic/hubitat_myLeviton/master/myLevitonSwitchDimmer"
+    },
+    {
+      "id": "definition:5f297eab081f92ea21ec",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "IKEA Rodret Dimmer (E2201)",
+          "namespace": "dandanache"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Dan Danache (@dandanache)",
+        "communityUrl": "https://community.hubitat.com/t/release-ikea-zigbee-drivers/123853",
+        "documentationUrl": "https://codeberg.org/dan-danache/hubitat/src/branch/main/ikea-zigbee-drivers/README.md",
+        "id": "hpm:a3f40cb1-ae2d-4a93-9e0c-f831634651c3",
+        "manifestUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/ikea-zigbee-drivers/packageManifest.json",
+        "name": "IKEA Zigbee drivers"
+      },
+      "sourceUrl": "https://codeberg.org/dan-danache/hubitat/raw/tag/ikea-zigbee-drivers_5.8.1/ikea-zigbee-drivers/Ikea_E2201.groovy"
     },
     {
       "id": "definition:5f9cb582dca6260444ff",
@@ -28783,6 +29179,26 @@ window.IDENTITY_INDEX = {
         "name": "Aeotec Water Sensor 6"
       },
       "sourceUrl": "https://raw.githubusercontent.com/syepes/Hubitat/master/Drivers/Aeotec/Aeotec%20Water%20Sensor%206.groovy"
+    },
+    {
+      "id": "definition:6345ba03b98ebe458b34",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "Sonos Advanced Sleep Timer",
+          "namespace": "dwinks"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Daniel Winks",
+        "communityUrl": null,
+        "documentationUrl": null,
+        "id": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
+        "manifestUrl": "https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json",
+        "name": "Sonos Advanced Controller"
+      },
+      "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.22.1/SonosAdvSleepTimer.groovy"
     },
     {
       "id": "definition:63a89283fd5368d478d2",
@@ -29530,26 +29946,6 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/tuya-curtain-motor/drivers/tuya-curtain-motor.groovy"
     },
     {
-      "id": "definition:68af022cb00f4c2219a9",
-      "identities": [
-        {
-          "basis": "sourceIdentity",
-          "name": "Sonos Advanced Player",
-          "namespace": "dwinks"
-        }
-      ],
-      "kind": "DRIVER",
-      "package": {
-        "author": "Daniel Winks",
-        "communityUrl": null,
-        "documentationUrl": null,
-        "id": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
-        "manifestUrl": "https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json",
-        "name": "Sonos Advanced Controller"
-      },
-      "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.22.0/SonosAdvPlayer.groovy"
-    },
-    {
       "id": "definition:68b80815490a68b578dd",
       "identities": [
         {
@@ -29748,6 +30144,26 @@ window.IDENTITY_INDEX = {
         "name": "OwnTracks"
       },
       "sourceUrl": "https://raw.githubusercontent.com/wir3z/hubitat/main/owntracks-hubitat/OwnTracks%20Driver.groovy"
+    },
+    {
+      "id": "definition:6a09d3d5a7fcfe1291a0",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "LGTV Remote",
+          "namespace": "dandanache"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Dan Danache (@dandanache)",
+        "communityUrl": "https://community.hubitat.com/t/release-lgtv-with-webos/148892",
+        "documentationUrl": "https://codeberg.org/dan-danache/hubitat/src/branch/main/lgtv-drivers/README.md",
+        "id": "hpm:832237ca-d029-4c3f-8a4b-9933efd00f21",
+        "manifestUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/lgtv-drivers/packageManifest.json",
+        "name": "LGTV with webOS"
+      },
+      "sourceUrl": "https://codeberg.org/dan-danache/hubitat/raw/tag/lgtv_1.8.3/lgtv-drivers/component/lgtv-remote.groovy"
     },
     {
       "id": "definition:6a1ca34c940f40ece79c",
@@ -30600,6 +31016,26 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://raw.githubusercontent.com/almulder/Hubitat-Drivers/main/Cat%20Litter%20Box/Drivers/Cat%20Litter%20Box%20(Tuya%20Local).groovy"
     },
     {
+      "id": "definition:6e65a172c0a3bfeeda98",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "NodOn Relay Switch with Metering (SIN-4-1-21)",
+          "namespace": "dandanache"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Dan Danache (@dandanache)",
+        "communityUrl": "https://community.hubitat.com/t/release-nodon-zigbee-drivers/141365",
+        "documentationUrl": "https://codeberg.org/dan-danache/hubitat/src/branch/main/nodon-drivers/README.md",
+        "id": "hpm:8a5cfb88-1fda-4082-978f-fcaa1e680741",
+        "manifestUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/nodon-drivers/packageManifest.json",
+        "name": "Hubitat drivers for NodOn smart devices."
+      },
+      "sourceUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/nodon-drivers/NodOn_SIN-4-1-21.groovy"
+    },
+    {
       "id": "definition:6e740647b40da58c8d87",
       "identities": [
         {
@@ -30950,6 +31386,26 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://raw.githubusercontent.com/InovelliUSA/Hubitat/master/Drivers/inovelli-dimmer-red-series-vzw31-sn.src/inovelli-dimmer-red-series-vzw31-sn.groovy"
     },
     {
+      "id": "definition:7111893542f5be742030",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "IKEA Color White Spectrum Light",
+          "namespace": "dandanache"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Dan Danache (@dandanache)",
+        "communityUrl": "https://community.hubitat.com/t/release-ikea-zigbee-drivers/123853",
+        "documentationUrl": "https://codeberg.org/dan-danache/hubitat/src/branch/main/ikea-zigbee-drivers/README.md",
+        "id": "hpm:a3f40cb1-ae2d-4a93-9e0c-f831634651c3",
+        "manifestUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/ikea-zigbee-drivers/packageManifest.json",
+        "name": "IKEA Zigbee drivers"
+      },
+      "sourceUrl": "https://codeberg.org/dan-danache/hubitat/raw/tag/ikea-zigbee-drivers_5.8.1/ikea-zigbee-drivers/Ikea_CWS-Light.groovy"
+    },
+    {
       "id": "definition:712c781e724406d65e31",
       "identities": [
         {
@@ -31053,6 +31509,26 @@ window.IDENTITY_INDEX = {
         "name": "Heatmiser Neostat"
       },
       "sourceUrl": "https://raw.githubusercontent.com/cjcharles0/Hubitat/master/drivers/heatmiser-neostat/heatmiser-neo-plug-dth.groovy"
+    },
+    {
+      "id": "definition:71d76cabb56cb9749f77",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "IKEA Tradfri Signal Repeater (E1746)",
+          "namespace": "dandanache"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Dan Danache (@dandanache)",
+        "communityUrl": "https://community.hubitat.com/t/release-ikea-zigbee-drivers/123853",
+        "documentationUrl": "https://codeberg.org/dan-danache/hubitat/src/branch/main/ikea-zigbee-drivers/README.md",
+        "id": "hpm:a3f40cb1-ae2d-4a93-9e0c-f831634651c3",
+        "manifestUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/ikea-zigbee-drivers/packageManifest.json",
+        "name": "IKEA Zigbee drivers"
+      },
+      "sourceUrl": "https://codeberg.org/dan-danache/hubitat/raw/tag/ikea-zigbee-drivers_5.8.1/ikea-zigbee-drivers/Ikea_E1746.groovy"
     },
     {
       "id": "definition:71fbd9ec685574959d05",
@@ -32800,26 +33276,6 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://raw.githubusercontent.com/dcmeglio/alarmdecoder-smartthings/master/devicetypes/alarmdecoder/alarmdecoder-network-appliance.src/alarmdecoder-network-appliance.groovy"
     },
     {
-      "id": "definition:7eaf14d391d1c90fba76",
-      "identities": [
-        {
-          "basis": "sourceIdentity",
-          "name": "Sonos Advanced Alarm Switch",
-          "namespace": "dwinks"
-        }
-      ],
-      "kind": "DRIVER",
-      "package": {
-        "author": "Daniel Winks",
-        "communityUrl": null,
-        "documentationUrl": null,
-        "id": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
-        "manifestUrl": "https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json",
-        "name": "Sonos Advanced Controller"
-      },
-      "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.22.0/SonosAdvAlarmSwitch.groovy"
-    },
-    {
       "id": "definition:7ef8326c8dfae7e87cc0",
       "identities": [
         {
@@ -33800,26 +34256,6 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://raw.githubusercontent.com/fieldsjm/Hubitat-2/master/WyzeHub/drivers/wyzehub-meshlight-group-driver.groovy"
     },
     {
-      "id": "definition:8696c8422a357770c665",
-      "identities": [
-        {
-          "basis": "sourceIdentity",
-          "name": "Sonos Advanced Alarm Manager",
-          "namespace": "dwinks"
-        }
-      ],
-      "kind": "DRIVER",
-      "package": {
-        "author": "Daniel Winks",
-        "communityUrl": null,
-        "documentationUrl": null,
-        "id": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
-        "manifestUrl": "https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json",
-        "name": "Sonos Advanced Controller"
-      },
-      "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.22.0/SonosAdvAlarmManager.groovy"
-    },
-    {
       "id": "definition:869d2bc7f995e6f82670",
       "identities": [
         {
@@ -34505,6 +34941,26 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://raw.githubusercontent.com/randalln/hubitat-mitsubishi-mqtt/main/src/main/groovy/hubitat-mitsubishi-mqtt.groovy"
     },
     {
+      "id": "definition:8a36445b31508cebd1f5",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "IKEA Styrbar Remote Control N2 (E2002)",
+          "namespace": "dandanache"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Dan Danache (@dandanache)",
+        "communityUrl": "https://community.hubitat.com/t/release-ikea-zigbee-drivers/123853",
+        "documentationUrl": "https://codeberg.org/dan-danache/hubitat/src/branch/main/ikea-zigbee-drivers/README.md",
+        "id": "hpm:a3f40cb1-ae2d-4a93-9e0c-f831634651c3",
+        "manifestUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/ikea-zigbee-drivers/packageManifest.json",
+        "name": "IKEA Zigbee drivers"
+      },
+      "sourceUrl": "https://codeberg.org/dan-danache/hubitat/raw/tag/ikea-zigbee-drivers_5.8.1/ikea-zigbee-drivers/Ikea_E2002.groovy"
+    },
+    {
       "id": "definition:8a6a195cb1e836a661f3",
       "identities": [
         {
@@ -34573,6 +35029,26 @@ window.IDENTITY_INDEX = {
         "name": "AlertMe Drivers from BirdsLikeWires"
       },
       "sourceUrl": "https://raw.githubusercontent.com/birdslikewires/hubitat/main/alertme/drivers/alertme_powerclamp.groovy"
+    },
+    {
+      "id": "definition:8a89575df6acfef1f1cc",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "Sonos Advanced Player",
+          "namespace": "dwinks"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Daniel Winks",
+        "communityUrl": null,
+        "documentationUrl": null,
+        "id": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
+        "manifestUrl": "https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json",
+        "name": "Sonos Advanced Controller"
+      },
+      "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.22.1/SonosAdvPlayer.groovy"
     },
     {
       "id": "definition:8acf4245eb2b10f6a5c6",
@@ -35003,6 +35479,26 @@ window.IDENTITY_INDEX = {
         "name": "iStore Heat Pump"
       },
       "sourceUrl": "https://raw.githubusercontent.com/jc21/hubitat-istore-heat-pump/refs/tags/v1.0.0/drivers/istore-heat-pump.groovy"
+    },
+    {
+      "id": "definition:8d71c0acb48b13b84108",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "Sonos Advanced Favorites",
+          "namespace": "dwinks"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Daniel Winks",
+        "communityUrl": null,
+        "documentationUrl": null,
+        "id": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
+        "manifestUrl": "https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json",
+        "name": "Sonos Advanced Controller"
+      },
+      "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.22.1/SonosAdvFavorites.groovy"
     },
     {
       "id": "definition:8d73da6f3f86395d0f1f",
@@ -36230,6 +36726,26 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://raw.githubusercontent.com/dcmeglio/alarmdecoder-smartthings/master/devicetypes/alarmdecoder/alarmdecoder-virtual-shock-sensor.src/alarmdecoder-virtual-shock-sensor.groovy"
     },
     {
+      "id": "definition:93b5735a7970a044f435",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "IKEA Starkvind Air Purifier (E2006)",
+          "namespace": "dandanache"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Dan Danache (@dandanache)",
+        "communityUrl": "https://community.hubitat.com/t/release-ikea-zigbee-drivers/123853",
+        "documentationUrl": "https://codeberg.org/dan-danache/hubitat/src/branch/main/ikea-zigbee-drivers/README.md",
+        "id": "hpm:a3f40cb1-ae2d-4a93-9e0c-f831634651c3",
+        "manifestUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/ikea-zigbee-drivers/packageManifest.json",
+        "name": "IKEA Zigbee drivers"
+      },
+      "sourceUrl": "https://codeberg.org/dan-danache/hubitat/raw/tag/ikea-zigbee-drivers_5.8.1/ikea-zigbee-drivers/Ikea_E2006.groovy"
+    },
+    {
       "id": "definition:93d7bddcdd25d65d2ba0",
       "identities": [
         {
@@ -36520,26 +37036,6 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://github.com/Mavrrick/Hubitat-by-Mavrrick/raw/main/Govee/v2/Mavrrick.Goveev2ColorLightsDriver.groovy"
     },
     {
-      "id": "definition:959feecc7089bec21658",
-      "identities": [
-        {
-          "basis": "sourceIdentity",
-          "name": "Sonos Advanced Battery Status",
-          "namespace": "dwinks"
-        }
-      ],
-      "kind": "DRIVER",
-      "package": {
-        "author": "Daniel Winks",
-        "communityUrl": null,
-        "documentationUrl": null,
-        "id": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
-        "manifestUrl": "https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json",
-        "name": "Sonos Advanced Controller"
-      },
-      "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.22.0/SonosAdvBatteryStats.groovy"
-    },
-    {
       "id": "definition:95ab3f9120d476d13e04",
       "identities": [
         {
@@ -36745,6 +37241,26 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/HADBgenericComponentPowerMeter.groovy"
     },
     {
+      "id": "definition:96c61d1a43efb59823e7",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "Sonos Advanced Group",
+          "namespace": "dwinks"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Daniel Winks",
+        "communityUrl": null,
+        "documentationUrl": null,
+        "id": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
+        "manifestUrl": "https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json",
+        "name": "Sonos Advanced Controller"
+      },
+      "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.22.1/SonosAdvGroup.groovy"
+    },
+    {
       "id": "definition:96d355cfd649c880d501",
       "identities": [
         {
@@ -36783,26 +37299,6 @@ window.IDENTITY_INDEX = {
         "name": "FFL"
       },
       "sourceUrl": "https://raw.githubusercontent.com/lnjustin/FFL/refs/heads/main/FFL%20Parent%20Device.groovy"
-    },
-    {
-      "id": "definition:96f1f02e752f8a966183",
-      "identities": [
-        {
-          "basis": "sourceIdentity",
-          "name": "Sonos Advanced Queue",
-          "namespace": "dwinks"
-        }
-      ],
-      "kind": "DRIVER",
-      "package": {
-        "author": "Daniel Winks",
-        "communityUrl": null,
-        "documentationUrl": null,
-        "id": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
-        "manifestUrl": "https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json",
-        "name": "Sonos Advanced Controller"
-      },
-      "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.22.0/SonosAdvQueue.groovy"
     },
     {
       "id": "definition:9752b7eea8e0c9a8a4eb",
@@ -37118,6 +37614,26 @@ window.IDENTITY_INDEX = {
         "name": "Govee Integration v2"
       },
       "sourceUrl": "https://github.com/Mavrrick/Hubitat-by-Mavrrick/raw/main/Govee/v2/Mavrrick.Goveev2ColorLights5Driver.groovy"
+    },
+    {
+      "id": "definition:999e8ebad207333a365f",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "IKEA Tradfri Shortcut Button (E1812)",
+          "namespace": "dandanache"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Dan Danache (@dandanache)",
+        "communityUrl": "https://community.hubitat.com/t/release-ikea-zigbee-drivers/123853",
+        "documentationUrl": "https://codeberg.org/dan-danache/hubitat/src/branch/main/ikea-zigbee-drivers/README.md",
+        "id": "hpm:a3f40cb1-ae2d-4a93-9e0c-f831634651c3",
+        "manifestUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/ikea-zigbee-drivers/packageManifest.json",
+        "name": "IKEA Zigbee drivers"
+      },
+      "sourceUrl": "https://codeberg.org/dan-danache/hubitat/raw/tag/ikea-zigbee-drivers_5.8.1/ikea-zigbee-drivers/Ikea_E1812.groovy"
     },
     {
       "id": "definition:99c5493bf871288ad211",
@@ -37585,6 +38101,26 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://raw.githubusercontent.com/heatvent/hubitat-drivers/main/Drivers/GE-Jasco-Enbrighten-Switch-Multi/GE-Jasco-Enbrighten-Switch-Multi.groovy"
     },
     {
+      "id": "definition:9d947cc437cc28e4e1d0",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "Sonos Advanced Secondaries",
+          "namespace": "dwinks"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Daniel Winks",
+        "communityUrl": null,
+        "documentationUrl": null,
+        "id": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
+        "manifestUrl": "https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json",
+        "name": "Sonos Advanced Controller"
+      },
+      "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.22.1/SonosAdvSecondaries.groovy"
+    },
+    {
       "id": "definition:9dd3c6d6ca528687bf07",
       "identities": [
         {
@@ -37643,6 +38179,26 @@ window.IDENTITY_INDEX = {
         "name": "Schwaiger Temperature Sensor"
       },
       "sourceUrl": "https://raw.githubusercontent.com/syepes/Hubitat/master/Drivers/Schwaiger/Schwaiger%20Temperature%20Sensor.groovy"
+    },
+    {
+      "id": "definition:9e2216ad8be0446f28e9",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "IKEA Askvader On/Off Switch (E1836)",
+          "namespace": "dandanache"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Dan Danache (@dandanache)",
+        "communityUrl": "https://community.hubitat.com/t/release-ikea-zigbee-drivers/123853",
+        "documentationUrl": "https://codeberg.org/dan-danache/hubitat/src/branch/main/ikea-zigbee-drivers/README.md",
+        "id": "hpm:a3f40cb1-ae2d-4a93-9e0c-f831634651c3",
+        "manifestUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/ikea-zigbee-drivers/packageManifest.json",
+        "name": "IKEA Zigbee drivers"
+      },
+      "sourceUrl": "https://codeberg.org/dan-danache/hubitat/raw/tag/ikea-zigbee-drivers_5.8.1/ikea-zigbee-drivers/Ikea_E1836.groovy"
     },
     {
       "id": "definition:9e27dac7b73569b91697",
@@ -38048,6 +38604,26 @@ window.IDENTITY_INDEX = {
         "name": "Tasmota for Hubitat Elevation"
       },
       "sourceUrl": "https://raw.githubusercontent.com/markus-li/Hubitat/release/drivers/expanded/tasmota-universal-metering-dimmer-child-expanded.groovy"
+    },
+    {
+      "id": "definition:a0877b326db9029d74ed",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "IKEA Vindstyrka Air Quality Sensor (E2112)",
+          "namespace": "dandanache"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Dan Danache (@dandanache)",
+        "communityUrl": "https://community.hubitat.com/t/release-ikea-zigbee-drivers/123853",
+        "documentationUrl": "https://codeberg.org/dan-danache/hubitat/src/branch/main/ikea-zigbee-drivers/README.md",
+        "id": "hpm:a3f40cb1-ae2d-4a93-9e0c-f831634651c3",
+        "manifestUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/ikea-zigbee-drivers/packageManifest.json",
+        "name": "IKEA Zigbee drivers"
+      },
+      "sourceUrl": "https://codeberg.org/dan-danache/hubitat/raw/tag/ikea-zigbee-drivers_5.8.1/ikea-zigbee-drivers/Ikea_E2112.groovy"
     },
     {
       "id": "definition:a0be32e24345d93dc794",
@@ -38563,6 +39139,26 @@ window.IDENTITY_INDEX = {
         "name": "SmartHQ GE Appliances Integration"
       },
       "sourceUrl": "https://raw.githubusercontent.com/craigde/hubitat-SmartHQ/main/devices/smartHQ_hood"
+    },
+    {
+      "id": "definition:a340b33fa09aed142a0c",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "Dashboard Widgets",
+          "namespace": "dandanache"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Dan Danache (@agamemnon.dandanache)",
+        "communityUrl": "https://community.hubitat.com/t/zigbee-visual-render-for-getchildandrouteinfo/119074",
+        "documentationUrl": "https://codeberg.org/dan-danache/hubitat/src/branch/main/dashboard-widgets-driver/README.md",
+        "id": "hpm:4e07f242-914a-41c3-914d-3aba4fcc4540",
+        "manifestUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/dashboard-widgets-driver/packageManifest.json",
+        "name": "Dashboard Widgets"
+      },
+      "sourceUrl": "https://codeberg.org/dan-danache/hubitat/raw/tag/dashboard-widgets-driver_1.5.0/dashboard-widgets-driver/dashboard-widgets.groovy"
     },
     {
       "id": "definition:a3568cedddbed5349f29",
@@ -39243,26 +39839,6 @@ window.IDENTITY_INDEX = {
         "name": "August Home"
       },
       "sourceUrl": "https://raw.githubusercontent.com/thecloudtaylor/hubitat-augustlock/v0.2.4-beta1/drivers/august_lock_doorsense.groovy"
-    },
-    {
-      "id": "definition:a7f1b8682e84b82ac084",
-      "identities": [
-        {
-          "basis": "sourceIdentity",
-          "name": "Sonos Advanced Secondaries",
-          "namespace": "dwinks"
-        }
-      ],
-      "kind": "DRIVER",
-      "package": {
-        "author": "Daniel Winks",
-        "communityUrl": null,
-        "documentationUrl": null,
-        "id": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
-        "manifestUrl": "https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json",
-        "name": "Sonos Advanced Controller"
-      },
-      "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.22.0/SonosAdvSecondaries.groovy"
     },
     {
       "id": "definition:a80c872b90416ad87573",
@@ -41515,6 +42091,26 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://raw.githubusercontent.com/rbyrbt/Hubitat/main/LennoxiComfort/drivers/lennox-icomfort-driver.groovy"
     },
     {
+      "id": "definition:b41e2f5d78b82658eeac",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "NodOn Pilot Wire Heating Module (SIN-4-FP-21)",
+          "namespace": "dandanache"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Dan Danache (@dandanache)",
+        "communityUrl": "https://community.hubitat.com/t/release-nodon-zigbee-drivers/141365",
+        "documentationUrl": "https://codeberg.org/dan-danache/hubitat/src/branch/main/nodon-drivers/README.md",
+        "id": "hpm:8a5cfb88-1fda-4082-978f-fcaa1e680741",
+        "manifestUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/nodon-drivers/packageManifest.json",
+        "name": "Hubitat drivers for NodOn smart devices."
+      },
+      "sourceUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/nodon-drivers/NodOn_SIN-4-FP-21.groovy"
+    },
+    {
       "id": "definition:b431cb47ebe68fbe5212",
       "identities": [
         {
@@ -42655,6 +43251,26 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://raw.githubusercontent.com/rob121/hubitat/master/drivers/airfoil/AirfoilSpeaker.groovy"
     },
     {
+      "id": "definition:bae3ea21c1f9ceaa089c",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "IKEA Tradfri Motion Sensor (E1745)",
+          "namespace": "dandanache"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Dan Danache (@dandanache)",
+        "communityUrl": "https://community.hubitat.com/t/release-ikea-zigbee-drivers/123853",
+        "documentationUrl": "https://codeberg.org/dan-danache/hubitat/src/branch/main/ikea-zigbee-drivers/README.md",
+        "id": "hpm:a3f40cb1-ae2d-4a93-9e0c-f831634651c3",
+        "manifestUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/ikea-zigbee-drivers/packageManifest.json",
+        "name": "IKEA Zigbee drivers"
+      },
+      "sourceUrl": "https://codeberg.org/dan-danache/hubitat/raw/tag/ikea-zigbee-drivers_5.8.1/ikea-zigbee-drivers/Ikea_E1745.groovy"
+    },
+    {
       "id": "definition:baf03d8a88707cccaed6",
       "identities": [
         {
@@ -43590,6 +44206,26 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://raw.githubusercontent.com/JoKneeMo/hubitat/main/adguardhome/drivers/AdGuardHome_Server.groovy"
     },
     {
+      "id": "definition:c0e7c31fbf9afdc081c6",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "Sonos Advanced Snapshot",
+          "namespace": "dwinks"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Daniel Winks",
+        "communityUrl": null,
+        "documentationUrl": null,
+        "id": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
+        "manifestUrl": "https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json",
+        "name": "Sonos Advanced Controller"
+      },
+      "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.22.1/SonosAdvSnapshot.groovy"
+    },
+    {
       "id": "definition:c0e961bec4c1d9588d84",
       "identities": [
         {
@@ -43853,6 +44489,26 @@ window.IDENTITY_INDEX = {
         "name": "YoLink Devices"
       },
       "sourceUrl": "https://raw.githubusercontent.com/srbarcus/YoLink/master/SpeakerHub_Device.groovy"
+    },
+    {
+      "id": "definition:c27a44e14267bc63fabf",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "Sonos Advanced Playlist",
+          "namespace": "dwinks"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Daniel Winks",
+        "communityUrl": null,
+        "documentationUrl": null,
+        "id": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
+        "manifestUrl": "https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json",
+        "name": "Sonos Advanced Controller"
+      },
+      "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.22.1/SonosAdvPlaylist.groovy"
     },
     {
       "id": "definition:c27f813949b3eef4f983",
@@ -45370,6 +46026,26 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://raw.githubusercontent.com/tomwpublic/hubitat_switchbot/main/switchbotIRDevice"
     },
     {
+      "id": "definition:ca6a2776edfffa657648",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "Sonos Advanced Queue",
+          "namespace": "dwinks"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Daniel Winks",
+        "communityUrl": null,
+        "documentationUrl": null,
+        "id": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
+        "manifestUrl": "https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json",
+        "name": "Sonos Advanced Controller"
+      },
+      "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.22.1/SonosAdvQueue.groovy"
+    },
+    {
       "id": "definition:cab2b2f1f347b2dc3e0f",
       "identities": [
         {
@@ -46385,6 +47061,46 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://raw.githubusercontent.com/ajardolino3/hubitat-ble-gateway/main/ble-beacon.groovy"
     },
     {
+      "id": "definition:d05dadff9e995817d7f0",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "NodOn Component Relay Switch",
+          "namespace": "dandanache"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Dan Danache (@dandanache)",
+        "communityUrl": "https://community.hubitat.com/t/release-nodon-zigbee-drivers/141365",
+        "documentationUrl": "https://codeberg.org/dan-danache/hubitat/src/branch/main/nodon-drivers/README.md",
+        "id": "hpm:8a5cfb88-1fda-4082-978f-fcaa1e680741",
+        "manifestUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/nodon-drivers/packageManifest.json",
+        "name": "Hubitat drivers for NodOn smart devices."
+      },
+      "sourceUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/nodon-drivers/component/NodOn_ComponentRelaySwitch.groovy"
+    },
+    {
+      "id": "definition:d0871e7103dcf00686e6",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "EMS-ESP - Hot Water Component",
+          "namespace": "dandanache"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Dan Danache (@dandanache)",
+        "communityUrl": "https://community.hubitat.com/t/release-ems-esp-gateway/150098",
+        "documentationUrl": "https://codeberg.org/dan-danache/hubitat/src/branch/main/ems-esp-driver/README.md",
+        "id": "hpm:f59b9884-f802-4eff-9aaf-e018e9ee55ed",
+        "manifestUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/ems-esp-driver/packageManifest.json",
+        "name": "EMS-ESP Gateway"
+      },
+      "sourceUrl": "https://codeberg.org/dan-danache/hubitat/raw/tag/ems-esp_1.0.0/ems-esp-driver/component/ems-esp-hotwater.groovy"
+    },
+    {
       "id": "definition:d0965970401430575a83",
       "identities": [
         {
@@ -46463,6 +47179,26 @@ window.IDENTITY_INDEX = {
         "name": "Air Gradient Universal driver"
       },
       "sourceUrl": "https://raw.githubusercontent.com/Mavrrick/Hubitat-by-Mavrrick/main/AirGradient/AirGradientUniversalDriver.Groovy"
+    },
+    {
+      "id": "definition:d0e96e1a1fc346774477",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "IKEA Inspelning Smart Plug (E2206)",
+          "namespace": "dandanache"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Dan Danache (@dandanache)",
+        "communityUrl": "https://community.hubitat.com/t/release-ikea-zigbee-drivers/123853",
+        "documentationUrl": "https://codeberg.org/dan-danache/hubitat/src/branch/main/ikea-zigbee-drivers/README.md",
+        "id": "hpm:a3f40cb1-ae2d-4a93-9e0c-f831634651c3",
+        "manifestUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/ikea-zigbee-drivers/packageManifest.json",
+        "name": "IKEA Zigbee drivers"
+      },
+      "sourceUrl": "https://codeberg.org/dan-danache/hubitat/raw/tag/ikea-zigbee-drivers_5.8.1/ikea-zigbee-drivers/Ikea_E2206.groovy"
     },
     {
       "id": "definition:d107d790f8cfaf16bd6a",
@@ -46703,26 +47439,6 @@ window.IDENTITY_INDEX = {
         "name": "AlertMe Drivers from BirdsLikeWires"
       },
       "sourceUrl": "https://raw.githubusercontent.com/birdslikewires/hubitat/main/alertme/drivers/alertme_contact.groovy"
-    },
-    {
-      "id": "definition:d2181c226c1886d12d1d",
-      "identities": [
-        {
-          "basis": "sourceIdentity",
-          "name": "Sonos Advanced Favorites",
-          "namespace": "dwinks"
-        }
-      ],
-      "kind": "DRIVER",
-      "package": {
-        "author": "Daniel Winks",
-        "communityUrl": null,
-        "documentationUrl": null,
-        "id": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
-        "manifestUrl": "https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json",
-        "name": "Sonos Advanced Controller"
-      },
-      "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.22.0/SonosAdvFavorites.groovy"
     },
     {
       "id": "definition:d22df7ef4e37e3f044dd",
@@ -47458,6 +48174,26 @@ window.IDENTITY_INDEX = {
         "name": "Ring Integration"
       },
       "sourceUrl": "https://raw.githubusercontent.com/thaeropath/Hubitat_Ring_Integration/main/hubitat/drivers/RingSmartLight.groovy"
+    },
+    {
+      "id": "definition:d725d7c3e6eb2ba9e369",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "EMS-ESP - Heating Component",
+          "namespace": "dandanache"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Dan Danache (@dandanache)",
+        "communityUrl": "https://community.hubitat.com/t/release-ems-esp-gateway/150098",
+        "documentationUrl": "https://codeberg.org/dan-danache/hubitat/src/branch/main/ems-esp-driver/README.md",
+        "id": "hpm:f59b9884-f802-4eff-9aaf-e018e9ee55ed",
+        "manifestUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/ems-esp-driver/packageManifest.json",
+        "name": "EMS-ESP Gateway"
+      },
+      "sourceUrl": "https://codeberg.org/dan-danache/hubitat/raw/tag/ems-esp_1.0.0/ems-esp-driver/component/ems-esp-heating.groovy"
     },
     {
       "id": "definition:d72b9b07f4c1081852af",
@@ -48785,6 +49521,26 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://raw.githubusercontent.com/tomwpublic/hubitat_unifiEvents/main/unifiClient"
     },
     {
+      "id": "definition:dee0301d13153c6a8bb9",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "Sonos Advanced Alarm Switch",
+          "namespace": "dwinks"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Daniel Winks",
+        "communityUrl": null,
+        "documentationUrl": null,
+        "id": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
+        "manifestUrl": "https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json",
+        "name": "Sonos Advanced Controller"
+      },
+      "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.22.1/SonosAdvAlarmSwitch.groovy"
+    },
+    {
       "id": "definition:dee8c2c342003e6e30eb",
       "identities": [
         {
@@ -49450,6 +50206,26 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://raw.githubusercontent.com/apwelsh/hubitat/master/hue/device/advanced-hue-bridge.groovy"
     },
     {
+      "id": "definition:e38f549463ca04443a53",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "Sonos Advanced Alarm Manager",
+          "namespace": "dwinks"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Daniel Winks",
+        "communityUrl": null,
+        "documentationUrl": null,
+        "id": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
+        "manifestUrl": "https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json",
+        "name": "Sonos Advanced Controller"
+      },
+      "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.22.1/SonosAdvAlarmManager.groovy"
+    },
+    {
       "id": "definition:e38fc40c0493dc8998a5",
       "identities": [
         {
@@ -49508,26 +50284,6 @@ window.IDENTITY_INDEX = {
         "name": "Philips Hue Zigbee Drivers"
       },
       "sourceUrl": "https://raw.githubusercontent.com/bradsjm/hubitat-public/main/PhilipsHue/Philips-Hue-Zigbee-Bulb-White.groovy"
-    },
-    {
-      "id": "definition:e407160b32f16ca18a0e",
-      "identities": [
-        {
-          "basis": "sourceIdentity",
-          "name": "Sonos Advanced Group",
-          "namespace": "dwinks"
-        }
-      ],
-      "kind": "DRIVER",
-      "package": {
-        "author": "Daniel Winks",
-        "communityUrl": null,
-        "documentationUrl": null,
-        "id": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
-        "manifestUrl": "https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json",
-        "name": "Sonos Advanced Controller"
-      },
-      "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.22.0/SonosAdvGroup.groovy"
     },
     {
       "id": "definition:e413bb20fdbedd85f955",
@@ -50073,6 +50829,26 @@ window.IDENTITY_INDEX = {
         "name": "Miscellaneous Drivers"
       },
       "sourceUrl": "https://raw.githubusercontent.com/ardichoke/Hubitat/main/Drivers/Everspring-AN186.groovy"
+    },
+    {
+      "id": "definition:e6f2e540aecf6d0e745d",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "IKEA Tradfri Open/Close Remote (E1766)",
+          "namespace": "dandanache"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Dan Danache (@dandanache)",
+        "communityUrl": "https://community.hubitat.com/t/release-ikea-zigbee-drivers/123853",
+        "documentationUrl": "https://codeberg.org/dan-danache/hubitat/src/branch/main/ikea-zigbee-drivers/README.md",
+        "id": "hpm:a3f40cb1-ae2d-4a93-9e0c-f831634651c3",
+        "manifestUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/ikea-zigbee-drivers/packageManifest.json",
+        "name": "IKEA Zigbee drivers"
+      },
+      "sourceUrl": "https://codeberg.org/dan-danache/hubitat/raw/tag/ikea-zigbee-drivers_5.8.1/ikea-zigbee-drivers/Ikea_E1766.groovy"
     },
     {
       "id": "definition:e70917a40abfdcd6725a",
@@ -50820,6 +51596,26 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://raw.githubusercontent.com/HubitatCommunity/Weather-Display-With-OWM-Alerts-Forecast-Driver/master/Weather-Display%20With%20OWM-Alerts%20Forecast%20Driver.groovy"
     },
     {
+      "id": "definition:ead189fbf93f69ad953b",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "IKEA Tradfri Remote Control (E1810)",
+          "namespace": "dandanache"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Dan Danache (@dandanache)",
+        "communityUrl": "https://community.hubitat.com/t/release-ikea-zigbee-drivers/123853",
+        "documentationUrl": "https://codeberg.org/dan-danache/hubitat/src/branch/main/ikea-zigbee-drivers/README.md",
+        "id": "hpm:a3f40cb1-ae2d-4a93-9e0c-f831634651c3",
+        "manifestUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/ikea-zigbee-drivers/packageManifest.json",
+        "name": "IKEA Zigbee drivers"
+      },
+      "sourceUrl": "https://codeberg.org/dan-danache/hubitat/raw/tag/ikea-zigbee-drivers_5.8.1/ikea-zigbee-drivers/Ikea_E1810.groovy"
+    },
+    {
       "id": "definition:eafb04539e5220065936",
       "identities": [
         {
@@ -50883,6 +51679,26 @@ window.IDENTITY_INDEX = {
         "name": "Unified Thermostat"
       },
       "sourceUrl": "https://raw.githubusercontent.com/sburke781/hubitat/master/UnifiedThermostat/UnifiedThermostatUnitChild_Driver.groovy"
+    },
+    {
+      "id": "definition:eb1a664ef0f5155e9eab",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "IKEA White Spectrum Light",
+          "namespace": "dandanache"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Dan Danache (@dandanache)",
+        "communityUrl": "https://community.hubitat.com/t/release-ikea-zigbee-drivers/123853",
+        "documentationUrl": "https://codeberg.org/dan-danache/hubitat/src/branch/main/ikea-zigbee-drivers/README.md",
+        "id": "hpm:a3f40cb1-ae2d-4a93-9e0c-f831634651c3",
+        "manifestUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/ikea-zigbee-drivers/packageManifest.json",
+        "name": "IKEA Zigbee drivers"
+      },
+      "sourceUrl": "https://codeberg.org/dan-danache/hubitat/raw/tag/ikea-zigbee-drivers_5.8.1/ikea-zigbee-drivers/Ikea_WS-Light.groovy"
     },
     {
       "id": "definition:eb545b3b34c2a89b9fc0",
@@ -51005,6 +51821,26 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://raw.githubusercontent.com/dJOS1475/Hubitat_Netatmo/main/Netatmo_BaseStation_Driver.groovy"
     },
     {
+      "id": "definition:ed663e462097f015c1f0",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "IKEA Dimmable Light",
+          "namespace": "dandanache"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Dan Danache (@dandanache)",
+        "communityUrl": "https://community.hubitat.com/t/release-ikea-zigbee-drivers/123853",
+        "documentationUrl": "https://codeberg.org/dan-danache/hubitat/src/branch/main/ikea-zigbee-drivers/README.md",
+        "id": "hpm:a3f40cb1-ae2d-4a93-9e0c-f831634651c3",
+        "manifestUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/ikea-zigbee-drivers/packageManifest.json",
+        "name": "IKEA Zigbee drivers"
+      },
+      "sourceUrl": "https://codeberg.org/dan-danache/hubitat/raw/tag/ikea-zigbee-drivers_5.8.1/ikea-zigbee-drivers/Ikea_DIM-Light.groovy"
+    },
+    {
       "id": "definition:ed9044b3a18227dcf5a4",
       "identities": [
         {
@@ -51088,26 +51924,6 @@ window.IDENTITY_INDEX = {
         "name": "Home Assistant Device Bridge"
       },
       "sourceUrl": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/HADBgenericComponentText.groovy"
-    },
-    {
-      "id": "definition:ee6a7f4fdc64af3ec367",
-      "identities": [
-        {
-          "basis": "sourceIdentity",
-          "name": "Sonos Advanced Playlist",
-          "namespace": "dwinks"
-        }
-      ],
-      "kind": "DRIVER",
-      "package": {
-        "author": "Daniel Winks",
-        "communityUrl": null,
-        "documentationUrl": null,
-        "id": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
-        "manifestUrl": "https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json",
-        "name": "Sonos Advanced Controller"
-      },
-      "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.22.0/SonosAdvPlaylist.groovy"
     },
     {
       "id": "definition:eea34cbecf44339a59b7",
@@ -51230,6 +52046,46 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://raw.githubusercontent.com/WBEVAN/TESmartController/main/hubitat/TESmart-Controller.groovy"
     },
     {
+      "id": "definition:ef4f46a6ae353f42c60c",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "IKEA Vallhorn Motion Sensor (E2134)",
+          "namespace": "dandanache"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Dan Danache (@dandanache)",
+        "communityUrl": "https://community.hubitat.com/t/release-ikea-zigbee-drivers/123853",
+        "documentationUrl": "https://codeberg.org/dan-danache/hubitat/src/branch/main/ikea-zigbee-drivers/README.md",
+        "id": "hpm:a3f40cb1-ae2d-4a93-9e0c-f831634651c3",
+        "manifestUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/ikea-zigbee-drivers/packageManifest.json",
+        "name": "IKEA Zigbee drivers"
+      },
+      "sourceUrl": "https://codeberg.org/dan-danache/hubitat/raw/tag/ikea-zigbee-drivers_5.8.1/ikea-zigbee-drivers/Ikea_E2134.groovy"
+    },
+    {
+      "id": "definition:ef5d15eab93c1e3ca1d8",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "NodOn Lighting Relay Switch (SIN-4-2-20)",
+          "namespace": "dandanache"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Dan Danache (@dandanache)",
+        "communityUrl": "https://community.hubitat.com/t/release-nodon-zigbee-drivers/141365",
+        "documentationUrl": "https://codeberg.org/dan-danache/hubitat/src/branch/main/nodon-drivers/README.md",
+        "id": "hpm:8a5cfb88-1fda-4082-978f-fcaa1e680741",
+        "manifestUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/nodon-drivers/packageManifest.json",
+        "name": "Hubitat drivers for NodOn smart devices."
+      },
+      "sourceUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/nodon-drivers/NodOn_SIN-4-2-20.groovy"
+    },
+    {
       "id": "definition:ef63d0c4f68a40f8f69d",
       "identities": [
         {
@@ -51308,6 +52164,26 @@ window.IDENTITY_INDEX = {
         "name": "Xiaomi Mijia Smart Light Sensor (Zigbee 3.0)"
       },
       "sourceUrl": "https://raw.githubusercontent.com/markus-li/Hubitat/release/drivers/expanded/zigbee-xiaomi-mijia-smart-light-sensor-expanded.groovy"
+    },
+    {
+      "id": "definition:f0b76ece4d9d498a86fa",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "IKEA Tradfri Control Outlet (E1603)",
+          "namespace": "dandanache"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Dan Danache (@dandanache)",
+        "communityUrl": "https://community.hubitat.com/t/release-ikea-zigbee-drivers/123853",
+        "documentationUrl": "https://codeberg.org/dan-danache/hubitat/src/branch/main/ikea-zigbee-drivers/README.md",
+        "id": "hpm:a3f40cb1-ae2d-4a93-9e0c-f831634651c3",
+        "manifestUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/ikea-zigbee-drivers/packageManifest.json",
+        "name": "IKEA Zigbee drivers"
+      },
+      "sourceUrl": "https://codeberg.org/dan-danache/hubitat/raw/tag/ikea-zigbee-drivers_5.8.1/ikea-zigbee-drivers/Ikea_E1603.groovy"
     },
     {
       "id": "definition:f0d3566467d51ce62eec",
@@ -51645,6 +52521,26 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://raw.githubusercontent.com/DarwinsDen/Demand-Manager/master/devicetypes/darwinsden/demand-manager-dashboard.src/demand-manager-dashboard.groovy"
     },
     {
+      "id": "definition:f2e271bdd3fb15568cb1",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "IKEA Parasoll Door/Window Sensor (E2013)",
+          "namespace": "dandanache"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Dan Danache (@dandanache)",
+        "communityUrl": "https://community.hubitat.com/t/release-ikea-zigbee-drivers/123853",
+        "documentationUrl": "https://codeberg.org/dan-danache/hubitat/src/branch/main/ikea-zigbee-drivers/README.md",
+        "id": "hpm:a3f40cb1-ae2d-4a93-9e0c-f831634651c3",
+        "manifestUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/ikea-zigbee-drivers/packageManifest.json",
+        "name": "IKEA Zigbee drivers"
+      },
+      "sourceUrl": "https://codeberg.org/dan-danache/hubitat/raw/tag/ikea-zigbee-drivers_5.8.1/ikea-zigbee-drivers/Ikea_E2013.groovy"
+    },
+    {
       "id": "definition:f305ace1d5495453fcb7",
       "identities": [
         {
@@ -51708,26 +52604,6 @@ window.IDENTITY_INDEX = {
         "name": "Shelly Webhook/Websocket Drivers"
       },
       "sourceUrl": "https://github.com/ShellyUSA/Hubitat-Drivers/releases/download/v2.17.8/Shelly3EM-v2.17.8.groovy"
-    },
-    {
-      "id": "definition:f386ca0dfb2ce9e16359",
-      "identities": [
-        {
-          "basis": "sourceIdentity",
-          "name": "Sonos Advanced Sleep Timer",
-          "namespace": "dwinks"
-        }
-      ],
-      "kind": "DRIVER",
-      "package": {
-        "author": "Daniel Winks",
-        "communityUrl": null,
-        "documentationUrl": null,
-        "id": "hpm:6cad9e9c-4b0b-423b-b0e1-1c5a3c0d1196",
-        "manifestUrl": "https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json",
-        "name": "Sonos Advanced Controller"
-      },
-      "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.22.0/SonosAdvSleepTimer.groovy"
     },
     {
       "id": "definition:f39575d68ef0620b7cc0",
@@ -53563,5 +54439,5 @@ window.IDENTITY_INDEX = {
     "uploadsHubInventory": false
   },
   "schemaVersion": "1.0",
-  "snapshotGenerated": "2026-12-28T07:02:16Z"
+  "snapshotGenerated": "2026-12-29T07:28:29Z"
 };
