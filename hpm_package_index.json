@@ -66,7 +66,7 @@
       "url": "https://raw.githubusercontent.com/lgkahn/hubitat/master/stg814v4.groovey"
     }
   ],
-  "packageCount": 1043,
+  "packageCount": 1048,
   "packages": [
     {
       "apps": [],
@@ -29056,6 +29056,271 @@
     {
       "apps": [
         {
+          "definitionLine": 196,
+          "definitionName": "${appName()}",
+          "definitionNamespace": "schwark",
+          "manifestName": "Schlage WiFi Locks",
+          "manifestNamespace": "schwark",
+          "observations": [
+            {
+              "evidence": "* Forked from https://github.com/schwark/hubitat-schlage (MIT License, see LICENSE)",
+              "line": 5,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "github.com",
+                "scheme": "https",
+                "url": "https://github.com/schwark/hubitat-schlage"
+              }
+            },
+            {
+              "evidence": "* and maintained in https://github.com/bdwilson/hubitat/tree/master/Schlage",
+              "line": 6,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "github.com",
+                "scheme": "https",
+                "url": "https://github.com/bdwilson/hubitat/tree/master/Schlage"
+              }
+            },
+            {
+              "evidence": "* (https://github.com/dknowles2/pyschlage, Apache-2.0).",
+              "line": 46,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "github.com",
+                "scheme": "https",
+                "url": "https://github.com/dknowles2/pyschlage"
+              }
+            },
+            {
+              "evidence": "// https://github.com/aws/amazon-cognito-identity-js/blob/master/src/AuthenticationHelper.js#L22",
+              "line": 67,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "github.com",
+                "scheme": "https",
+                "url": "https://github.com/aws/amazon-cognito-identity-js/blob/master/src/AuthenticationHelper.js#L22"
+              }
+            },
+            {
+              "evidence": "// https://github.com/aws/amazon-cognito-identity-js/blob/master/src/AuthenticationHelper.js#L49",
+              "line": 76,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "github.com",
+                "scheme": "https",
+                "url": "https://github.com/aws/amazon-cognito-identity-js/blob/master/src/AuthenticationHelper.js#L49"
+              }
+            },
+            {
+              "evidence": "def BASE_URI() { 'https://api.allegion.yonomi.cloud/v1' }",
+              "line": 82,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "api.allegion.yonomi.cloud",
+                "scheme": "https",
+                "url": "https://api.allegion.yonomi.cloud/v1"
+              }
+            },
+            {
+              "evidence": "iconUrl: \"https://play-lh.googleusercontent.com/7IH82e5JiqI2_a9oWndaDyBETXtV45a-QhW_0f-ekADl6W2A3Q0u_vEWQHfQF0D-Flg=w600-h300-pc0xffffff-pd\",",
+              "line": 202,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "play-lh.googleusercontent.com",
+                "scheme": "https",
+                "url": "https://play-lh.googleusercontent.com/7IH82e5JiqI2_a9oWndaDyBETXtV45a-QhW_0f-ekADl6W2A3Q0u_vEWQHfQF0D-Flg=w600-h300-pc0xffffff-pd"
+              }
+            },
+            {
+              "evidence": "iconX2Url: \"https://play-lh.googleusercontent.com/7IH82e5JiqI2_a9oWndaDyBETXtV45a-QhW_0f-ekADl6W2A3Q0u_vEWQHfQF0D-Flg=w600-h300-pc0xffffff-pd\",",
+              "line": 203,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "play-lh.googleusercontent.com",
+                "scheme": "https",
+                "url": "https://play-lh.googleusercontent.com/7IH82e5JiqI2_a9oWndaDyBETXtV45a-QhW_0f-ekADl6W2A3Q0u_vEWQHfQF0D-Flg=w600-h300-pc0xffffff-pd"
+              }
+            },
+            {
+              "evidence": "importUrl: \"https://raw.githubusercontent.com/bdwilson/hubitat/refs/heads/master/Schlage/schlage.groovy\"",
+              "line": 205,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "raw.githubusercontent.com",
+                "scheme": "https",
+                "url": "https://raw.githubusercontent.com/bdwilson/hubitat/refs/heads/master/Schlage/schlage.groovy"
+              }
+            },
+            {
+              "evidence": "def uri = \"https://${awssrp.client}.${awssrp.pool_region}.amazonaws.com/\"",
+              "line": 449,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "${awssrp.client",
+                "scheme": "https",
+                "url": "https://${awssrp.client"
+              }
+            },
+            {
+              "evidence": "// uri = \"https://webhook.site/f4b6fbca-e579-443b-bc8a-c307a07084ac\"",
+              "line": 451,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "webhook.site",
+                "scheme": "https",
+                "url": "https://webhook.site/f4b6fbca-e579-443b-bc8a-c307a07084ac"
+              }
+            },
+            {
+              "evidence": "httpPost([uri: uri, headers: headers, body: JsonOutput.toJson(data), textParser: true], closure)",
+              "line": 457,
+              "type": "HTTP_CALL",
+              "value": "httpPost"
+            },
+            {
+              "evidence": "httpGet([uri: uri, headers: headers, contentType: contentType], closure)",
+              "line": 465,
+              "type": "HTTP_CALL",
+              "value": "httpGet"
+            },
+            {
+              "evidence": "runIn(state.tokens['ExpiresIn']-300, renew_access_token)",
+              "line": 472,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "// Each lock polls on its own schedule (set on the lock device). The app only",
+              "line": 980,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runEvery5Minutes('update_health')",
+              "line": 985,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "schedule(cron, handler)",
+              "line": 1002,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule()",
+              "line": 1006,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule('poll_generic_state')",
+              "line": 1134,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule('poll_generic_codes')",
+              "line": 1135,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "addChildDevice(\"bdwilson\", \"Schlage WiFi Lock\", deviceId, [label : \"${label}\", isComponent: false, name: \"${name}\"])",
+              "line": 1298,
+              "type": "CHILD_DEVICE_CREATE",
+              "value": true
+            },
+            {
+              "evidence": "addChildDevice(\"hubitat\", 'Generic Component Lock', deviceId, [label : \"${label}\", isComponent: false, name: \"${name}\"])",
+              "line": 1301,
+              "type": "CHILD_DEVICE_CREATE",
+              "value": true
+            }
+          ],
+          "sourceBytes": 55574,
+          "sourceFetched": true,
+          "sourceSha256": "9834db326baaa6503371e96518d788e3f3ee1831d980c433122f16607cec4e78",
+          "sourceUrl": "https://raw.githubusercontent.com/bdwilson/hubitat/master/Schlage/schlage.groovy"
+        }
+      ],
+      "author": "Schwark Satyavolu (fork maintained by bdwilson)",
+      "category": "Security",
+      "communityLink": "",
+      "dateReleased": "2026-12-30",
+      "description": "Schlage WiFi locks (Encode, Encode Plus, Encode Lever incl. 2nd/3rd gen, Arrive, Sense Pro, Selene) via the Schlage cloud - lock/unlock, lock state, access codes, activity log, battery, per-lock polling and device health",
+      "documentationLink": "https://github.com/bdwilson/hubitat/tree/master/Schlage",
+      "drivers": [
+        {
+          "definitionLine": 24,
+          "definitionName": "Schlage WiFi Lock",
+          "definitionNamespace": "bdwilson",
+          "manifestName": "Schlage WiFi Lock",
+          "manifestNamespace": "bdwilson",
+          "observations": [
+            {
+              "evidence": "* https://github.com/bdwilson/hubitat/tree/master/Schlage",
+              "line": 4,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "github.com",
+                "scheme": "https",
+                "url": "https://github.com/bdwilson/hubitat/tree/master/Schlage"
+              }
+            },
+            {
+              "evidence": "importUrl: \"https://raw.githubusercontent.com/bdwilson/hubitat/refs/heads/master/Schlage/schlage-lock-driver.groovy\"",
+              "line": 28,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "raw.githubusercontent.com",
+                "scheme": "https",
+                "url": "https://raw.githubusercontent.com/bdwilson/hubitat/refs/heads/master/Schlage/schlage-lock-driver.groovy"
+              }
+            },
+            {
+              "evidence": "unschedule(\"pollState\")",
+              "line": 71,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(\"pollCodes\")",
+              "line": 72,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "schedule(cron, handler)",
+              "line": 90,
+              "type": "SCHEDULING",
+              "value": true
+            }
+          ],
+          "sourceBytes": 4750,
+          "sourceFetched": true,
+          "sourceSha256": "50261bb79d26b34470806cac2e751ea8e9dd37141c73fd2e5470843ff698e4bf",
+          "sourceUrl": "https://raw.githubusercontent.com/bdwilson/hubitat/master/Schlage/schlage-lock-driver.groovy"
+        }
+      ],
+      "manifestFetched": true,
+      "manifestUrl": "https://raw.githubusercontent.com/bdwilson/hubitat/master/Schlage/packageManifest.json",
+      "packageId": null,
+      "packageName": "Schlage WiFi Locks",
+      "repoAuthor": "Brian Wilson",
+      "repoName": "Brian Wilson (@brianwilson)",
+      "repoUrl": "https://raw.githubusercontent.com/bdwilson/hubitat/master/repository.json",
+      "tags": [
+        "Safety & Security",
+        "Doors & Windows",
+        "Monitoring"
+      ],
+      "version": "1.1.0"
+    },
+    {
+      "apps": [
+        {
           "definitionLine": 18,
           "definitionName": "Scrypted Connect",
           "definitionNamespace": "brianwilson-hubitat",
@@ -33921,12 +34186,12 @@
       "author": "Chris Busch",
       "category": "Control",
       "communityLink": "https://community.hubitat.com/t/release-shelly-plug-us-gen4-zigbee-driver-plug-reported-units-no-relay-toggle-on-configure/166960",
-      "dateReleased": "2026-12-28",
+      "dateReleased": "2026-12-29",
       "description": "Driver for the Shelly Plug US Gen4 (S4PL-00116US) in Zigbee mode: switch, power, energy, voltage, current and frequency in the plug's own units, trip detection, and the plug's settings from Hubitat (power-on state, overpower cutoff, auto-off timer, current and voltage limits, LED ring, Bluetooth, Wi-Fi).",
       "documentationLink": "https://github.com/chsbusch-dot/hubitat-shelly-gen4-zigbee/blob/main/README.md",
       "drivers": [
         {
-          "definitionLine": 99,
+          "definitionLine": 116,
           "definitionName": "Shelly Plug US Gen4 (Zigbee)",
           "definitionNamespace": "chsbusch-dot",
           "manifestName": "Shelly Plug US Gen4 (Zigbee)",
@@ -33954,13 +34219,13 @@
             },
             {
               "evidence": "import hubitat.zigbee.zcl.DataType",
-              "line": 94,
+              "line": 111,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
-              "evidence": "importUrl: \"https://raw.githubusercontent.com/chsbusch-dot/hubitat-shelly-gen4-zigbee/main/drivers/Shelly-Plug-US-Gen4-Zigbee.groovy\"",
-              "line": 103,
+              "evidence": "importUrl: \"https://raw.githubusercontent.com/chsbusch-dot/hubitat-shelly-gen4-zigbee/main/drivers/Shelly-Plug-US-Gen4-Zigbee.groovy\",",
+              "line": 120,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "raw.githubusercontent.com",
@@ -33970,398 +34235,488 @@
             },
             {
               "evidence": "runIn(2, \"applyReporting\")",
-              "line": 295,
-              "type": "SCHEDULING",
-              "value": true
-            },
-            {
-              "evidence": "runIn(30, \"applyPlugSettings\")",
-              "line": 299,
+              "line": 346,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "cmds += zigbee.readAttribute(0x0000, 0x4000) // software build, to notice a firmware change",
-              "line": 316,
+              "line": 371,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "runIn(8, \"applyReporting\")",
-              "line": 320,
+              "line": 375,
               "type": "SCHEDULING",
               "value": true
             },
             {
-              "evidence": "runIn(3, \"wifiRead\") // sent by the driver, not queued here: its Action 0 is timed (setWifi)",
-              "line": 321,
+              "evidence": "if (state.wifiTarget == null) runIn(3, \"wifiRead\")",
+              "line": 377,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "cmds += zigbee.readAttribute(0x0006, 0x0000)",
-              "line": 328,
+              "line": 397,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "cmds += zigbee.readAttribute(0x0B04, [0x0505, 0x0508, 0x050B, 0x0300])",
-              "line": 329,
+              "line": 398,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "cmds += zigbee.readAttribute(0x0702, 0x0000)",
-              "line": 330,
+              "line": 399,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "if (state.powerFactorSupported == true) cmds += zigbee.readAttribute(0x0B04, 0x0510)",
-              "line": 331,
+              "line": 400,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "if (state.lightLevelSupported == true) cmds += zigbee.readAttribute(0xFC21, 0x0000, [mfgCode: MFG_SHELLY])",
-              "line": 332,
+              "line": 401,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
-              "evidence": "if (state.wifiSupported != false) runIn(1, \"wifiRead\") // sent by the driver, so its Action 0 is timed (setWifi)",
-              "line": 333,
-              "type": "SCHEDULING",
-              "value": true
-            },
-            {
-              "evidence": "cmds += zigbee.readAttribute(0x0000, 0x4000)",
-              "line": 334,
-              "type": "ZIGBEE_API_REFERENCE",
-              "value": true
-            },
-            {
-              "evidence": "return zigbee.on()",
-              "line": 343,
-              "type": "ZIGBEE_API_REFERENCE",
-              "value": true
-            },
-            {
-              "evidence": "return zigbee.off()",
-              "line": 349,
-              "type": "ZIGBEE_API_REFERENCE",
-              "value": true
-            },
-            {
-              "evidence": "cmds += zigbee.command(0x0003, 0x00, String.format(\"%02X%02X\", s & 0xFF, (s >> 8) & 0xFF))",
-              "line": 359,
-              "type": "ZIGBEE_API_REFERENCE",
-              "value": true
-            },
-            {
-              "evidence": "cmds += zigbee.readAttribute(0x0003, 0x0000) // IdentifyTime: non-zero while it blinks",
-              "line": 360,
-              "type": "ZIGBEE_API_REFERENCE",
-              "value": true
-            },
-            {
-              "evidence": "return zigbee.readAttribute(0x0006, 0x0000)",
-              "line": 367,
-              "type": "ZIGBEE_API_REFERENCE",
-              "value": true
-            },
-            {
-              "evidence": "runIn(PING_GRACE_SECONDS, \"healthConfirm\")",
-              "line": 390,
-              "type": "SCHEDULING",
-              "value": true
-            },
-            {
-              "evidence": "runIn(PING_GRACE_SECONDS, \"healthConfirm\")",
+              "evidence": "if (state.wifiSupported != false && state.wifiTarget == null) runIn(1, \"wifiRead\") // not over a setup being verified",
               "line": 402,
               "type": "SCHEDULING",
               "value": true
             },
             {
+              "evidence": "cmds += zigbee.readAttribute(0x0000, 0x4000)",
+              "line": 403,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "return zigbee.on()",
+              "line": 413,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "return zigbee.off()",
+              "line": 420,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.command(0x0003, 0x00, String.format(\"%02X%02X\", s & 0xFF, (s >> 8) & 0xFF))",
+              "line": 442,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0x0003, 0x0000) // IdentifyTime: non-zero while it blinks",
+              "line": 443,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "return zigbee.readAttribute(0x0006, 0x0000)",
+              "line": 450,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "runIn(PING_GRACE_SECONDS, \"healthConfirm\")",
+              "line": 482,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(PING_GRACE_SECONDS, \"healthConfirm\")",
+              "line": 494,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "plan[\"0006/0000\"] = [send: { zigbee.configureReporting(0x0006, 0x0000, DataType.BOOLEAN, 0, maxSec, 1) },",
+              "line": 568,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "read: { zigbee.readAttribute(0x0006, 0x0000) }]",
+              "line": 569,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "send: { zigbee.configureReporting(d.cluster as Integer, d.attr as Integer, dataTypeOf(d.type as String), REPORT_MIN_SECONDS, maxSec, raw) },",
+              "line": 575,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "read: { zigbee.readAttribute(d.cluster as Integer, d.attr as Integer) }]",
+              "line": 576,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "send: { zigbee.configureReporting(0x0B04, 0x0510, DataType.INT8, REPORT_MIN_SECONDS, maxSec, 5) }, // 0.05",
+              "line": 580,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "read: { zigbee.readAttribute(0x0B04, 0x0510) }]",
+              "line": 581,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "send: { zigbee.configureReporting(0xFC21, 0x0000, DataType.UINT8, 60, 900, 1, [mfgCode: MFG_SHELLY]) },",
+              "line": 586,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "read: { zigbee.readAttribute(0xFC21, 0x0000, [mfgCode: MFG_SHELLY]) }]",
+              "line": 587,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
               "evidence": "if (state.startUpOnOff == true && state.startUpWritable != false) sendZigbee(zigbee.readAttribute(0x0006, 0x4003))",
-              "line": 452,
+              "line": 602,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "runIn(8, \"applyReporting\")",
-              "line": 475,
-              "type": "SCHEDULING",
-              "value": true
-            },
-            {
-              "evidence": "cmds += zigbee.configureReporting(0x0006, 0x0000, DataType.BOOLEAN, 0, maxSec, 1)",
-              "line": 480,
-              "type": "ZIGBEE_API_REFERENCE",
-              "value": true
-            },
-            {
-              "evidence": "cmds += zigbee.configureReporting(d.cluster as Integer, d.attr as Integer, dataTypeOf(d.type as String), REPORT_MIN_SECONDS, maxSec, raw)",
-              "line": 490,
-              "type": "ZIGBEE_API_REFERENCE",
-              "value": true
-            },
-            {
-              "evidence": "cmds += zigbee.configureReporting(0x0B04, 0x0510, DataType.INT8, REPORT_MIN_SECONDS, maxSec, 5) // 0.05",
-              "line": 493,
-              "type": "ZIGBEE_API_REFERENCE",
-              "value": true
-            },
-            {
-              "evidence": "cmds += zigbee.configureReporting(0xFC21, 0x0000, DataType.UINT8, 60, 900, 1, [mfgCode: MFG_SHELLY])",
-              "line": 498,
-              "type": "ZIGBEE_API_REFERENCE",
-              "value": true
-            },
-            {
-              "evidence": "runIn(30, \"applyPlugSettings\") // one write at a time",
-              "line": 520,
+              "line": 634,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "cmds += zigbee.writeAttribute(0x0006, 0x4003, DataType.ENUM8, START_UP_ON_OFF[todo.initial_state] as Integer)",
-              "line": 544,
+              "line": 717,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "cmds += zigbee.readAttribute(0x0006, 0x4003) // the read-back confirms it (handlePowerOnState)",
-              "line": 545,
+              "line": 718,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "runIn(RPC_TIMEOUT_SECONDS, \"startUpTimeout\")",
-              "line": 547,
+              "line": 720,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(seconds, \"applyPlugSettings\")",
+              "line": 752,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule(\"startUpTimeout\")",
-              "line": 760,
+              "line": 1096,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(10, \"wifiRead\")",
-              "line": 784,
+              "line": 1129,
               "type": "SCHEDULING",
               "value": true
             },
             {
-              "evidence": "runIn(2, \"applyPlugSettings\")",
-              "line": 787,
+              "evidence": "runIn(seconds, \"rpcStart\")",
+              "line": 1177,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(seconds + RPC_TIMEOUT_SECONDS, \"rpcTimeout\")",
+              "line": 1178,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(RPC_TIMEOUT_SECONDS, \"rpcTimeout\")",
-              "line": 826,
+              "line": 1194,
               "type": "SCHEDULING",
               "value": true
             },
             {
-              "evidence": "runIn(RPC_TIMEOUT_SECONDS, \"rpcTimeout\") // each acknowledged chunk restarts the clock",
-              "line": 856,
+              "evidence": "if (sent < (pending.chunks as List).size()) runIn(RPC_GAP_SECONDS, \"rpcNext\")",
+              "line": 1217,
               "type": "SCHEDULING",
               "value": true
             },
             {
-              "evidence": "runIn(2, \"rpcPoll\")",
-              "line": 858,
+              "evidence": "else runIn(2, \"rpcPoll\")",
+              "line": 1218,
               "type": "SCHEDULING",
               "value": true
             },
             {
-              "evidence": "runIn(RPC_TIMEOUT_SECONDS, \"rpcTimeout\") // the polls get their full time",
-              "line": 859,
+              "evidence": "runIn(RPC_TIMEOUT_SECONDS, \"rpcTimeout\") // each acknowledgement restarts the clock",
+              "line": 1219,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(RPC_TIMEOUT_SECONDS, \"rpcTimeout\")",
+              "line": 1242,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "if (polls < RPC_POLLS) runIn(3, \"rpcPoll\")",
-              "line": 871,
+              "line": 1258,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn((int) ((left + 999L) / 1000L), \"rpcTimeout\")",
+              "line": 1271,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule(\"rpcPoll\")",
-              "line": 889,
+              "line": 1291,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(\"rpcNext\")",
+              "line": 1292,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(\"rpcStart\")",
+              "line": 1313,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(\"rpcNext\")",
+              "line": 1314,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule(\"rpcPoll\")",
-              "line": 901,
+              "line": 1315,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule(\"rpcTimeout\")",
-              "line": 902,
+              "line": 1316,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(WIFI_TIMEOUT_SECONDS + waitSeconds, \"wifiTimeout\")",
-              "line": 1112,
+              "line": 1588,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "if (waitSeconds) runIn(waitSeconds, \"wifiStart\") else wifiStart()",
-              "line": 1113,
+              "line": 1589,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(WIFI_TIMEOUT_SECONDS, \"wifiTimeout\") // each frame gets its own time to be acknowledged",
-              "line": 1134,
+              "line": 1612,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(WIFI_GAP_SECONDS, \"wifiNext\")",
+              "line": 1636,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(10, \"wifiRead\")",
-              "line": 1155,
-              "type": "SCHEDULING",
-              "value": true
-            },
-            {
-              "evidence": "runIn(15, \"wifiRead\")",
-              "line": 1168,
-              "type": "SCHEDULING",
-              "value": true
-            },
-            {
-              "evidence": "unschedule(\"wifiTimeout\")",
-              "line": 1190,
-              "type": "SCHEDULING",
-              "value": true
-            },
-            {
-              "evidence": "unschedule(\"wifiStart\")",
-              "line": 1191,
-              "type": "SCHEDULING",
-              "value": true
-            },
-            {
-              "evidence": "unschedule(\"wifiRead\")",
-              "line": 1247,
-              "type": "SCHEDULING",
-              "value": true
-            },
-            {
-              "evidence": "Map descMap = zigbee.parseDescriptionAsMap(description)",
-              "line": 1283,
-              "type": "ZIGBEE_API_REFERENCE",
-              "value": true
-            },
-            {
-              "evidence": "if (rawChange(change, sc, d.type as String) != (applied[q] as Integer)) runIn(3, \"applyReporting\")",
-              "line": 1539,
-              "type": "SCHEDULING",
-              "value": true
-            },
-            {
-              "evidence": "runIn(3, \"wifiRead\")",
-              "line": 1565,
-              "type": "SCHEDULING",
-              "value": true
-            },
-            {
-              "evidence": "runIn(8, \"applyReporting\")",
-              "line": 1566,
-              "type": "SCHEDULING",
-              "value": true
-            },
-            {
-              "evidence": "unschedule(\"healthCheck\")",
-              "line": 1643,
-              "type": "SCHEDULING",
-              "value": true
-            },
-            {
-              "evidence": "runEvery15Minutes(\"healthCheck\")",
-              "line": 1644,
-              "type": "SCHEDULING",
-              "value": true
-            },
-            {
-              "evidence": "if (logEnable) runIn(1800, \"logsOff\")",
               "line": 1646,
               "type": "SCHEDULING",
               "value": true
             },
             {
+              "evidence": "runIn((int) ((left + 999L) / 1000L), \"wifiTimeout\")",
+              "line": 1661,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(15, \"wifiRead\")",
+              "line": 1673,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "if (target != null) runIn(15, \"wifiVerifyEnd\")",
+              "line": 1676,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(\"wifiRead\")",
+              "line": 1710,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(\"wifiVerifyEnd\")",
+              "line": 1731,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(\"wifiTimeout\")",
+              "line": 1738,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(\"wifiStart\")",
+              "line": 1739,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(\"wifiNext\")",
+              "line": 1740,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "Map descMap = zigbee.parseDescriptionAsMap(description)",
+              "line": 1836,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "if (rawChange(change, sc, d.type as String) != (applied[q] as Integer)) runIn(3, \"applyReporting\")",
+              "line": 2124,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(3, \"wifiRead\")",
+              "line": 2166,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(8, \"applyReporting\")",
+              "line": 2167,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(3, \"resumeSetup\")",
+              "line": 2245,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(\"healthCheck\")",
+              "line": 2269,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runEvery15Minutes(\"healthCheck\")",
+              "line": 2270,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "if (logEnable) runIn(1800, \"logsOff\")",
+              "line": 2272,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
               "evidence": "cmds += zigbee.readAttribute(0x0006, 0x4003) // StartUpOnOff",
-              "line": 1683,
+              "line": 2309,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "cmds += zigbee.readAttribute(0x0B04, 0x0510) // PowerFactor",
-              "line": 1684,
+              "line": 2310,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "cmds += zigbee.readAttribute(0xFC21, [0x0000, 0x0001, 0x0002], [mfgCode: MFG_SHELLY]) // listed since fw 2.0.1",
-              "line": 1685,
+              "line": 2311,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "unschedule(\"startUpTimeout\")",
-              "line": 1705,
+              "line": 2331,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "if (!known && state.reportingChange != null) runIn(3, \"applyReporting\") // answered after the reporting setup ran",
-              "line": 1718,
+              "line": 2344,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "if (!known && state.reportingChange != null) runIn(3, \"applyReporting\") // answered after the reporting setup ran",
-              "line": 1730,
+              "line": 2356,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "cmds += zigbee.readAttribute(0x0B04, [0x0600, 0x0601, 0x0602, 0x0603, 0x0604, 0x0605])",
-              "line": 1743,
+              "line": 2369,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "cmds += zigbee.readAttribute(0x0B04, [0x0400, 0x0401])",
-              "line": 1744,
+              "line": 2370,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "cmds += zigbee.readAttribute(0x0702, [0x0300, 0x0301, 0x0302])",
-              "line": 1745,
+              "line": 2371,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "if (cmds) sendHubCommand(new hubitat.device.HubMultiAction(cmds, hubitat.device.Protocol.ZIGBEE))",
-              "line": 1967,
+              "line": 2593,
               "type": "SEND_HUB_COMMAND",
               "value": true
             }
           ],
-          "sourceBytes": 103874,
+          "sourceBytes": 137872,
           "sourceFetched": true,
-          "sourceSha256": "af745f7c6820163ad2d0e436fe4bf941c6610f2305a686957cc54bad23dda6f1",
+          "sourceSha256": "d9b77d983901c9b365b5f721571fc57be33e8d096bd128d9e996084efc0c5ec7",
           "sourceUrl": "https://raw.githubusercontent.com/chsbusch-dot/hubitat-shelly-gen4-zigbee/main/drivers/Shelly-Plug-US-Gen4-Zigbee.groovy"
         }
       ],
@@ -34377,7 +34732,7 @@
         "Energy Monitoring",
         "Lights & Switches"
       ],
-      "version": "1.5.3"
+      "version": "1.7.0"
     },
     {
       "apps": [
@@ -60370,6 +60725,267 @@
         "Energy Monitoring"
       ],
       "version": "2.4.3"
+    },
+    {
+      "apps": [
+        {
+          "definitionLine": 38,
+          "definitionName": "Roborock Room Rotation",
+          "definitionNamespace": "davelinger",
+          "manifestName": "Roborock Room Rotation",
+          "manifestNamespace": "davelinger",
+          "observations": [
+            {
+              "evidence": "input \"vac\", \"capability.battery\", title: \"Roborock vacuum\", required: false, submitOnChange: true",
+              "line": 55,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "battery"
+            },
+            {
+              "evidence": "input \"triggerSw\", \"capability.switch\", title: \"Away switch (ON = start cleaning, OFF = come home)\", required: false",
+              "line": 56,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "switch"
+            },
+            {
+              "evidence": "input \"finishSw\", \"capability.switch\", title: \"\\\"Finish room first\\\" switch (ON = finish the current room before docking; OFF = dock right away)\", required: false",
+              "line": 57,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "switch"
+            },
+            {
+              "evidence": "input \"notifyDevs\", \"capability.notification\", title: \"Send notifications to\", multiple: true, required: false",
+              "line": 59,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "notification"
+            },
+            {
+              "evidence": "unschedule()",
+              "line": 107,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "if (triggerSw) subscribe(triggerSw, \"switch\", triggerHandler)",
+              "line": 129,
+              "type": "EVENT_SUBSCRIPTION",
+              "value": true
+            },
+            {
+              "evidence": "subscribe(vac, \"state\", vacStateHandler)",
+              "line": 131,
+              "type": "EVENT_SUBSCRIPTION",
+              "value": true
+            },
+            {
+              "evidence": "subscribe(vac, \"switch\", vacSwitchHandler)",
+              "line": 132,
+              "type": "EVENT_SUBSCRIPTION",
+              "value": true
+            },
+            {
+              "evidence": "subscribe(vac, \"cleanTime\", cleanTimeHandler)",
+              "line": 133,
+              "type": "EVENT_SUBSCRIPTION",
+              "value": true
+            },
+            {
+              "evidence": "// re-arm timers lost by unschedule()",
+              "line": 135,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "if (state.phase == \"starting\") runIn(timeoutSecs(), \"checkStarted\")",
+              "line": 136,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "if (state.verifyStart) runIn(120, \"verifyTimeout\")",
+              "line": 137,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "if (state.phase == \"waitCharge\") runIn(300, \"checkBattery\")",
+              "line": 138,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(\"checkStarted\")",
+              "line": 226,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(45, \"noteMidRoom\")",
+              "line": 247,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(\"verifyTimeout\")",
+              "line": 270,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(\"verifyTimeout\")",
+              "line": 273,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(120, \"verifyTimeout\")",
+              "line": 283,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(\"noteMidRoom\")",
+              "line": 298,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(\"verifyTimeout\")",
+              "line": 299,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(\"pollVac\")",
+              "line": 348,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(300, \"checkBattery\")",
+              "line": 350,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(timeoutSecs(), \"checkStarted\")",
+              "line": 396,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(300, \"checkBattery\")",
+              "line": 419,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "if (secs > 0) runIn(secs, \"pollVac\")",
+              "line": 425,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(\"noteMidRoom\")",
+              "line": 453,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(\"verifyTimeout\")",
+              "line": 454,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(\"checkStarted\")",
+              "line": 459,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(\"checkBattery\")",
+              "line": 460,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(\"pollVac\")",
+              "line": 461,
+              "type": "SCHEDULING",
+              "value": true
+            }
+          ],
+          "sourceBytes": 25193,
+          "sourceFetched": true,
+          "sourceSha256": "f064197fddf9cf6857538175453023805941fa48417f55d04524a8f81db74e44",
+          "sourceUrl": "https://raw.githubusercontent.com/DaveLinger/hubitat-roborock-rotation/main/roborock-room-rotation.groovy"
+        }
+      ],
+      "author": "DaveLinger",
+      "category": "Convenience",
+      "communityLink": "https://community.hubitat.com/t/release-roborock-room-rotation-opportunistic-per-room-cleaning-with-rules/168438",
+      "dateReleased": "2026-12-29",
+      "description": "Cleans with a Roborock one room at a time while you're away, and picks up where it left off next time. Requires bloodtick's Roborock Robot Vacuum driver, installed separately.",
+      "documentationLink": "https://github.com/DaveLinger/hubitat-roborock-rotation#readme",
+      "drivers": [
+        {
+          "definitionLine": 12,
+          "definitionName": "Simulated Roborock (test)",
+          "definitionNamespace": "davelinger",
+          "manifestName": "Simulated Roborock (test)",
+          "manifestNamespace": "davelinger",
+          "observations": [
+            {
+              "evidence": "private Integer newJob() { state.job = ((state.job ?: 0) as Integer) + 1; unschedule(); return state.job }",
+              "line": 56,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "private void later(Integer secs, String method) { runIn(secs, method, [data: [job: state.job], overwrite: true]) }",
+              "line": 58,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(2, \"progress\", [data: [job: state.job, a: 20, c: 1]])",
+              "line": 95,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(2, \"progress\", [data: [job: state.job, a: 45, c: 6]])",
+              "line": 122,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(2, \"progress\", [data: [job: state.job, a: 50, c: c]])",
+              "line": 180,
+              "type": "SCHEDULING",
+              "value": true
+            }
+          ],
+          "sourceBytes": 7982,
+          "sourceFetched": true,
+          "sourceSha256": "62b293a2c119988032e9cac7e811fb294b80efa415d55717ab6a8fd9f67d4f9b",
+          "sourceUrl": "https://raw.githubusercontent.com/DaveLinger/hubitat-roborock-rotation/main/simulated-roborock.groovy"
+        }
+      ],
+      "manifestFetched": true,
+      "manifestUrl": "https://raw.githubusercontent.com/DaveLinger/hubitat-roborock-rotation/main/packageManifest.json",
+      "packageId": "ef92b90f-96ee-4480-998d-aa4e044a023b",
+      "packageName": "Roborock Room Rotation",
+      "repoAuthor": "DaveLinger",
+      "repoName": "DaveLinger",
+      "repoUrl": "https://raw.githubusercontent.com/DaveLinger/hubitat-roborock-rotation/main/repository.json",
+      "tags": [
+        "Cleaning Devices",
+        "Automations & Groups",
+        "Presence & Location"
+      ],
+      "version": "1.4.1"
     },
     {
       "apps": [],
@@ -130349,6 +130965,312 @@
       "version": "1.0.0"
     },
     {
+      "apps": [
+        {
+          "definitionLine": 28,
+          "definitionName": "Google Photos File Manager",
+          "definitionNamespace": "jpage4500",
+          "manifestName": "Google Photos File Manager",
+          "manifestNamespace": "jpage4500",
+          "observations": [
+            {
+              "evidence": "* 3. ROTATE - each album's child device steps through http://HUB_IP/local/<file>",
+              "line": 13,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "hub_ip",
+                "scheme": "http",
+                "url": "http://HUB_IP/local/"
+              }
+            },
+            {
+              "evidence": "importUrl: 'https://raw.githubusercontent.com/jpage4500/hubitat-drivers/master/google-photos-filemanager/google-photos-filemanager-app.groovy',",
+              "line": 33,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "raw.githubusercontent.com",
+                "scheme": "https",
+                "url": "https://raw.githubusercontent.com/jpage4500/hubitat-drivers/master/google-photos-filemanager/google-photos-filemanager-app.groovy"
+              }
+            },
+            {
+              "evidence": "oauth: true,",
+              "line": 36,
+              "type": "OAUTH_ENABLED",
+              "value": true
+            },
+            {
+              "evidence": "mappings {",
+              "line": 48,
+              "type": "OAUTH_API_MAPPINGS",
+              "value": true
+            },
+            {
+              "evidence": "@Field static final String README_URL = 'https://github.com/jpage4500/hubitat-drivers/blob/master/google-photos-filemanager/README.md'",
+              "line": 70,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "github.com",
+                "scheme": "https",
+                "url": "https://github.com/jpage4500/hubitat-drivers/blob/master/google-photos-filemanager/README.md"
+              }
+            },
+            {
+              "evidence": "@Field static final String TOKEN_URL = 'https://www.googleapis.com/oauth2/v4/token'",
+              "line": 71,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "www.googleapis.com",
+                "scheme": "https",
+                "url": "https://www.googleapis.com/oauth2/v4/token"
+              }
+            },
+            {
+              "evidence": "@Field static final String REDIRECT_URL = 'https://cloud.hubitat.com/oauth/stateredirect'",
+              "line": 72,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "cloud.hubitat.com",
+                "scheme": "https",
+                "url": "https://cloud.hubitat.com/oauth/stateredirect"
+              }
+            },
+            {
+              "evidence": "@Field static final String PICKER_BASE = 'https://photospicker.googleapis.com/v1'",
+              "line": 73,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "photospicker.googleapis.com",
+                "scheme": "https",
+                "url": "https://photospicker.googleapis.com/v1"
+              }
+            },
+            {
+              "evidence": "@Field static final String PICKER_SCOPE = 'https://www.googleapis.com/auth/photospicker.mediaitems.readonly'",
+              "line": 74,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "www.googleapis.com",
+                "scheme": "https",
+                "url": "https://www.googleapis.com/auth/photospicker.mediaitems.readonly"
+              }
+            },
+            {
+              "evidence": "// createAccessToken() throws if OAuth isn't enabled in Apps Code; an app can't enable it for itself",
+              "line": 166,
+              "type": "OAUTH_ACCESS_TOKEN",
+              "value": true
+            },
+            {
+              "evidence": "createAccessToken()",
+              "line": 170,
+              "type": "OAUTH_ACCESS_TOKEN",
+              "value": true
+            },
+            {
+              "evidence": "url: 'https://accounts.google.com/o/oauth2/v2/auth?' +",
+              "line": 253,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "accounts.google.com",
+                "scheme": "https",
+                "url": "https://accounts.google.com/o/oauth2/v2/auth?"
+              }
+            },
+            {
+              "evidence": "subscribe(location, 'systemStart', 'initialize')",
+              "line": 313,
+              "type": "EVENT_SUBSCRIPTION",
+              "value": true
+            },
+            {
+              "evidence": "if (state.sessions) runIn(5, 'pollPicker')",
+              "line": 315,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "getChildDevices().each { deleteChildDevice(it.deviceNetworkId) }",
+              "line": 320,
+              "type": "CHILD_DEVICE_ACCESS",
+              "value": true
+            },
+            {
+              "evidence": "unschedule()",
+              "line": 321,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "\"<p><a href='http://${location.hub.localIP}/installedapp/configure/${app.id}/mainPage'>Return to the app</a></p></body></html>\"",
+              "line": 339,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "${location.hub.localip",
+                "scheme": "http",
+                "url": "http://${location.hub.localIP"
+              }
+            },
+            {
+              "evidence": "httpPost([uri: TOKEN_URL, timeout: 30, query: [client_id: clientId?.trim(), client_secret: clientSecret?.trim()] + grant]) { resp ->",
+              "line": 345,
+              "type": "HTTP_CALL",
+              "value": "httpPost"
+            },
+            {
+              "evidence": "httpDelete(args) { resp -> }",
+              "line": 390,
+              "type": "HTTP_CALL",
+              "value": "httpDelete"
+            },
+            {
+              "evidence": "httpGet(args) { resp -> result = resp.data }",
+              "line": 395,
+              "type": "HTTP_CALL",
+              "value": "httpGet"
+            },
+            {
+              "evidence": "addChildDevice('jpage4500', CHILD_DRIVER, dni, [label: name, name: CHILD_DRIVER])",
+              "line": 451,
+              "type": "CHILD_DEVICE_CREATE",
+              "value": true
+            },
+            {
+              "evidence": "runIn(poll, 'pollPicker')",
+              "line": 571,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "// check every open session; one handler for all albums, as runIn() replaces an earlier job of the same name",
+              "line": 629,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "if (next) runIn(next, 'pollPicker')",
+              "line": 658,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(10, 'importNext')",
+              "line": 687,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "httpGet([uri: \"${baseUrl}=w${size}-h${size}\", headers: googleHeaders(), contentType: 'application/octet-stream', timeout: 60]) { resp ->",
+              "line": 781,
+              "type": "HTTP_CALL",
+              "value": "httpGet"
+            },
+            {
+              "evidence": "getChildDevices().each { it.sendEvent(name: 'refreshTime', value: seconds) }",
+              "line": 811,
+              "type": "CHILD_DEVICE_ACCESS",
+              "value": true
+            },
+            {
+              "evidence": "runIn(seconds, 'tick')",
+              "line": 812,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(intervalSeconds(), 'tick')",
+              "line": 818,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "String url = \"http://${location.hub.localIP}/local/${info.current}\"",
+              "line": 907,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "${location.hub.localip",
+                "scheme": "http",
+                "url": "http://${location.hub.localIP"
+              }
+            },
+            {
+              "evidence": "httpGet([uri: 'http://127.0.0.1:8080/hub/fileManager/json', contentType: 'application/json', timeout: 10]) { resp ->",
+              "line": 1060,
+              "type": "HTTP_CALL",
+              "value": "httpGet"
+            },
+            {
+              "evidence": "httpGet([uri: 'http://127.0.0.1:8080/hub/fileManager/json', contentType: 'application/json', timeout: 10]) { resp ->",
+              "line": 1060,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "127.0.0.1",
+                "scheme": "http",
+                "url": "http://127.0.0.1:8080/hub/fileManager/json"
+              }
+            },
+            {
+              "evidence": "return \"<div style='color:#ffffff;font-weight: bold;background-color:#244D76FF;padding-top: 10px;padding-bottom: 10px;border: 1px solid #000000;box-shadow: 2px 3px #8B8F8F;border-radius: 10px'><image style='padding: 0px 10px 0px 10px;' src=",
+              "line": 1115,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "raw.githubusercontent.com",
+                "scheme": "https",
+                "url": "https://raw.githubusercontent.com/jpage4500/hubitat-drivers/master/google-photos-filemanager/logo.png"
+              }
+            }
+          ],
+          "sourceBytes": 58076,
+          "sourceFetched": true,
+          "sourceSha256": "24f516e5dd4f72c548d556db2e8a9dbd137bd6a214c1affbb6ba1ba8948d5f49",
+          "sourceUrl": "https://raw.githubusercontent.com/jpage4500/hubitat-drivers/master/google-photos-filemanager/google-photos-filemanager-app.groovy"
+        }
+      ],
+      "author": "Joe Page",
+      "category": "Utility",
+      "communityLink": null,
+      "dateReleased": "2026-12-29",
+      "description": "Google Photos slideshow for Hubitat dashboards, with the photos stored in File Manager (local only)",
+      "documentationLink": null,
+      "drivers": [
+        {
+          "definitionLine": 17,
+          "definitionName": "Google Photos File Manager Device",
+          "definitionNamespace": "jpage4500",
+          "manifestName": "Google Photos File Manager Device",
+          "manifestNamespace": "jpage4500",
+          "observations": [
+            {
+              "evidence": "importUrl: 'https://raw.githubusercontent.com/jpage4500/hubitat-drivers/master/google-photos-filemanager/google-photos-filemanager-device.groovy') {",
+              "line": 18,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "raw.githubusercontent.com",
+                "scheme": "https",
+                "url": "https://raw.githubusercontent.com/jpage4500/hubitat-drivers/master/google-photos-filemanager/google-photos-filemanager-device.groovy"
+              }
+            }
+          ],
+          "sourceBytes": 1856,
+          "sourceFetched": true,
+          "sourceSha256": "1b253f98f0561b1fd7f7f98b5622d2257a24ed5f36b80342282960d50331b6d6",
+          "sourceUrl": "https://raw.githubusercontent.com/jpage4500/hubitat-drivers/master/google-photos-filemanager/google-photos-filemanager-device.groovy"
+        }
+      ],
+      "manifestFetched": true,
+      "manifestUrl": "https://raw.githubusercontent.com/jpage4500/hubitat-drivers/master/google-photos-filemanager/packageManifest.json",
+      "packageId": "eb8372aa-4d05-4d39-a752-12f926072bd1",
+      "packageName": "Google Photos File Manager",
+      "repoAuthor": "Joe Page",
+      "repoName": "Joe Page",
+      "repoUrl": "https://raw.githubusercontent.com/jpage4500/hubitat-drivers/master/repository.json",
+      "tags": [
+        "Dashboards",
+        "Multimedia"
+      ],
+      "version": "1.0.0"
+    },
+    {
       "apps": [],
       "author": "Joe Page",
       "category": "Integrations",
@@ -131063,85 +131985,85 @@
             },
             {
               "evidence": "createAccessToken()",
-              "line": 619,
+              "line": 625,
               "type": "OAUTH_ACCESS_TOKEN",
               "value": true
             },
             {
               "evidence": "httpGet(params) { response ->",
-              "line": 646,
+              "line": 652,
               "type": "HTTP_CALL",
               "value": "httpGet"
             },
             {
               "evidence": "asynchttpGet(\"handleUserSettingsResponse\", params)",
-              "line": 692,
+              "line": 698,
               "type": "HTTP_CALL",
               "value": "asynchttpGet"
             },
             {
               "evidence": "asynchttpPost(\"handleForceUpdateResponse\", params, [memberId: memberId])",
-              "line": 755,
+              "line": 761,
               "type": "HTTP_CALL",
               "value": "asynchttpPost"
             },
             {
               "evidence": "runIn(FORCE_UPDATE_FETCH_DELAY_SECS, \"fetchLocations\")",
-              "line": 787,
+              "line": 793,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "httpGet(params) {",
-              "line": 807,
+              "line": 813,
               "type": "HTTP_CALL",
               "value": "httpGet"
             },
             {
               "evidence": "httpGet(params) {",
-              "line": 838,
+              "line": 844,
               "type": "HTTP_CALL",
               "value": "httpGet"
             },
             {
               "evidence": "asynchttpGet(\"handleMembersResponse\", params, [periodic: periodic])",
-              "line": 871,
+              "line": 877,
               "type": "HTTP_CALL",
               "value": "asynchttpGet"
             },
             {
               "evidence": "asynchttpGet(\"handleMemberLocationResponse\", params, [memberId: memberId, ctx: ctx, etagSent: tag, sentMs: startMs])",
-              "line": 1009,
+              "line": 1015,
               "type": "HTTP_CALL",
               "value": "asynchttpGet"
             },
             {
               "evidence": "// the latter's unschedule() would otherwise cancel the reminder job notify arms.",
-              "line": 1114,
+              "line": 1121,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "// the latter's unschedule() would otherwise cancel the reminder job notify arms.",
-              "line": 1209,
+              "line": 1216,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule(\"sendTokenExpiryReminder\")",
-              "line": 1251,
+              "line": 1258,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(delaySecs, \"sendTokenExpiryReminder\")",
-              "line": 1255,
+              "line": 1262,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "// - https://github.com/pnbruckner/life360/blob/master/life360/const.py#L7",
-              "line": 1296,
+              "line": 1303,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "github.com",
@@ -131151,7 +132073,7 @@
             },
             {
               "evidence": "// - https://github.com/pnbruckner/life360/blob/master/life360/api.py#L46",
-              "line": 1297,
+              "line": 1304,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "github.com",
@@ -131161,7 +132083,7 @@
             },
             {
               "evidence": "\"<div style='margin:0 -16px;color:#ffffff;font-weight: bold;background-color:#8652ff;padding-top: 10px;padding-bottom: 10px;border: 1px solid #000000;box-shadow: 2px 3px #8B8F8F;border-radius: 10px'><image style='padding: 0px 10px 0px 10px;",
-              "line": 1329,
+              "line": 1336,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "raw.githubusercontent.com",
@@ -131171,169 +132093,169 @@
             },
             {
               "evidence": "subscribe(location, 'systemStart', initialize)",
-              "line": 1381,
+              "line": 1388,
               "type": "EVENT_SUBSCRIPTION",
               "value": true
             },
             {
               "evidence": "unschedule(\"sendTokenExpiryReminder\") // clear any pending repeat reminder",
-              "line": 1396,
+              "line": 1403,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "getChildDevices()?.each { dev ->",
-              "line": 1428,
+              "line": 1435,
               "type": "CHILD_DEVICE_ACCESS",
               "value": true
             },
             {
               "evidence": "removeChildDevices(getChildDevices())",
-              "line": 1438,
+              "line": 1445,
               "type": "CHILD_DEVICE_ACCESS",
               "value": true
             },
             {
               "evidence": "// Full clean rebuild: no-arg unschedule() clears every job, including the fast timer; the next slow tick restarts it for movers.",
-              "line": 1456,
+              "line": 1463,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule()",
-              "line": 1457,
-              "type": "SCHEDULING",
-              "value": true
-            },
-            {
-              "evidence": "// Re-arm the repeat reminder JOB if the token is flagged expired — unschedule() above killed",
-              "line": 1460,
-              "type": "SCHEDULING",
-              "value": true
-            },
-            {
-              "evidence": "schedulePlaceFlush() // re-arm held Place Alerts, also killed by unschedule()",
               "line": 1464,
               "type": "SCHEDULING",
               "value": true
             },
             {
+              "evidence": "// Re-arm the repeat reminder JOB if the token is flagged expired — unschedule() above killed",
+              "line": 1467,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "schedulePlaceFlush() // re-arm held Place Alerts, also killed by unschedule()",
+              "line": 1471,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
               "evidence": "schedule(cronForSecs(baseSecs), handleSlowTimer)",
-              "line": 1476,
+              "line": 1483,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "getChildDevices()?.each { dev -> try { dev.clearTimingStats() } catch (ignored) {} }",
-              "line": 1504,
+              "line": 1511,
               "type": "CHILD_DEVICE_ACCESS",
               "value": true
             },
             {
               "evidence": "getChildDevices()?.each { dev -> // driver rows, summed over every member device",
-              "line": 1517,
+              "line": 1524,
               "type": "CHILD_DEVICE_ACCESS",
               "value": true
             },
             {
               "evidence": "unschedule(\"handleFastTimer\")",
-              "line": 1559,
+              "line": 1566,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "schedule(cronForSecs(dyn), handleFastTimer)",
-              "line": 1560,
+              "line": 1567,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule(\"handleFastTimer\")",
-              "line": 1565,
+              "line": 1572,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "asynchttpGet(\"handleTokenProbeResponse\", params)",
-              "line": 1663,
+              "line": 1670,
               "type": "HTTP_CALL",
               "value": "asynchttpGet"
             },
             {
               "evidence": "unschedule(\"sendTokenExpiryReminder\")",
-              "line": 1684,
+              "line": 1691,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "* can reuse it for orphan pruning instead of walking getChildDevices() a second time.",
-              "line": 1723,
-              "type": "CHILD_DEVICE_ACCESS",
-              "value": true
-            },
-            {
-              "evidence": "// hoist getChildDevices() once — avoids O(N²) hub device-list walks",
-              "line": 1729,
-              "type": "CHILD_DEVICE_ACCESS",
-              "value": true
-            },
-            {
-              "evidence": "Map childMap = getChildDevices().collectEntries { [it.deviceNetworkId, it] }",
               "line": 1730,
               "type": "CHILD_DEVICE_ACCESS",
               "value": true
             },
             {
+              "evidence": "// hoist getChildDevices() once — avoids O(N²) hub device-list walks",
+              "line": 1736,
+              "type": "CHILD_DEVICE_ACCESS",
+              "value": true
+            },
+            {
+              "evidence": "Map childMap = getChildDevices().collectEntries { [it.deviceNetworkId, it] }",
+              "line": 1737,
+              "type": "CHILD_DEVICE_ACCESS",
+              "value": true
+            },
+            {
               "evidence": "addChildDevice(\"jpage4500\", \"Life360+ Driver\", externalId, null, [\"name\": \"Life360 - ${memberName}\", isComponent: false])",
-              "line": 1743,
+              "line": 1750,
               "type": "CHILD_DEVICE_CREATE",
               "value": true
             },
             {
               "evidence": "Map childMap = createChildDevices() ?: getChildDevices().collectEntries { [it.deviceNetworkId, it] }",
-              "line": 1764,
+              "line": 1771,
               "type": "CHILD_DEVICE_ACCESS",
               "value": true
             },
             {
               "evidence": "* unschedule() cancels every job.",
-              "line": 2048,
-              "type": "SCHEDULING",
-              "value": true
-            },
-            {
-              "evidence": "runIn(secs, \"flushPlaceAlerts\")",
               "line": 2054,
               "type": "SCHEDULING",
               "value": true
             },
             {
+              "evidence": "runIn(secs, \"flushPlaceAlerts\")",
+              "line": 2060,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
               "evidence": "unschedule(\"flushPlaceAlerts\")",
-              "line": 2365,
+              "line": 2394,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "httpGet(params) { response ->",
-              "line": 2395,
+              "line": 2424,
               "type": "HTTP_CALL",
               "value": "httpGet"
             },
             {
               "evidence": "asynchttpGet(\"handlePlacesResponse\", params)",
-              "line": 2427,
+              "line": 2456,
               "type": "HTTP_CALL",
               "value": "asynchttpGet"
             },
             {
               "evidence": "getChildDevices().each { dev ->",
-              "line": 2601,
+              "line": 2630,
               "type": "CHILD_DEVICE_ACCESS",
               "value": true
             },
             {
               "evidence": "<link rel=\"stylesheet\" href=\"https://unpkg.com/leaflet@1.9.4/dist/leaflet.css\"",
-              "line": 2679,
+              "line": 2708,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "unpkg.com",
@@ -131343,7 +132265,7 @@
             },
             {
               "evidence": "<script src=\"https://unpkg.com/leaflet@1.9.4/dist/leaflet.js\"",
-              "line": 2681,
+              "line": 2710,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "unpkg.com",
@@ -131353,7 +132275,7 @@
             },
             {
               "evidence": "L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {",
-              "line": 2692,
+              "line": 2721,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "tile.openstreetmap.org",
@@ -131363,7 +132285,7 @@
             },
             {
               "evidence": "attribution: '&copy; <a href=\"https://www.openstreetmap.org/copyright\">OpenStreetMap</a>'",
-              "line": 2694,
+              "line": 2723,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "www.openstreetmap.org",
@@ -131373,7 +132295,7 @@
             },
             {
               "evidence": "<script async defer src=\"https://maps.googleapis.com/maps/api/js?key=${apiKey}&libraries=marker&callback=initMap&v=weekly\"></script>",
-              "line": 2808,
+              "line": 2837,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "maps.googleapis.com",
@@ -131382,9 +132304,9 @@
               }
             }
           ],
-          "sourceBytes": 142877,
+          "sourceBytes": 144583,
           "sourceFetched": true,
-          "sourceSha256": "81ab358fb3293d35642ac6c7b1555ee33f45a215934e4a0e28b78871ac2e45bc",
+          "sourceSha256": "9ffc73b6b77ce195f979cf68e1118f73ca177d332948f55ecf64e5f1fc2251d2",
           "sourceUrl": "https://raw.githubusercontent.com/jpage4500/hubitat-drivers/master/life360/life360_app.groovy"
         }
       ],
@@ -131444,7 +132366,7 @@
             },
             {
               "evidence": "// called from Life360 Tracker app (https://community.hubitat.com/t/release-life360-tracker-works-with-the-life360-app/18276)",
-              "line": 111,
+              "line": 113,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "community.hubitat.com",
@@ -131454,7 +132376,7 @@
             },
             {
               "evidence": "String suffix = showMapsLink ? \" \\u2014 <a href='https://www.google.com/maps/search/?api=1&query=${latitude},${longitude}' target='_blank'>Google Maps link</a>\" : \"\"",
-              "line": 371,
+              "line": 375,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "www.google.com",
@@ -131464,7 +132386,7 @@
             },
             {
               "evidence": "String theMap = \"https://www.google.com/maps/search/?api=1&query=\" + latitude.toString() + \",\" + longitude.toString()",
-              "line": 454,
+              "line": 458,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "www.google.com",
@@ -131474,7 +132396,7 @@
             },
             {
               "evidence": "* for compatibility with Life360 Tracker app (https://community.hubitat.com/t/release-life360-tracker-works-with-the-life360-app/18276)",
-              "line": 577,
+              "line": 581,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "community.hubitat.com",
@@ -131484,7 +132406,7 @@
             },
             {
               "evidence": "* for compatibility with Life360 Tracker app (https://community.hubitat.com/t/release-life360-tracker-works-with-the-life360-app/18276)",
-              "line": 629,
+              "line": 633,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "community.hubitat.com",
@@ -131494,7 +132416,7 @@
             },
             {
               "evidence": "* for compatibility with Life360 Tracker app (https://community.hubitat.com/t/release-life360-tracker-works-with-the-life360-app/18276)",
-              "line": 644,
+              "line": 648,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "community.hubitat.com",
@@ -131503,9 +132425,9 @@
               }
             }
           ],
-          "sourceBytes": 33193,
+          "sourceBytes": 33901,
           "sourceFetched": true,
-          "sourceSha256": "3615630212b1356769e30bee25858af625bdf46bc27d99817a3e97c3221fae97",
+          "sourceSha256": "c2dedce32ed8c1c50b2b29b8ae3b78b913c50f3b15b443359ba84b39d442f778",
           "sourceUrl": "https://raw.githubusercontent.com/jpage4500/hubitat-drivers/master/life360/life360_driver.groovy"
         }
       ],
@@ -131519,7 +132441,7 @@
       "tags": [
         "Presence & Location"
       ],
-      "version": "5.4.0"
+      "version": "5.4.2"
     },
     {
       "apps": [
@@ -144223,51 +145145,51 @@
             },
             {
               "evidence": "httpPost(params) { resp ->",
-              "line": 766,
+              "line": 768,
               "type": "HTTP_CALL",
               "value": "httpPost"
             },
             {
               "evidence": "asynchttpGet(\"handleTestConnResponse\", params, [base: base, hasToken: (token ? true : false)])",
-              "line": 828,
+              "line": 830,
               "type": "HTTP_CALL",
               "value": "asynchttpGet"
             },
             {
               "evidence": "asynchttpGet(\"handleScriptCheckResponse\", params, [base: base, scriptEntity: scriptEntity, slug: slug])",
-              "line": 849,
+              "line": 851,
               "type": "HTTP_CALL",
               "value": "asynchttpGet"
             },
             {
               "evidence": "asynchttpPost(\"handleAlexaCheckResponse\", params)",
-              "line": 950,
+              "line": 952,
               "type": "HTTP_CALL",
               "value": "asynchttpPost"
             },
             {
               "evidence": "asynchttpPost(\"handleTemplateExportResponse\", params)",
-              "line": 1066,
+              "line": 1068,
               "type": "HTTP_CALL",
               "value": "asynchttpPost"
             },
             {
               "evidence": "bridge.getChildDevices()?.each { child ->",
-              "line": 1164,
+              "line": 1166,
               "type": "CHILD_DEVICE_ACCESS",
               "value": true
             }
           ],
-          "sourceBytes": 54811,
+          "sourceBytes": 54867,
           "sourceFetched": true,
-          "sourceSha256": "1537687687987baeb28c20ed30f4cb9db66627402b14d6b30817877b6eef2259",
+          "sourceSha256": "36b737cc8d8b02ca675e869b1c929202ff66c89de462ce1c822bd077d975095a",
           "sourceUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/refs/heads/master/resources/apps/HA%20Alexa%20Devices%20Bridge/HA_Alexa_Devices_Manager.groovy"
         }
       ],
       "author": "Kurt Sanders",
       "category": "Integrations",
       "communityLink": null,
-      "dateReleased": "2026-12-27",
+      "dateReleased": "2026-12-29",
       "description": "Local-first, cookie-free Alexa TTS, announcements, voice commands, info skills, sounds, sequence commands, volume control, and physical Do Not Disturb sync for Hubitat Elevation via Home Assistant's native alexa_devices integration. Automatically verifies HA and installs/updates its 7-mode bridge script [v1.2.0] with zero manual YAML required.",
       "documentationLink": "https://github.com/KurtSanders/HubitatPackages/blob/master/resources/apps/HA%20Alexa%20Devices%20Bridge/README.md",
       "drivers": [
@@ -144461,7 +145383,7 @@
           ],
           "sourceBytes": 30331,
           "sourceFetched": true,
-          "sourceSha256": "0891a8646422df1c54374017f11dcfee67cecc91c3fa5720e8080ce8c1642804",
+          "sourceSha256": "0ca4fffb897e4ef0795d63d19f0446384aadaaaf9255a65590ae3ea284994d19",
           "sourceUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/refs/heads/master/resources/apps/HA%20Alexa%20Devices%20Bridge/HA_Alexa_Devices_Bridge.groovy"
         },
         {
@@ -144507,14 +145429,14 @@
             },
             {
               "evidence": "if (prevVol != null) runIn(3, \"restoreVolumeDelayed\", [data: [vol: prevVol]])",
-              "line": 703,
+              "line": 704,
               "type": "SCHEDULING",
               "value": true
             }
           ],
-          "sourceBytes": 32965,
+          "sourceBytes": 33047,
           "sourceFetched": true,
-          "sourceSha256": "3dff101b9053339fc40786bec1fc7e319dee40561498b65d137e6a4e28ab8b8b",
+          "sourceSha256": "be6ec554ad9cb0d536619b4823775f6c4ca4a0670ae03970b905c5f17379f480",
           "sourceUrl": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/refs/heads/master/resources/apps/HA%20Alexa%20Devices%20Bridge/HA_Alexa_Devices_Child.groovy"
         }
       ],
@@ -144531,7 +145453,7 @@
         "Voice Assistants",
         "LAN"
       ],
-      "version": "1.5.1"
+      "version": "1.5.2"
     },
     {
       "apps": [
@@ -196803,7 +197725,7 @@
     {
       "apps": [
         {
-          "definitionLine": 108,
+          "definitionLine": 114,
           "definitionName": "Hub Bulk Updater",
           "definitionNamespace": "rcHubBulkUpdater",
           "manifestName": "Hub Bulk Updater",
@@ -196859,70 +197781,70 @@
             },
             {
               "evidence": "oauth: true",
-              "line": 120,
+              "line": 126,
               "type": "OAUTH_ENABLED",
               "value": true
             },
             {
               "evidence": "mappings {",
-              "line": 128,
+              "line": 134,
               "type": "OAUTH_API_MAPPINGS",
               "value": true
             },
             {
               "evidence": "createAccessToken()",
-              "line": 212,
+              "line": 218,
               "type": "OAUTH_ACCESS_TOKEN",
               "value": true
             },
             {
               "evidence": "unschedule(\"logsOff\")",
-              "line": 242,
+              "line": 248,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(1800, \"logsOff\")",
-              "line": 244,
+              "line": 250,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "try { unschedule() } catch (Exception e) { debugLog(\"Uninstall unschedule note: ${sanitizeLogMessage(e.message ?: e.class.simpleName)}\") }",
-              "line": 258,
+              "line": 264,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "new ArrayList(getChildDevices() ?: []).each { def dev ->",
-              "line": 267,
+              "line": 273,
               "type": "CHILD_DEVICE_ACCESS",
               "value": true
             },
             {
               "evidence": "createAccessToken()",
-              "line": 287,
+              "line": 293,
               "type": "OAUTH_ACCESS_TOKEN",
               "value": true
             },
             {
               "evidence": "runIn(Math.max(1, delaySec), \"prewarmStaticCaches\")",
-              "line": 323,
+              "line": 329,
               "type": "SCHEDULING",
               "value": true
             }
           ],
-          "sourceBytes": 20464,
+          "sourceBytes": 21342,
           "sourceFetched": true,
-          "sourceSha256": "b53d52c3b85e7a838eabb5c8b31df446b4293f4d38c0fbaa6758ea89621f39e5",
+          "sourceSha256": "12a4a1685c20012d4bee74cd82583d88c04ae5238cd94998b59562fcb2c1cf51",
           "sourceUrl": "https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Bulk_Updater/main/Hub_Bulk_Updater.groovy"
         }
       ],
       "author": "Rasmus Christiansen",
       "category": "Utility",
       "communityLink": "https://community.hubitat.com/t/release-hub-bulk-updater-modern-ui2-matrix-to-compare-bulk-edit-preferences-states-rooms/168331",
-      "dateReleased": "2026-12-28",
-      "description": "Compare and bulk-update device states, room assignments, custom commands, and driver preferences across multiple Hubitat devices side by side—with automatic driver discovery, battery vs. mains power indicators, diff preview, and 1-click Undo.",
+      "dateReleased": "2026-12-29",
+      "description": "Compare and bulk-update device states, room assignments, Default Current States, custom commands, and driver preferences across multiple Hubitat devices side by side—with dynamic per-model driver discovery, battery vs. mains power indicators, diff preview, and 1-click Undo.",
       "documentationLink": "https://github.com/rcconsult-hubitat/Hub_Bulk_Updater#readme",
       "drivers": [],
       "manifestFetched": true,
@@ -196943,7 +197865,7 @@
         "Zigbee",
         "ZWave"
       ],
-      "version": "1.0.3"
+      "version": "1.1.0"
     },
     {
       "apps": [
@@ -294962,6 +295884,295 @@
       "version": "1.7.3"
     },
     {
+      "apps": [
+        {
+          "definitionLine": 46,
+          "definitionName": "Simple Irrigation Manager",
+          "definitionNamespace": "dJOS",
+          "manifestName": "Simple Irrigation Manager",
+          "manifestNamespace": "dJOS",
+          "observations": [
+            {
+              "evidence": "* https://github.com/dJOS1475/Simple-Irrigation-Manager/blob/main/LICENSE",
+              "line": 10,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "github.com",
+                "scheme": "https",
+                "url": "https://github.com/dJOS1475/Simple-Irrigation-Manager/blob/main/LICENSE"
+              }
+            },
+            {
+              "evidence": "importUrl: \"https://raw.githubusercontent.com/dJOS1475/Simple-Irrigation-Manager/refs/heads/main/IrrigationManager_Parent.groovy\",",
+              "line": 54,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "raw.githubusercontent.com",
+                "scheme": "https",
+                "url": "https://raw.githubusercontent.com/dJOS1475/Simple-Irrigation-Manager/refs/heads/main/IrrigationManager_Parent.groovy"
+              }
+            },
+            {
+              "evidence": "input \"notifyDevices\", \"capability.notification\",",
+              "line": 145,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "notification"
+            },
+            {
+              "evidence": "input \"outdoorSensor\", \"capability.temperatureMeasurement\",",
+              "line": 210,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "temperatureMeasurement"
+            },
+            {
+              "evidence": "unschedule()",
+              "line": 475,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "subscribe(location, \"systemStart\", \"systemStartHandler\")",
+              "line": 481,
+              "type": "EVENT_SUBSCRIPTION",
+              "value": true
+            },
+            {
+              "evidence": "if (freezeEnabled && outdoorSensor) subscribe(outdoorSensor, \"temperature\", \"outdoorHandler\")",
+              "line": 482,
+              "type": "EVENT_SUBSCRIPTION",
+              "value": true
+            },
+            {
+              "evidence": "if (winterMode == \"dates\" || freezeEnabled) schedule(\"0 0 9 * * ?\", \"winterCheck\")",
+              "line": 485,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(60, \"runQueue\")",
+              "line": 491,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "* The time comes from the last change of the update attribute, so its format doesn't matter.",
+              "line": 510,
+              "type": "MATTER_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "runIn(1, \"runQueue\")",
+              "line": 557,
+              "type": "SCHEDULING",
+              "value": true
+            }
+          ],
+          "sourceBytes": 29807,
+          "sourceFetched": true,
+          "sourceSha256": "70352729faa1031e8166ca151a114f189a844aad01fe6302a40a5582b4607472",
+          "sourceUrl": "https://raw.githubusercontent.com/dJOS1475/Simple-Irrigation-Manager/refs/heads/main/IrrigationManager_Parent.groovy"
+        },
+        {
+          "definitionLine": 78,
+          "definitionName": "Simple Irrigation Manager - Zone",
+          "definitionNamespace": "dJOS",
+          "manifestName": "Simple Irrigation Manager - Zone",
+          "manifestNamespace": "dJOS",
+          "observations": [
+            {
+              "evidence": "* https://github.com/dJOS1475/Simple-Irrigation-Manager/blob/main/LICENSE",
+              "line": 10,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "github.com",
+                "scheme": "https",
+                "url": "https://github.com/dJOS1475/Simple-Irrigation-Manager/blob/main/LICENSE"
+              }
+            },
+            {
+              "evidence": "importUrl: \"https://raw.githubusercontent.com/dJOS1475/Simple-Irrigation-Manager/refs/heads/main/IrrigationManager_Zone_Child.groovy\",",
+              "line": 87,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "raw.githubusercontent.com",
+                "scheme": "https",
+                "url": "https://raw.githubusercontent.com/dJOS1475/Simple-Irrigation-Manager/refs/heads/main/IrrigationManager_Zone_Child.groovy"
+              }
+            },
+            {
+              "evidence": "input \"valve\", \"capability.valve\",",
+              "line": 121,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "valve"
+            },
+            {
+              "evidence": "input \"soilSensor\", \"capability.relativeHumidityMeasurement\",",
+              "line": 127,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "relativeHumidityMeasurement"
+            },
+            {
+              "evidence": "unschedule()",
+              "line": 473,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "if (phase() != IDLE) runEvery5Minutes(\"backupCheck\")",
+              "line": 475,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "subscribe(valve, \"valve\", \"valveHandler\")",
+              "line": 494,
+              "type": "EVENT_SUBSCRIPTION",
+              "value": true
+            },
+            {
+              "evidence": "subscribe(location, \"systemStart\", \"systemStartHandler\")",
+              "line": 495,
+              "type": "EVENT_SUBSCRIPTION",
+              "value": true
+            },
+            {
+              "evidence": "schedule(\"0 ${start.format('m', location.timeZone)} ${start.format('H', location.timeZone)} * * ?\", \"dailyCheck\")",
+              "line": 501,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runEvery3Hours(\"recordSoil\")",
+              "line": 504,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "// unschedule() above also removed the timer that ends a running cycle, so put it back.",
+              "line": 507,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(30, \"recover\")",
+              "line": 513,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "if (phase() != IDLE) runEvery5Minutes(\"backupCheck\")",
+              "line": 518,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(secondsLeft, \"cycleTimer\")",
+              "line": 528,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(Math.min(30L, secondsLeft), \"verifyOpen\")",
+              "line": 529,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runEvery5Minutes(\"backupCheck\")",
+              "line": 667,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(minutes * 60, \"cycleTimer\")",
+              "line": 668,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(30, \"verifyOpen\")",
+              "line": 669,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(30, \"verifyOpen\")",
+              "line": 688,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(\"backupCheck\")",
+              "line": 704,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(\"cycleTimer\")",
+              "line": 724,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(\"verifyOpen\")",
+              "line": 725,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(30, \"verifyClosed\")",
+              "line": 730,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(phase() == FAULT ? 300 : 30, \"verifyClosed\")",
+              "line": 747,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(\"verifyClosed\")",
+              "line": 767,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(\"backupCheck\")",
+              "line": 768,
+              "type": "SCHEDULING",
+              "value": true
+            }
+          ],
+          "sourceBytes": 38212,
+          "sourceFetched": true,
+          "sourceSha256": "b9bcfce51c62ed1aa7c62c8f891aa2ed88eac28c591472199e06ac1a7bee32c8",
+          "sourceUrl": "https://raw.githubusercontent.com/dJOS1475/Simple-Irrigation-Manager/refs/heads/main/IrrigationManager_Zone_Child.groovy"
+        }
+      ],
+      "author": "Derek Osborn",
+      "category": "Convenience",
+      "communityLink": null,
+      "dateReleased": "2026-12-30",
+      "description": "Waters each zone when the soil is dry, skips when rain is forecast, and tops up before very hot days. Works with any valve, soil sensor and weather driver.",
+      "documentationLink": "https://github.com/dJOS1475/Simple-Irrigation-Manager/blob/main/README.md",
+      "drivers": [],
+      "manifestFetched": true,
+      "manifestUrl": "https://raw.githubusercontent.com/dJOS1475/Simple-Irrigation-Manager/refs/heads/main/packageManifest.json",
+      "packageId": null,
+      "packageName": "Simple Irrigation Manager",
+      "repoAuthor": "Derek Osborn",
+      "repoName": "dJOS",
+      "repoUrl": "https://raw.githubusercontent.com/dJOS1475/Hubitat_WU_Driver/main/repository.json",
+      "tags": [
+        "Irrigation",
+        "Valves",
+        "Water",
+        "Weather"
+      ],
+      "version": "1.8.0"
+    },
+    {
       "apps": [],
       "author": "Derek Osborn",
       "category": "Integrations",
@@ -327157,7 +328368,7 @@
       "author": "kingpanther13",
       "category": "Integrations",
       "communityLink": "",
-      "dateReleased": "2026-12-28",
+      "dateReleased": "2026-12-29",
       "description": "Native MCP server for Hubitat with built-in rule engine. Control devices and create automations via Claude AI or other MCP clients.",
       "documentationLink": "https://github.com/kingpanther13/Hubitat-local-MCP-server/blob/main/README.md",
       "drivers": [],
@@ -327169,7 +328380,7 @@
       "repoName": "kingpanther13",
       "repoUrl": "https://raw.githubusercontent.com/kingpanther13/Hubitat-local-MCP-server/main/repository.json",
       "tags": [],
-      "version": "6.2.4"
+      "version": "6.2.6"
     },
     {
       "apps": [],
@@ -392170,6 +393381,191 @@
     },
     {
       "apps": [],
+      "author": "David",
+      "category": "Control",
+      "communityLink": null,
+      "dateReleased": "2026-12-29",
+      "description": "Turns a Remotec ZXT-600 into a plain on/off switch for an air conditioner, with codes learned from its own remote.",
+      "documentationLink": "https://github.com/webpty/hubitat-remotec-zxt-600#readme",
+      "drivers": [
+        {
+          "definitionLine": 46,
+          "definitionName": "Remotec ZXT-600 AC Switch",
+          "definitionNamespace": "webpty",
+          "manifestName": "Remotec ZXT-600 AC Switch",
+          "manifestNamespace": "webpty",
+          "observations": [
+            {
+              "evidence": "importUrl: \"https://raw.githubusercontent.com/webpty/hubitat-remotec-zxt-600/main/remotec-zxt-600-ac-switch.groovy\",",
+              "line": 50,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "raw.githubusercontent.com",
+                "scheme": "https",
+                "url": "https://raw.githubusercontent.com/webpty/hubitat-remotec-zxt-600/main/remotec-zxt-600-ac-switch.groovy"
+              }
+            },
+            {
+              "evidence": "sendToUnit([zwave.basicV1.basicSet(value: basicValue)])",
+              "line": 89,
+              "type": "ZWAVE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "runIn(ANSWER_SECONDS, \"askTimedOut\")",
+              "line": 134,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(\"askTimedOut\")",
+              "line": 153,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(POLL_SECONDS, \"pollLearning\")",
+              "line": 160,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(POLL_SECONDS, \"pollLearning\")",
+              "line": 181,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(POLL_SECONDS, \"pollLearning\")",
+              "line": 197,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(\"pollLearning\")",
+              "line": 242,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(ANSWER_SECONDS, \"codeSetTimedOut\")",
+              "line": 250,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(\"askTimedOut\")",
+              "line": 282,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(\"pollLearning\")",
+              "line": 283,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(\"codeSetTimedOut\")",
+              "line": 284,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "hubitat.zwave.Command cmd = zwave.parse(description, CLASS_VERSIONS)",
+              "line": 309,
+              "type": "ZWAVE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "void zwaveEvent(hubitat.zwave.commands.securityv1.SecurityMessageEncapsulation cmd) {",
+              "line": 317,
+              "type": "ZWAVE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "hubitat.zwave.Command inner = cmd.encapsulatedCommand(CLASS_VERSIONS)",
+              "line": 318,
+              "type": "ZWAVE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "void zwaveEvent(hubitat.zwave.commands.configurationv1.ConfigurationReport cmd) {",
+              "line": 322,
+              "type": "ZWAVE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "void zwaveEvent(hubitat.zwave.Command cmd) {",
+              "line": 340,
+              "type": "ZWAVE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "private hubitat.zwave.Command configGet(Integer parameter) {",
+              "line": 346,
+              "type": "ZWAVE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "return zwave.configurationV1.configurationGet(parameterNumber: parameter)",
+              "line": 347,
+              "type": "ZWAVE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "private hubitat.zwave.Command configSet(Integer parameter, Integer value, Integer size) {",
+              "line": 350,
+              "type": "ZWAVE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "return zwave.configurationV1.configurationSet(parameterNumber: parameter, size: size, scaledConfigurationValue: value)",
+              "line": 351,
+              "type": "ZWAVE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "private void sendToUnit(List<hubitat.zwave.Command> commands) {",
+              "line": 355,
+              "type": "ZWAVE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "sendHubCommand(new hubitat.device.HubMultiAction(delayBetween(encoded, 300), hubitat.device.Protocol.ZWAVE))",
+              "line": 358,
+              "type": "SEND_HUB_COMMAND",
+              "value": true
+            },
+            {
+              "evidence": "unschedule()",
+              "line": 368,
+              "type": "SCHEDULING",
+              "value": true
+            }
+          ],
+          "sourceBytes": 12795,
+          "sourceFetched": true,
+          "sourceSha256": "b5486c14c5cd5421cf4dbbefdce13b22c2be68f9f07cdab807e59cac43b44617",
+          "sourceUrl": "https://raw.githubusercontent.com/webpty/hubitat-remotec-zxt-600/main/remotec-zxt-600-ac-switch.groovy"
+        }
+      ],
+      "manifestFetched": true,
+      "manifestUrl": "https://raw.githubusercontent.com/webpty/hubitat-remotec-zxt-600/main/packageManifest.json",
+      "packageId": "b77581ab-4507-40dd-8cc3-e96902b4b774",
+      "packageName": "Remotec ZXT-600 AC Switch",
+      "repoAuthor": "David",
+      "repoName": "webpty",
+      "repoUrl": "https://raw.githubusercontent.com/webpty/hubitat-remotec-zxt-600/main/repository.json",
+      "tags": [
+        "Climate Control",
+        "IR & RF",
+        "ZWave"
+      ],
+      "version": "1.0.1"
+    },
+    {
+      "apps": [],
       "author": "Mark Weninger/Joe Page",
       "category": "Convenience",
       "communityLink": null,
@@ -394637,21 +396033,21 @@
       "version": "1.1.5"
     }
   ],
-  "repositoriesFetched": 239,
-  "repositoryCount": 240,
+  "repositoriesFetched": 241,
+  "repositoryCount": 242,
   "schemaVersion": "1",
-  "snapshotGenerated": "2026-12-29T07:28:29Z",
+  "snapshotGenerated": "2026-12-30T06:54:52Z",
   "source": "https://raw.githubusercontent.com/HubitatCommunity/hubitat-packagerepositories/master/repositories.json",
   "sourceAnalysisVersion": "1",
   "sourcePassCompleted": true,
   "sourceStats": {
-    "componentsAttempted": 2567,
+    "componentsAttempted": 2576,
     "componentsFailed": 10,
-    "componentsFetched": 2557,
-    "componentsWithObservations": 2411,
-    "definitionsVerified": 2546,
-    "distinctSourceUrls": 2551,
+    "componentsFetched": 2566,
+    "componentsWithObservations": 2420,
+    "definitionsVerified": 2555,
+    "distinctSourceUrls": 2560,
     "sourceUrlsFailed": 10,
-    "sourceUrlsFetched": 2541
+    "sourceUrlsFetched": 2550
   }
 }

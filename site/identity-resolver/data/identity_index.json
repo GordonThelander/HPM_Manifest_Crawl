@@ -433,7 +433,23 @@
     },
     {
       "evidence": "COMMUNITY_APP_LISTED",
-      "hpmMatches": [],
+      "hpmMatches": [
+        {
+          "basis": [
+            "EXACT_LINK"
+          ],
+          "packageId": "hpm:23b507e6-22ac-4a4e-bcda-f1969c174cd6",
+          "packageName": "Lumos"
+        },
+        {
+          "basis": [
+            "EXACT_LINK",
+            "EXACT_NAME"
+          ],
+          "packageId": "hpm:46ce50b6-6513-4ae9-b4a3-1d392294b35f",
+          "packageName": "Zigbee Map"
+        }
+      ],
       "id": "community-app:22d9c1d7e2597e342ec5",
       "kind": "APP",
       "lifecycleFlags": [],
@@ -1107,7 +1123,15 @@
     },
     {
       "evidence": "COMMUNITY_APP_LISTED",
-      "hpmMatches": [],
+      "hpmMatches": [
+        {
+          "basis": [
+            "EXACT_LINK"
+          ],
+          "packageId": "hpm:3762a0c1-b4dd-4e61-a521-04e36d8eadde",
+          "packageName": "Watchtower"
+        }
+      ],
       "id": "community-app:b7525ab8164d671dbde7",
       "kind": "APP",
       "lifecycleFlags": [],
@@ -1533,7 +1557,7 @@
     }
   ],
   "dataset": "identity-resolver",
-  "definitionCount": 2567,
+  "definitionCount": 2576,
   "definitions": [
     {
       "id": "definition:00e3747a40065d2c0645",
@@ -2839,6 +2863,31 @@
         "name": "Kohler DTV+ Integration"
       },
       "sourceUrl": "https://raw.githubusercontent.com/dcmeglio/hubitat-kohlerdtv/master/apps/Kohler_DTV%2B_Integration.groovy"
+    },
+    {
+      "id": "definition:1c3684040a2dc1a555e3",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "${appName()}",
+          "namespace": "schwark"
+        },
+        {
+          "basis": "manifestIdentity",
+          "name": "Schlage WiFi Locks",
+          "namespace": "schwark"
+        }
+      ],
+      "kind": "APP",
+      "package": {
+        "author": "Schwark Satyavolu (fork maintained by bdwilson)",
+        "communityUrl": null,
+        "documentationUrl": "https://github.com/bdwilson/hubitat/tree/master/Schlage",
+        "id": "manifest:385feb870be6c36269be",
+        "manifestUrl": "https://raw.githubusercontent.com/bdwilson/hubitat/master/Schlage/packageManifest.json",
+        "name": "Schlage WiFi Locks"
+      },
+      "sourceUrl": "https://raw.githubusercontent.com/bdwilson/hubitat/master/Schlage/schlage.groovy"
     },
     {
       "id": "definition:1cf557f67232c37989e3",
@@ -7316,6 +7365,26 @@
       "sourceUrl": "https://raw.githubusercontent.com/dJOS1475/Hubitat_Netatmo/main/Netatmo_Connect_Application.groovy"
     },
     {
+      "id": "definition:76c624252f05141de8e1",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "Simple Irrigation Manager",
+          "namespace": "dJOS"
+        }
+      ],
+      "kind": "APP",
+      "package": {
+        "author": "Derek Osborn",
+        "communityUrl": null,
+        "documentationUrl": "https://github.com/dJOS1475/Simple-Irrigation-Manager/blob/main/README.md",
+        "id": "manifest:db2084fdf91a3d79f736",
+        "manifestUrl": "https://raw.githubusercontent.com/dJOS1475/Simple-Irrigation-Manager/refs/heads/main/packageManifest.json",
+        "name": "Simple Irrigation Manager"
+      },
+      "sourceUrl": "https://raw.githubusercontent.com/dJOS1475/Simple-Irrigation-Manager/refs/heads/main/IrrigationManager_Parent.groovy"
+    },
+    {
       "id": "definition:7804a1c536148f40bd4f",
       "identities": [
         {
@@ -8994,6 +9063,26 @@
         "name": "WiZ Dual Zone"
       },
       "sourceUrl": "https://raw.githubusercontent.com/youzer-name/Hubitat-Wiz_Dual_Zone/main/WizDualZoneGroupApp.groovy"
+    },
+    {
+      "id": "definition:9ca9e4a24baf2b8c4660",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "Roborock Room Rotation",
+          "namespace": "davelinger"
+        }
+      ],
+      "kind": "APP",
+      "package": {
+        "author": "DaveLinger",
+        "communityUrl": "https://community.hubitat.com/t/release-roborock-room-rotation-opportunistic-per-room-cleaning-with-rules/168438",
+        "documentationUrl": "https://github.com/DaveLinger/hubitat-roborock-rotation#readme",
+        "id": "hpm:ef92b90f-96ee-4480-998d-aa4e044a023b",
+        "manifestUrl": "https://raw.githubusercontent.com/DaveLinger/hubitat-roborock-rotation/main/packageManifest.json",
+        "name": "Roborock Room Rotation"
+      },
+      "sourceUrl": "https://raw.githubusercontent.com/DaveLinger/hubitat-roborock-rotation/main/roborock-room-rotation.groovy"
     },
     {
       "id": "definition:9da44544b5010dbb3841",
@@ -10771,6 +10860,26 @@
       "sourceUrl": "https://codeberg.org/dan-danache/hubitat/raw/tag/lumos-app_1.1.0/lumos-app/lumos.groovy"
     },
     {
+      "id": "definition:be951bbed998d86a9dd2",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "Google Photos File Manager",
+          "namespace": "jpage4500"
+        }
+      ],
+      "kind": "APP",
+      "package": {
+        "author": "Joe Page",
+        "communityUrl": null,
+        "documentationUrl": null,
+        "id": "hpm:eb8372aa-4d05-4d39-a752-12f926072bd1",
+        "manifestUrl": "https://raw.githubusercontent.com/jpage4500/hubitat-drivers/master/google-photos-filemanager/packageManifest.json",
+        "name": "Google Photos File Manager"
+      },
+      "sourceUrl": "https://raw.githubusercontent.com/jpage4500/hubitat-drivers/master/google-photos-filemanager/google-photos-filemanager-app.groovy"
+    },
+    {
       "id": "definition:be9c154586f7dfeebc36",
       "identities": [
         {
@@ -11094,6 +11203,26 @@
         "name": "Schlage WiFi Locks"
       },
       "sourceUrl": "https://raw.githubusercontent.com/schwark/hubitat-schlage/main/schlage.groovy"
+    },
+    {
+      "id": "definition:c7580b83e5b32fb0ddeb",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "Simple Irrigation Manager - Zone",
+          "namespace": "dJOS"
+        }
+      ],
+      "kind": "APP",
+      "package": {
+        "author": "Derek Osborn",
+        "communityUrl": null,
+        "documentationUrl": "https://github.com/dJOS1475/Simple-Irrigation-Manager/blob/main/README.md",
+        "id": "manifest:db2084fdf91a3d79f736",
+        "manifestUrl": "https://raw.githubusercontent.com/dJOS1475/Simple-Irrigation-Manager/refs/heads/main/packageManifest.json",
+        "name": "Simple Irrigation Manager"
+      },
+      "sourceUrl": "https://raw.githubusercontent.com/dJOS1475/Simple-Irrigation-Manager/refs/heads/main/IrrigationManager_Zone_Child.groovy"
     },
     {
       "id": "definition:c82a76cca5988f9a8650",
@@ -17179,6 +17308,26 @@
         "name": "Fibaro Double Switch FGS-223"
       },
       "sourceUrl": "https://raw.githubusercontent.com/cjcharles0/Hubitat/master/drivers/fibaro-fgs-223/fibaro-fgs-223-dth.groovy"
+    },
+    {
+      "id": "definition:153a2f7ab6898b9bf5f2",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "Google Photos File Manager Device",
+          "namespace": "jpage4500"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Joe Page",
+        "communityUrl": null,
+        "documentationUrl": null,
+        "id": "hpm:eb8372aa-4d05-4d39-a752-12f926072bd1",
+        "manifestUrl": "https://raw.githubusercontent.com/jpage4500/hubitat-drivers/master/google-photos-filemanager/packageManifest.json",
+        "name": "Google Photos File Manager"
+      },
+      "sourceUrl": "https://raw.githubusercontent.com/jpage4500/hubitat-drivers/master/google-photos-filemanager/google-photos-filemanager-device.groovy"
     },
     {
       "id": "definition:157a3c5f37917c4bfecf",
@@ -27551,6 +27700,26 @@
       "sourceUrl": "https://codeberg.org/dan-danache/hubitat/raw/tag/zigbee-map_3.0.5/zigbee-map-app/zigbee-map-helper.groovy"
     },
     {
+      "id": "definition:5a6dba80322d4f87088f",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "Simulated Roborock (test)",
+          "namespace": "davelinger"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "DaveLinger",
+        "communityUrl": "https://community.hubitat.com/t/release-roborock-room-rotation-opportunistic-per-room-cleaning-with-rules/168438",
+        "documentationUrl": "https://github.com/DaveLinger/hubitat-roborock-rotation#readme",
+        "id": "hpm:ef92b90f-96ee-4480-998d-aa4e044a023b",
+        "manifestUrl": "https://raw.githubusercontent.com/DaveLinger/hubitat-roborock-rotation/main/packageManifest.json",
+        "name": "Roborock Room Rotation"
+      },
+      "sourceUrl": "https://raw.githubusercontent.com/DaveLinger/hubitat-roborock-rotation/main/simulated-roborock.groovy"
+    },
+    {
       "id": "definition:5a77f429fd248929982a",
       "identities": [
         {
@@ -28869,6 +29038,26 @@
         "name": "BamBuddy/PrintBuddy Printers Driver"
       },
       "sourceUrl": "https://raw.githubusercontent.com/jc21/hubitat-bambuddy/refs/tags/v0.1.1/bambuddy-ams.groovy"
+    },
+    {
+      "id": "definition:62277043ecec7539fecc",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "Schlage WiFi Lock",
+          "namespace": "bdwilson"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Schwark Satyavolu (fork maintained by bdwilson)",
+        "communityUrl": null,
+        "documentationUrl": "https://github.com/bdwilson/hubitat/tree/master/Schlage",
+        "id": "manifest:385feb870be6c36269be",
+        "manifestUrl": "https://raw.githubusercontent.com/bdwilson/hubitat/master/Schlage/packageManifest.json",
+        "name": "Schlage WiFi Locks"
+      },
+      "sourceUrl": "https://raw.githubusercontent.com/bdwilson/hubitat/master/Schlage/schlage-lock-driver.groovy"
     },
     {
       "id": "definition:6238332173afe6f0bdf7",
@@ -52166,6 +52355,26 @@
       "sourceUrl": "https://raw.githubusercontent.com/markus-li/Hubitat/release/drivers/expanded/zigbee-xiaomi-mijia-smart-light-sensor-expanded.groovy"
     },
     {
+      "id": "definition:f09e62acb6cd5bb62b12",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "Remotec ZXT-600 AC Switch",
+          "namespace": "webpty"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "David",
+        "communityUrl": null,
+        "documentationUrl": "https://github.com/webpty/hubitat-remotec-zxt-600#readme",
+        "id": "hpm:b77581ab-4507-40dd-8cc3-e96902b4b774",
+        "manifestUrl": "https://raw.githubusercontent.com/webpty/hubitat-remotec-zxt-600/main/packageManifest.json",
+        "name": "Remotec ZXT-600 AC Switch"
+      },
+      "sourceUrl": "https://raw.githubusercontent.com/webpty/hubitat-remotec-zxt-600/main/remotec-zxt-600-ac-switch.groovy"
+    },
+    {
       "id": "definition:f0b76ece4d9d498a86fa",
       "identities": [
         {
@@ -54439,5 +54648,5 @@
     "uploadsHubInventory": false
   },
   "schemaVersion": "1.0",
-  "snapshotGenerated": "2026-12-29T07:28:29Z"
+  "snapshotGenerated": "2026-12-30T06:54:52Z"
 }

@@ -1,9 +1,19 @@
 # HPM package changes - weekly digest
 
-Latest observation: `2026-12-29T07:28:29Z`.
+Latest observation: `2026-12-30T06:54:52Z`.
 
-**103 package change(s):** added 25, declared definitions changed 7, manifest changed 2, removed 12, source location changed 11, updated 64
+**102 package change(s):** added 29, declared definitions changed 5, manifest changed 2, removed 11, source location changed 9, updated 61
 
+- [Simple Irrigation Manager: added.](https://raw.githubusercontent.com/dJOS1475/Simple-Irrigation-Manager/refs/heads/main/packageManifest.json)
+- [Shelly Plug US Gen4 (Zigbee): updated.](https://raw.githubusercontent.com/chsbusch-dot/hubitat-shelly-gen4-zigbee/main/packageManifest.json)
+- [Schlage WiFi Locks: added.](https://raw.githubusercontent.com/bdwilson/hubitat/master/Schlage/packageManifest.json)
+- [Roborock Room Rotation: added.](https://raw.githubusercontent.com/DaveLinger/hubitat-roborock-rotation/main/packageManifest.json)
+- [Remotec ZXT-600 AC Switch: added.](https://raw.githubusercontent.com/webpty/hubitat-remotec-zxt-600/main/packageManifest.json)
+- [MCP Rule Server: updated.](https://raw.githubusercontent.com/kingpanther13/Hubitat-local-MCP-server/main/packageManifest.json)
+- [Life360+: updated.](https://raw.githubusercontent.com/jpage4500/hubitat-drivers/master/life360/packageManifest.json)
+- [Hub Bulk Updater: updated.](https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Bulk_Updater/main/packageManifest.json)
+- [HA Alexa Devices Bridge: updated.](https://raw.githubusercontent.com/KurtSanders/HubitatPackages/refs/heads/master/resources/apps/HA%20Alexa%20Devices%20Bridge/packageManifest.json)
+- [Google Photos File Manager: added.](https://raw.githubusercontent.com/jpage4500/hubitat-drivers/master/google-photos-filemanager/packageManifest.json)
 - [zigbee-graph: added.](https://codeberg.org/dan-danache/hubitat/raw/branch/main/zigbee-graph-app/packageManifest.json)
 - [Zigbee Map: added.](https://codeberg.org/dan-danache/hubitat/raw/branch/main/zigbee-map-app/packageManifest.json)
 - [Watchtower: added.](https://codeberg.org/dan-danache/hubitat/raw/branch/main/watchtower-app/packageManifest.json)
@@ -96,16 +106,5 @@ Latest observation: `2026-12-29T07:28:29Z`.
 - [Goug Labs Virtual Hybrid Contact Switch: added.](https://raw.githubusercontent.com/goug76/Hubitat/main/packages/production/hybrid-contact-switch/packageManifest.json)
 - [Goug Labs MQTT Notifications: added.](https://raw.githubusercontent.com/goug76/Hubitat/main/packages/production/mqtt-notifications/packageManifest.json)
 - [Google Chromecast+: updated.](https://raw.githubusercontent.com/jpage4500/hubitat-drivers/master/google-chromecast-plus/packageManifest.json)
-- [Third Reality Custom Drivers: updated.](https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/third_reality_custom_drivers_packaging/packageManifest.json)
-- [Sonos Advanced Controller: updated, changed source location, changed declared definitions.](https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/PackageManifests/SonosAdvancedController/packageManifest.json)
-- [Navien Smart Mat (Bridge): removed.](https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/navien-mate/bridge-mode/packageManifest.json)
-- [MCP Rule Server: updated.](https://raw.githubusercontent.com/kingpanther13/Hubitat-local-MCP-server/main/packageManifest.json)
-- [Life360+: updated.](https://raw.githubusercontent.com/jpage4500/hubitat-drivers/master/life360/packageManifest.json)
-- [IKEA Window Blinds: updated.](https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/IKEA-Blinds/packageManifest.json)
-- [Holmes Wemo Heater: updated.](https://raw.githubusercontent.com/brossow/hubitat-drivers/main/holmes-wemo-heater/packageManifest.json)
-- [Govee Integration v2: changed source location, changed declared definitions.](https://raw.githubusercontent.com/Mavrrick/Hubitat-by-Mavrrick/main/Govee/packageManifest2.json)
-- [Google Chromecast+: updated.](https://raw.githubusercontent.com/jpage4500/hubitat-drivers/master/google-chromecast-plus/packageManifest.json)
-- [Centralite Pearl Zigbee Thermostat: updated.](https://raw.githubusercontent.com/jshimota01/hubitat/main/Drivers/centralite_pearl_thermostat/packageManifest.json)
-- [Awair Omni Local: added.](https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/awair-omni-local/packageManifest.json)
 
 [Browse the complete changelog](https://github.com/GordonThelander/HPM_Manifest_Crawl/tree/main/site/package-feed)
