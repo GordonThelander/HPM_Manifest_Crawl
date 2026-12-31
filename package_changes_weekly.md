@@ -1,9 +1,34 @@
 # HPM package changes - weekly digest
 
-Latest observation: `2026-12-30T06:54:52Z`.
+Latest observation: `2026-12-31T06:57:12Z`.
 
-**102 package change(s):** added 29, declared definitions changed 5, manifest changed 2, removed 11, source location changed 9, updated 61
+**114 package change(s):** added 28, broken 4, declared definitions changed 10, manifest changed 2, removed 11, source location changed 11, updated 73
 
+- [Watchtower: updated, changed source location, changed declared definitions, became unavailable.](https://codeberg.org/dan-danache/hubitat/raw/branch/main/watchtower-app/packageManifest.json)
+- [VARRAM Mealle Feeder: updated.](https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/varram-mealle/packageManifest.json)
+- [Sofabaton Integration: updated.](https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/SofaBaton%20Integration/packagemanifest.json)
+- [Shabbat and Holiday Scheduler: updated.](https://raw.githubusercontent.com/dds82/shabbat/main/packageManifest.json)
+- [Roborock Room Rotation: updated.](https://raw.githubusercontent.com/DaveLinger/hubitat-roborock-rotation/main/packageManifest.json)
+- [Roborock Integration: updated.](https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Roborock%20Integration/packageManifest.json)
+- [Reolink Integration: updated.](https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Reolink%20Integration/packagemanifest.json)
+- [Pushover: updated.](https://raw.githubusercontent.com/ogiewon/Hubitat/refs/heads/master/Drivers/pushover-notifications.src/pushover-notifications.json)
+- [Power Outage Risk Monitor: added.](https://raw.githubusercontent.com/mboisson/Hubitat-Power-Outage-Risk-Monitor/main/packageManifest.json)
+- [Pentair IntelliCenter Controller: updated.](https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Pentair%20Intellicenter%20Control/packagemanifest.json)
+- [Matter RVC with Service Area: updated.](https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/MatterRVC/packageManifest.json)
+- [MCP Rule Server: updated.](https://raw.githubusercontent.com/kingpanther13/Hubitat-local-MCP-server/main/packageManifest.json)
+- [Lumos: updated, changed source location, changed declared definitions, became unavailable.](https://codeberg.org/dan-danache/hubitat/raw/branch/main/lumos-app/packageManifest.json)
+- [Levoit Air Purifiers, Humidifiers, and Fans: updated.](https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/levoitManifest.json)
+- [Leviton Smart Load Center: updated.](https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Leviton%20Smart%20Load%20Center/packagemanifest.json)
+- [IKEA Zigbee drivers: changed declared definitions.](https://codeberg.org/dan-danache/hubitat/raw/branch/main/ikea-zigbee-drivers/packageManifest.json)
+- [Hubitat drivers for NodOn smart devices.: updated, changed source location, changed declared definitions, became unavailable.](https://codeberg.org/dan-danache/hubitat/raw/branch/main/nodon-drivers/packageManifest.json)
+- [Hub Bulk Updater: updated.](https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Bulk_Updater/main/packageManifest.json)
+- [Holiday Lighting Plus: updated.](https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Holiday%20Lighting%20Plus/packageManifest.json)
+- [Device Health Monitor: updated.](https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Device%20Health%20Monitor/packageManifest.json)
+- [Dashboard Widgets: changed declared definitions, became unavailable.](https://codeberg.org/dan-danache/hubitat/raw/branch/main/dashboard-widgets-driver/packageManifest.json)
+- [Battery Monitor 2.0: updated.](https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Battery%20Monitor%202.0/packageManifest.json)
+- [Bambu Lab Integration: updated.](https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Bambu%20Lab%20Integration/packagemanifest.json)
+- [Apple TV Integration: updated.](https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Apple%20TV%20Integration/packagemanifest.json)
+- [AlarmDecoder Pro: added.](https://raw.githubusercontent.com/KurtSanders/Hubitat-AlarmDecoder-Pro/refs/heads/main/packageManifest.json)
 - [Simple Irrigation Manager: added.](https://raw.githubusercontent.com/dJOS1475/Simple-Irrigation-Manager/refs/heads/main/packageManifest.json)
 - [Shelly Plug US Gen4 (Zigbee): updated.](https://raw.githubusercontent.com/chsbusch-dot/hubitat-shelly-gen4-zigbee/main/packageManifest.json)
 - [Schlage WiFi Locks: added.](https://raw.githubusercontent.com/bdwilson/hubitat/master/Schlage/packageManifest.json)
@@ -93,18 +118,5 @@ Latest observation: `2026-12-30T06:54:52Z`.
 - [Golden Designs Sauna (Local): added.](https://raw.githubusercontent.com/chrismartino/hubitat/main/golden-designs-sauna/packageManifest.json)
 - [Everything Presence One (ESPHome): added.](https://raw.githubusercontent.com/mluckolson/public/main/hubitat/EverythingPresenceOne/packageManifest.json)
 - [Everything Presence Lite (ESPHome): added.](https://raw.githubusercontent.com/mluckolson/public/main/hubitat/EverythingPresenceLite/packageManifest.json)
-- [Zooz Sensors Advanced Drivers: changed source location.](https://raw.githubusercontent.com/jtp10181/Hubitat/main/packageManifest/zooz-zen-sensors.json)
-- [MCP Rule Server: updated.](https://raw.githubusercontent.com/kingpanther13/Hubitat-local-MCP-server/main/packageManifest.json)
-- [LinknLink eMotion Ultra + IR Remotes: updated.](https://raw.githubusercontent.com/jercoates/Hubitat-Things/main/packageManifest-linknlink.json)
-- [Levoit Air Purifiers, Humidifiers, and Fans: updated.](https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/levoitManifest.json)
-- [Hub Metric Graphing: updated.](https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Metric_Graphing/main/packageManifest.json)
-- [Hub Flow Builder: updated.](https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Flow_Builder/main/packageManifest.json)
-- [Hub Device Graphing: updated.](https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Device_Graphing/main/packageManifest.json)
-- [Hub Bulk Updater: updated.](https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Bulk_Updater/main/packageManifest.json)
-- [Hub Battery Monitor: updated.](https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Battery_Monitor/main/packageManifest.json)
-- [Goug Labs Xfinity Contact Sensor: added.](https://raw.githubusercontent.com/goug76/Hubitat/main/packages/production/xfinity-contact/packageManifest.json)
-- [Goug Labs Virtual Hybrid Contact Switch: added.](https://raw.githubusercontent.com/goug76/Hubitat/main/packages/production/hybrid-contact-switch/packageManifest.json)
-- [Goug Labs MQTT Notifications: added.](https://raw.githubusercontent.com/goug76/Hubitat/main/packages/production/mqtt-notifications/packageManifest.json)
-- [Google Chromecast+: updated.](https://raw.githubusercontent.com/jpage4500/hubitat-drivers/master/google-chromecast-plus/packageManifest.json)
 
 [Browse the complete changelog](https://github.com/GordonThelander/HPM_Manifest_Crawl/tree/main/site/package-feed)

@@ -2,7 +2,7 @@
   "counts": {
     "COMMUNITY_APP": 80,
     "COMMUNITY_DRIVER": 536,
-    "HPM_PACKAGE": 1048,
+    "HPM_PACKAGE": 1050,
     "OFFICIAL_DEVICE": 1093
   },
   "dataset": "package-explorer",
@@ -11,7 +11,7 @@
     "claimBoundaries": "Official, community, HPM, source and network evidence remain separately labelled.",
     "remoteContentRenderedAsText": true
   },
-  "recordCount": 2757,
+  "recordCount": 2759,
   "records": [
     {
       "category": "Button Controller Apps",
@@ -1927,15 +1927,7 @@
           "label": "Community Apps Wiki"
         }
       ],
-      "hpmMatches": [
-        {
-          "basis": [
-            "EXACT_LINK"
-          ],
-          "packageId": "hpm:3762a0c1-b4dd-4e61-a521-04e36d8eadde",
-          "packageName": "Watchtower"
-        }
-      ],
+      "hpmMatches": [],
       "id": "community-app:b7525ab8164d671dbde7",
       "kinds": [
         "APP"
@@ -2176,13 +2168,6 @@
         }
       ],
       "hpmMatches": [
-        {
-          "basis": [
-            "EXACT_LINK"
-          ],
-          "packageId": "hpm:23b507e6-22ac-4a4e-bcda-f1969c174cd6",
-          "packageName": "Lumos"
-        },
         {
           "basis": [
             "EXACT_LINK",
@@ -8624,15 +8609,7 @@
           "label": "Community Drivers Wiki"
         }
       ],
-      "hpmMatches": [
-        {
-          "basis": [
-            "EXACT_LINK"
-          ],
-          "packageId": "hpm:8a5cfb88-1fda-4082-978f-fcaa1e680741",
-          "packageName": "Hubitat drivers for NodOn smart devices."
-        }
-      ],
+      "hpmMatches": [],
       "id": "community-driver:bb32d640ecb568c16635",
       "kinds": [
         "DRIVER",
@@ -9708,15 +9685,7 @@
           "label": "Community Drivers Wiki"
         }
       ],
-      "hpmMatches": [
-        {
-          "basis": [
-            "EXACT_LINK"
-          ],
-          "packageId": "hpm:8a5cfb88-1fda-4082-978f-fcaa1e680741",
-          "packageName": "Hubitat drivers for NodOn smart devices."
-        }
-      ],
+      "hpmMatches": [],
       "id": "community-driver:d906c0ec9aa01c1d300d",
       "kinds": [
         "DRIVER",
@@ -10522,15 +10491,7 @@
           "label": "Community Drivers Wiki"
         }
       ],
-      "hpmMatches": [
-        {
-          "basis": [
-            "EXACT_LINK"
-          ],
-          "packageId": "hpm:8a5cfb88-1fda-4082-978f-fcaa1e680741",
-          "packageName": "Hubitat drivers for NodOn smart devices."
-        }
-      ],
+      "hpmMatches": [],
       "id": "community-driver:6fd0e1d07a812b36509d",
       "kinds": [
         "DRIVER",
@@ -11553,15 +11514,7 @@
           "label": "Community Drivers Wiki"
         }
       ],
-      "hpmMatches": [
-        {
-          "basis": [
-            "EXACT_LINK"
-          ],
-          "packageId": "hpm:8a5cfb88-1fda-4082-978f-fcaa1e680741",
-          "packageName": "Hubitat drivers for NodOn smart devices."
-        }
-      ],
+      "hpmMatches": [],
       "id": "community-driver:b338e5f16098396d2cec",
       "kinds": [
         "DRIVER",
@@ -11925,15 +11878,7 @@
           "label": "Community Drivers Wiki"
         }
       ],
-      "hpmMatches": [
-        {
-          "basis": [
-            "EXACT_LINK"
-          ],
-          "packageId": "hpm:8a5cfb88-1fda-4082-978f-fcaa1e680741",
-          "packageName": "Hubitat drivers for NodOn smart devices."
-        }
-      ],
+      "hpmMatches": [],
       "id": "community-driver:efb70724dd51e19adf94",
       "kinds": [
         "DRIVER",
@@ -21720,6 +21665,149 @@
       "version": null
     },
     {
+      "author": "Kurt Sanders",
+      "category": "Safety & Security",
+      "classification": "HPM_PACKAGE_AVAILABLE",
+      "dateReleased": "2026-12-30",
+      "definitions": [
+        {
+          "id": "definition:05447b05c683d50536b4",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "APP",
+          "name": "AlarmDecoder Pro",
+          "namespace": "kurtsanders",
+          "sourceUrl": "https://raw.githubusercontent.com/KurtSanders/Hubitat-AlarmDecoder-Pro/main/apps/AlarmDecoderProService.groovy"
+        },
+        {
+          "id": "definition:d8ddd196a94cc890701b",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": "AlarmDecoder action button indicator",
+          "namespace": "kurtsanders",
+          "sourceUrl": "https://raw.githubusercontent.com/KurtSanders/Hubitat-AlarmDecoder-Pro/main/devices/AlarmDecoderProActionButtonIndicator.groovy"
+        },
+        {
+          "id": "definition:6fa5d330e3acda40a9fc",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": "AlarmDecoder network appliance",
+          "namespace": "kurtsanders",
+          "sourceUrl": "https://raw.githubusercontent.com/KurtSanders/Hubitat-AlarmDecoder-Pro/main/devices/AlarmDecoderProNetworkAppliance.groovy"
+        },
+        {
+          "id": "definition:53a614e62d1d4390b844",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": "AlarmDecoder virtual carbon monoxide detector",
+          "namespace": "kurtsanders",
+          "sourceUrl": "https://raw.githubusercontent.com/KurtSanders/Hubitat-AlarmDecoder-Pro/main/devices/AlarmDecoderProVirtualCarbonMonoxideDetector.groovy"
+        },
+        {
+          "id": "definition:3982b71eaeb30a788d55",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": "AlarmDecoder virtual contact sensor",
+          "namespace": "kurtsanders",
+          "sourceUrl": "https://raw.githubusercontent.com/KurtSanders/Hubitat-AlarmDecoder-Pro/main/devices/AlarmDecoderProVirtualContactSensor.groovy"
+        },
+        {
+          "id": "definition:5df7411d39fa00cae34c",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": "AlarmDecoder virtual motion detector",
+          "namespace": "kurtsanders",
+          "sourceUrl": "https://raw.githubusercontent.com/KurtSanders/Hubitat-AlarmDecoder-Pro/main/devices/AlarmDecoderProVirtualMotionDetector.groovy"
+        },
+        {
+          "id": "definition:0bef7573cdb088b53a34",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": "AlarmDecoder virtual shock sensor",
+          "namespace": "kurtsanders",
+          "sourceUrl": "https://raw.githubusercontent.com/KurtSanders/Hubitat-AlarmDecoder-Pro/main/devices/AlarmDecoderProVirtualShockSensor.groovy"
+        },
+        {
+          "id": "definition:8f2a50e441c17b71ab2d",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": "AlarmDecoder virtual smoke alarm",
+          "namespace": "kurtsanders",
+          "sourceUrl": "https://raw.githubusercontent.com/KurtSanders/Hubitat-AlarmDecoder-Pro/main/devices/AlarmDecoderProVirtualSmokeAlarm.groovy"
+        }
+      ],
+      "description": "Modernized, low-overhead Hubitat integration for Honeywell Vista (ADEMCO) and DSC alarm panels via AlarmDecoder.",
+      "evidence": [
+        {
+          "classification": "HPM_PACKAGE_AVAILABLE",
+          "label": "HPM metadata"
+        },
+        {
+          "classification": "SOURCE_IDENTITY_MATCH",
+          "label": "Source identity"
+        }
+      ],
+      "hasDocumentation": true,
+      "health": {
+        "checks": [
+          {
+            "name": "communityLink",
+            "status": "MISSING"
+          },
+          {
+            "name": "definitionIdentity",
+            "status": "MATCH"
+          },
+          {
+            "name": "documentationLink",
+            "status": "PRESENT"
+          },
+          {
+            "name": "httpsTransport",
+            "status": "PASS"
+          },
+          {
+            "name": "manifestFetch",
+            "status": "PASS"
+          },
+          {
+            "name": "sourceFetch",
+            "status": "PASS"
+          }
+        ],
+        "classification": "PASS"
+      },
+      "id": "hpm:9d4e2a1b-7c8f-4e6a-b5d3-2f1c0e9a8b7d",
+      "kinds": [
+        "APP",
+        "DRIVER"
+      ],
+      "links": {
+        "community": null,
+        "documentation": "https://github.com/KurtSanders/Hubitat-AlarmDecoder-Pro/blob/main/README.md",
+        "manifest": "https://raw.githubusercontent.com/KurtSanders/Hubitat-AlarmDecoder-Pro/refs/heads/main/packageManifest.json",
+        "repository": "https://github.com/KurtSanders/Hubitat-AlarmDecoder-Pro"
+      },
+      "name": "AlarmDecoder Pro",
+      "network": {
+        "classification": "LAN",
+        "declared": {
+          "cloudTag": false,
+          "lanTag": true
+        },
+        "externalHosts": [],
+        "reviewed": []
+      },
+      "recordType": "HPM_PACKAGE",
+      "tags": [
+        "Dashboards",
+        "Integrations",
+        "LAN",
+        "Monitoring",
+        "Safety & Security"
+      ],
+      "version": "1.0.0"
+    },
+    {
       "author": "Simon Burke (sburke781)",
       "category": null,
       "classification": "HPM_PACKAGE_AVAILABLE",
@@ -23296,7 +23384,7 @@
       "author": "jdthomas24",
       "category": "Integrations",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-11-11",
+      "dateReleased": "2026-12-30",
       "definitions": [
         {
           "id": "definition:84581719b8105341f9b3",
@@ -23391,7 +23479,7 @@
         "Entertainment",
         "Remotes & Buttons"
       ],
-      "version": "1.2.5"
+      "version": "1.2.7"
     },
     {
       "author": "Krassimir Kossev",
@@ -26183,7 +26271,7 @@
       "author": "jdthomas24",
       "category": "Integrations",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-12-27",
+      "dateReleased": "2026-12-30",
       "definitions": [
         {
           "id": "definition:b40057af6f7923a1a0d8",
@@ -26282,7 +26370,7 @@
         "3D Printing",
         "Monitoring"
       ],
-      "version": "1.0.3"
+      "version": "1.0.4"
     },
     {
       "author": "Ryan Elliott",
@@ -26728,7 +26816,7 @@
       "author": "jdthomas24",
       "category": "Utility",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-11-29",
+      "dateReleased": "2026-12-30",
       "definitions": [
         {
           "id": "definition:0c5c74f15cb88aaa656e",
@@ -26808,7 +26896,7 @@
         "Energy Monitoring",
         "Monitoring"
       ],
-      "version": "2.8.0"
+      "version": "2.8.8"
     },
     {
       "author": "Larry Kahn",
@@ -31756,11 +31844,11 @@
       "dateReleased": "2023-08-02",
       "definitions": [
         {
-          "id": "definition:a340b33fa09aed142a0c",
+          "id": "definition:8f56bcd41c9b6dacd2aa",
           "identityEvidence": "SOURCE_IDENTITY",
           "kind": "DRIVER",
-          "name": "Dashboard Widgets",
-          "namespace": "dandanache",
+          "name": null,
+          "namespace": null,
           "sourceUrl": "https://codeberg.org/dan-danache/hubitat/raw/tag/dashboard-widgets-driver_1.5.0/dashboard-widgets-driver/dashboard-widgets.groovy"
         }
       ],
@@ -31784,7 +31872,7 @@
           },
           {
             "name": "definitionIdentity",
-            "status": "MATCH"
+            "status": "NOT_AVAILABLE"
           },
           {
             "name": "documentationLink",
@@ -31800,10 +31888,10 @@
           },
           {
             "name": "sourceFetch",
-            "status": "PASS"
+            "status": "FAIL"
           }
         ],
-        "classification": "PASS"
+        "classification": "ATTENTION"
       },
       "id": "hpm:4e07f242-914a-41c3-914d-3aba4fcc4540",
       "kinds": [
@@ -32920,7 +33008,7 @@
       "author": "jdthomas24",
       "category": "Utility",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-11-21",
+      "dateReleased": "2026-12-30",
       "definitions": [
         {
           "id": "definition:5c866819fd332dbe2692",
@@ -33001,7 +33089,7 @@
         "Zigbee",
         "ZWave"
       ],
-      "version": "1.8.2"
+      "version": "1.8.3"
     },
     {
       "author": "Krassimir Kossev",
@@ -48088,7 +48176,7 @@
       "author": "jdthomas24",
       "category": "Lighting",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-12-16",
+      "dateReleased": "2026-12-30",
       "definitions": [
         {
           "id": "definition:d3564c8cf87fad29406f",
@@ -48170,7 +48258,7 @@
         "Holiday",
         "Lights & Switches"
       ],
-      "version": "1.1.1"
+      "version": "1.1.2"
     },
     {
       "author": "Dominick Meglio",
@@ -51338,7 +51426,7 @@
       "author": "Rasmus Christiansen",
       "category": "Utility",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-12-29",
+      "dateReleased": "2026-12-30",
       "definitions": [
         {
           "id": "definition:094d9f6c8c1ca90ad4ef",
@@ -51422,7 +51510,7 @@
         "Zigbee",
         "ZWave"
       ],
-      "version": "1.1.0"
+      "version": "1.1.1"
     },
     {
       "author": "Jean P. May, Jr.",
@@ -53414,60 +53502,11 @@
       "version": "1.0"
     },
     {
-      "author": "Dan Danache (@dandanache)",
+      "author": null,
       "category": "Utility",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2025-02-12",
-      "definitions": [
-        {
-          "id": "definition:d05dadff9e995817d7f0",
-          "identityEvidence": "SOURCE_IDENTITY",
-          "kind": "DRIVER",
-          "name": "NodOn Component Relay Switch",
-          "namespace": "dandanache",
-          "sourceUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/nodon-drivers/component/NodOn_ComponentRelaySwitch.groovy"
-        },
-        {
-          "id": "definition:ef5d15eab93c1e3ca1d8",
-          "identityEvidence": "SOURCE_IDENTITY",
-          "kind": "DRIVER",
-          "name": "NodOn Lighting Relay Switch (SIN-4-2-20)",
-          "namespace": "dandanache",
-          "sourceUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/nodon-drivers/NodOn_SIN-4-2-20.groovy"
-        },
-        {
-          "id": "definition:5b25e08565a5a61ccfa8",
-          "identityEvidence": "SOURCE_IDENTITY",
-          "kind": "DRIVER",
-          "name": "NodOn Multifunction Relay Switch (SIN-4-1-20)",
-          "namespace": "dandanache",
-          "sourceUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/nodon-drivers/NodOn_SIN-4-1-20.groovy"
-        },
-        {
-          "id": "definition:b41e2f5d78b82658eeac",
-          "identityEvidence": "SOURCE_IDENTITY",
-          "kind": "DRIVER",
-          "name": "NodOn Pilot Wire Heating Module (SIN-4-FP-21)",
-          "namespace": "dandanache",
-          "sourceUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/nodon-drivers/NodOn_SIN-4-FP-21.groovy"
-        },
-        {
-          "id": "definition:6e65a172c0a3bfeeda98",
-          "identityEvidence": "SOURCE_IDENTITY",
-          "kind": "DRIVER",
-          "name": "NodOn Relay Switch with Metering (SIN-4-1-21)",
-          "namespace": "dandanache",
-          "sourceUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/nodon-drivers/NodOn_SIN-4-1-21.groovy"
-        },
-        {
-          "id": "definition:4815782b47927df6c453",
-          "identityEvidence": "SOURCE_IDENTITY",
-          "kind": "DRIVER",
-          "name": "NodOn Roller Shutter Relay Switch (SIN-4-RS-20)",
-          "namespace": "dandanache",
-          "sourceUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/nodon-drivers/NodOn_SIN-4-RS-20.groovy"
-        }
-      ],
+      "dateReleased": null,
+      "definitions": [],
       "description": "Drivers for the following NodOn devices: SIN-4-1-20, SIN-4-1-21, SIN-4-2-20, SIN-4-FP-21, SIN-4-RS-20.",
       "evidence": [
         {
@@ -53475,24 +53514,24 @@
           "label": "HPM metadata"
         },
         {
-          "classification": "SOURCE_IDENTITY_MATCH",
-          "label": "Source identity"
+          "classification": "MANIFEST_IDENTITY",
+          "label": "Manifest identity"
         }
       ],
-      "hasDocumentation": true,
+      "hasDocumentation": false,
       "health": {
         "checks": [
           {
             "name": "communityLink",
-            "status": "PRESENT"
+            "status": "MISSING"
           },
           {
             "name": "definitionIdentity",
-            "status": "MATCH"
+            "status": "NOT_AVAILABLE"
           },
           {
             "name": "documentationLink",
-            "status": "PRESENT"
+            "status": "MISSING"
           },
           {
             "name": "httpsTransport",
@@ -53500,57 +53539,38 @@
           },
           {
             "name": "manifestFetch",
-            "status": "PASS"
+            "status": "FAIL"
           },
           {
             "name": "sourceFetch",
-            "status": "PASS"
+            "status": "NOT_APPLICABLE"
           }
         ],
-        "classification": "PASS"
+        "classification": "ATTENTION"
       },
       "id": "hpm:8a5cfb88-1fda-4082-978f-fcaa1e680741",
-      "kinds": [
-        "DRIVER"
-      ],
+      "kinds": [],
       "links": {
-        "community": "https://community.hubitat.com/t/release-nodon-zigbee-drivers/141365",
-        "documentation": "https://codeberg.org/dan-danache/hubitat/src/branch/main/nodon-drivers/README.md",
+        "community": null,
+        "documentation": null,
         "manifest": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/nodon-drivers/packageManifest.json",
         "repository": null
       },
       "name": "Hubitat drivers for NodOn smart devices.",
       "network": {
-        "classification": "CLOUD",
+        "classification": "INSUFFICIENT",
         "declared": {
           "cloudTag": false,
           "lanTag": false
         },
-        "externalHosts": [
-          "codeberg.org"
-        ],
-        "reviewed": [
-          {
-            "dependencies": [
-              {
-                "class": "EXTERNAL_SERVICE",
-                "name": "Ring Cloud",
-                "runtimeCriticality": "RUNTIME",
-                "transport": "CLOUD_API"
-              }
-            ],
-            "documentation": [],
-            "id": "ring",
-            "name": "Ring Integration",
-            "status": "COMMUNITY_SEED"
-          }
-        ]
+        "externalHosts": [],
+        "reviewed": []
       },
       "recordType": "HPM_PACKAGE",
       "tags": [
         "Tools & Utilities"
       ],
-      "version": "1.2.0"
+      "version": null
     },
     {
       "author": "Brian Blank",
@@ -59163,6 +59183,14 @@
       "dateReleased": "2026-06-10",
       "definitions": [
         {
+          "id": "definition:8a1ef91abe7ae6f3712e",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": null,
+          "namespace": null,
+          "sourceUrl": "https://codeberg.org/dan-danache/hubitat/raw/tag/ikea-zigbee-drivers_5.8.1/ikea-zigbee-drivers/Ikea_E1812.groovy"
+        },
+        {
           "id": "definition:9e2216ad8be0446f28e9",
           "identityEvidence": "SOURCE_IDENTITY",
           "kind": "DRIVER",
@@ -59299,14 +59327,6 @@
           "sourceUrl": "https://codeberg.org/dan-danache/hubitat/raw/tag/ikea-zigbee-drivers_5.8.1/ikea-zigbee-drivers/Ikea_E1810.groovy"
         },
         {
-          "id": "definition:999e8ebad207333a365f",
-          "identityEvidence": "SOURCE_IDENTITY",
-          "kind": "DRIVER",
-          "name": "IKEA Tradfri Shortcut Button (E1812)",
-          "namespace": "dandanache",
-          "sourceUrl": "https://codeberg.org/dan-danache/hubitat/raw/tag/ikea-zigbee-drivers_5.8.1/ikea-zigbee-drivers/Ikea_E1812.groovy"
-        },
-        {
           "id": "definition:71d76cabb56cb9749f77",
           "identityEvidence": "SOURCE_IDENTITY",
           "kind": "DRIVER",
@@ -59367,7 +59387,7 @@
           },
           {
             "name": "definitionIdentity",
-            "status": "MATCH"
+            "status": "PARTIAL"
           },
           {
             "name": "documentationLink",
@@ -59383,7 +59403,7 @@
           },
           {
             "name": "sourceFetch",
-            "status": "PASS"
+            "status": "PARTIAL"
           }
         ],
         "classification": "PASS"
@@ -64267,7 +64287,7 @@
       "author": "jdthomas24",
       "category": "Integrations",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-11-10",
+      "dateReleased": "2026-12-30",
       "definitions": [
         {
           "id": "definition:7eaed06a7d6de6623014",
@@ -64373,7 +64393,7 @@
         "Energy Monitoring",
         "Monitoring"
       ],
-      "version": "2.0.5"
+      "version": "2.0.6"
     },
     {
       "author": "Ernie Miller",
@@ -64462,7 +64482,7 @@
       "author": "Dan Cox (level99 fork); Niklas Gustafsson (original upstream)",
       "category": "Integrations",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-12-23",
+      "dateReleased": "2026-12-30",
       "definitions": [
         {
           "id": "definition:315861af70a3b6a36878",
@@ -64718,7 +64738,7 @@
         "Fan",
         "Humidifier"
       ],
-      "version": "2.11"
+      "version": "2.11.1"
     },
     {
       "author": "Ionut Turturica",
@@ -68397,28 +68417,11 @@
       "version": "1.0"
     },
     {
-      "author": "Dan Danache",
+      "author": null,
       "category": "Utility",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2025-01-24",
-      "definitions": [
-        {
-          "id": "definition:be7c2c28287ebb4ef5db",
-          "identityEvidence": "SOURCE_IDENTITY",
-          "kind": "APP",
-          "name": "Lumos 1.1.0",
-          "namespace": "dandanache",
-          "sourceUrl": "https://codeberg.org/dan-danache/hubitat/raw/tag/lumos-app_1.1.0/lumos-app/lumos.groovy"
-        },
-        {
-          "id": "definition:8be7492e9c6826d8e773",
-          "identityEvidence": "SOURCE_IDENTITY",
-          "kind": "APP",
-          "name": "Lumos Automation 1.1.0",
-          "namespace": "dandanache",
-          "sourceUrl": "https://codeberg.org/dan-danache/hubitat/raw/tag/lumos-app_1.1.0/lumos-app/lumos-automation.groovy"
-        }
-      ],
+      "dateReleased": null,
+      "definitions": [],
       "description": "Control lights using motion and contact sensors.",
       "evidence": [
         {
@@ -68426,24 +68429,24 @@
           "label": "HPM metadata"
         },
         {
-          "classification": "SOURCE_IDENTITY_MATCH",
-          "label": "Source identity"
+          "classification": "MANIFEST_IDENTITY",
+          "label": "Manifest identity"
         }
       ],
-      "hasDocumentation": true,
+      "hasDocumentation": false,
       "health": {
         "checks": [
           {
             "name": "communityLink",
-            "status": "PRESENT"
+            "status": "MISSING"
           },
           {
             "name": "definitionIdentity",
-            "status": "MISMATCH"
+            "status": "NOT_AVAILABLE"
           },
           {
             "name": "documentationLink",
-            "status": "PRESENT"
+            "status": "MISSING"
           },
           {
             "name": "httpsTransport",
@@ -68451,22 +68454,20 @@
           },
           {
             "name": "manifestFetch",
-            "status": "PASS"
+            "status": "FAIL"
           },
           {
             "name": "sourceFetch",
-            "status": "PASS"
+            "status": "NOT_APPLICABLE"
           }
         ],
         "classification": "ATTENTION"
       },
       "id": "hpm:23b507e6-22ac-4a4e-bcda-f1969c174cd6",
-      "kinds": [
-        "APP"
-      ],
+      "kinds": [],
       "links": {
-        "community": "https://community.hubitat.com/t/release-zigbee-map-app/133888",
-        "documentation": "https://codeberg.org/dan-danache/hubitat/src/branch/main/lumos-app/README.md",
+        "community": null,
+        "documentation": null,
         "manifest": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/lumos-app/packageManifest.json",
         "repository": null
       },
@@ -68486,7 +68487,7 @@
         "Lights & Switches",
         "Motion Control"
       ],
-      "version": "1.1.0"
+      "version": null
     },
     {
       "author": "Eduardo Simioni",
@@ -69282,7 +69283,7 @@
       "author": "hubitrep",
       "category": "Integrations",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-12-05",
+      "dateReleased": "2026-12-30",
       "definitions": [
         {
           "id": "definition:81a52a79a222933137df",
@@ -69374,13 +69375,13 @@
         "Cleaning Devices",
         "Matter"
       ],
-      "version": "0.1.1"
+      "version": "0.1.2"
     },
     {
       "author": "kingpanther13",
       "category": "Integrations",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-12-29",
+      "dateReleased": "2026-12-31",
       "definitions": [
         {
           "id": "definition:d758132dcd74db160242",
@@ -69462,7 +69463,7 @@
       },
       "recordType": "HPM_PACKAGE",
       "tags": [],
-      "version": "6.2.6"
+      "version": "6.2.8"
     },
     {
       "author": "Justin Leonard",
@@ -79410,7 +79411,7 @@
       "author": "jdthomas24",
       "category": "Integrations",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-11-10",
+      "dateReleased": "2026-12-30",
       "definitions": [
         {
           "id": "definition:552342c3eb7914797d32",
@@ -79521,7 +79522,7 @@
       "tags": [
         "Pool & Spa"
       ],
-      "version": "1.8.2"
+      "version": "1.8.3"
     },
     {
       "author": "Neil Jackson",
@@ -81630,6 +81631,162 @@
       "version": "0.2.4"
     },
     {
+      "author": "Maxime Boissonneault",
+      "category": "Utility",
+      "classification": "HPM_PACKAGE_AVAILABLE",
+      "dateReleased": "2026-12-30",
+      "definitions": [
+        {
+          "id": "definition:311bad17f6560ac45939",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "APP",
+          "name": "Power Outage Risk Monitor",
+          "namespace": "mboisson",
+          "sourceUrl": "https://raw.githubusercontent.com/mboisson/Hubitat-Power-Outage-Risk-Monitor/main/apps/Power_Outage_Risk_Monitor.groovy"
+        },
+        {
+          "id": "definition:fdef313768e143654c9f",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": "DOE ODIN US Outage Monitor",
+          "namespace": "mboisson",
+          "sourceUrl": "https://raw.githubusercontent.com/mboisson/Hubitat-Power-Outage-Risk-Monitor/main/drivers/DOE_ODIN_US_Outage_Monitor.groovy"
+        },
+        {
+          "id": "definition:ed36aca6ba34579a7d3f",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": "EC GeoMet Spatial Weather Alerts",
+          "namespace": "mboisson",
+          "sourceUrl": "https://raw.githubusercontent.com/mboisson/Hubitat-Power-Outage-Risk-Monitor/main/drivers/EC_GeoMet_Spatial_Weather_Alerts.groovy"
+        },
+        {
+          "id": "definition:44cc45f0cc3a0dab4e50",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": "GDACS Global Disaster Alerts",
+          "namespace": "mboisson",
+          "sourceUrl": "https://raw.githubusercontent.com/mboisson/Hubitat-Power-Outage-Risk-Monitor/main/drivers/GDACS_Global_Disaster_Alerts.groovy"
+        },
+        {
+          "id": "definition:484617993bf47306ca4a",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": "Hydro-Quebec Outage & Maintenance Monitor",
+          "namespace": "mboisson",
+          "sourceUrl": "https://raw.githubusercontent.com/mboisson/Hubitat-Power-Outage-Risk-Monitor/main/drivers/Hydro_Quebec_Outage_Maintenance_Monitor.groovy"
+        },
+        {
+          "id": "definition:ca9b6d2136380c2ef0b0",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": "MeteoAlarm Europe Weather Alerts",
+          "namespace": "mboisson",
+          "sourceUrl": "https://raw.githubusercontent.com/mboisson/Hubitat-Power-Outage-Risk-Monitor/main/drivers/MeteoAlarm_Europe_Weather_Alerts.groovy"
+        },
+        {
+          "id": "definition:6d663cb051ad50110b65",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": "NOAA NWS Spatial Weather Alerts",
+          "namespace": "mboisson",
+          "sourceUrl": "https://raw.githubusercontent.com/mboisson/Hubitat-Power-Outage-Risk-Monitor/main/drivers/NOAA_NWS_Spatial_Weather_Alerts.groovy"
+        },
+        {
+          "id": "definition:5b02937502c574337f14",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": "Open-Meteo 48h Outage Forecast",
+          "namespace": "mboisson",
+          "sourceUrl": "https://raw.githubusercontent.com/mboisson/Hubitat-Power-Outage-Risk-Monitor/main/drivers/Open_Meteo_Outage_Forecast.groovy"
+        },
+        {
+          "id": "definition:e8a6f2de20522a245131",
+          "identityEvidence": "SOURCE_IDENTITY",
+          "kind": "DRIVER",
+          "name": "Power Outage Risk Virtual Sensor",
+          "namespace": "mboisson",
+          "sourceUrl": "https://raw.githubusercontent.com/mboisson/Hubitat-Power-Outage-Risk-Monitor/main/drivers/Power_Outage_Risk_Virtual_Sensor.groovy"
+        }
+      ],
+      "description": "Estimates 48-hour power outage risk on a virtual sensor from pluggable global weather forecasts, regional/global weather & disaster alerts (EC GeoMet, NOAA/NWS, MeteoAlarm Europe, GDACS), utility outage feeds (Hydro-Quebec, DOE ODIN US), and local UPS/PowerSource sensors",
+      "evidence": [
+        {
+          "classification": "HPM_PACKAGE_AVAILABLE",
+          "label": "HPM metadata"
+        },
+        {
+          "classification": "SOURCE_IDENTITY_MATCH",
+          "label": "Source identity"
+        }
+      ],
+      "hasDocumentation": true,
+      "health": {
+        "checks": [
+          {
+            "name": "communityLink",
+            "status": "MISSING"
+          },
+          {
+            "name": "definitionIdentity",
+            "status": "MATCH"
+          },
+          {
+            "name": "documentationLink",
+            "status": "PRESENT"
+          },
+          {
+            "name": "httpsTransport",
+            "status": "PASS"
+          },
+          {
+            "name": "manifestFetch",
+            "status": "PASS"
+          },
+          {
+            "name": "sourceFetch",
+            "status": "PASS"
+          }
+        ],
+        "classification": "PASS"
+      },
+      "id": "hpm:8fb82c26-d4e7-4074-bbdf-0e96b3f7eabe",
+      "kinds": [
+        "APP",
+        "DRIVER"
+      ],
+      "links": {
+        "community": null,
+        "documentation": "https://github.com/mboisson/Hubitat-Power-Outage-Risk-Monitor#readme",
+        "manifest": "https://raw.githubusercontent.com/mboisson/Hubitat-Power-Outage-Risk-Monitor/main/packageManifest.json",
+        "repository": "https://github.com/mboisson/Hubitat-Power-Outage-Risk-Monitor"
+      },
+      "name": "Power Outage Risk Monitor",
+      "network": {
+        "classification": "CLOUD",
+        "declared": {
+          "cloudTag": true,
+          "lanTag": false
+        },
+        "externalHosts": [
+          "api.open-meteo.com",
+          "api.weather.gov",
+          "feeds.meteoalarm.org",
+          "openenergyhub.ornl.gov",
+          "www.gdacs.org"
+        ],
+        "reviewed": []
+      },
+      "recordType": "HPM_PACKAGE",
+      "tags": [
+        "Cloud",
+        "Monitoring",
+        "Safety & Security",
+        "Weather"
+      ],
+      "version": "1.1.1"
+    },
+    {
       "author": "Gary J. Milne",
       "category": "Integrations",
       "classification": "HPM_PACKAGE_AVAILABLE",
@@ -82372,7 +82529,7 @@
       "author": "Dan Ogorchock",
       "category": "Notifications",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-12-11",
+      "dateReleased": "2026-12-12",
       "definitions": [
         {
           "id": "definition:5d9112943fabd35c9d56",
@@ -82450,7 +82607,7 @@
       "tags": [
         "Notifications"
       ],
-      "version": "1.0.20261211"
+      "version": "1.0.20261212"
     },
     {
       "author": "Don Caton",
@@ -85042,7 +85199,7 @@
       "author": "jdthomas24",
       "category": "Safety & Security",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-12-14",
+      "dateReleased": "2026-12-30",
       "definitions": [
         {
           "id": "definition:eff50c9724d7ddc97d85",
@@ -85184,7 +85341,7 @@
         "Doorbell",
         "Safety & Security"
       ],
-      "version": "1.6.25"
+      "version": "1.6.27"
     },
     {
       "author": "Andrew Nunes",
@@ -87111,7 +87268,7 @@
       "author": "jdthomas24",
       "category": "Integrations",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-12-20",
+      "dateReleased": "2026-12-30",
       "definitions": [
         {
           "id": "definition:4d11cbd8fa19379a2193",
@@ -87205,7 +87362,7 @@
         "Appliances",
         "Cleaning"
       ],
-      "version": "1.1.4"
+      "version": "1.1.7"
     },
     {
       "author": "Bloodtick Jones",
@@ -87299,7 +87456,7 @@
       "author": "DaveLinger",
       "category": "Convenience",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-12-29",
+      "dateReleased": "2026-12-30",
       "definitions": [
         {
           "id": "definition:9ca9e4a24baf2b8c4660",
@@ -87386,7 +87543,7 @@
         "Cleaning Devices",
         "Presence & Location"
       ],
-      "version": "1.4.1"
+      "version": "1.4.2"
     },
     {
       "author": "Armand Welsh",
@@ -90659,7 +90816,7 @@
       "author": "Daniel Segall (dds82)",
       "category": "Convenience",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-08-31",
+      "dateReleased": "2026-12-30",
       "definitions": [
         {
           "id": "definition:dce16ce8d45dd2e6d123",
@@ -90741,7 +90898,7 @@
         "Presence & Location",
         "Tools & Utilities"
       ],
-      "version": "1.3.10"
+      "version": "1.3.11"
     },
     {
       "author": "Josh Rosenberg",
@@ -96094,7 +96251,7 @@
       "author": "jdthomas24",
       "category": "Integrations",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-12-08",
+      "dateReleased": "2026-12-30",
       "definitions": [
         {
           "id": "definition:64472c13a4527d781dee",
@@ -96199,7 +96356,7 @@
         "Entertainment",
         "Remotes & Buttons"
       ],
-      "version": "1.1.9"
+      "version": "1.1.11"
     },
     {
       "author": "Derek Osborn",
@@ -109121,7 +109278,7 @@
       "author": "kwon2288",
       "category": "Integrations",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-12-22",
+      "dateReleased": "2026-12-31",
       "definitions": [
         {
           "id": "definition:695b5f21fbc0dc37a3b8",
@@ -109201,7 +109358,7 @@
         "Cloud",
         "Pets & Animals"
       ],
-      "version": "7.1.0"
+      "version": "7.2.0"
     },
     {
       "author": "Krassimir Kossev",
@@ -111036,28 +111193,11 @@
       "version": "1.0.14"
     },
     {
-      "author": "Dan Danache (@dandanache)",
+      "author": null,
       "category": "Utility",
       "classification": "HPM_PACKAGE_AVAILABLE",
-      "dateReleased": "2026-10-22",
-      "definitions": [
-        {
-          "id": "definition:461a28598907abc7322a",
-          "identityEvidence": "SOURCE_IDENTITY",
-          "kind": "APP",
-          "name": "${APP_NAME} ${APP_VERSION}",
-          "namespace": "dandanache",
-          "sourceUrl": "https://codeberg.org/dan-danache/hubitat/raw/tag/watchtower-app_4.3.0/watchtower-app/watchtower.groovy"
-        },
-        {
-          "id": "definition:28adb4f464de2570670d",
-          "identityEvidence": "SOURCE_IDENTITY",
-          "kind": "DRIVER",
-          "name": "Watchtower Events",
-          "namespace": "dandanache",
-          "sourceUrl": "https://codeberg.org/dan-danache/hubitat/raw/tag/watchtower-app_4.3.0/watchtower-app/watchtower-events.groovy"
-        }
-      ],
+      "dateReleased": null,
+      "definitions": [],
       "description": "Watchtower is the all-in-one app for long-term smart home monitoring and data visualization. Staying true to Hubitat's core value, the application works 100% locally, with no reliance on the cloud. Plus, there's no need for extra hardware like Raspberry Pi or NAS.",
       "evidence": [
         {
@@ -111065,24 +111205,24 @@
           "label": "HPM metadata"
         },
         {
-          "classification": "SOURCE_IDENTITY_MATCH",
-          "label": "Source identity"
+          "classification": "MANIFEST_IDENTITY",
+          "label": "Manifest identity"
         }
       ],
-      "hasDocumentation": true,
+      "hasDocumentation": false,
       "health": {
         "checks": [
           {
             "name": "communityLink",
-            "status": "PRESENT"
+            "status": "MISSING"
           },
           {
             "name": "definitionIdentity",
-            "status": "MISMATCH"
+            "status": "NOT_AVAILABLE"
           },
           {
             "name": "documentationLink",
-            "status": "PRESENT"
+            "status": "MISSING"
           },
           {
             "name": "httpsTransport",
@@ -111090,38 +111230,31 @@
           },
           {
             "name": "manifestFetch",
-            "status": "PASS"
+            "status": "FAIL"
           },
           {
             "name": "sourceFetch",
-            "status": "PASS"
+            "status": "NOT_APPLICABLE"
           }
         ],
         "classification": "ATTENTION"
       },
       "id": "hpm:3762a0c1-b4dd-4e61-a521-04e36d8eadde",
-      "kinds": [
-        "APP",
-        "DRIVER"
-      ],
+      "kinds": [],
       "links": {
-        "community": "https://community.hubitat.com/t/release-watchtower-long-term-metrics-app/141505",
-        "documentation": "https://codeberg.org/dan-danache/hubitat/src/branch/main/watchtower-app/README.md",
+        "community": null,
+        "documentation": null,
         "manifest": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/watchtower-app/packageManifest.json",
         "repository": null
       },
       "name": "Watchtower",
       "network": {
-        "classification": "CLOUD",
+        "classification": "INSUFFICIENT",
         "declared": {
           "cloudTag": false,
           "lanTag": false
         },
-        "externalHosts": [
-          "codeberg.org",
-          "raw.codeberg.page",
-          "www.urbandictionary.com"
-        ],
+        "externalHosts": [],
         "reviewed": []
       },
       "recordType": "HPM_PACKAGE",
@@ -111130,7 +111263,7 @@
         "Monitoring",
         "Tools & Utilities"
       ],
-      "version": "4.3.0"
+      "version": null
     },
     {
       "author": "Brian Wilson",
@@ -145503,5 +145636,5 @@
     }
   ],
   "schemaVersion": "1.0",
-  "snapshotGenerated": "2026-12-30T06:54:52Z"
+  "snapshotGenerated": "2026-12-31T06:57:12Z"
 }

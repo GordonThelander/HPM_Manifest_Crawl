@@ -1,8 +1,2421 @@
 {
   "baselineEstablished": true,
   "dataset": "package-changes",
-  "eventCount": 1333,
+  "eventCount": 1358,
   "events": [
+    {
+      "changeTypes": [
+        "UPDATED",
+        "SOURCE_LOCATION_CHANGED",
+        "DECLARED_DEFINITIONS_CHANGED",
+        "BROKEN"
+      ],
+      "currentPackage": {
+        "author": null,
+        "category": "Utility",
+        "components": {
+          "apps": [],
+          "drivers": []
+        },
+        "dateReleased": null,
+        "description": "Watchtower is the all-in-one app for long-term smart home monitoring and data visualization. Staying true to Hubitat's core value, the application works 100% locally, with no reliance on the cloud. Plus, there's no need for extra hardware like Raspberry Pi or NAS.",
+        "hpmPackageId": "3762a0c1-b4dd-4e61-a521-04e36d8eadde",
+        "id": "hpm:3762a0c1-b4dd-4e61-a521-04e36d8eadde",
+        "links": {
+          "community": null,
+          "documentation": null
+        },
+        "manifest": {
+          "fetched": false,
+          "url": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/watchtower-app/packageManifest.json"
+        },
+        "name": "Watchtower",
+        "repository": {
+          "author": "Dan Danache",
+          "name": "Dan Danache",
+          "url": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/repository.json"
+        },
+        "tags": [
+          "Dashboards",
+          "Monitoring",
+          "Tools & Utilities"
+        ],
+        "version": null
+      },
+      "detail": "Version 4.3.0 to not declared. One or more source locations changed. The declared app or driver set changed. The manifest or every declared source could not be fetched.",
+      "evidence": [
+        {
+          "label": "Manifest",
+          "url": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/watchtower-app/packageManifest.json"
+        }
+      ],
+      "health": {
+        "broken": true,
+        "reasons": [
+          "manifest fetch failed"
+        ]
+      },
+      "id": "change:126a8c05bd536e0dfd01fa0a",
+      "observedAt": "2026-12-31T06:57:12Z",
+      "packageId": "hpm:3762a0c1-b4dd-4e61-a521-04e36d8eadde",
+      "packageName": "Watchtower",
+      "previousPackage": {
+        "author": "Dan Danache (@dandanache)",
+        "category": "Utility",
+        "components": {
+          "apps": [
+            "definition:461a28598907abc7322a"
+          ],
+          "drivers": [
+            "definition:28adb4f464de2570670d"
+          ]
+        },
+        "dateReleased": "2026-10-22",
+        "description": "Watchtower is the all-in-one app for long-term smart home monitoring and data visualization. Staying true to Hubitat's core value, the application works 100% locally, with no reliance on the cloud. Plus, there's no need for extra hardware like Raspberry Pi or NAS.",
+        "hpmPackageId": "3762a0c1-b4dd-4e61-a521-04e36d8eadde",
+        "id": "hpm:3762a0c1-b4dd-4e61-a521-04e36d8eadde",
+        "links": {
+          "community": "https://community.hubitat.com/t/release-watchtower-long-term-metrics-app/141505",
+          "documentation": "https://codeberg.org/dan-danache/hubitat/src/branch/main/watchtower-app/README.md"
+        },
+        "manifest": {
+          "fetched": true,
+          "url": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/watchtower-app/packageManifest.json"
+        },
+        "name": "Watchtower",
+        "repository": {
+          "author": "Dan Danache",
+          "name": "Dan Danache",
+          "url": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/repository.json"
+        },
+        "tags": [
+          "Dashboards",
+          "Monitoring",
+          "Tools & Utilities"
+        ],
+        "version": "4.3.0"
+      },
+      "summary": "Watchtower: updated, changed source location, changed declared definitions, became unavailable."
+    },
+    {
+      "changeTypes": [
+        "UPDATED"
+      ],
+      "currentPackage": {
+        "author": "kwon2288",
+        "category": "Integrations",
+        "components": {
+          "apps": [],
+          "drivers": [
+            "definition:695b5f21fbc0dc37a3b8"
+          ]
+        },
+        "dateReleased": "2026-12-31",
+        "description": "VARRAM Mealle automatic pet feeder control (manual feed, schedules, intake) via the VARRAM cloud. Uses an unofficial cloud API.",
+        "hpmPackageId": "d5945742-5806-5819-a18c-36fbcf9a894c",
+        "id": "hpm:d5945742-5806-5819-a18c-36fbcf9a894c",
+        "links": {
+          "community": null,
+          "documentation": "https://github.com/kwon2288/hubitat-driver/tree/main/varram-mealle"
+        },
+        "manifest": {
+          "fetched": true,
+          "url": "https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/varram-mealle/packageManifest.json"
+        },
+        "name": "VARRAM Mealle Feeder",
+        "repository": {
+          "author": "kwon2288",
+          "name": "kwon2288",
+          "url": "https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/repository.json"
+        },
+        "tags": [
+          "Appliances",
+          "Cloud",
+          "Pets & Animals"
+        ],
+        "version": "7.2.0"
+      },
+      "detail": "Version 7.1.0 to 7.2.0.",
+      "evidence": [
+        {
+          "label": "Manifest",
+          "url": "https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/varram-mealle/packageManifest.json"
+        },
+        {
+          "label": "Repository",
+          "url": "https://github.com/kwon2288/hubitat-driver"
+        }
+      ],
+      "health": {
+        "broken": false,
+        "reasons": []
+      },
+      "id": "change:710077617fa69c17d994b495",
+      "observedAt": "2026-12-31T06:57:12Z",
+      "packageId": "hpm:d5945742-5806-5819-a18c-36fbcf9a894c",
+      "packageName": "VARRAM Mealle Feeder",
+      "previousPackage": {
+        "author": "kwon2288",
+        "category": "Integrations",
+        "components": {
+          "apps": [],
+          "drivers": [
+            "definition:695b5f21fbc0dc37a3b8"
+          ]
+        },
+        "dateReleased": "2026-12-22",
+        "description": "VARRAM Mealle automatic pet feeder control (manual feed, schedules, intake) via the VARRAM cloud. Uses an unofficial cloud API.",
+        "hpmPackageId": "d5945742-5806-5819-a18c-36fbcf9a894c",
+        "id": "hpm:d5945742-5806-5819-a18c-36fbcf9a894c",
+        "links": {
+          "community": null,
+          "documentation": "https://github.com/kwon2288/hubitat-driver/tree/main/varram-mealle"
+        },
+        "manifest": {
+          "fetched": true,
+          "url": "https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/varram-mealle/packageManifest.json"
+        },
+        "name": "VARRAM Mealle Feeder",
+        "repository": {
+          "author": "kwon2288",
+          "name": "kwon2288",
+          "url": "https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/repository.json"
+        },
+        "tags": [
+          "Appliances",
+          "Cloud",
+          "Pets & Animals"
+        ],
+        "version": "7.1.0"
+      },
+      "summary": "VARRAM Mealle Feeder: updated."
+    },
+    {
+      "changeTypes": [
+        "UPDATED"
+      ],
+      "currentPackage": {
+        "author": "jdthomas24",
+        "category": "Integrations",
+        "components": {
+          "apps": [
+            "definition:64472c13a4527d781dee"
+          ],
+          "drivers": [
+            "definition:162a6bc07340a1d8f5e2",
+            "definition:56c73145c64aef55a28d",
+            "definition:dca2b1c319e4710f2785"
+          ]
+        },
+        "dateReleased": "2026-12-30",
+        "description": "Connects Sofabaton X2 and X1S universal remote hubs to Hubitat. Activities become switches kept in sync with the remote, and spare remote keys can control Hubitat lights and scenes. X2 runs fully local over Hubitat's built-in MQTT broker.",
+        "hpmPackageId": null,
+        "id": "manifest:c57015f573a94b304002",
+        "links": {
+          "community": "https://github.com/jdthomas24/Hubitat-Apps-Drivers/tree/main/SofaBaton%20Integration",
+          "documentation": "https://github.com/jdthomas24/Hubitat-Apps-Drivers/tree/main/SofaBaton%20Integration"
+        },
+        "manifest": {
+          "fetched": true,
+          "url": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/SofaBaton%20Integration/packagemanifest.json"
+        },
+        "name": "Sofabaton Integration",
+        "repository": {
+          "author": "Jdthomas24",
+          "name": "Jdthomas24",
+          "url": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps/refs/heads/main/repo.json"
+        },
+        "tags": [
+          "Audio & Video",
+          "Entertainment",
+          "Remotes & Buttons"
+        ],
+        "version": "1.1.11"
+      },
+      "detail": "Version 1.1.9 to 1.1.11.",
+      "evidence": [
+        {
+          "label": "Manifest",
+          "url": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/SofaBaton%20Integration/packagemanifest.json"
+        },
+        {
+          "label": "Repository",
+          "url": "https://github.com/jdthomas24/Hubitat-Apps-Drivers"
+        }
+      ],
+      "health": {
+        "broken": false,
+        "reasons": []
+      },
+      "id": "change:f6404ce22b17379887b7ba65",
+      "observedAt": "2026-12-31T06:57:12Z",
+      "packageId": "manifest:c57015f573a94b304002",
+      "packageName": "Sofabaton Integration",
+      "previousPackage": {
+        "author": "jdthomas24",
+        "category": "Integrations",
+        "components": {
+          "apps": [
+            "definition:64472c13a4527d781dee"
+          ],
+          "drivers": [
+            "definition:162a6bc07340a1d8f5e2",
+            "definition:56c73145c64aef55a28d",
+            "definition:dca2b1c319e4710f2785"
+          ]
+        },
+        "dateReleased": "2026-12-08",
+        "description": "Connects Sofabaton X2 and X1S universal remote hubs to Hubitat. Activities become switches kept in sync with the remote, and spare remote keys can control Hubitat lights and scenes. X2 runs fully local over Hubitat's built-in MQTT broker.",
+        "hpmPackageId": null,
+        "id": "manifest:c57015f573a94b304002",
+        "links": {
+          "community": "https://github.com/jdthomas24/Hubitat-Apps-Drivers/tree/main/SofaBaton%20Integration",
+          "documentation": "https://github.com/jdthomas24/Hubitat-Apps-Drivers/tree/main/SofaBaton%20Integration"
+        },
+        "manifest": {
+          "fetched": true,
+          "url": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/SofaBaton%20Integration/packagemanifest.json"
+        },
+        "name": "Sofabaton Integration",
+        "repository": {
+          "author": "Jdthomas24",
+          "name": "Jdthomas24",
+          "url": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps/refs/heads/main/repo.json"
+        },
+        "tags": [
+          "Audio & Video",
+          "Entertainment",
+          "Remotes & Buttons"
+        ],
+        "version": "1.1.9"
+      },
+      "summary": "Sofabaton Integration: updated."
+    },
+    {
+      "changeTypes": [
+        "UPDATED"
+      ],
+      "currentPackage": {
+        "author": "Daniel Segall (dds82)",
+        "category": "Convenience",
+        "components": {
+          "apps": [],
+          "drivers": [
+            "definition:dce16ce8d45dd2e6d123"
+          ]
+        },
+        "dateReleased": "2026-12-30",
+        "description": "Schedule automatic Location Mode changes for Shabbat and holidays",
+        "hpmPackageId": "8a52e14f-595c-4bb4-8df5-d42fd9a031ae",
+        "id": "hpm:8a52e14f-595c-4bb4-8df5-d42fd9a031ae",
+        "links": {
+          "community": null,
+          "documentation": null
+        },
+        "manifest": {
+          "fetched": true,
+          "url": "https://raw.githubusercontent.com/dds82/shabbat/main/packageManifest.json"
+        },
+        "name": "Shabbat and Holiday Scheduler",
+        "repository": {
+          "author": "Daniel Segall (dds82)",
+          "name": "Daniel Segall (dds82)",
+          "url": "https://raw.githubusercontent.com/dds82/hpm-master-manifest/main/repository.json"
+        },
+        "tags": [
+          "Automations & Groups",
+          "Lights & Switches",
+          "Presence & Location",
+          "Tools & Utilities"
+        ],
+        "version": "1.3.11"
+      },
+      "detail": "Version 1.3.10 to 1.3.11.",
+      "evidence": [
+        {
+          "label": "Manifest",
+          "url": "https://raw.githubusercontent.com/dds82/shabbat/main/packageManifest.json"
+        },
+        {
+          "label": "Repository",
+          "url": "https://github.com/dds82/shabbat"
+        }
+      ],
+      "health": {
+        "broken": false,
+        "reasons": []
+      },
+      "id": "change:5be4e1e9e9433a57ba89ce83",
+      "observedAt": "2026-12-31T06:57:12Z",
+      "packageId": "hpm:8a52e14f-595c-4bb4-8df5-d42fd9a031ae",
+      "packageName": "Shabbat and Holiday Scheduler",
+      "previousPackage": {
+        "author": "Daniel Segall (dds82)",
+        "category": "Convenience",
+        "components": {
+          "apps": [],
+          "drivers": [
+            "definition:dce16ce8d45dd2e6d123"
+          ]
+        },
+        "dateReleased": "2026-08-31",
+        "description": "Schedule automatic Location Mode changes for Shabbat and holidays",
+        "hpmPackageId": "8a52e14f-595c-4bb4-8df5-d42fd9a031ae",
+        "id": "hpm:8a52e14f-595c-4bb4-8df5-d42fd9a031ae",
+        "links": {
+          "community": null,
+          "documentation": null
+        },
+        "manifest": {
+          "fetched": true,
+          "url": "https://raw.githubusercontent.com/dds82/shabbat/main/packageManifest.json"
+        },
+        "name": "Shabbat and Holiday Scheduler",
+        "repository": {
+          "author": "Daniel Segall (dds82)",
+          "name": "Daniel Segall (dds82)",
+          "url": "https://raw.githubusercontent.com/dds82/hpm-master-manifest/main/repository.json"
+        },
+        "tags": [
+          "Automations & Groups",
+          "Lights & Switches",
+          "Presence & Location",
+          "Tools & Utilities"
+        ],
+        "version": "1.3.10"
+      },
+      "summary": "Shabbat and Holiday Scheduler: updated."
+    },
+    {
+      "changeTypes": [
+        "UPDATED"
+      ],
+      "currentPackage": {
+        "author": "DaveLinger",
+        "category": "Convenience",
+        "components": {
+          "apps": [
+            "definition:9ca9e4a24baf2b8c4660"
+          ],
+          "drivers": [
+            "definition:5a6dba80322d4f87088f"
+          ]
+        },
+        "dateReleased": "2026-12-30",
+        "description": "Cleans with a Roborock one room at a time while you're away, and picks up where it left off next time. Requires bloodtick's Roborock Robot Vacuum driver, installed separately.",
+        "hpmPackageId": "ef92b90f-96ee-4480-998d-aa4e044a023b",
+        "id": "hpm:ef92b90f-96ee-4480-998d-aa4e044a023b",
+        "links": {
+          "community": "https://community.hubitat.com/t/release-roborock-room-rotation-opportunistic-per-room-cleaning-with-rules/168438",
+          "documentation": "https://github.com/DaveLinger/hubitat-roborock-rotation#readme"
+        },
+        "manifest": {
+          "fetched": true,
+          "url": "https://raw.githubusercontent.com/DaveLinger/hubitat-roborock-rotation/main/packageManifest.json"
+        },
+        "name": "Roborock Room Rotation",
+        "repository": {
+          "author": "DaveLinger",
+          "name": "DaveLinger",
+          "url": "https://raw.githubusercontent.com/DaveLinger/hubitat-roborock-rotation/main/repository.json"
+        },
+        "tags": [
+          "Automations & Groups",
+          "Cleaning Devices",
+          "Presence & Location"
+        ],
+        "version": "1.4.2"
+      },
+      "detail": "Version 1.4.1 to 1.4.2.",
+      "evidence": [
+        {
+          "label": "Manifest",
+          "url": "https://raw.githubusercontent.com/DaveLinger/hubitat-roborock-rotation/main/packageManifest.json"
+        },
+        {
+          "label": "Repository",
+          "url": "https://github.com/DaveLinger/hubitat-roborock-rotation"
+        }
+      ],
+      "health": {
+        "broken": false,
+        "reasons": []
+      },
+      "id": "change:724c142fe5ece0d9746dfcdb",
+      "observedAt": "2026-12-31T06:57:12Z",
+      "packageId": "hpm:ef92b90f-96ee-4480-998d-aa4e044a023b",
+      "packageName": "Roborock Room Rotation",
+      "previousPackage": {
+        "author": "DaveLinger",
+        "category": "Convenience",
+        "components": {
+          "apps": [
+            "definition:9ca9e4a24baf2b8c4660"
+          ],
+          "drivers": [
+            "definition:5a6dba80322d4f87088f"
+          ]
+        },
+        "dateReleased": "2026-12-29",
+        "description": "Cleans with a Roborock one room at a time while you're away, and picks up where it left off next time. Requires bloodtick's Roborock Robot Vacuum driver, installed separately.",
+        "hpmPackageId": "ef92b90f-96ee-4480-998d-aa4e044a023b",
+        "id": "hpm:ef92b90f-96ee-4480-998d-aa4e044a023b",
+        "links": {
+          "community": "https://community.hubitat.com/t/release-roborock-room-rotation-opportunistic-per-room-cleaning-with-rules/168438",
+          "documentation": "https://github.com/DaveLinger/hubitat-roborock-rotation#readme"
+        },
+        "manifest": {
+          "fetched": true,
+          "url": "https://raw.githubusercontent.com/DaveLinger/hubitat-roborock-rotation/main/packageManifest.json"
+        },
+        "name": "Roborock Room Rotation",
+        "repository": {
+          "author": "DaveLinger",
+          "name": "DaveLinger",
+          "url": "https://raw.githubusercontent.com/DaveLinger/hubitat-roborock-rotation/main/repository.json"
+        },
+        "tags": [
+          "Automations & Groups",
+          "Cleaning Devices",
+          "Presence & Location"
+        ],
+        "version": "1.4.1"
+      },
+      "summary": "Roborock Room Rotation: updated."
+    },
+    {
+      "changeTypes": [
+        "UPDATED"
+      ],
+      "currentPackage": {
+        "author": "jdthomas24",
+        "category": "Integrations",
+        "components": {
+          "apps": [
+            "definition:4d11cbd8fa19379a2193"
+          ],
+          "drivers": [
+            "definition:488803014c7ff416f499",
+            "definition:b28e9c5fe033d47ac2ad"
+          ]
+        },
+        "dateReleased": "2026-12-30",
+        "description": "Local control of Roborock robot vacuums after a one-time sign-in: live status, start, pause, dock and room cleaning, fan and mop settings, consumables, Roborock scenes, automatic IP recovery and an optional dashboard tile.",
+        "hpmPackageId": null,
+        "id": "manifest:2198e51ff4278066f040",
+        "links": {
+          "community": "https://community.hubitat.com/t/167268",
+          "documentation": "https://github.com/jdthomas24/Hubitat-Apps-Drivers/tree/main/Roborock%20Integration"
+        },
+        "manifest": {
+          "fetched": true,
+          "url": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Roborock%20Integration/packageManifest.json"
+        },
+        "name": "Roborock Integration",
+        "repository": {
+          "author": "Jdthomas24",
+          "name": "Jdthomas24",
+          "url": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps/refs/heads/main/repo.json"
+        },
+        "tags": [
+          "Appliances",
+          "Cleaning"
+        ],
+        "version": "1.1.7"
+      },
+      "detail": "Version 1.1.4 to 1.1.7.",
+      "evidence": [
+        {
+          "label": "Manifest",
+          "url": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Roborock%20Integration/packageManifest.json"
+        },
+        {
+          "label": "Repository",
+          "url": "https://github.com/jdthomas24/Hubitat-Apps-Drivers"
+        }
+      ],
+      "health": {
+        "broken": false,
+        "reasons": []
+      },
+      "id": "change:dad6ebcfaa07c92e923c8a8d",
+      "observedAt": "2026-12-31T06:57:12Z",
+      "packageId": "manifest:2198e51ff4278066f040",
+      "packageName": "Roborock Integration",
+      "previousPackage": {
+        "author": "jdthomas24",
+        "category": "Integrations",
+        "components": {
+          "apps": [
+            "definition:4d11cbd8fa19379a2193"
+          ],
+          "drivers": [
+            "definition:488803014c7ff416f499",
+            "definition:b28e9c5fe033d47ac2ad"
+          ]
+        },
+        "dateReleased": "2026-12-20",
+        "description": "Local control of Roborock robot vacuums after a one-time sign-in: live status, start, pause, dock and room cleaning, fan and mop settings, consumables, Roborock scenes, automatic IP recovery and an optional dashboard tile.",
+        "hpmPackageId": null,
+        "id": "manifest:2198e51ff4278066f040",
+        "links": {
+          "community": "https://community.hubitat.com/t/167268",
+          "documentation": "https://github.com/jdthomas24/Hubitat-Apps-Drivers/tree/main/Roborock%20Integration"
+        },
+        "manifest": {
+          "fetched": true,
+          "url": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Roborock%20Integration/packageManifest.json"
+        },
+        "name": "Roborock Integration",
+        "repository": {
+          "author": "Jdthomas24",
+          "name": "Jdthomas24",
+          "url": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps/refs/heads/main/repo.json"
+        },
+        "tags": [
+          "Appliances",
+          "Cleaning"
+        ],
+        "version": "1.1.4"
+      },
+      "summary": "Roborock Integration: updated."
+    },
+    {
+      "changeTypes": [
+        "UPDATED"
+      ],
+      "currentPackage": {
+        "author": "jdthomas24",
+        "category": "Safety & Security",
+        "components": {
+          "apps": [
+            "definition:eff50c9724d7ddc97d85"
+          ],
+          "drivers": [
+            "definition:1acfe4d1b84d5e7801ea",
+            "definition:bb90466fe3b63472368a",
+            "definition:c382898b86c20d4d3627",
+            "definition:d53b20a80f788b1437c5"
+          ]
+        },
+        "dateReleased": "2026-12-30",
+        "description": "Discovers and manages Reolink cameras, doorbells, NVRs, and Home Hubs over the local HTTP API. Motion/AI detection, doorbell button press, snapshots, PTZ with preset recall, spotlight, night vision, siren, and battery %. No cloud account required.",
+        "hpmPackageId": null,
+        "id": "manifest:1fb36d6ab3dd1abe2238",
+        "links": {
+          "community": "https://community.hubitat.com/t/165352",
+          "documentation": "https://github.com/jdthomas24/Hubitat-Apps-Drivers/tree/main/Reolink%20Integration"
+        },
+        "manifest": {
+          "fetched": true,
+          "url": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Reolink%20Integration/packagemanifest.json"
+        },
+        "name": "Reolink Integration",
+        "repository": {
+          "author": "Jdthomas24",
+          "name": "Jdthomas24",
+          "url": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps/refs/heads/main/repo.json"
+        },
+        "tags": [
+          "Cameras & Video",
+          "Doorbell",
+          "Safety & Security"
+        ],
+        "version": "1.6.27"
+      },
+      "detail": "Version 1.6.25 to 1.6.27.",
+      "evidence": [
+        {
+          "label": "Manifest",
+          "url": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Reolink%20Integration/packagemanifest.json"
+        },
+        {
+          "label": "Repository",
+          "url": "https://github.com/jdthomas24/Hubitat-Apps-Drivers"
+        }
+      ],
+      "health": {
+        "broken": false,
+        "reasons": []
+      },
+      "id": "change:3b390e8d7e90a33b95d2efea",
+      "observedAt": "2026-12-31T06:57:12Z",
+      "packageId": "manifest:1fb36d6ab3dd1abe2238",
+      "packageName": "Reolink Integration",
+      "previousPackage": {
+        "author": "jdthomas24",
+        "category": "Safety & Security",
+        "components": {
+          "apps": [
+            "definition:eff50c9724d7ddc97d85"
+          ],
+          "drivers": [
+            "definition:1acfe4d1b84d5e7801ea",
+            "definition:bb90466fe3b63472368a",
+            "definition:c382898b86c20d4d3627",
+            "definition:d53b20a80f788b1437c5"
+          ]
+        },
+        "dateReleased": "2026-12-14",
+        "description": "Discovers and manages Reolink cameras, doorbells, NVRs, and Home Hubs over the local HTTP API. Motion/AI detection, doorbell button press, snapshots, PTZ with preset recall, spotlight, night vision, siren, and battery %. No cloud account required.",
+        "hpmPackageId": null,
+        "id": "manifest:1fb36d6ab3dd1abe2238",
+        "links": {
+          "community": "https://community.hubitat.com/t/165352",
+          "documentation": "https://github.com/jdthomas24/Hubitat-Apps-Drivers/tree/main/Reolink%20Integration"
+        },
+        "manifest": {
+          "fetched": true,
+          "url": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Reolink%20Integration/packagemanifest.json"
+        },
+        "name": "Reolink Integration",
+        "repository": {
+          "author": "Jdthomas24",
+          "name": "Jdthomas24",
+          "url": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps/refs/heads/main/repo.json"
+        },
+        "tags": [
+          "Cameras & Video",
+          "Doorbell",
+          "Safety & Security"
+        ],
+        "version": "1.6.25"
+      },
+      "summary": "Reolink Integration: updated."
+    },
+    {
+      "changeTypes": [
+        "UPDATED"
+      ],
+      "currentPackage": {
+        "author": "Dan Ogorchock",
+        "category": "Notifications",
+        "components": {
+          "apps": [],
+          "drivers": [
+            "definition:5d9112943fabd35c9d56"
+          ]
+        },
+        "dateReleased": "2026-12-12",
+        "description": "Pushover Notifications Community Driver with addtional features",
+        "hpmPackageId": null,
+        "id": "manifest:eed6e724686e71482fb3",
+        "links": {
+          "community": "https://community.hubitat.com/t/pushover-notifications-driver-slightly-enhanced/1067?u=ogiewon",
+          "documentation": null
+        },
+        "manifest": {
+          "fetched": true,
+          "url": "https://raw.githubusercontent.com/ogiewon/Hubitat/refs/heads/master/Drivers/pushover-notifications.src/pushover-notifications.json"
+        },
+        "name": "Pushover",
+        "repository": {
+          "author": "Dan Ogorchock",
+          "name": "ogiewon",
+          "url": "https://raw.githubusercontent.com/ogiewon/Hubitat/refs/heads/master/repository.json"
+        },
+        "tags": [
+          "Notifications"
+        ],
+        "version": "1.0.20261212"
+      },
+      "detail": "Version 1.0.20261211 to 1.0.20261212.",
+      "evidence": [
+        {
+          "label": "Manifest",
+          "url": "https://raw.githubusercontent.com/ogiewon/Hubitat/refs/heads/master/Drivers/pushover-notifications.src/pushover-notifications.json"
+        },
+        {
+          "label": "Repository",
+          "url": "https://github.com/ogiewon/Hubitat"
+        }
+      ],
+      "health": {
+        "broken": false,
+        "reasons": []
+      },
+      "id": "change:40c64590a946d6f8f211de71",
+      "observedAt": "2026-12-31T06:57:12Z",
+      "packageId": "manifest:eed6e724686e71482fb3",
+      "packageName": "Pushover",
+      "previousPackage": {
+        "author": "Dan Ogorchock",
+        "category": "Notifications",
+        "components": {
+          "apps": [],
+          "drivers": [
+            "definition:5d9112943fabd35c9d56"
+          ]
+        },
+        "dateReleased": "2026-12-11",
+        "description": "Pushover Notifications Community Driver with addtional features",
+        "hpmPackageId": null,
+        "id": "manifest:eed6e724686e71482fb3",
+        "links": {
+          "community": "https://community.hubitat.com/t/pushover-notifications-driver-slightly-enhanced/1067?u=ogiewon",
+          "documentation": null
+        },
+        "manifest": {
+          "fetched": true,
+          "url": "https://raw.githubusercontent.com/ogiewon/Hubitat/refs/heads/master/Drivers/pushover-notifications.src/pushover-notifications.json"
+        },
+        "name": "Pushover",
+        "repository": {
+          "author": "Dan Ogorchock",
+          "name": "ogiewon",
+          "url": "https://raw.githubusercontent.com/ogiewon/Hubitat/refs/heads/master/repository.json"
+        },
+        "tags": [
+          "Notifications"
+        ],
+        "version": "1.0.20261211"
+      },
+      "summary": "Pushover: updated."
+    },
+    {
+      "changeTypes": [
+        "ADDED"
+      ],
+      "currentPackage": {
+        "author": "Maxime Boissonneault",
+        "category": "Utility",
+        "components": {
+          "apps": [
+            "definition:311bad17f6560ac45939"
+          ],
+          "drivers": [
+            "definition:44cc45f0cc3a0dab4e50",
+            "definition:484617993bf47306ca4a",
+            "definition:5b02937502c574337f14",
+            "definition:6d663cb051ad50110b65",
+            "definition:ca9b6d2136380c2ef0b0",
+            "definition:e8a6f2de20522a245131",
+            "definition:ed36aca6ba34579a7d3f",
+            "definition:fdef313768e143654c9f"
+          ]
+        },
+        "dateReleased": "2026-12-30",
+        "description": "Estimates 48-hour power outage risk on a virtual sensor from pluggable global weather forecasts, regional/global weather & disaster alerts (EC GeoMet, NOAA/NWS, MeteoAlarm Europe, GDACS), utility outage feeds (Hydro-Quebec, DOE ODIN US), and local UPS/PowerSource sensors",
+        "hpmPackageId": "8fb82c26-d4e7-4074-bbdf-0e96b3f7eabe",
+        "id": "hpm:8fb82c26-d4e7-4074-bbdf-0e96b3f7eabe",
+        "links": {
+          "community": null,
+          "documentation": "https://github.com/mboisson/Hubitat-Power-Outage-Risk-Monitor#readme"
+        },
+        "manifest": {
+          "fetched": true,
+          "url": "https://raw.githubusercontent.com/mboisson/Hubitat-Power-Outage-Risk-Monitor/main/packageManifest.json"
+        },
+        "name": "Power Outage Risk Monitor",
+        "repository": {
+          "author": "Maxime Boissonneault",
+          "name": "Maxime Boissonneault",
+          "url": "https://raw.githubusercontent.com/mboisson/Hubitat/main/repository.json"
+        },
+        "tags": [
+          "Cloud",
+          "Monitoring",
+          "Safety & Security",
+          "Weather"
+        ],
+        "version": "1.1.1"
+      },
+      "detail": "Entered the catalogue at version 1.1.1.",
+      "evidence": [
+        {
+          "label": "Manifest",
+          "url": "https://raw.githubusercontent.com/mboisson/Hubitat-Power-Outage-Risk-Monitor/main/packageManifest.json"
+        },
+        {
+          "label": "Repository",
+          "url": "https://github.com/mboisson/Hubitat-Power-Outage-Risk-Monitor"
+        }
+      ],
+      "health": {
+        "broken": false,
+        "reasons": []
+      },
+      "id": "change:347f46341a5c3e78f9ee1b35",
+      "observedAt": "2026-12-31T06:57:12Z",
+      "packageId": "hpm:8fb82c26-d4e7-4074-bbdf-0e96b3f7eabe",
+      "packageName": "Power Outage Risk Monitor",
+      "previousPackage": null,
+      "summary": "Power Outage Risk Monitor: added."
+    },
+    {
+      "changeTypes": [
+        "UPDATED"
+      ],
+      "currentPackage": {
+        "author": "jdthomas24",
+        "category": "Integrations",
+        "components": {
+          "apps": [
+            "definition:552342c3eb7914797d32"
+          ],
+          "drivers": [
+            "definition:35ac895635f8ddc1d338",
+            "definition:59c9bac18648eea0e060",
+            "definition:b104889b862e26fbee08",
+            "definition:c86a69a81967867511c4"
+          ]
+        },
+        "dateReleased": "2026-12-30",
+        "description": "Local control of a Pentair IntelliCenter pool controller: pool and spa, heat, pumps, circuits, sensors and salt cell, with an equipment picker. No cloud.",
+        "hpmPackageId": null,
+        "id": "manifest:0022946aa602eec49b4f",
+        "links": {
+          "community": "https://community.hubitat.com/t/release-pentair-intellicenter-controller-beta/162876/31",
+          "documentation": "https://github.com/jdthomas24/Hubitat-Apps-Drivers/tree/main/Pentair%20Intellicenter%20Control"
+        },
+        "manifest": {
+          "fetched": true,
+          "url": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Pentair%20Intellicenter%20Control/packagemanifest.json"
+        },
+        "name": "Pentair IntelliCenter Controller",
+        "repository": {
+          "author": "Jdthomas24",
+          "name": "Jdthomas24",
+          "url": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps/refs/heads/main/repo.json"
+        },
+        "tags": [
+          "Pool & Spa"
+        ],
+        "version": "1.8.3"
+      },
+      "detail": "Version 1.8.2 to 1.8.3.",
+      "evidence": [
+        {
+          "label": "Manifest",
+          "url": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Pentair%20Intellicenter%20Control/packagemanifest.json"
+        },
+        {
+          "label": "Repository",
+          "url": "https://github.com/jdthomas24/Hubitat-Apps-Drivers"
+        }
+      ],
+      "health": {
+        "broken": false,
+        "reasons": []
+      },
+      "id": "change:644bfd5ac69a4f74ccd56079",
+      "observedAt": "2026-12-31T06:57:12Z",
+      "packageId": "manifest:0022946aa602eec49b4f",
+      "packageName": "Pentair IntelliCenter Controller",
+      "previousPackage": {
+        "author": "jdthomas24",
+        "category": "Integrations",
+        "components": {
+          "apps": [
+            "definition:552342c3eb7914797d32"
+          ],
+          "drivers": [
+            "definition:35ac895635f8ddc1d338",
+            "definition:59c9bac18648eea0e060",
+            "definition:b104889b862e26fbee08",
+            "definition:c86a69a81967867511c4"
+          ]
+        },
+        "dateReleased": "2026-11-10",
+        "description": "Local control of a Pentair IntelliCenter pool controller: pool and spa, heat, pumps, circuits, sensors and salt cell, with an equipment picker. No cloud.",
+        "hpmPackageId": null,
+        "id": "manifest:0022946aa602eec49b4f",
+        "links": {
+          "community": "https://community.hubitat.com/t/release-pentair-intellicenter-controller-beta/162876/31",
+          "documentation": "https://github.com/jdthomas24/Hubitat-Apps-Drivers/tree/main/Pentair%20Intellicenter%20Control"
+        },
+        "manifest": {
+          "fetched": true,
+          "url": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Pentair%20Intellicenter%20Control/packagemanifest.json"
+        },
+        "name": "Pentair IntelliCenter Controller",
+        "repository": {
+          "author": "Jdthomas24",
+          "name": "Jdthomas24",
+          "url": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps/refs/heads/main/repo.json"
+        },
+        "tags": [
+          "Pool & Spa"
+        ],
+        "version": "1.8.2"
+      },
+      "summary": "Pentair IntelliCenter Controller: updated."
+    },
+    {
+      "changeTypes": [
+        "UPDATED"
+      ],
+      "currentPackage": {
+        "author": "hubitrep",
+        "category": "Integrations",
+        "components": {
+          "apps": [],
+          "drivers": [
+            "definition:81a52a79a222933137df"
+          ]
+        },
+        "dateReleased": "2026-12-30",
+        "description": "Driver for Matter robot vacuums that adds room cleaning through the Matter Service Area cluster, plus start, pause, resume, return to dock and clean mode selection.",
+        "hpmPackageId": "9e65df36-5605-4249-b3ae-d4cf300c91c8",
+        "id": "hpm:9e65df36-5605-4249-b3ae-d4cf300c91c8",
+        "links": {
+          "community": null,
+          "documentation": "https://github.com/hubitrep/hubitat/tree/main/MatterRVC"
+        },
+        "manifest": {
+          "fetched": true,
+          "url": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/MatterRVC/packageManifest.json"
+        },
+        "name": "Matter RVC with Service Area",
+        "repository": {
+          "author": "hubitrep",
+          "name": "hubitrep",
+          "url": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/repository.json"
+        },
+        "tags": [
+          "Cleaning Devices",
+          "Matter"
+        ],
+        "version": "0.1.2"
+      },
+      "detail": "Version 0.1.1 to 0.1.2.",
+      "evidence": [
+        {
+          "label": "Manifest",
+          "url": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/MatterRVC/packageManifest.json"
+        },
+        {
+          "label": "Repository",
+          "url": "https://github.com/hubitrep/hubitat"
+        }
+      ],
+      "health": {
+        "broken": false,
+        "reasons": []
+      },
+      "id": "change:3fe24858c551d45adda7cfef",
+      "observedAt": "2026-12-31T06:57:12Z",
+      "packageId": "hpm:9e65df36-5605-4249-b3ae-d4cf300c91c8",
+      "packageName": "Matter RVC with Service Area",
+      "previousPackage": {
+        "author": "hubitrep",
+        "category": "Integrations",
+        "components": {
+          "apps": [],
+          "drivers": [
+            "definition:81a52a79a222933137df"
+          ]
+        },
+        "dateReleased": "2026-12-05",
+        "description": "Driver for Matter robot vacuums that adds room cleaning through the Matter Service Area cluster, plus start, pause, resume, return to dock and clean mode selection.",
+        "hpmPackageId": "9e65df36-5605-4249-b3ae-d4cf300c91c8",
+        "id": "hpm:9e65df36-5605-4249-b3ae-d4cf300c91c8",
+        "links": {
+          "community": null,
+          "documentation": "https://github.com/hubitrep/hubitat/tree/main/MatterRVC"
+        },
+        "manifest": {
+          "fetched": true,
+          "url": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/MatterRVC/packageManifest.json"
+        },
+        "name": "Matter RVC with Service Area",
+        "repository": {
+          "author": "hubitrep",
+          "name": "hubitrep",
+          "url": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/repository.json"
+        },
+        "tags": [
+          "Cleaning Devices",
+          "Matter"
+        ],
+        "version": "0.1.1"
+      },
+      "summary": "Matter RVC with Service Area: updated."
+    },
+    {
+      "changeTypes": [
+        "UPDATED"
+      ],
+      "currentPackage": {
+        "author": "kingpanther13",
+        "category": "Integrations",
+        "components": {
+          "apps": [
+            "definition:22a957c4597a12f41429",
+            "definition:d758132dcd74db160242"
+          ],
+          "drivers": []
+        },
+        "dateReleased": "2026-12-31",
+        "description": "Native MCP server for Hubitat with built-in rule engine. Control devices and create automations via Claude AI or other MCP clients.",
+        "hpmPackageId": null,
+        "id": "manifest:7afca99889f23291349b",
+        "links": {
+          "community": null,
+          "documentation": "https://github.com/kingpanther13/Hubitat-local-MCP-server/blob/main/README.md"
+        },
+        "manifest": {
+          "fetched": true,
+          "url": "https://raw.githubusercontent.com/kingpanther13/Hubitat-local-MCP-server/main/packageManifest.json"
+        },
+        "name": "MCP Rule Server",
+        "repository": {
+          "author": "kingpanther13",
+          "name": "kingpanther13",
+          "url": "https://raw.githubusercontent.com/kingpanther13/Hubitat-local-MCP-server/main/repository.json"
+        },
+        "tags": [],
+        "version": "6.2.8"
+      },
+      "detail": "Version 6.2.6 to 6.2.8.",
+      "evidence": [
+        {
+          "label": "Manifest",
+          "url": "https://raw.githubusercontent.com/kingpanther13/Hubitat-local-MCP-server/main/packageManifest.json"
+        },
+        {
+          "label": "Repository",
+          "url": "https://github.com/kingpanther13/Hubitat-local-MCP-server"
+        }
+      ],
+      "health": {
+        "broken": false,
+        "reasons": []
+      },
+      "id": "change:1679f1278d22199d3d1d8ddc",
+      "observedAt": "2026-12-31T06:57:12Z",
+      "packageId": "manifest:7afca99889f23291349b",
+      "packageName": "MCP Rule Server",
+      "previousPackage": {
+        "author": "kingpanther13",
+        "category": "Integrations",
+        "components": {
+          "apps": [
+            "definition:22a957c4597a12f41429",
+            "definition:d758132dcd74db160242"
+          ],
+          "drivers": []
+        },
+        "dateReleased": "2026-12-29",
+        "description": "Native MCP server for Hubitat with built-in rule engine. Control devices and create automations via Claude AI or other MCP clients.",
+        "hpmPackageId": null,
+        "id": "manifest:7afca99889f23291349b",
+        "links": {
+          "community": null,
+          "documentation": "https://github.com/kingpanther13/Hubitat-local-MCP-server/blob/main/README.md"
+        },
+        "manifest": {
+          "fetched": true,
+          "url": "https://raw.githubusercontent.com/kingpanther13/Hubitat-local-MCP-server/main/packageManifest.json"
+        },
+        "name": "MCP Rule Server",
+        "repository": {
+          "author": "kingpanther13",
+          "name": "kingpanther13",
+          "url": "https://raw.githubusercontent.com/kingpanther13/Hubitat-local-MCP-server/main/repository.json"
+        },
+        "tags": [],
+        "version": "6.2.6"
+      },
+      "summary": "MCP Rule Server: updated."
+    },
+    {
+      "changeTypes": [
+        "UPDATED",
+        "SOURCE_LOCATION_CHANGED",
+        "DECLARED_DEFINITIONS_CHANGED",
+        "BROKEN"
+      ],
+      "currentPackage": {
+        "author": null,
+        "category": "Utility",
+        "components": {
+          "apps": [],
+          "drivers": []
+        },
+        "dateReleased": null,
+        "description": "Control lights using motion and contact sensors.",
+        "hpmPackageId": "23b507e6-22ac-4a4e-bcda-f1969c174cd6",
+        "id": "hpm:23b507e6-22ac-4a4e-bcda-f1969c174cd6",
+        "links": {
+          "community": null,
+          "documentation": null
+        },
+        "manifest": {
+          "fetched": false,
+          "url": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/lumos-app/packageManifest.json"
+        },
+        "name": "Lumos",
+        "repository": {
+          "author": "Dan Danache",
+          "name": "Dan Danache",
+          "url": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/repository.json"
+        },
+        "tags": [
+          "Doors & Windows",
+          "Lights & Switches",
+          "Motion Control"
+        ],
+        "version": null
+      },
+      "detail": "Version 1.1.0 to not declared. One or more source locations changed. The declared app or driver set changed. The manifest or every declared source could not be fetched.",
+      "evidence": [
+        {
+          "label": "Manifest",
+          "url": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/lumos-app/packageManifest.json"
+        }
+      ],
+      "health": {
+        "broken": true,
+        "reasons": [
+          "manifest fetch failed"
+        ]
+      },
+      "id": "change:bb5fad3e7ee49c019b83abd9",
+      "observedAt": "2026-12-31T06:57:12Z",
+      "packageId": "hpm:23b507e6-22ac-4a4e-bcda-f1969c174cd6",
+      "packageName": "Lumos",
+      "previousPackage": {
+        "author": "Dan Danache",
+        "category": "Utility",
+        "components": {
+          "apps": [
+            "definition:8be7492e9c6826d8e773",
+            "definition:be7c2c28287ebb4ef5db"
+          ],
+          "drivers": []
+        },
+        "dateReleased": "2025-01-24",
+        "description": "Control lights using motion and contact sensors.",
+        "hpmPackageId": "23b507e6-22ac-4a4e-bcda-f1969c174cd6",
+        "id": "hpm:23b507e6-22ac-4a4e-bcda-f1969c174cd6",
+        "links": {
+          "community": "https://community.hubitat.com/t/release-zigbee-map-app/133888",
+          "documentation": "https://codeberg.org/dan-danache/hubitat/src/branch/main/lumos-app/README.md"
+        },
+        "manifest": {
+          "fetched": true,
+          "url": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/lumos-app/packageManifest.json"
+        },
+        "name": "Lumos",
+        "repository": {
+          "author": "Dan Danache",
+          "name": "Dan Danache",
+          "url": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/repository.json"
+        },
+        "tags": [
+          "Doors & Windows",
+          "Lights & Switches",
+          "Motion Control"
+        ],
+        "version": "1.1.0"
+      },
+      "summary": "Lumos: updated, changed source location, changed declared definitions, became unavailable."
+    },
+    {
+      "changeTypes": [
+        "UPDATED"
+      ],
+      "currentPackage": {
+        "author": "Dan Cox (level99 fork); Niklas Gustafsson (original upstream)",
+        "category": "Integrations",
+        "components": {
+          "apps": [],
+          "drivers": [
+            "definition:04d1b4f2b8d4bb591bf0",
+            "definition:11dda83740b349366fae",
+            "definition:1d3f8db2c5cda656398b",
+            "definition:2306b80e19ccd9bf3ee4",
+            "definition:27d2594f7ec06f9cf5ae",
+            "definition:2ac61942613b1dbd4cf9",
+            "definition:315861af70a3b6a36878",
+            "definition:332dc333313eeec290e0",
+            "definition:578d6a8eae8cb672f63c",
+            "definition:5c118e981517c09a5a6c",
+            "definition:5c5d0f32a53cc69fa5ec",
+            "definition:5e6966546e3fdf5c44a1",
+            "definition:655e0e782c65043ac4b5",
+            "definition:789a82bae44e9bdc2387",
+            "definition:8e667d6116d52745f80d",
+            "definition:a88df7fd044e3278169f",
+            "definition:ad6555fb2c6d6984fa65",
+            "definition:b834ec6492acbc5ed31b",
+            "definition:c718944f38ae95355663",
+            "definition:e375fb08dcadbd23d0ba",
+            "definition:f147f2efc000e62ec8ec",
+            "definition:f2648d66e390a7b59444",
+            "definition:f4fdae99e6d854908e5b"
+          ]
+        },
+        "dateReleased": "2026-12-30",
+        "description": "Hubitat drivers for Levoit smart devices via VeSync cloud API. Supports air purifiers (Core 200S/300S/400S/600S, Vital 100S/200S, Sprout Air, EverestAir), humidifiers (Classic 200S/300S, Superior 6000S, OasisMist 450S/1000S, LV600S, LV600S Hub Connect, Dual 200S, Sprout), and fans (Tower, Pedestal). EU region support.",
+        "hpmPackageId": "b2207a87-1e6b-4e6a-9184-0807b4e2b8c3",
+        "id": "hpm:b2207a87-1e6b-4e6a-9184-0807b4e2b8c3",
+        "links": {
+          "community": "https://community.hubitat.com/t/release-levoit-air-purifiers-humidifiers-and-fans/163499",
+          "documentation": "https://github.com/level99/Hubitat-VeSync/blob/main/Drivers/Levoit/readme.md"
+        },
+        "manifest": {
+          "fetched": true,
+          "url": "https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/levoitManifest.json"
+        },
+        "name": "Levoit Air Purifiers, Humidifiers, and Fans",
+        "repository": {
+          "author": "Dan Cox (level99)",
+          "name": "Dan Cox (level99)",
+          "url": "https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/repository.json"
+        },
+        "tags": [
+          "Air Purifier",
+          "Air Quality",
+          "Cloud",
+          "Fan",
+          "Humidifier"
+        ],
+        "version": "2.11.1"
+      },
+      "detail": "Version 2.11 to 2.11.1.",
+      "evidence": [
+        {
+          "label": "Manifest",
+          "url": "https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/levoitManifest.json"
+        },
+        {
+          "label": "Repository",
+          "url": "https://github.com/level99/Hubitat-VeSync"
+        }
+      ],
+      "health": {
+        "broken": false,
+        "reasons": []
+      },
+      "id": "change:a02f1725b4c37b368bf90d8f",
+      "observedAt": "2026-12-31T06:57:12Z",
+      "packageId": "hpm:b2207a87-1e6b-4e6a-9184-0807b4e2b8c3",
+      "packageName": "Levoit Air Purifiers, Humidifiers, and Fans",
+      "previousPackage": {
+        "author": "Dan Cox (level99 fork); Niklas Gustafsson (original upstream)",
+        "category": "Integrations",
+        "components": {
+          "apps": [],
+          "drivers": [
+            "definition:04d1b4f2b8d4bb591bf0",
+            "definition:11dda83740b349366fae",
+            "definition:1d3f8db2c5cda656398b",
+            "definition:2306b80e19ccd9bf3ee4",
+            "definition:27d2594f7ec06f9cf5ae",
+            "definition:2ac61942613b1dbd4cf9",
+            "definition:315861af70a3b6a36878",
+            "definition:332dc333313eeec290e0",
+            "definition:578d6a8eae8cb672f63c",
+            "definition:5c118e981517c09a5a6c",
+            "definition:5c5d0f32a53cc69fa5ec",
+            "definition:5e6966546e3fdf5c44a1",
+            "definition:655e0e782c65043ac4b5",
+            "definition:789a82bae44e9bdc2387",
+            "definition:8e667d6116d52745f80d",
+            "definition:a88df7fd044e3278169f",
+            "definition:ad6555fb2c6d6984fa65",
+            "definition:b834ec6492acbc5ed31b",
+            "definition:c718944f38ae95355663",
+            "definition:e375fb08dcadbd23d0ba",
+            "definition:f147f2efc000e62ec8ec",
+            "definition:f2648d66e390a7b59444",
+            "definition:f4fdae99e6d854908e5b"
+          ]
+        },
+        "dateReleased": "2026-12-23",
+        "description": "Hubitat drivers for Levoit smart devices via VeSync cloud API. Supports air purifiers (Core 200S/300S/400S/600S, Vital 100S/200S, Sprout Air, EverestAir), humidifiers (Classic 200S/300S, Superior 6000S, OasisMist 450S/1000S, LV600S, LV600S Hub Connect, Dual 200S, Sprout), and fans (Tower, Pedestal). EU region support.",
+        "hpmPackageId": "b2207a87-1e6b-4e6a-9184-0807b4e2b8c3",
+        "id": "hpm:b2207a87-1e6b-4e6a-9184-0807b4e2b8c3",
+        "links": {
+          "community": "https://community.hubitat.com/t/release-levoit-air-purifiers-humidifiers-and-fans/163499",
+          "documentation": "https://github.com/level99/Hubitat-VeSync/blob/main/Drivers/Levoit/readme.md"
+        },
+        "manifest": {
+          "fetched": true,
+          "url": "https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/levoitManifest.json"
+        },
+        "name": "Levoit Air Purifiers, Humidifiers, and Fans",
+        "repository": {
+          "author": "Dan Cox (level99)",
+          "name": "Dan Cox (level99)",
+          "url": "https://raw.githubusercontent.com/level99/Hubitat-VeSync/main/repository.json"
+        },
+        "tags": [
+          "Air Purifier",
+          "Air Quality",
+          "Cloud",
+          "Fan",
+          "Humidifier"
+        ],
+        "version": "2.11"
+      },
+      "summary": "Levoit Air Purifiers, Humidifiers, and Fans: updated."
+    },
+    {
+      "changeTypes": [
+        "UPDATED"
+      ],
+      "currentPackage": {
+        "author": "jdthomas24",
+        "category": "Integrations",
+        "components": {
+          "apps": [
+            "definition:7eaed06a7d6de6623014"
+          ],
+          "drivers": [
+            "definition:0221e042d83da8fb5d98",
+            "definition:0b79f113da971be15637",
+            "definition:fc5567fac8de0680d636"
+          ]
+        },
+        "dateReleased": "2026-12-30",
+        "description": "Leviton LWHEM and LDATA smart panels: per-breaker and CT clamp power, current, voltage and energy, with optional remote trip and reset.",
+        "hpmPackageId": null,
+        "id": "manifest:ef7f5edf77a6625b6a9b",
+        "links": {
+          "community": "https://community.hubitat.com/t/release-leviton-smart-load-center/163950",
+          "documentation": "https://github.com/jdthomas24/Hubitat-Apps-Drivers/tree/main/Leviton%20Smart%20Load%20Center"
+        },
+        "manifest": {
+          "fetched": true,
+          "url": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Leviton%20Smart%20Load%20Center/packagemanifest.json"
+        },
+        "name": "Leviton Smart Load Center",
+        "repository": {
+          "author": "Jdthomas24",
+          "name": "Jdthomas24",
+          "url": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps/refs/heads/main/repo.json"
+        },
+        "tags": [
+          "Energy Monitoring",
+          "Monitoring"
+        ],
+        "version": "2.0.6"
+      },
+      "detail": "Version 2.0.5 to 2.0.6.",
+      "evidence": [
+        {
+          "label": "Manifest",
+          "url": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Leviton%20Smart%20Load%20Center/packagemanifest.json"
+        },
+        {
+          "label": "Repository",
+          "url": "https://github.com/jdthomas24/Hubitat-Apps-Drivers"
+        }
+      ],
+      "health": {
+        "broken": false,
+        "reasons": []
+      },
+      "id": "change:45029b9296609a38209f157d",
+      "observedAt": "2026-12-31T06:57:12Z",
+      "packageId": "manifest:ef7f5edf77a6625b6a9b",
+      "packageName": "Leviton Smart Load Center",
+      "previousPackage": {
+        "author": "jdthomas24",
+        "category": "Integrations",
+        "components": {
+          "apps": [
+            "definition:7eaed06a7d6de6623014"
+          ],
+          "drivers": [
+            "definition:0221e042d83da8fb5d98",
+            "definition:0b79f113da971be15637",
+            "definition:fc5567fac8de0680d636"
+          ]
+        },
+        "dateReleased": "2026-11-10",
+        "description": "Leviton LWHEM and LDATA smart panels: per-breaker and CT clamp power, current, voltage and energy, with optional remote trip and reset.",
+        "hpmPackageId": null,
+        "id": "manifest:ef7f5edf77a6625b6a9b",
+        "links": {
+          "community": "https://community.hubitat.com/t/release-leviton-smart-load-center/163950",
+          "documentation": "https://github.com/jdthomas24/Hubitat-Apps-Drivers/tree/main/Leviton%20Smart%20Load%20Center"
+        },
+        "manifest": {
+          "fetched": true,
+          "url": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Leviton%20Smart%20Load%20Center/packagemanifest.json"
+        },
+        "name": "Leviton Smart Load Center",
+        "repository": {
+          "author": "Jdthomas24",
+          "name": "Jdthomas24",
+          "url": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps/refs/heads/main/repo.json"
+        },
+        "tags": [
+          "Energy Monitoring",
+          "Monitoring"
+        ],
+        "version": "2.0.5"
+      },
+      "summary": "Leviton Smart Load Center: updated."
+    },
+    {
+      "changeTypes": [
+        "DECLARED_DEFINITIONS_CHANGED"
+      ],
+      "currentPackage": {
+        "author": "Dan Danache (@dandanache)",
+        "category": "Control",
+        "components": {
+          "apps": [],
+          "drivers": [
+            "definition:0eefb0ee0887eed12615",
+            "definition:24ab2e1363c2a9ac9e28",
+            "definition:3e042b047a8fd2323a07",
+            "definition:3f257dc2b1cb3697b5e9",
+            "definition:589e55d83b557554d42c",
+            "definition:58efba0226f60814cd41",
+            "definition:5f297eab081f92ea21ec",
+            "definition:7111893542f5be742030",
+            "definition:71d76cabb56cb9749f77",
+            "definition:8a1ef91abe7ae6f3712e",
+            "definition:8a36445b31508cebd1f5",
+            "definition:93b5735a7970a044f435",
+            "definition:9e2216ad8be0446f28e9",
+            "definition:a0877b326db9029d74ed",
+            "definition:bae3ea21c1f9ceaa089c",
+            "definition:d0e96e1a1fc346774477",
+            "definition:e6f2e540aecf6d0e745d",
+            "definition:ead189fbf93f69ad953b",
+            "definition:eb1a664ef0f5155e9eab",
+            "definition:ed663e462097f015c1f0",
+            "definition:ef4f46a6ae353f42c60c",
+            "definition:f0b76ece4d9d498a86fa",
+            "definition:f2e271bdd3fb15568cb1"
+          ]
+        },
+        "dateReleased": "2026-06-10",
+        "description": "Drivers for most of the IKEA Zigbee smart devices including TRADFRI lights.",
+        "hpmPackageId": "a3f40cb1-ae2d-4a93-9e0c-f831634651c3",
+        "id": "hpm:a3f40cb1-ae2d-4a93-9e0c-f831634651c3",
+        "links": {
+          "community": "https://community.hubitat.com/t/release-ikea-zigbee-drivers/123853",
+          "documentation": "https://codeberg.org/dan-danache/hubitat/src/branch/main/ikea-zigbee-drivers/README.md"
+        },
+        "manifest": {
+          "fetched": true,
+          "url": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/ikea-zigbee-drivers/packageManifest.json"
+        },
+        "name": "IKEA Zigbee drivers",
+        "repository": {
+          "author": "Dan Danache",
+          "name": "Dan Danache",
+          "url": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/repository.json"
+        },
+        "tags": [
+          "Buttons",
+          "Lights & Switches",
+          "Zigbee"
+        ],
+        "version": "5.8.1"
+      },
+      "detail": "The declared app or driver set changed.",
+      "evidence": [
+        {
+          "label": "Manifest",
+          "url": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/ikea-zigbee-drivers/packageManifest.json"
+        }
+      ],
+      "health": {
+        "broken": false,
+        "reasons": []
+      },
+      "id": "change:85af4ac9ff87728aaec5728b",
+      "observedAt": "2026-12-31T06:57:12Z",
+      "packageId": "hpm:a3f40cb1-ae2d-4a93-9e0c-f831634651c3",
+      "packageName": "IKEA Zigbee drivers",
+      "previousPackage": {
+        "author": "Dan Danache (@dandanache)",
+        "category": "Control",
+        "components": {
+          "apps": [],
+          "drivers": [
+            "definition:0eefb0ee0887eed12615",
+            "definition:24ab2e1363c2a9ac9e28",
+            "definition:3e042b047a8fd2323a07",
+            "definition:3f257dc2b1cb3697b5e9",
+            "definition:589e55d83b557554d42c",
+            "definition:58efba0226f60814cd41",
+            "definition:5f297eab081f92ea21ec",
+            "definition:7111893542f5be742030",
+            "definition:71d76cabb56cb9749f77",
+            "definition:8a36445b31508cebd1f5",
+            "definition:93b5735a7970a044f435",
+            "definition:999e8ebad207333a365f",
+            "definition:9e2216ad8be0446f28e9",
+            "definition:a0877b326db9029d74ed",
+            "definition:bae3ea21c1f9ceaa089c",
+            "definition:d0e96e1a1fc346774477",
+            "definition:e6f2e540aecf6d0e745d",
+            "definition:ead189fbf93f69ad953b",
+            "definition:eb1a664ef0f5155e9eab",
+            "definition:ed663e462097f015c1f0",
+            "definition:ef4f46a6ae353f42c60c",
+            "definition:f0b76ece4d9d498a86fa",
+            "definition:f2e271bdd3fb15568cb1"
+          ]
+        },
+        "dateReleased": "2026-06-10",
+        "description": "Drivers for most of the IKEA Zigbee smart devices including TRADFRI lights.",
+        "hpmPackageId": "a3f40cb1-ae2d-4a93-9e0c-f831634651c3",
+        "id": "hpm:a3f40cb1-ae2d-4a93-9e0c-f831634651c3",
+        "links": {
+          "community": "https://community.hubitat.com/t/release-ikea-zigbee-drivers/123853",
+          "documentation": "https://codeberg.org/dan-danache/hubitat/src/branch/main/ikea-zigbee-drivers/README.md"
+        },
+        "manifest": {
+          "fetched": true,
+          "url": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/ikea-zigbee-drivers/packageManifest.json"
+        },
+        "name": "IKEA Zigbee drivers",
+        "repository": {
+          "author": "Dan Danache",
+          "name": "Dan Danache",
+          "url": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/repository.json"
+        },
+        "tags": [
+          "Buttons",
+          "Lights & Switches",
+          "Zigbee"
+        ],
+        "version": "5.8.1"
+      },
+      "summary": "IKEA Zigbee drivers: changed declared definitions."
+    },
+    {
+      "changeTypes": [
+        "UPDATED",
+        "SOURCE_LOCATION_CHANGED",
+        "DECLARED_DEFINITIONS_CHANGED",
+        "BROKEN"
+      ],
+      "currentPackage": {
+        "author": null,
+        "category": "Utility",
+        "components": {
+          "apps": [],
+          "drivers": []
+        },
+        "dateReleased": null,
+        "description": "Drivers for the following NodOn devices: SIN-4-1-20, SIN-4-1-21, SIN-4-2-20, SIN-4-FP-21, SIN-4-RS-20.",
+        "hpmPackageId": "8a5cfb88-1fda-4082-978f-fcaa1e680741",
+        "id": "hpm:8a5cfb88-1fda-4082-978f-fcaa1e680741",
+        "links": {
+          "community": null,
+          "documentation": null
+        },
+        "manifest": {
+          "fetched": false,
+          "url": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/nodon-drivers/packageManifest.json"
+        },
+        "name": "Hubitat drivers for NodOn smart devices.",
+        "repository": {
+          "author": "Dan Danache",
+          "name": "Dan Danache",
+          "url": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/repository.json"
+        },
+        "tags": [
+          "Tools & Utilities"
+        ],
+        "version": null
+      },
+      "detail": "Version 1.2.0 to not declared. One or more source locations changed. The declared app or driver set changed. The manifest or every declared source could not be fetched.",
+      "evidence": [
+        {
+          "label": "Manifest",
+          "url": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/nodon-drivers/packageManifest.json"
+        }
+      ],
+      "health": {
+        "broken": true,
+        "reasons": [
+          "manifest fetch failed"
+        ]
+      },
+      "id": "change:d02510f823ab5224e2733a54",
+      "observedAt": "2026-12-31T06:57:12Z",
+      "packageId": "hpm:8a5cfb88-1fda-4082-978f-fcaa1e680741",
+      "packageName": "Hubitat drivers for NodOn smart devices.",
+      "previousPackage": {
+        "author": "Dan Danache (@dandanache)",
+        "category": "Utility",
+        "components": {
+          "apps": [],
+          "drivers": [
+            "definition:4815782b47927df6c453",
+            "definition:5b25e08565a5a61ccfa8",
+            "definition:6e65a172c0a3bfeeda98",
+            "definition:b41e2f5d78b82658eeac",
+            "definition:d05dadff9e995817d7f0",
+            "definition:ef5d15eab93c1e3ca1d8"
+          ]
+        },
+        "dateReleased": "2025-02-12",
+        "description": "Drivers for the following NodOn devices: SIN-4-1-20, SIN-4-1-21, SIN-4-2-20, SIN-4-FP-21, SIN-4-RS-20.",
+        "hpmPackageId": "8a5cfb88-1fda-4082-978f-fcaa1e680741",
+        "id": "hpm:8a5cfb88-1fda-4082-978f-fcaa1e680741",
+        "links": {
+          "community": "https://community.hubitat.com/t/release-nodon-zigbee-drivers/141365",
+          "documentation": "https://codeberg.org/dan-danache/hubitat/src/branch/main/nodon-drivers/README.md"
+        },
+        "manifest": {
+          "fetched": true,
+          "url": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/nodon-drivers/packageManifest.json"
+        },
+        "name": "Hubitat drivers for NodOn smart devices.",
+        "repository": {
+          "author": "Dan Danache",
+          "name": "Dan Danache",
+          "url": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/repository.json"
+        },
+        "tags": [
+          "Tools & Utilities"
+        ],
+        "version": "1.2.0"
+      },
+      "summary": "Hubitat drivers for NodOn smart devices.: updated, changed source location, changed declared definitions, became unavailable."
+    },
+    {
+      "changeTypes": [
+        "UPDATED"
+      ],
+      "currentPackage": {
+        "author": "Rasmus Christiansen",
+        "category": "Utility",
+        "components": {
+          "apps": [
+            "definition:094d9f6c8c1ca90ad4ef"
+          ],
+          "drivers": []
+        },
+        "dateReleased": "2026-12-30",
+        "description": "Compare and bulk-update device states, room assignments, Default Current States, custom commands, and driver preferences across multiple Hubitat devices side by side—with dynamic per-model driver discovery, battery vs. mains power indicators, diff preview, and 1-click Undo.",
+        "hpmPackageId": "c3d4e5f6-7a8b-4910-8c2d-3e4f5a6b7c08",
+        "id": "hpm:c3d4e5f6-7a8b-4910-8c2d-3e4f5a6b7c08",
+        "links": {
+          "community": "https://community.hubitat.com/t/release-hub-bulk-updater-modern-ui2-matrix-to-compare-bulk-edit-preferences-states-rooms/168331",
+          "documentation": "https://github.com/rcconsult-hubitat/Hub_Bulk_Updater#readme"
+        },
+        "manifest": {
+          "fetched": true,
+          "url": "https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Bulk_Updater/main/packageManifest.json"
+        },
+        "name": "Hub Bulk Updater",
+        "repository": {
+          "author": "Rasmus Christiansen",
+          "name": "Rasmus Christiansen",
+          "url": "https://raw.githubusercontent.com/rcconsult-hubitat/HPM/main/repository.json"
+        },
+        "tags": [
+          "Climate Control",
+          "Lights & Switches",
+          "Locks",
+          "Matter",
+          "Monitoring",
+          "Tools & Utilities",
+          "Window Coverings",
+          "Zigbee",
+          "ZWave"
+        ],
+        "version": "1.1.1"
+      },
+      "detail": "Version 1.1.0 to 1.1.1.",
+      "evidence": [
+        {
+          "label": "Manifest",
+          "url": "https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Bulk_Updater/main/packageManifest.json"
+        },
+        {
+          "label": "Repository",
+          "url": "https://github.com/rcconsult-hubitat/Hub_Bulk_Updater"
+        }
+      ],
+      "health": {
+        "broken": false,
+        "reasons": []
+      },
+      "id": "change:b5089951168c927dc77c94f6",
+      "observedAt": "2026-12-31T06:57:12Z",
+      "packageId": "hpm:c3d4e5f6-7a8b-4910-8c2d-3e4f5a6b7c08",
+      "packageName": "Hub Bulk Updater",
+      "previousPackage": {
+        "author": "Rasmus Christiansen",
+        "category": "Utility",
+        "components": {
+          "apps": [
+            "definition:094d9f6c8c1ca90ad4ef"
+          ],
+          "drivers": []
+        },
+        "dateReleased": "2026-12-29",
+        "description": "Compare and bulk-update device states, room assignments, Default Current States, custom commands, and driver preferences across multiple Hubitat devices side by side—with dynamic per-model driver discovery, battery vs. mains power indicators, diff preview, and 1-click Undo.",
+        "hpmPackageId": "c3d4e5f6-7a8b-4910-8c2d-3e4f5a6b7c08",
+        "id": "hpm:c3d4e5f6-7a8b-4910-8c2d-3e4f5a6b7c08",
+        "links": {
+          "community": "https://community.hubitat.com/t/release-hub-bulk-updater-modern-ui2-matrix-to-compare-bulk-edit-preferences-states-rooms/168331",
+          "documentation": "https://github.com/rcconsult-hubitat/Hub_Bulk_Updater#readme"
+        },
+        "manifest": {
+          "fetched": true,
+          "url": "https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Bulk_Updater/main/packageManifest.json"
+        },
+        "name": "Hub Bulk Updater",
+        "repository": {
+          "author": "Rasmus Christiansen",
+          "name": "Rasmus Christiansen",
+          "url": "https://raw.githubusercontent.com/rcconsult-hubitat/HPM/main/repository.json"
+        },
+        "tags": [
+          "Climate Control",
+          "Lights & Switches",
+          "Locks",
+          "Matter",
+          "Monitoring",
+          "Tools & Utilities",
+          "Window Coverings",
+          "Zigbee",
+          "ZWave"
+        ],
+        "version": "1.1.0"
+      },
+      "summary": "Hub Bulk Updater: updated."
+    },
+    {
+      "changeTypes": [
+        "UPDATED"
+      ],
+      "currentPackage": {
+        "author": "jdthomas24",
+        "category": "Lighting",
+        "components": {
+          "apps": [
+            "definition:d3564c8cf87fad29406f"
+          ],
+          "drivers": []
+        },
+        "dateReleased": "2026-12-30",
+        "description": "Themed light shows on RGB lights for 31 built-in holidays or your own dates: per-holiday times, colors, lights and switches, smooth color fades, a Test button and light restore. Built on Mike Bishop's Holiday Lighting.",
+        "hpmPackageId": "121dd517-b891-4460-9a38-4c59d163ecb5",
+        "id": "hpm:121dd517-b891-4460-9a38-4c59d163ecb5",
+        "links": {
+          "community": null,
+          "documentation": "https://github.com/jdthomas24/Hubitat-Apps-Drivers/tree/main/Holiday%20Lighting%20Plus"
+        },
+        "manifest": {
+          "fetched": true,
+          "url": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Holiday%20Lighting%20Plus/packageManifest.json"
+        },
+        "name": "Holiday Lighting Plus",
+        "repository": {
+          "author": "Jdthomas24",
+          "name": "Jdthomas24",
+          "url": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps/refs/heads/main/repo.json"
+        },
+        "tags": [
+          "Holiday",
+          "Lights & Switches"
+        ],
+        "version": "1.1.2"
+      },
+      "detail": "Version 1.1.1 to 1.1.2.",
+      "evidence": [
+        {
+          "label": "Manifest",
+          "url": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Holiday%20Lighting%20Plus/packageManifest.json"
+        },
+        {
+          "label": "Repository",
+          "url": "https://github.com/jdthomas24/Hubitat-Apps-Drivers"
+        }
+      ],
+      "health": {
+        "broken": false,
+        "reasons": []
+      },
+      "id": "change:b7a7377e5c81aa73071c6244",
+      "observedAt": "2026-12-31T06:57:12Z",
+      "packageId": "hpm:121dd517-b891-4460-9a38-4c59d163ecb5",
+      "packageName": "Holiday Lighting Plus",
+      "previousPackage": {
+        "author": "jdthomas24",
+        "category": "Lighting",
+        "components": {
+          "apps": [
+            "definition:d3564c8cf87fad29406f"
+          ],
+          "drivers": []
+        },
+        "dateReleased": "2026-12-16",
+        "description": "Themed light shows on RGB lights for 31 built-in holidays or your own dates: per-holiday times, colors, lights and switches, smooth color fades, a Test button and light restore. Built on Mike Bishop's Holiday Lighting.",
+        "hpmPackageId": "121dd517-b891-4460-9a38-4c59d163ecb5",
+        "id": "hpm:121dd517-b891-4460-9a38-4c59d163ecb5",
+        "links": {
+          "community": null,
+          "documentation": "https://github.com/jdthomas24/Hubitat-Apps-Drivers/tree/main/Holiday%20Lighting%20Plus"
+        },
+        "manifest": {
+          "fetched": true,
+          "url": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Holiday%20Lighting%20Plus/packageManifest.json"
+        },
+        "name": "Holiday Lighting Plus",
+        "repository": {
+          "author": "Jdthomas24",
+          "name": "Jdthomas24",
+          "url": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps/refs/heads/main/repo.json"
+        },
+        "tags": [
+          "Holiday",
+          "Lights & Switches"
+        ],
+        "version": "1.1.1"
+      },
+      "summary": "Holiday Lighting Plus: updated."
+    },
+    {
+      "changeTypes": [
+        "UPDATED"
+      ],
+      "currentPackage": {
+        "author": "jdthomas24",
+        "category": "Utility",
+        "components": {
+          "apps": [
+            "definition:5c866819fd332dbe2692"
+          ],
+          "drivers": []
+        },
+        "dateReleased": "2026-12-30",
+        "description": "Monitor device check-in health across Zigbee, Z-Wave, Matter, Hub Mesh, LAN, Virtual and Hub Variable and learns each device's normal pattern and alerts you when something goes quiet.",
+        "hpmPackageId": null,
+        "id": "manifest:b02e9c2e9e6f56c819a0",
+        "links": {
+          "community": "https://community.hubitat.com/t/release-device-health-monitor/163229",
+          "documentation": "https://github.com/jdthomas24/Hubitat-Apps-Drivers/tree/main/Device%20Health%20Monitor"
+        },
+        "manifest": {
+          "fetched": true,
+          "url": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Device%20Health%20Monitor/packageManifest.json"
+        },
+        "name": "Device Health Monitor",
+        "repository": {
+          "author": "Jdthomas24",
+          "name": "Jdthomas24",
+          "url": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps/refs/heads/main/repo.json"
+        },
+        "tags": [
+          "LAN",
+          "Matter",
+          "Zigbee",
+          "ZWave"
+        ],
+        "version": "1.8.3"
+      },
+      "detail": "Version 1.8.2 to 1.8.3.",
+      "evidence": [
+        {
+          "label": "Manifest",
+          "url": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Device%20Health%20Monitor/packageManifest.json"
+        },
+        {
+          "label": "Repository",
+          "url": "https://github.com/jdthomas24/Hubitat-Apps-Drivers"
+        }
+      ],
+      "health": {
+        "broken": false,
+        "reasons": []
+      },
+      "id": "change:25b756e3f1233024540164d8",
+      "observedAt": "2026-12-31T06:57:12Z",
+      "packageId": "manifest:b02e9c2e9e6f56c819a0",
+      "packageName": "Device Health Monitor",
+      "previousPackage": {
+        "author": "jdthomas24",
+        "category": "Utility",
+        "components": {
+          "apps": [
+            "definition:5c866819fd332dbe2692"
+          ],
+          "drivers": []
+        },
+        "dateReleased": "2026-11-21",
+        "description": "Monitor device check-in health across Zigbee, Z-Wave, Matter, Hub Mesh, LAN, Virtual and Hub Variable and learns each device's normal pattern and alerts you when something goes quiet.",
+        "hpmPackageId": null,
+        "id": "manifest:b02e9c2e9e6f56c819a0",
+        "links": {
+          "community": "https://community.hubitat.com/t/release-device-health-monitor/163229",
+          "documentation": "https://github.com/jdthomas24/Hubitat-Apps-Drivers/tree/main/Device%20Health%20Monitor"
+        },
+        "manifest": {
+          "fetched": true,
+          "url": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Device%20Health%20Monitor/packageManifest.json"
+        },
+        "name": "Device Health Monitor",
+        "repository": {
+          "author": "Jdthomas24",
+          "name": "Jdthomas24",
+          "url": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps/refs/heads/main/repo.json"
+        },
+        "tags": [
+          "LAN",
+          "Matter",
+          "Zigbee",
+          "ZWave"
+        ],
+        "version": "1.8.2"
+      },
+      "summary": "Device Health Monitor: updated."
+    },
+    {
+      "changeTypes": [
+        "DECLARED_DEFINITIONS_CHANGED",
+        "BROKEN"
+      ],
+      "currentPackage": {
+        "author": "Dan Danache (@agamemnon.dandanache)",
+        "category": "Utility",
+        "components": {
+          "apps": [],
+          "drivers": [
+            "definition:8f56bcd41c9b6dacd2aa"
+          ]
+        },
+        "dateReleased": "2023-08-02",
+        "description": "Allows you to add custom widgets to Hubitat dashboards.",
+        "hpmPackageId": "4e07f242-914a-41c3-914d-3aba4fcc4540",
+        "id": "hpm:4e07f242-914a-41c3-914d-3aba4fcc4540",
+        "links": {
+          "community": "https://community.hubitat.com/t/zigbee-visual-render-for-getchildandrouteinfo/119074",
+          "documentation": "https://codeberg.org/dan-danache/hubitat/src/branch/main/dashboard-widgets-driver/README.md"
+        },
+        "manifest": {
+          "fetched": true,
+          "url": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/dashboard-widgets-driver/packageManifest.json"
+        },
+        "name": "Dashboard Widgets",
+        "repository": {
+          "author": "Dan Danache",
+          "name": "Dan Danache",
+          "url": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/repository.json"
+        },
+        "tags": [
+          "Dashboards",
+          "Tools & Utilities"
+        ],
+        "version": "1.5.0"
+      },
+      "detail": "The declared app or driver set changed. The manifest or every declared source could not be fetched.",
+      "evidence": [
+        {
+          "label": "Manifest",
+          "url": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/dashboard-widgets-driver/packageManifest.json"
+        }
+      ],
+      "health": {
+        "broken": true,
+        "reasons": [
+          "all declared source fetches failed"
+        ]
+      },
+      "id": "change:0ac32c896d68136e12517249",
+      "observedAt": "2026-12-31T06:57:12Z",
+      "packageId": "hpm:4e07f242-914a-41c3-914d-3aba4fcc4540",
+      "packageName": "Dashboard Widgets",
+      "previousPackage": {
+        "author": "Dan Danache (@agamemnon.dandanache)",
+        "category": "Utility",
+        "components": {
+          "apps": [],
+          "drivers": [
+            "definition:a340b33fa09aed142a0c"
+          ]
+        },
+        "dateReleased": "2023-08-02",
+        "description": "Allows you to add custom widgets to Hubitat dashboards.",
+        "hpmPackageId": "4e07f242-914a-41c3-914d-3aba4fcc4540",
+        "id": "hpm:4e07f242-914a-41c3-914d-3aba4fcc4540",
+        "links": {
+          "community": "https://community.hubitat.com/t/zigbee-visual-render-for-getchildandrouteinfo/119074",
+          "documentation": "https://codeberg.org/dan-danache/hubitat/src/branch/main/dashboard-widgets-driver/README.md"
+        },
+        "manifest": {
+          "fetched": true,
+          "url": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/dashboard-widgets-driver/packageManifest.json"
+        },
+        "name": "Dashboard Widgets",
+        "repository": {
+          "author": "Dan Danache",
+          "name": "Dan Danache",
+          "url": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/repository.json"
+        },
+        "tags": [
+          "Dashboards",
+          "Tools & Utilities"
+        ],
+        "version": "1.5.0"
+      },
+      "summary": "Dashboard Widgets: changed declared definitions, became unavailable."
+    },
+    {
+      "changeTypes": [
+        "UPDATED"
+      ],
+      "currentPackage": {
+        "author": "jdthomas24",
+        "category": "Utility",
+        "components": {
+          "apps": [
+            "definition:0c5c74f15cb88aaa656e"
+          ],
+          "drivers": []
+        },
+        "dateReleased": "2026-12-30",
+        "description": "Advanced Hubitat battery monitoring with analytics, trends, and replacement tracking. Auto-discover devices, monitor battery health, track replacements, and receive daily reports.",
+        "hpmPackageId": null,
+        "id": "manifest:06f9636483d5a32c3cd6",
+        "links": {
+          "community": "https://community.hubitat.com/t/release-battery-monitor-2-0/162329",
+          "documentation": "https://github.com/jdthomas24/Hubitat-Apps-Drivers/tree/main/Battery%20Monitor%202.0"
+        },
+        "manifest": {
+          "fetched": true,
+          "url": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Battery%20Monitor%202.0/packageManifest.json"
+        },
+        "name": "Battery Monitor 2.0",
+        "repository": {
+          "author": "Jdthomas24",
+          "name": "Jdthomas24",
+          "url": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps/refs/heads/main/repo.json"
+        },
+        "tags": [
+          "Energy Monitoring",
+          "Monitoring"
+        ],
+        "version": "2.8.8"
+      },
+      "detail": "Version 2.8.0 to 2.8.8.",
+      "evidence": [
+        {
+          "label": "Manifest",
+          "url": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Battery%20Monitor%202.0/packageManifest.json"
+        },
+        {
+          "label": "Repository",
+          "url": "https://github.com/jdthomas24/Hubitat-Apps-Drivers"
+        }
+      ],
+      "health": {
+        "broken": false,
+        "reasons": []
+      },
+      "id": "change:2c0ccc85a38654ae3cc4b311",
+      "observedAt": "2026-12-31T06:57:12Z",
+      "packageId": "manifest:06f9636483d5a32c3cd6",
+      "packageName": "Battery Monitor 2.0",
+      "previousPackage": {
+        "author": "jdthomas24",
+        "category": "Utility",
+        "components": {
+          "apps": [
+            "definition:0c5c74f15cb88aaa656e"
+          ],
+          "drivers": []
+        },
+        "dateReleased": "2026-11-29",
+        "description": "Advanced Hubitat battery monitoring with analytics, trends, and replacement tracking. Auto-discover devices, monitor battery health, track replacements, and receive daily reports.",
+        "hpmPackageId": null,
+        "id": "manifest:06f9636483d5a32c3cd6",
+        "links": {
+          "community": "https://community.hubitat.com/t/release-battery-monitor-2-0/162329",
+          "documentation": "https://github.com/jdthomas24/Hubitat-Apps-Drivers/tree/main/Battery%20Monitor%202.0"
+        },
+        "manifest": {
+          "fetched": true,
+          "url": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Battery%20Monitor%202.0/packageManifest.json"
+        },
+        "name": "Battery Monitor 2.0",
+        "repository": {
+          "author": "Jdthomas24",
+          "name": "Jdthomas24",
+          "url": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps/refs/heads/main/repo.json"
+        },
+        "tags": [
+          "Energy Monitoring",
+          "Monitoring"
+        ],
+        "version": "2.8.0"
+      },
+      "summary": "Battery Monitor 2.0: updated."
+    },
+    {
+      "changeTypes": [
+        "UPDATED"
+      ],
+      "currentPackage": {
+        "author": "jdthomas24",
+        "category": "Integrations",
+        "components": {
+          "apps": [
+            "definition:b40057af6f7923a1a0d8"
+          ],
+          "drivers": [
+            "definition:3e75f99e919aab8a72c1",
+            "definition:ae3f4f16c5a99e8bf7fd"
+          ]
+        },
+        "dateReleased": "2026-12-30",
+        "description": "Local monitoring of Bambu Lab 3D printers over your network, with optional control: print status, temperatures, errors in plain English, AMS filament left with empty and low alerts, and a dashboard tile. Finds printers on the network and reconnects when their IP changes. Bambu Cloud and Handy keep working.",
+        "hpmPackageId": null,
+        "id": "manifest:41c3b69efbd540726777",
+        "links": {
+          "community": "https://community.hubitat.com/t/168025",
+          "documentation": "https://github.com/jdthomas24/Hubitat-Apps-Drivers/tree/main/Bambu%20Lab%20Integration"
+        },
+        "manifest": {
+          "fetched": true,
+          "url": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Bambu%20Lab%20Integration/packagemanifest.json"
+        },
+        "name": "Bambu Lab Integration",
+        "repository": {
+          "author": "Jdthomas24",
+          "name": "Jdthomas24",
+          "url": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps/refs/heads/main/repo.json"
+        },
+        "tags": [
+          "3D Printing",
+          "Monitoring"
+        ],
+        "version": "1.0.4"
+      },
+      "detail": "Version 1.0.3 to 1.0.4.",
+      "evidence": [
+        {
+          "label": "Manifest",
+          "url": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Bambu%20Lab%20Integration/packagemanifest.json"
+        },
+        {
+          "label": "Repository",
+          "url": "https://github.com/jdthomas24/Hubitat-Apps-Drivers"
+        }
+      ],
+      "health": {
+        "broken": false,
+        "reasons": []
+      },
+      "id": "change:c31dc6aef6c6f667c4644674",
+      "observedAt": "2026-12-31T06:57:12Z",
+      "packageId": "manifest:41c3b69efbd540726777",
+      "packageName": "Bambu Lab Integration",
+      "previousPackage": {
+        "author": "jdthomas24",
+        "category": "Integrations",
+        "components": {
+          "apps": [
+            "definition:b40057af6f7923a1a0d8"
+          ],
+          "drivers": [
+            "definition:3e75f99e919aab8a72c1",
+            "definition:ae3f4f16c5a99e8bf7fd"
+          ]
+        },
+        "dateReleased": "2026-12-27",
+        "description": "Local monitoring of Bambu Lab 3D printers over your network, with optional control: print status, temperatures, errors in plain English, AMS filament left with empty and low alerts, and a dashboard tile. Finds printers on the network and reconnects when their IP changes. Bambu Cloud and Handy keep working.",
+        "hpmPackageId": null,
+        "id": "manifest:41c3b69efbd540726777",
+        "links": {
+          "community": "https://community.hubitat.com/t/168025",
+          "documentation": "https://github.com/jdthomas24/Hubitat-Apps-Drivers/tree/main/Bambu%20Lab%20Integration"
+        },
+        "manifest": {
+          "fetched": true,
+          "url": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Bambu%20Lab%20Integration/packagemanifest.json"
+        },
+        "name": "Bambu Lab Integration",
+        "repository": {
+          "author": "Jdthomas24",
+          "name": "Jdthomas24",
+          "url": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps/refs/heads/main/repo.json"
+        },
+        "tags": [
+          "3D Printing",
+          "Monitoring"
+        ],
+        "version": "1.0.3"
+      },
+      "summary": "Bambu Lab Integration: updated."
+    },
+    {
+      "changeTypes": [
+        "UPDATED"
+      ],
+      "currentPackage": {
+        "author": "jdthomas24",
+        "category": "Integrations",
+        "components": {
+          "apps": [
+            "definition:84581719b8105341f9b3"
+          ],
+          "drivers": [
+            "definition:05b83a9f8358c03bb733",
+            "definition:09c58a2892e8da72d810"
+          ]
+        },
+        "dateReleased": "2026-12-30",
+        "description": "Local control of Apple TVs, no bridge or cloud. Finds them on your network, pairs with the on-screen PIN, and creates one device each: on/off from scenes and rules, play/pause and playback state, Siri Remote buttons, volume, and app launching.",
+        "hpmPackageId": null,
+        "id": "manifest:2a4da40794b26e8789b7",
+        "links": {
+          "community": "https://community.hubitat.com/t/166801",
+          "documentation": "https://github.com/jdthomas24/Hubitat-Apps-Drivers/tree/main/Apple%20TV%20Integration"
+        },
+        "manifest": {
+          "fetched": true,
+          "url": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Apple%20TV%20Integration/packagemanifest.json"
+        },
+        "name": "Apple TV Integration",
+        "repository": {
+          "author": "Jdthomas24",
+          "name": "Jdthomas24",
+          "url": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps/refs/heads/main/repo.json"
+        },
+        "tags": [
+          "Audio & Video",
+          "Entertainment",
+          "Remotes & Buttons"
+        ],
+        "version": "1.2.7"
+      },
+      "detail": "Version 1.2.5 to 1.2.7.",
+      "evidence": [
+        {
+          "label": "Manifest",
+          "url": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Apple%20TV%20Integration/packagemanifest.json"
+        },
+        {
+          "label": "Repository",
+          "url": "https://github.com/jdthomas24/Hubitat-Apps-Drivers"
+        }
+      ],
+      "health": {
+        "broken": false,
+        "reasons": []
+      },
+      "id": "change:a34df6a286d87f099ad72543",
+      "observedAt": "2026-12-31T06:57:12Z",
+      "packageId": "manifest:2a4da40794b26e8789b7",
+      "packageName": "Apple TV Integration",
+      "previousPackage": {
+        "author": "jdthomas24",
+        "category": "Integrations",
+        "components": {
+          "apps": [
+            "definition:84581719b8105341f9b3"
+          ],
+          "drivers": [
+            "definition:05b83a9f8358c03bb733",
+            "definition:09c58a2892e8da72d810"
+          ]
+        },
+        "dateReleased": "2026-11-11",
+        "description": "Local control of Apple TVs, no bridge or cloud. Finds them on your network, pairs with the on-screen PIN, and creates one device each: on/off from scenes and rules, play/pause and playback state, Siri Remote buttons, volume, and app launching.",
+        "hpmPackageId": null,
+        "id": "manifest:2a4da40794b26e8789b7",
+        "links": {
+          "community": "https://community.hubitat.com/t/166801",
+          "documentation": "https://github.com/jdthomas24/Hubitat-Apps-Drivers/tree/main/Apple%20TV%20Integration"
+        },
+        "manifest": {
+          "fetched": true,
+          "url": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Apple%20TV%20Integration/packagemanifest.json"
+        },
+        "name": "Apple TV Integration",
+        "repository": {
+          "author": "Jdthomas24",
+          "name": "Jdthomas24",
+          "url": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps/refs/heads/main/repo.json"
+        },
+        "tags": [
+          "Audio & Video",
+          "Entertainment",
+          "Remotes & Buttons"
+        ],
+        "version": "1.2.5"
+      },
+      "summary": "Apple TV Integration: updated."
+    },
+    {
+      "changeTypes": [
+        "ADDED"
+      ],
+      "currentPackage": {
+        "author": "Kurt Sanders",
+        "category": "Safety & Security",
+        "components": {
+          "apps": [
+            "definition:05447b05c683d50536b4"
+          ],
+          "drivers": [
+            "definition:0bef7573cdb088b53a34",
+            "definition:3982b71eaeb30a788d55",
+            "definition:53a614e62d1d4390b844",
+            "definition:5df7411d39fa00cae34c",
+            "definition:6fa5d330e3acda40a9fc",
+            "definition:8f2a50e441c17b71ab2d",
+            "definition:d8ddd196a94cc890701b"
+          ]
+        },
+        "dateReleased": "2026-12-30",
+        "description": "Modernized, low-overhead Hubitat integration for Honeywell Vista (ADEMCO) and DSC alarm panels via AlarmDecoder.",
+        "hpmPackageId": "9d4e2a1b-7c8f-4e6a-b5d3-2f1c0e9a8b7d",
+        "id": "hpm:9d4e2a1b-7c8f-4e6a-b5d3-2f1c0e9a8b7d",
+        "links": {
+          "community": null,
+          "documentation": "https://github.com/KurtSanders/Hubitat-AlarmDecoder-Pro/blob/main/README.md"
+        },
+        "manifest": {
+          "fetched": true,
+          "url": "https://raw.githubusercontent.com/KurtSanders/Hubitat-AlarmDecoder-Pro/refs/heads/main/packageManifest.json"
+        },
+        "name": "AlarmDecoder Pro",
+        "repository": {
+          "author": "Kurt Sanders",
+          "name": "Kurt Sanders (kurtsanders)",
+          "url": "https://raw.githubusercontent.com/KurtSanders/HubitatPackages/master/repository.json"
+        },
+        "tags": [
+          "Dashboards",
+          "Integrations",
+          "LAN",
+          "Monitoring",
+          "Safety & Security"
+        ],
+        "version": "1.0.0"
+      },
+      "detail": "Entered the catalogue at version 1.0.0.",
+      "evidence": [
+        {
+          "label": "Manifest",
+          "url": "https://raw.githubusercontent.com/KurtSanders/Hubitat-AlarmDecoder-Pro/refs/heads/main/packageManifest.json"
+        },
+        {
+          "label": "Repository",
+          "url": "https://github.com/KurtSanders/Hubitat-AlarmDecoder-Pro"
+        }
+      ],
+      "health": {
+        "broken": false,
+        "reasons": []
+      },
+      "id": "change:1a9fd947f28396e469a8184f",
+      "observedAt": "2026-12-31T06:57:12Z",
+      "packageId": "hpm:9d4e2a1b-7c8f-4e6a-b5d3-2f1c0e9a8b7d",
+      "packageName": "AlarmDecoder Pro",
+      "previousPackage": null,
+      "summary": "AlarmDecoder Pro: added."
+    },
     {
       "changeTypes": [
         "ADDED"
@@ -117015,6 +119428,6 @@
   "historicalSnapshotsCompared": 10,
   "historySource": "completed Git crawl snapshots",
   "schemaVersion": "1.0",
-  "snapshotGenerated": "2026-12-30T06:54:52Z",
-  "updatedAt": "2026-12-30T06:54:52Z"
+  "snapshotGenerated": "2026-12-31T06:57:12Z",
+  "updatedAt": "2026-12-31T06:57:12Z"
 }

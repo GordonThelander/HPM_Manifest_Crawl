@@ -1,12 +1,12 @@
 # Registry validation report
 
-- Snapshot: `2026-12-30T06:54:52Z`
+- Snapshot: `2026-12-31T06:57:12Z`
 - HPM repositories in master list: **242**
 - Repositories fetched successfully: **241**
-- Packages indexed: **1048**
+- Packages indexed: **1050**
 - Source-definition pass completed: **true**
 - Cache used: No - first/network run; 0 network fetches and zero cache hits.
-- Recorded fetch/parse errors: **13**
+- Recorded fetch/parse errors: **18**
 
 ## A. Dead rules
 
@@ -137,7 +137,7 @@ Live-HPM note: no HPM package currently matches the canary substring.
 | --- | --- | --- | --- | --- |
 | shelly-native | Shelly Integration | driverName | Shelly | 10 |
 | shelly-mqtt | Shelly MQTT Variant | driverName | Shelly | 10 |
-| ring | Ring Integration | driverName | Ring | 19 |
+| ring | Ring Integration | driverName | Ring | 18 |
 | matter-bridge | Matter Bridge / Controller | driverName | Matter | 7 |
 
 ## D. Entries with no dependencies
@@ -197,7 +197,7 @@ Maker API three-entry false-collision canary: **PASS** if neither `home-assistan
 
 ## G. Unrepresented packages
 
-Total packages not matched by any registry entry: **940**
+Total packages not matched by any registry entry: **943**
 
 Candidate subset below is limited to category `Integrations` or tags containing `LAN` or `Cloud`, as specified.
 
@@ -297,6 +297,7 @@ Candidate subset below is limited to category `Integrations` or tags containing 
 | Justin Walker (augoisms) | Rainforest Eagle |  | LAN, Energy Monitoring | https://raw.githubusercontent.com/augoisms/hubitat/master/rainforest-eagle/packageManifest.json |
 | KTriponis | Elgato Integrations | Integrations | Lights & Switches | https://raw.githubusercontent.com/ktriponis/hubitat-elgato/main/packageManifest.json |
 | Kevin Kahl (@kahlkevin) | Inovelli Dimmer White Series VTM31-SN | Integrations | Energy Monitoring, Lights & Switches, Matter | https://raw.githubusercontent.com/kahlkevin/hpm-repo/main/inovelli_vtm31sn.json |
+| Kurt Sanders (kurtsanders) | AlarmDecoder Pro | Safety & Security | Safety & Security, Monitoring, LAN, Integrations, Dashboards | https://raw.githubusercontent.com/KurtSanders/Hubitat-AlarmDecoder-Pro/refs/heads/main/packageManifest.json |
 | Kurt Sanders (kurtsanders) | BWA Spa Manager - Local TCP Direct Connection Device Driver | Integrations | Monitoring, Pools & Spas, Temperature & Humidity, Water | https://raw.githubusercontent.com/KurtSanders/HBBWASpaManager/refs/heads/master/Local-Control/packageManifest.json |
 | Kurt Sanders (kurtsanders) | Battery Level Watcher | Integrations | Monitoring | https://raw.githubusercontent.com/KurtSanders/HubitatPackages/refs/heads/master/resources/apps/Battery%20Level%20Watcher/packageManifest.json |
 | Kurt Sanders (kurtsanders) | Daikin HVAC Split Manager | Integrations | Monitoring, Temperature & Humidity, Climate Control, Energy Monitoring, Integrations | https://raw.githubusercontent.com/KurtSanders/Hubitat-Daiken-Split-Manager/refs/heads/main/packageManifest.json |
@@ -358,6 +359,7 @@ Candidate subset below is limited to category `Integrations` or tags containing 
 | Mavrrick | Air Gradient Universal driver | Convenience | Misc. Devices, Cloud, Integrations | https://raw.githubusercontent.com/Mavrrick/Hubitat-by-Mavrrick/main/AirGradient/packageManifest.json |
 | Mavrrick | Unifi Integration Manager | Convenience | Misc. Devices, Cloud, Lights & Switches, Appliances, Integrations | https://raw.githubusercontent.com/Mavrrick/Hubitat-by-Mavrrick/refs/heads/main/UniFi/packageManifest.json |
 | Maxime Boissonneault | MeteoMatics | Integrations | Weather, Cloud | https://raw.githubusercontent.com/mboisson/Hubitat-MeteoMatics/main/packageManifest.json |
+| Maxime Boissonneault | Power Outage Risk Monitor | Utility | Weather, Monitoring, Cloud, Safety & Security | https://raw.githubusercontent.com/mboisson/Hubitat-Power-Outage-Risk-Monitor/main/packageManifest.json |
 | Mike Bishop | TeslaMate | Integrations | Vehicles & Transportation | https://raw.githubusercontent.com/MikeBishop/hpm-intermediate/main/teslamate.json |
 | Mike Bishop | iCOMM for Hubitat | Integrations | Water Heater | https://raw.githubusercontent.com/MikeBishop/hpm-intermediate/main/icomm.json |
 | Minoston (sky-nie) | Package Evalogik | Integrations | Lights & Switches | https://raw.githubusercontent.com/sky-nie/hubitat/main/evalogik/packageManifest.json |
@@ -632,9 +634,14 @@ Candidate subset below is limited to category `Integrations` or tags containing 
 
 | Level | URL | Reason |
 | --- | --- | --- |
+| manifest | https://codeberg.org/dan-danache/hubitat/raw/branch/main/lumos-app/packageManifest.json | The read operation timed out |
+| manifest | https://codeberg.org/dan-danache/hubitat/raw/branch/main/nodon-drivers/packageManifest.json | The read operation timed out |
+| manifest | https://codeberg.org/dan-danache/hubitat/raw/branch/main/watchtower-app/packageManifest.json | The read operation timed out |
 | manifest | https://raw.githubusercontent.com/GaryMilne/Hubitat-TileBuilder/main/packageManifestTileBuilder.json | JSON parse error: JSONDecodeError: Illegal trailing comma before end of object: line 61 column 139 (char 3182) |
 | manifest | https://raw.githubusercontent.com/HubitatCommunity/Hubitat-BetterLaundryMonitor/master/docs/Hubitat-BetterLaundryMonitor.json | JSON parse error: JSONDecodeError: Invalid control character at: line 3 column 89 (char 139) |
 | repository | http://hubconnect.hubitatcommunity.com/HPM/HubConnectManifest.json | non-HTTPS URL rejected: http://hubconnect.hubitatcommunity.com/HPM/HubConnectManifest.json |
+| source | https://codeberg.org/dan-danache/hubitat/raw/tag/dashboard-widgets-driver_1.5.0/dashboard-widgets-driver/dashboard-widgets.groovy | The read operation timed out |
+| source | https://codeberg.org/dan-danache/hubitat/raw/tag/ikea-zigbee-drivers_5.8.1/ikea-zigbee-drivers/Ikea_E1812.groovy | The read operation timed out |
 | source | https://raw.githubusercontent.com/JeffreyZimms/Home-Environment-Aggregator/main/Home_Environment_Aggregator_and_Logic.groovy | HTTP 404 |
 | source | https://raw.githubusercontent.com/brianblank/HubitatHaywardAquaConnect/main/src/driver-HaywardTemperatureSensor.groovy | UTF-8 decode error: 'utf-8' codec can't decode byte 0xb0 in position 599: invalid start byte |
 | source | https://raw.githubusercontent.com/dcmeglio/hubitat-petnet/master/apps/Petnet_Integration.groovy | HTTP 404 |
@@ -657,8 +664,8 @@ Candidate subset below is limited to category `Integrations` or tags containing 
 | E. Schema defects | 0 |
 | F1. Duplicate identifiers | 0 |
 | F2. Genuine overlap pairs | 6 |
-| G. Unrepresented packages | 940 |
-| G candidate subset | 424 |
+| G. Unrepresented packages | 943 |
+| G candidate subset | 426 |
 
 ## H. Enrichment summary
 
@@ -668,13 +675,13 @@ The source pass is static and non-executing. Observations are implementation fac
 
 | Measure | Count |
 | --- | --- |
-| Distinct source URLs | 2560 |
-| Source URLs fetched | 2550 |
-| Source URLs failed | 10 |
-| Components attempted | 2576 |
-| Components fetched | 2566 |
-| Literal definitions verified | 2555 |
-| Components with observations | 2420 |
+| Distinct source URLs | 2567 |
+| Source URLs fetched | 2555 |
+| Source URLs failed | 12 |
+| Components attempted | 2583 |
+| Components fetched | 2571 |
+| Literal definitions verified | 2560 |
+| Components with observations | 2425 |
 
 ### Official Hubitat documentation pass
 

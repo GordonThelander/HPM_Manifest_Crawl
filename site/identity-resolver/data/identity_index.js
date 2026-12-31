@@ -1557,7 +1557,7 @@ window.IDENTITY_INDEX = {
     }
   ],
   "dataset": "identity-resolver",
-  "definitionCount": 2576,
+  "definitionCount": 2583,
   "definitions": [
     {
       "id": "definition:00e3747a40065d2c0645",
@@ -1738,6 +1738,26 @@ window.IDENTITY_INDEX = {
         "name": "Thermostat Tracker"
       },
       "sourceUrl": "https://raw.githubusercontent.com/napalmcsr/Hubitat_Napalmcsr/master/Apps/ThermostatTracker/ThermostatTracker.src"
+    },
+    {
+      "id": "definition:05447b05c683d50536b4",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "AlarmDecoder Pro",
+          "namespace": "kurtsanders"
+        }
+      ],
+      "kind": "APP",
+      "package": {
+        "author": "Kurt Sanders",
+        "communityUrl": null,
+        "documentationUrl": "https://github.com/KurtSanders/Hubitat-AlarmDecoder-Pro/blob/main/README.md",
+        "id": "hpm:9d4e2a1b-7c8f-4e6a-b5d3-2f1c0e9a8b7d",
+        "manifestUrl": "https://raw.githubusercontent.com/KurtSanders/Hubitat-AlarmDecoder-Pro/refs/heads/main/packageManifest.json",
+        "name": "AlarmDecoder Pro"
+      },
+      "sourceUrl": "https://raw.githubusercontent.com/KurtSanders/Hubitat-AlarmDecoder-Pro/main/apps/AlarmDecoderProService.groovy"
     },
     {
       "id": "definition:05b12e13c7d388ab6326",
@@ -4055,6 +4075,26 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://raw.githubusercontent.com/csteele-PD/Hubitat-public/master/SprinklerSchedule/SprinklerSchedule_child.groovy"
     },
     {
+      "id": "definition:311bad17f6560ac45939",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "Power Outage Risk Monitor",
+          "namespace": "mboisson"
+        }
+      ],
+      "kind": "APP",
+      "package": {
+        "author": "Maxime Boissonneault",
+        "communityUrl": null,
+        "documentationUrl": "https://github.com/mboisson/Hubitat-Power-Outage-Risk-Monitor#readme",
+        "id": "hpm:8fb82c26-d4e7-4074-bbdf-0e96b3f7eabe",
+        "manifestUrl": "https://raw.githubusercontent.com/mboisson/Hubitat-Power-Outage-Risk-Monitor/main/packageManifest.json",
+        "name": "Power Outage Risk Monitor"
+      },
+      "sourceUrl": "https://raw.githubusercontent.com/mboisson/Hubitat-Power-Outage-Risk-Monitor/main/apps/Power_Outage_Risk_Monitor.groovy"
+    },
+    {
       "id": "definition:3166270039c41a9d6657",
       "identities": [
         {
@@ -5033,31 +5073,6 @@ window.IDENTITY_INDEX = {
         "name": "HTTP Presence Helper"
       },
       "sourceUrl": "https://raw.githubusercontent.com/DanielWinks/Hubitat-Public/main/Apps/HttpPresenceHelper.groovy"
-    },
-    {
-      "id": "definition:461a28598907abc7322a",
-      "identities": [
-        {
-          "basis": "sourceIdentity",
-          "name": "${APP_NAME} ${APP_VERSION}",
-          "namespace": "dandanache"
-        },
-        {
-          "basis": "manifestIdentity",
-          "name": "Watchtower",
-          "namespace": "dandanache"
-        }
-      ],
-      "kind": "APP",
-      "package": {
-        "author": "Dan Danache (@dandanache)",
-        "communityUrl": "https://community.hubitat.com/t/release-watchtower-long-term-metrics-app/141505",
-        "documentationUrl": "https://codeberg.org/dan-danache/hubitat/src/branch/main/watchtower-app/README.md",
-        "id": "hpm:3762a0c1-b4dd-4e61-a521-04e36d8eadde",
-        "manifestUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/watchtower-app/packageManifest.json",
-        "name": "Watchtower"
-      },
-      "sourceUrl": "https://codeberg.org/dan-danache/hubitat/raw/tag/watchtower-app_4.3.0/watchtower-app/watchtower.groovy"
     },
     {
       "id": "definition:46846ec9764d5e90e43e",
@@ -8160,31 +8175,6 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://raw.githubusercontent.com/craigde/hubitat-SmartHQ/main/apps/smartHQ_app"
     },
     {
-      "id": "definition:8be7492e9c6826d8e773",
-      "identities": [
-        {
-          "basis": "sourceIdentity",
-          "name": "Lumos Automation 1.1.0",
-          "namespace": "dandanache"
-        },
-        {
-          "basis": "manifestIdentity",
-          "name": "Lumos Automation",
-          "namespace": "dandanache"
-        }
-      ],
-      "kind": "APP",
-      "package": {
-        "author": "Dan Danache",
-        "communityUrl": "https://community.hubitat.com/t/release-zigbee-map-app/133888",
-        "documentationUrl": "https://codeberg.org/dan-danache/hubitat/src/branch/main/lumos-app/README.md",
-        "id": "hpm:23b507e6-22ac-4a4e-bcda-f1969c174cd6",
-        "manifestUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/lumos-app/packageManifest.json",
-        "name": "Lumos"
-      },
-      "sourceUrl": "https://codeberg.org/dan-danache/hubitat/raw/tag/lumos-app_1.1.0/lumos-app/lumos-automation.groovy"
-    },
-    {
       "id": "definition:8c0eade066477364f109",
       "identities": [
         {
@@ -10833,31 +10823,6 @@ window.IDENTITY_INDEX = {
         "name": "Device Data Item Display"
       },
       "sourceUrl": "https://raw.githubusercontent.com/thebearmay/hubitat/main/apps/devDataDisp.groovy"
-    },
-    {
-      "id": "definition:be7c2c28287ebb4ef5db",
-      "identities": [
-        {
-          "basis": "sourceIdentity",
-          "name": "Lumos 1.1.0",
-          "namespace": "dandanache"
-        },
-        {
-          "basis": "manifestIdentity",
-          "name": "Lumos",
-          "namespace": "dandanache"
-        }
-      ],
-      "kind": "APP",
-      "package": {
-        "author": "Dan Danache",
-        "communityUrl": "https://community.hubitat.com/t/release-zigbee-map-app/133888",
-        "documentationUrl": "https://codeberg.org/dan-danache/hubitat/src/branch/main/lumos-app/README.md",
-        "id": "hpm:23b507e6-22ac-4a4e-bcda-f1969c174cd6",
-        "manifestUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/lumos-app/packageManifest.json",
-        "name": "Lumos"
-      },
-      "sourceUrl": "https://codeberg.org/dan-danache/hubitat/raw/tag/lumos-app_1.1.0/lumos-app/lumos.groovy"
     },
     {
       "id": "definition:be951bbed998d86a9dd2",
@@ -15830,6 +15795,26 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://raw.githubusercontent.com/bradsjm/hubitat-drivers/main/ESPHome/ESPHome-ratGDO.groovy"
     },
     {
+      "id": "definition:0bef7573cdb088b53a34",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "AlarmDecoder virtual shock sensor",
+          "namespace": "kurtsanders"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Kurt Sanders",
+        "communityUrl": null,
+        "documentationUrl": "https://github.com/KurtSanders/Hubitat-AlarmDecoder-Pro/blob/main/README.md",
+        "id": "hpm:9d4e2a1b-7c8f-4e6a-b5d3-2f1c0e9a8b7d",
+        "manifestUrl": "https://raw.githubusercontent.com/KurtSanders/Hubitat-AlarmDecoder-Pro/refs/heads/main/packageManifest.json",
+        "name": "AlarmDecoder Pro"
+      },
+      "sourceUrl": "https://raw.githubusercontent.com/KurtSanders/Hubitat-AlarmDecoder-Pro/main/devices/AlarmDecoderProVirtualShockSensor.groovy"
+    },
+    {
       "id": "definition:0c2acf32df6661e9c481",
       "identities": [
         {
@@ -19800,26 +19785,6 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://raw.githubusercontent.com/ymerj/HE-HA-control/main/HADBgenericComponentThermostat.groovy"
     },
     {
-      "id": "definition:28adb4f464de2570670d",
-      "identities": [
-        {
-          "basis": "sourceIdentity",
-          "name": "Watchtower Events",
-          "namespace": "dandanache"
-        }
-      ],
-      "kind": "DRIVER",
-      "package": {
-        "author": "Dan Danache (@dandanache)",
-        "communityUrl": "https://community.hubitat.com/t/release-watchtower-long-term-metrics-app/141505",
-        "documentationUrl": "https://codeberg.org/dan-danache/hubitat/src/branch/main/watchtower-app/README.md",
-        "id": "hpm:3762a0c1-b4dd-4e61-a521-04e36d8eadde",
-        "manifestUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/watchtower-app/packageManifest.json",
-        "name": "Watchtower"
-      },
-      "sourceUrl": "https://codeberg.org/dan-danache/hubitat/raw/tag/watchtower-app_4.3.0/watchtower-app/watchtower-events.groovy"
-    },
-    {
       "id": "definition:28c83650da4adc8da612",
       "identities": [
         {
@@ -22400,6 +22365,26 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://raw.githubusercontent.com/RamSet/hubitat/refs/heads/main/drivers/homekit-garage-door/homekit-garage-door.groovy"
     },
     {
+      "id": "definition:3982b71eaeb30a788d55",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "AlarmDecoder virtual contact sensor",
+          "namespace": "kurtsanders"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Kurt Sanders",
+        "communityUrl": null,
+        "documentationUrl": "https://github.com/KurtSanders/Hubitat-AlarmDecoder-Pro/blob/main/README.md",
+        "id": "hpm:9d4e2a1b-7c8f-4e6a-b5d3-2f1c0e9a8b7d",
+        "manifestUrl": "https://raw.githubusercontent.com/KurtSanders/Hubitat-AlarmDecoder-Pro/refs/heads/main/packageManifest.json",
+        "name": "AlarmDecoder Pro"
+      },
+      "sourceUrl": "https://raw.githubusercontent.com/KurtSanders/Hubitat-AlarmDecoder-Pro/main/devices/AlarmDecoderProVirtualContactSensor.groovy"
+    },
+    {
       "id": "definition:39949fc3c0f84a5cbd94",
       "identities": [
         {
@@ -24035,6 +24020,26 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://raw.githubusercontent.com/Mavrrick/Hubitat-by-Mavrrick/main/Govee/v1/govee_plug_switch_driver"
     },
     {
+      "id": "definition:44cc45f0cc3a0dab4e50",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "GDACS Global Disaster Alerts",
+          "namespace": "mboisson"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Maxime Boissonneault",
+        "communityUrl": null,
+        "documentationUrl": "https://github.com/mboisson/Hubitat-Power-Outage-Risk-Monitor#readme",
+        "id": "hpm:8fb82c26-d4e7-4074-bbdf-0e96b3f7eabe",
+        "manifestUrl": "https://raw.githubusercontent.com/mboisson/Hubitat-Power-Outage-Risk-Monitor/main/packageManifest.json",
+        "name": "Power Outage Risk Monitor"
+      },
+      "sourceUrl": "https://raw.githubusercontent.com/mboisson/Hubitat-Power-Outage-Risk-Monitor/main/drivers/GDACS_Global_Disaster_Alerts.groovy"
+    },
+    {
       "id": "definition:44d3e60c0b18f88f03b2",
       "identities": [
         {
@@ -24525,24 +24530,24 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://raw.githubusercontent.com/bloodtick/Hubitat/main/hubiThingsReplica/devices/replicaDimmer.groovy"
     },
     {
-      "id": "definition:4815782b47927df6c453",
+      "id": "definition:484617993bf47306ca4a",
       "identities": [
         {
           "basis": "sourceIdentity",
-          "name": "NodOn Roller Shutter Relay Switch (SIN-4-RS-20)",
-          "namespace": "dandanache"
+          "name": "Hydro-Quebec Outage & Maintenance Monitor",
+          "namespace": "mboisson"
         }
       ],
       "kind": "DRIVER",
       "package": {
-        "author": "Dan Danache (@dandanache)",
-        "communityUrl": "https://community.hubitat.com/t/release-nodon-zigbee-drivers/141365",
-        "documentationUrl": "https://codeberg.org/dan-danache/hubitat/src/branch/main/nodon-drivers/README.md",
-        "id": "hpm:8a5cfb88-1fda-4082-978f-fcaa1e680741",
-        "manifestUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/nodon-drivers/packageManifest.json",
-        "name": "Hubitat drivers for NodOn smart devices."
+        "author": "Maxime Boissonneault",
+        "communityUrl": null,
+        "documentationUrl": "https://github.com/mboisson/Hubitat-Power-Outage-Risk-Monitor#readme",
+        "id": "hpm:8fb82c26-d4e7-4074-bbdf-0e96b3f7eabe",
+        "manifestUrl": "https://raw.githubusercontent.com/mboisson/Hubitat-Power-Outage-Risk-Monitor/main/packageManifest.json",
+        "name": "Power Outage Risk Monitor"
       },
-      "sourceUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/nodon-drivers/NodOn_SIN-4-RS-20.groovy"
+      "sourceUrl": "https://raw.githubusercontent.com/mboisson/Hubitat-Power-Outage-Risk-Monitor/main/drivers/Hydro_Quebec_Outage_Maintenance_Monitor.groovy"
     },
     {
       "id": "definition:487296543eb1ef74ee66",
@@ -26570,6 +26575,26 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://raw.githubusercontent.com/HubitatCommunity/hubitat_ring_integration/v0.5.9/src/drivers/ring-virtual-switch.groovy"
     },
     {
+      "id": "definition:53a614e62d1d4390b844",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "AlarmDecoder virtual carbon monoxide detector",
+          "namespace": "kurtsanders"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Kurt Sanders",
+        "communityUrl": null,
+        "documentationUrl": "https://github.com/KurtSanders/Hubitat-AlarmDecoder-Pro/blob/main/README.md",
+        "id": "hpm:9d4e2a1b-7c8f-4e6a-b5d3-2f1c0e9a8b7d",
+        "manifestUrl": "https://raw.githubusercontent.com/KurtSanders/Hubitat-AlarmDecoder-Pro/refs/heads/main/packageManifest.json",
+        "name": "AlarmDecoder Pro"
+      },
+      "sourceUrl": "https://raw.githubusercontent.com/KurtSanders/Hubitat-AlarmDecoder-Pro/main/devices/AlarmDecoderProVirtualCarbonMonoxideDetector.groovy"
+    },
+    {
       "id": "definition:53ba0700de6720794fed",
       "identities": [
         {
@@ -27860,24 +27885,24 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://raw.githubusercontent.com/bloodtick/Hubitat/main/hubiThingsReplica/devices/replicaSmartThingsHub.groovy"
     },
     {
-      "id": "definition:5b25e08565a5a61ccfa8",
+      "id": "definition:5b02937502c574337f14",
       "identities": [
         {
           "basis": "sourceIdentity",
-          "name": "NodOn Multifunction Relay Switch (SIN-4-1-20)",
-          "namespace": "dandanache"
+          "name": "Open-Meteo 48h Outage Forecast",
+          "namespace": "mboisson"
         }
       ],
       "kind": "DRIVER",
       "package": {
-        "author": "Dan Danache (@dandanache)",
-        "communityUrl": "https://community.hubitat.com/t/release-nodon-zigbee-drivers/141365",
-        "documentationUrl": "https://codeberg.org/dan-danache/hubitat/src/branch/main/nodon-drivers/README.md",
-        "id": "hpm:8a5cfb88-1fda-4082-978f-fcaa1e680741",
-        "manifestUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/nodon-drivers/packageManifest.json",
-        "name": "Hubitat drivers for NodOn smart devices."
+        "author": "Maxime Boissonneault",
+        "communityUrl": null,
+        "documentationUrl": "https://github.com/mboisson/Hubitat-Power-Outage-Risk-Monitor#readme",
+        "id": "hpm:8fb82c26-d4e7-4074-bbdf-0e96b3f7eabe",
+        "manifestUrl": "https://raw.githubusercontent.com/mboisson/Hubitat-Power-Outage-Risk-Monitor/main/packageManifest.json",
+        "name": "Power Outage Risk Monitor"
       },
-      "sourceUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/nodon-drivers/NodOn_SIN-4-1-20.groovy"
+      "sourceUrl": "https://raw.githubusercontent.com/mboisson/Hubitat-Power-Outage-Risk-Monitor/main/drivers/Open_Meteo_Outage_Forecast.groovy"
     },
     {
       "id": "definition:5b2d7a7f9d0551fc981b",
@@ -28448,6 +28473,26 @@ window.IDENTITY_INDEX = {
         "name": "Sinope Neviweb Hub GT125"
       },
       "sourceUrl": "https://raw.githubusercontent.com/claudegel/Hubitat-sinope-GT125/main/drivers/sinope-neviweb-hub-parent.groovy"
+    },
+    {
+      "id": "definition:5df7411d39fa00cae34c",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "AlarmDecoder virtual motion detector",
+          "namespace": "kurtsanders"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Kurt Sanders",
+        "communityUrl": null,
+        "documentationUrl": "https://github.com/KurtSanders/Hubitat-AlarmDecoder-Pro/blob/main/README.md",
+        "id": "hpm:9d4e2a1b-7c8f-4e6a-b5d3-2f1c0e9a8b7d",
+        "manifestUrl": "https://raw.githubusercontent.com/KurtSanders/Hubitat-AlarmDecoder-Pro/refs/heads/main/packageManifest.json",
+        "name": "AlarmDecoder Pro"
+      },
+      "sourceUrl": "https://raw.githubusercontent.com/KurtSanders/Hubitat-AlarmDecoder-Pro/main/devices/AlarmDecoderProVirtualMotionDetector.groovy"
     },
     {
       "id": "definition:5e02e3ff7ca591d8cce9",
@@ -30965,6 +31010,26 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://raw.githubusercontent.com/augoisms/hubitat/master/weatherflow/weatherflow.driver.groovy"
     },
     {
+      "id": "definition:6d663cb051ad50110b65",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "NOAA NWS Spatial Weather Alerts",
+          "namespace": "mboisson"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Maxime Boissonneault",
+        "communityUrl": null,
+        "documentationUrl": "https://github.com/mboisson/Hubitat-Power-Outage-Risk-Monitor#readme",
+        "id": "hpm:8fb82c26-d4e7-4074-bbdf-0e96b3f7eabe",
+        "manifestUrl": "https://raw.githubusercontent.com/mboisson/Hubitat-Power-Outage-Risk-Monitor/main/packageManifest.json",
+        "name": "Power Outage Risk Monitor"
+      },
+      "sourceUrl": "https://raw.githubusercontent.com/mboisson/Hubitat-Power-Outage-Risk-Monitor/main/drivers/NOAA_NWS_Spatial_Weather_Alerts.groovy"
+    },
+    {
       "id": "definition:6d9bd867d8b9b2e1e9d4",
       "identities": [
         {
@@ -31205,26 +31270,6 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://raw.githubusercontent.com/almulder/Hubitat-Drivers/main/Cat%20Litter%20Box/Drivers/Cat%20Litter%20Box%20(Tuya%20Local).groovy"
     },
     {
-      "id": "definition:6e65a172c0a3bfeeda98",
-      "identities": [
-        {
-          "basis": "sourceIdentity",
-          "name": "NodOn Relay Switch with Metering (SIN-4-1-21)",
-          "namespace": "dandanache"
-        }
-      ],
-      "kind": "DRIVER",
-      "package": {
-        "author": "Dan Danache (@dandanache)",
-        "communityUrl": "https://community.hubitat.com/t/release-nodon-zigbee-drivers/141365",
-        "documentationUrl": "https://codeberg.org/dan-danache/hubitat/src/branch/main/nodon-drivers/README.md",
-        "id": "hpm:8a5cfb88-1fda-4082-978f-fcaa1e680741",
-        "manifestUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/nodon-drivers/packageManifest.json",
-        "name": "Hubitat drivers for NodOn smart devices."
-      },
-      "sourceUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/nodon-drivers/NodOn_SIN-4-1-21.groovy"
-    },
-    {
       "id": "definition:6e740647b40da58c8d87",
       "identities": [
         {
@@ -31343,6 +31388,26 @@ window.IDENTITY_INDEX = {
         "name": "Fibaro Smart Implant FGBS-222"
       },
       "sourceUrl": "https://raw.githubusercontent.com/muchu999/Hubitat/master/Fibaro%20FBGS-222%20Smart%20Implant/Fibaro%20FBGS-222%20Child%20Humidity%20Sensor.groovy"
+    },
+    {
+      "id": "definition:6fa5d330e3acda40a9fc",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "AlarmDecoder network appliance",
+          "namespace": "kurtsanders"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Kurt Sanders",
+        "communityUrl": null,
+        "documentationUrl": "https://github.com/KurtSanders/Hubitat-AlarmDecoder-Pro/blob/main/README.md",
+        "id": "hpm:9d4e2a1b-7c8f-4e6a-b5d3-2f1c0e9a8b7d",
+        "manifestUrl": "https://raw.githubusercontent.com/KurtSanders/Hubitat-AlarmDecoder-Pro/refs/heads/main/packageManifest.json",
+        "name": "AlarmDecoder Pro"
+      },
+      "sourceUrl": "https://raw.githubusercontent.com/KurtSanders/Hubitat-AlarmDecoder-Pro/main/devices/AlarmDecoderProNetworkAppliance.groovy"
     },
     {
       "id": "definition:6fb261b056613c140f0d",
@@ -35110,6 +35175,26 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://raw.githubusercontent.com/velkovb/hubitat-drivers/main/drivers/frient/smszb-120/frient-smszb-120.groovy"
     },
     {
+      "id": "definition:8a1ef91abe7ae6f3712e",
+      "identities": [
+        {
+          "basis": "manifestIdentity",
+          "name": "IKEA Tradfri Shortcut Button (E1812)",
+          "namespace": "dandanache"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Dan Danache (@dandanache)",
+        "communityUrl": "https://community.hubitat.com/t/release-ikea-zigbee-drivers/123853",
+        "documentationUrl": "https://codeberg.org/dan-danache/hubitat/src/branch/main/ikea-zigbee-drivers/README.md",
+        "id": "hpm:a3f40cb1-ae2d-4a93-9e0c-f831634651c3",
+        "manifestUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/ikea-zigbee-drivers/packageManifest.json",
+        "name": "IKEA Zigbee drivers"
+      },
+      "sourceUrl": "https://codeberg.org/dan-danache/hubitat/raw/tag/ikea-zigbee-drivers_5.8.1/ikea-zigbee-drivers/Ikea_E1812.groovy"
+    },
+    {
       "id": "definition:8a1fcd14692ef00f14db",
       "identities": [
         {
@@ -35990,6 +36075,26 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/wan-failover-monitor/drivers/stage3-portainer-restart.groovy"
     },
     {
+      "id": "definition:8f2a50e441c17b71ab2d",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "AlarmDecoder virtual smoke alarm",
+          "namespace": "kurtsanders"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Kurt Sanders",
+        "communityUrl": null,
+        "documentationUrl": "https://github.com/KurtSanders/Hubitat-AlarmDecoder-Pro/blob/main/README.md",
+        "id": "hpm:9d4e2a1b-7c8f-4e6a-b5d3-2f1c0e9a8b7d",
+        "manifestUrl": "https://raw.githubusercontent.com/KurtSanders/Hubitat-AlarmDecoder-Pro/refs/heads/main/packageManifest.json",
+        "name": "AlarmDecoder Pro"
+      },
+      "sourceUrl": "https://raw.githubusercontent.com/KurtSanders/Hubitat-AlarmDecoder-Pro/main/devices/AlarmDecoderProVirtualSmokeAlarm.groovy"
+    },
+    {
       "id": "definition:8f4ebdf2ce75843cfef0",
       "identities": [
         {
@@ -36008,6 +36113,26 @@ window.IDENTITY_INDEX = {
         "name": "Philips Hue Tap Dial Drivers"
       },
       "sourceUrl": "https://github.com/Andywebs/hubitat/raw/main/drivers/PhilipsHueTapDialV2.groovy"
+    },
+    {
+      "id": "definition:8f56bcd41c9b6dacd2aa",
+      "identities": [
+        {
+          "basis": "manifestIdentity",
+          "name": "Dashboard Widgets",
+          "namespace": "dandanache"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Dan Danache (@agamemnon.dandanache)",
+        "communityUrl": "https://community.hubitat.com/t/zigbee-visual-render-for-getchildandrouteinfo/119074",
+        "documentationUrl": "https://codeberg.org/dan-danache/hubitat/src/branch/main/dashboard-widgets-driver/README.md",
+        "id": "hpm:4e07f242-914a-41c3-914d-3aba4fcc4540",
+        "manifestUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/dashboard-widgets-driver/packageManifest.json",
+        "name": "Dashboard Widgets"
+      },
+      "sourceUrl": "https://codeberg.org/dan-danache/hubitat/raw/tag/dashboard-widgets-driver_1.5.0/dashboard-widgets-driver/dashboard-widgets.groovy"
     },
     {
       "id": "definition:8f7eda6cd1ae85839ba5",
@@ -37805,26 +37930,6 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://github.com/Mavrrick/Hubitat-by-Mavrrick/raw/main/Govee/v2/Mavrrick.Goveev2ColorLights5Driver.groovy"
     },
     {
-      "id": "definition:999e8ebad207333a365f",
-      "identities": [
-        {
-          "basis": "sourceIdentity",
-          "name": "IKEA Tradfri Shortcut Button (E1812)",
-          "namespace": "dandanache"
-        }
-      ],
-      "kind": "DRIVER",
-      "package": {
-        "author": "Dan Danache (@dandanache)",
-        "communityUrl": "https://community.hubitat.com/t/release-ikea-zigbee-drivers/123853",
-        "documentationUrl": "https://codeberg.org/dan-danache/hubitat/src/branch/main/ikea-zigbee-drivers/README.md",
-        "id": "hpm:a3f40cb1-ae2d-4a93-9e0c-f831634651c3",
-        "manifestUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/ikea-zigbee-drivers/packageManifest.json",
-        "name": "IKEA Zigbee drivers"
-      },
-      "sourceUrl": "https://codeberg.org/dan-danache/hubitat/raw/tag/ikea-zigbee-drivers_5.8.1/ikea-zigbee-drivers/Ikea_E1812.groovy"
-    },
-    {
       "id": "definition:99c5493bf871288ad211",
       "identities": [
         {
@@ -39328,26 +39433,6 @@ window.IDENTITY_INDEX = {
         "name": "SmartHQ GE Appliances Integration"
       },
       "sourceUrl": "https://raw.githubusercontent.com/craigde/hubitat-SmartHQ/main/devices/smartHQ_hood"
-    },
-    {
-      "id": "definition:a340b33fa09aed142a0c",
-      "identities": [
-        {
-          "basis": "sourceIdentity",
-          "name": "Dashboard Widgets",
-          "namespace": "dandanache"
-        }
-      ],
-      "kind": "DRIVER",
-      "package": {
-        "author": "Dan Danache (@agamemnon.dandanache)",
-        "communityUrl": "https://community.hubitat.com/t/zigbee-visual-render-for-getchildandrouteinfo/119074",
-        "documentationUrl": "https://codeberg.org/dan-danache/hubitat/src/branch/main/dashboard-widgets-driver/README.md",
-        "id": "hpm:4e07f242-914a-41c3-914d-3aba4fcc4540",
-        "manifestUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/dashboard-widgets-driver/packageManifest.json",
-        "name": "Dashboard Widgets"
-      },
-      "sourceUrl": "https://codeberg.org/dan-danache/hubitat/raw/tag/dashboard-widgets-driver_1.5.0/dashboard-widgets-driver/dashboard-widgets.groovy"
     },
     {
       "id": "definition:a3568cedddbed5349f29",
@@ -42278,26 +42363,6 @@ window.IDENTITY_INDEX = {
         "name": "Lennox iComfort"
       },
       "sourceUrl": "https://raw.githubusercontent.com/rbyrbt/Hubitat/main/LennoxiComfort/drivers/lennox-icomfort-driver.groovy"
-    },
-    {
-      "id": "definition:b41e2f5d78b82658eeac",
-      "identities": [
-        {
-          "basis": "sourceIdentity",
-          "name": "NodOn Pilot Wire Heating Module (SIN-4-FP-21)",
-          "namespace": "dandanache"
-        }
-      ],
-      "kind": "DRIVER",
-      "package": {
-        "author": "Dan Danache (@dandanache)",
-        "communityUrl": "https://community.hubitat.com/t/release-nodon-zigbee-drivers/141365",
-        "documentationUrl": "https://codeberg.org/dan-danache/hubitat/src/branch/main/nodon-drivers/README.md",
-        "id": "hpm:8a5cfb88-1fda-4082-978f-fcaa1e680741",
-        "manifestUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/nodon-drivers/packageManifest.json",
-        "name": "Hubitat drivers for NodOn smart devices."
-      },
-      "sourceUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/nodon-drivers/NodOn_SIN-4-FP-21.groovy"
     },
     {
       "id": "definition:b431cb47ebe68fbe5212",
@@ -46235,6 +46300,26 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://github.com/DanielWinks/Hubitat-Public/releases/download/v0.22.1/SonosAdvQueue.groovy"
     },
     {
+      "id": "definition:ca9b6d2136380c2ef0b0",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "MeteoAlarm Europe Weather Alerts",
+          "namespace": "mboisson"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Maxime Boissonneault",
+        "communityUrl": null,
+        "documentationUrl": "https://github.com/mboisson/Hubitat-Power-Outage-Risk-Monitor#readme",
+        "id": "hpm:8fb82c26-d4e7-4074-bbdf-0e96b3f7eabe",
+        "manifestUrl": "https://raw.githubusercontent.com/mboisson/Hubitat-Power-Outage-Risk-Monitor/main/packageManifest.json",
+        "name": "Power Outage Risk Monitor"
+      },
+      "sourceUrl": "https://raw.githubusercontent.com/mboisson/Hubitat-Power-Outage-Risk-Monitor/main/drivers/MeteoAlarm_Europe_Weather_Alerts.groovy"
+    },
+    {
       "id": "definition:cab2b2f1f347b2dc3e0f",
       "identities": [
         {
@@ -47248,26 +47333,6 @@ window.IDENTITY_INDEX = {
         "name": "BLE Gateway Manager"
       },
       "sourceUrl": "https://raw.githubusercontent.com/ajardolino3/hubitat-ble-gateway/main/ble-beacon.groovy"
-    },
-    {
-      "id": "definition:d05dadff9e995817d7f0",
-      "identities": [
-        {
-          "basis": "sourceIdentity",
-          "name": "NodOn Component Relay Switch",
-          "namespace": "dandanache"
-        }
-      ],
-      "kind": "DRIVER",
-      "package": {
-        "author": "Dan Danache (@dandanache)",
-        "communityUrl": "https://community.hubitat.com/t/release-nodon-zigbee-drivers/141365",
-        "documentationUrl": "https://codeberg.org/dan-danache/hubitat/src/branch/main/nodon-drivers/README.md",
-        "id": "hpm:8a5cfb88-1fda-4082-978f-fcaa1e680741",
-        "manifestUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/nodon-drivers/packageManifest.json",
-        "name": "Hubitat drivers for NodOn smart devices."
-      },
-      "sourceUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/nodon-drivers/component/NodOn_ComponentRelaySwitch.groovy"
     },
     {
       "id": "definition:d0871e7103dcf00686e6",
@@ -48728,6 +48793,26 @@ window.IDENTITY_INDEX = {
         "name": "Tuya Tank Level Monitor (Wi-Fi) Local"
       },
       "sourceUrl": "https://raw.githubusercontent.com/rngarcia/hubitat/main/drivers/tuya-tank-level-local/tuya-tank-level-local.groovy"
+    },
+    {
+      "id": "definition:d8ddd196a94cc890701b",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "AlarmDecoder action button indicator",
+          "namespace": "kurtsanders"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Kurt Sanders",
+        "communityUrl": null,
+        "documentationUrl": "https://github.com/KurtSanders/Hubitat-AlarmDecoder-Pro/blob/main/README.md",
+        "id": "hpm:9d4e2a1b-7c8f-4e6a-b5d3-2f1c0e9a8b7d",
+        "manifestUrl": "https://raw.githubusercontent.com/KurtSanders/Hubitat-AlarmDecoder-Pro/refs/heads/main/packageManifest.json",
+        "name": "AlarmDecoder Pro"
+      },
+      "sourceUrl": "https://raw.githubusercontent.com/KurtSanders/Hubitat-AlarmDecoder-Pro/main/devices/AlarmDecoderProActionButtonIndicator.groovy"
     },
     {
       "id": "definition:d8e54d97506dca90ad80",
@@ -51365,6 +51450,26 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://www.drdsnell.com/projects/hubitat/drivers/UnifiConnectChild-UC-Display-SE-21.groovy"
     },
     {
+      "id": "definition:e8a6f2de20522a245131",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "Power Outage Risk Virtual Sensor",
+          "namespace": "mboisson"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Maxime Boissonneault",
+        "communityUrl": null,
+        "documentationUrl": "https://github.com/mboisson/Hubitat-Power-Outage-Risk-Monitor#readme",
+        "id": "hpm:8fb82c26-d4e7-4074-bbdf-0e96b3f7eabe",
+        "manifestUrl": "https://raw.githubusercontent.com/mboisson/Hubitat-Power-Outage-Risk-Monitor/main/packageManifest.json",
+        "name": "Power Outage Risk Monitor"
+      },
+      "sourceUrl": "https://raw.githubusercontent.com/mboisson/Hubitat-Power-Outage-Risk-Monitor/main/drivers/Power_Outage_Risk_Virtual_Sensor.groovy"
+    },
+    {
       "id": "definition:e8aa3f7af3e42da1a8e4",
       "identities": [
         {
@@ -52010,6 +52115,26 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://raw.githubusercontent.com/dJOS1475/Hubitat_Netatmo/main/Netatmo_BaseStation_Driver.groovy"
     },
     {
+      "id": "definition:ed36aca6ba34579a7d3f",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "EC GeoMet Spatial Weather Alerts",
+          "namespace": "mboisson"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Maxime Boissonneault",
+        "communityUrl": null,
+        "documentationUrl": "https://github.com/mboisson/Hubitat-Power-Outage-Risk-Monitor#readme",
+        "id": "hpm:8fb82c26-d4e7-4074-bbdf-0e96b3f7eabe",
+        "manifestUrl": "https://raw.githubusercontent.com/mboisson/Hubitat-Power-Outage-Risk-Monitor/main/packageManifest.json",
+        "name": "Power Outage Risk Monitor"
+      },
+      "sourceUrl": "https://raw.githubusercontent.com/mboisson/Hubitat-Power-Outage-Risk-Monitor/main/drivers/EC_GeoMet_Spatial_Weather_Alerts.groovy"
+    },
+    {
       "id": "definition:ed663e462097f015c1f0",
       "identities": [
         {
@@ -52253,26 +52378,6 @@ window.IDENTITY_INDEX = {
         "name": "IKEA Zigbee drivers"
       },
       "sourceUrl": "https://codeberg.org/dan-danache/hubitat/raw/tag/ikea-zigbee-drivers_5.8.1/ikea-zigbee-drivers/Ikea_E2134.groovy"
-    },
-    {
-      "id": "definition:ef5d15eab93c1e3ca1d8",
-      "identities": [
-        {
-          "basis": "sourceIdentity",
-          "name": "NodOn Lighting Relay Switch (SIN-4-2-20)",
-          "namespace": "dandanache"
-        }
-      ],
-      "kind": "DRIVER",
-      "package": {
-        "author": "Dan Danache (@dandanache)",
-        "communityUrl": "https://community.hubitat.com/t/release-nodon-zigbee-drivers/141365",
-        "documentationUrl": "https://codeberg.org/dan-danache/hubitat/src/branch/main/nodon-drivers/README.md",
-        "id": "hpm:8a5cfb88-1fda-4082-978f-fcaa1e680741",
-        "manifestUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/nodon-drivers/packageManifest.json",
-        "name": "Hubitat drivers for NodOn smart devices."
-      },
-      "sourceUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/nodon-drivers/NodOn_SIN-4-2-20.groovy"
     },
     {
       "id": "definition:ef63d0c4f68a40f8f69d",
@@ -54500,6 +54605,26 @@ window.IDENTITY_INDEX = {
       "sourceUrl": "https://raw.githubusercontent.com/tomwpublic/hubitat_SmartHQ/main/devices/smartHQ_homeWaterFilter"
     },
     {
+      "id": "definition:fdef313768e143654c9f",
+      "identities": [
+        {
+          "basis": "sourceIdentity",
+          "name": "DOE ODIN US Outage Monitor",
+          "namespace": "mboisson"
+        }
+      ],
+      "kind": "DRIVER",
+      "package": {
+        "author": "Maxime Boissonneault",
+        "communityUrl": null,
+        "documentationUrl": "https://github.com/mboisson/Hubitat-Power-Outage-Risk-Monitor#readme",
+        "id": "hpm:8fb82c26-d4e7-4074-bbdf-0e96b3f7eabe",
+        "manifestUrl": "https://raw.githubusercontent.com/mboisson/Hubitat-Power-Outage-Risk-Monitor/main/packageManifest.json",
+        "name": "Power Outage Risk Monitor"
+      },
+      "sourceUrl": "https://raw.githubusercontent.com/mboisson/Hubitat-Power-Outage-Risk-Monitor/main/drivers/DOE_ODIN_US_Outage_Monitor.groovy"
+    },
+    {
       "id": "definition:fe8b43bd4dbf5d61218c",
       "identities": [
         {
@@ -54648,5 +54773,5 @@ window.IDENTITY_INDEX = {
     "uploadsHubInventory": false
   },
   "schemaVersion": "1.0",
-  "snapshotGenerated": "2026-12-30T06:54:52Z"
+  "snapshotGenerated": "2026-12-31T06:57:12Z"
 };

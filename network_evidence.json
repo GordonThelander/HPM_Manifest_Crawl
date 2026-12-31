@@ -1,9 +1,9 @@
 {
   "counts": {
     "BOTH": 192,
-    "CLOUD": 292,
-    "INSUFFICIENT": 333,
-    "LAN": 231
+    "CLOUD": 291,
+    "INSUFFICIENT": 335,
+    "LAN": 232
   },
   "dataset": "network-evidence-guide",
   "method": {
@@ -13,7 +13,7 @@
     "observed": "literal external hosts after a source definition and Hubitat LAN primitives found by bounded static analysis",
     "reviewed": "Automation Map dependency conclusions matched using its reviewed rules"
   },
-  "packageCount": 1048,
+  "packageCount": 1050,
   "packages": [
     {
       "author": "Jo Rhett",
@@ -1292,6 +1292,39 @@
       "tags": [
         "Alarm Systems",
         "LAN",
+        "Safety & Security"
+      ]
+    },
+    {
+      "author": "Kurt Sanders",
+      "category": "Safety & Security",
+      "classification": "LAN",
+      "communityUrl": null,
+      "declared": {
+        "cloudTag": false,
+        "lanTag": true
+      },
+      "description": "Modernized, low-overhead Hubitat integration for Honeywell Vista (ADEMCO) and DSC alarm panels via AlarmDecoder.",
+      "documentationUrl": "https://github.com/KurtSanders/Hubitat-AlarmDecoder-Pro/blob/main/README.md",
+      "id": "hpm:9d4e2a1b-7c8f-4e6a-b5d3-2f1c0e9a8b7d",
+      "manifestUrl": "https://raw.githubusercontent.com/KurtSanders/Hubitat-AlarmDecoder-Pro/refs/heads/main/packageManifest.json",
+      "name": "AlarmDecoder Pro",
+      "observed": {
+        "externalHosts": [],
+        "lanPrimitives": [
+          "HUB_ACTION",
+          "LAN_PROTOCOL",
+          "SEND_HUB_COMMAND"
+        ],
+        "sourceFilesAnalysed": 8,
+        "urlLiteralCount": 12
+      },
+      "reviewed": [],
+      "tags": [
+        "Dashboards",
+        "Integrations",
+        "LAN",
+        "Monitoring",
         "Safety & Security"
       ]
     },
@@ -4389,8 +4422,8 @@
       "observed": {
         "externalHosts": [],
         "lanPrimitives": [],
-        "sourceFilesAnalysed": 1,
-        "urlLiteralCount": 3
+        "sourceFilesAnalysed": 0,
+        "urlLiteralCount": 0
       },
       "reviewed": [],
       "tags": [
@@ -11132,43 +11165,26 @@
       ]
     },
     {
-      "author": "Dan Danache (@dandanache)",
+      "author": null,
       "category": "Utility",
-      "classification": "CLOUD",
-      "communityUrl": "https://community.hubitat.com/t/release-nodon-zigbee-drivers/141365",
+      "classification": "INSUFFICIENT",
+      "communityUrl": null,
       "declared": {
         "cloudTag": false,
         "lanTag": false
       },
       "description": "Drivers for the following NodOn devices: SIN-4-1-20, SIN-4-1-21, SIN-4-2-20, SIN-4-FP-21, SIN-4-RS-20.",
-      "documentationUrl": "https://codeberg.org/dan-danache/hubitat/src/branch/main/nodon-drivers/README.md",
+      "documentationUrl": null,
       "id": "hpm:8a5cfb88-1fda-4082-978f-fcaa1e680741",
       "manifestUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/nodon-drivers/packageManifest.json",
       "name": "Hubitat drivers for NodOn smart devices.",
       "observed": {
-        "externalHosts": [
-          "codeberg.org"
-        ],
+        "externalHosts": [],
         "lanPrimitives": [],
-        "sourceFilesAnalysed": 6,
-        "urlLiteralCount": 27
+        "sourceFilesAnalysed": 0,
+        "urlLiteralCount": 0
       },
-      "reviewed": [
-        {
-          "dependencies": [
-            {
-              "class": "EXTERNAL_SERVICE",
-              "name": "Ring Cloud",
-              "runtimeCriticality": "RUNTIME",
-              "transport": "CLOUD_API"
-            }
-          ],
-          "documentation": [],
-          "id": "ring",
-          "name": "Ring Integration",
-          "status": "COMMUNITY_SEED"
-        }
-      ],
+      "reviewed": [],
       "tags": [
         "Tools & Utilities"
       ]
@@ -12829,8 +12845,8 @@
           "www.urbandictionary.com"
         ],
         "lanPrimitives": [],
-        "sourceFilesAnalysed": 23,
-        "urlLiteralCount": 139
+        "sourceFilesAnalysed": 22,
+        "urlLiteralCount": 132
       },
       "reviewed": [
         {
@@ -15575,24 +15591,24 @@
       ]
     },
     {
-      "author": "Dan Danache",
+      "author": null,
       "category": "Utility",
       "classification": "INSUFFICIENT",
-      "communityUrl": "https://community.hubitat.com/t/release-zigbee-map-app/133888",
+      "communityUrl": null,
       "declared": {
         "cloudTag": false,
         "lanTag": false
       },
       "description": "Control lights using motion and contact sensors.",
-      "documentationUrl": "https://codeberg.org/dan-danache/hubitat/src/branch/main/lumos-app/README.md",
+      "documentationUrl": null,
       "id": "hpm:23b507e6-22ac-4a4e-bcda-f1969c174cd6",
       "manifestUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/lumos-app/packageManifest.json",
       "name": "Lumos",
       "observed": {
         "externalHosts": [],
         "lanPrimitives": [],
-        "sourceFilesAnalysed": 2,
-        "urlLiteralCount": 4
+        "sourceFilesAnalysed": 0,
+        "urlLiteralCount": 0
       },
       "reviewed": [],
       "tags": [
@@ -19556,6 +19572,40 @@
       "reviewed": [],
       "tags": [
         "Monitoring"
+      ]
+    },
+    {
+      "author": "Maxime Boissonneault",
+      "category": "Utility",
+      "classification": "CLOUD",
+      "communityUrl": null,
+      "declared": {
+        "cloudTag": true,
+        "lanTag": false
+      },
+      "description": "Estimates 48-hour power outage risk on a virtual sensor from pluggable global weather forecasts, regional/global weather & disaster alerts (EC GeoMet, NOAA/NWS, MeteoAlarm Europe, GDACS), utility outage feeds (Hydro-Quebec, DOE ODIN US), and local UPS/PowerSource sensors",
+      "documentationUrl": "https://github.com/mboisson/Hubitat-Power-Outage-Risk-Monitor#readme",
+      "id": "hpm:8fb82c26-d4e7-4074-bbdf-0e96b3f7eabe",
+      "manifestUrl": "https://raw.githubusercontent.com/mboisson/Hubitat-Power-Outage-Risk-Monitor/main/packageManifest.json",
+      "name": "Power Outage Risk Monitor",
+      "observed": {
+        "externalHosts": [
+          "api.open-meteo.com",
+          "api.weather.gov",
+          "feeds.meteoalarm.org",
+          "openenergyhub.ornl.gov",
+          "www.gdacs.org"
+        ],
+        "lanPrimitives": [],
+        "sourceFilesAnalysed": 9,
+        "urlLiteralCount": 35
+      },
+      "reviewed": [],
+      "tags": [
+        "Cloud",
+        "Monitoring",
+        "Safety & Security",
+        "Weather"
       ]
     },
     {
@@ -28635,28 +28685,24 @@
       ]
     },
     {
-      "author": "Dan Danache (@dandanache)",
+      "author": null,
       "category": "Utility",
-      "classification": "CLOUD",
-      "communityUrl": "https://community.hubitat.com/t/release-watchtower-long-term-metrics-app/141505",
+      "classification": "INSUFFICIENT",
+      "communityUrl": null,
       "declared": {
         "cloudTag": false,
         "lanTag": false
       },
       "description": "Watchtower is the all-in-one app for long-term smart home monitoring and data visualization. Staying true to Hubitat's core value, the application works 100% locally, with no reliance on the cloud. Plus, there's no need for extra hardware like Raspberry Pi or NAS.",
-      "documentationUrl": "https://codeberg.org/dan-danache/hubitat/src/branch/main/watchtower-app/README.md",
+      "documentationUrl": null,
       "id": "hpm:3762a0c1-b4dd-4e61-a521-04e36d8eadde",
       "manifestUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/watchtower-app/packageManifest.json",
       "name": "Watchtower",
       "observed": {
-        "externalHosts": [
-          "codeberg.org",
-          "raw.codeberg.page",
-          "www.urbandictionary.com"
-        ],
+        "externalHosts": [],
         "lanPrimitives": [],
-        "sourceFilesAnalysed": 2,
-        "urlLiteralCount": 9
+        "sourceFilesAnalysed": 0,
+        "urlLiteralCount": 0
       },
       "reviewed": [],
       "tags": [
@@ -31561,5 +31607,5 @@
     }
   ],
   "schemaVersion": "1.0",
-  "snapshotGenerated": "2026-12-30T06:54:52Z"
+  "snapshotGenerated": "2026-12-31T06:57:12Z"
 }
