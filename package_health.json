@@ -2555,38 +2555,34 @@
     {
       "checks": {
         "communityLink": {
-          "status": "MISSING",
-          "url": null
+          "status": "PRESENT",
+          "url": "https://community.hubitat.com/t/release-zigbee-map-app/133888"
         },
         "definitionIdentity": {
-          "components": {},
-          "status": "NOT_AVAILABLE"
+          "components": {
+            "MISMATCH": 2
+          },
+          "status": "MISMATCH"
         },
         "documentationLink": {
-          "status": "MISSING",
-          "url": null
+          "status": "PRESENT",
+          "url": "https://codeberg.org/dan-danache/hubitat/src/branch/main/lumos-app/README.md"
         },
         "httpsTransport": {
           "nonHttpsUrls": [],
           "status": "PASS"
         },
         "manifestFetch": {
-          "status": "FAIL",
+          "status": "PASS",
           "url": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/lumos-app/packageManifest.json"
         },
         "sourceFetch": {
-          "components": 0,
-          "fetched": 0,
-          "status": "NOT_APPLICABLE"
+          "components": 2,
+          "fetched": 2,
+          "status": "PASS"
         }
       },
-      "crawlErrors": [
-        {
-          "level": "manifest",
-          "reason": "The read operation timed out",
-          "url": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/lumos-app/packageManifest.json"
-        }
-      ],
+      "crawlErrors": [],
       "packageId": "hpm:23b507e6-22ac-4a4e-bcda-f1969c174cd6"
     },
     {
@@ -3782,38 +3778,35 @@
     {
       "checks": {
         "communityLink": {
-          "status": "MISSING",
-          "url": null
+          "status": "PRESENT",
+          "url": "https://community.hubitat.com/t/release-watchtower-long-term-metrics-app/141505"
         },
         "definitionIdentity": {
-          "components": {},
-          "status": "NOT_AVAILABLE"
+          "components": {
+            "MATCH": 1,
+            "MISMATCH": 1
+          },
+          "status": "MISMATCH"
         },
         "documentationLink": {
-          "status": "MISSING",
-          "url": null
+          "status": "PRESENT",
+          "url": "https://codeberg.org/dan-danache/hubitat/src/branch/main/watchtower-app/README.md"
         },
         "httpsTransport": {
           "nonHttpsUrls": [],
           "status": "PASS"
         },
         "manifestFetch": {
-          "status": "FAIL",
+          "status": "PASS",
           "url": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/watchtower-app/packageManifest.json"
         },
         "sourceFetch": {
-          "components": 0,
-          "fetched": 0,
-          "status": "NOT_APPLICABLE"
+          "components": 2,
+          "fetched": 2,
+          "status": "PASS"
         }
       },
-      "crawlErrors": [
-        {
-          "level": "manifest",
-          "reason": "The read operation timed out",
-          "url": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/watchtower-app/packageManifest.json"
-        }
-      ],
+      "crawlErrors": [],
       "packageId": "hpm:3762a0c1-b4dd-4e61-a521-04e36d8eadde"
     },
     {
@@ -5509,9 +5502,9 @@
         },
         "definitionIdentity": {
           "components": {
-            "NOT_AVAILABLE": 1
+            "MATCH": 1
           },
-          "status": "NOT_AVAILABLE"
+          "status": "MATCH"
         },
         "documentationLink": {
           "status": "PRESENT",
@@ -5527,17 +5520,11 @@
         },
         "sourceFetch": {
           "components": 1,
-          "fetched": 0,
-          "status": "FAIL"
+          "fetched": 1,
+          "status": "PASS"
         }
       },
-      "crawlErrors": [
-        {
-          "level": "source",
-          "reason": "The read operation timed out",
-          "url": "https://codeberg.org/dan-danache/hubitat/raw/tag/dashboard-widgets-driver_1.5.0/dashboard-widgets-driver/dashboard-widgets.groovy"
-        }
-      ],
+      "crawlErrors": [],
       "packageId": "hpm:4e07f242-914a-41c3-914d-3aba4fcc4540"
     },
     {
@@ -10072,38 +10059,34 @@
     {
       "checks": {
         "communityLink": {
-          "status": "MISSING",
-          "url": null
+          "status": "PRESENT",
+          "url": "https://community.hubitat.com/t/release-nodon-zigbee-drivers/141365"
         },
         "definitionIdentity": {
-          "components": {},
-          "status": "NOT_AVAILABLE"
+          "components": {
+            "MATCH": 6
+          },
+          "status": "MATCH"
         },
         "documentationLink": {
-          "status": "MISSING",
-          "url": null
+          "status": "PRESENT",
+          "url": "https://codeberg.org/dan-danache/hubitat/src/branch/main/nodon-drivers/README.md"
         },
         "httpsTransport": {
           "nonHttpsUrls": [],
           "status": "PASS"
         },
         "manifestFetch": {
-          "status": "FAIL",
+          "status": "PASS",
           "url": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/nodon-drivers/packageManifest.json"
         },
         "sourceFetch": {
-          "components": 0,
-          "fetched": 0,
-          "status": "NOT_APPLICABLE"
+          "components": 6,
+          "fetched": 6,
+          "status": "PASS"
         }
       },
-      "crawlErrors": [
-        {
-          "level": "manifest",
-          "reason": "The read operation timed out",
-          "url": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/nodon-drivers/packageManifest.json"
-        }
-      ],
+      "crawlErrors": [],
       "packageId": "hpm:8a5cfb88-1fda-4082-978f-fcaa1e680741"
     },
     {
@@ -12238,10 +12221,9 @@
         },
         "definitionIdentity": {
           "components": {
-            "MATCH": 22,
-            "NOT_AVAILABLE": 1
+            "MATCH": 23
           },
-          "status": "PARTIAL"
+          "status": "MATCH"
         },
         "documentationLink": {
           "status": "PRESENT",
@@ -12257,17 +12239,11 @@
         },
         "sourceFetch": {
           "components": 23,
-          "fetched": 22,
-          "status": "PARTIAL"
+          "fetched": 23,
+          "status": "PASS"
         }
       },
-      "crawlErrors": [
-        {
-          "level": "source",
-          "reason": "The read operation timed out",
-          "url": "https://codeberg.org/dan-danache/hubitat/raw/tag/ikea-zigbee-drivers_5.8.1/ikea-zigbee-drivers/Ikea_E1812.groovy"
-        }
-      ],
+      "crawlErrors": [],
       "packageId": "hpm:a3f40cb1-ae2d-4a93-9e0c-f831634651c3"
     },
     {
@@ -34786,7 +34762,7 @@
     }
   ],
   "schemaVersion": "1.0",
-  "snapshotGenerated": "2026-12-31T06:57:12Z",
+  "snapshotGenerated": "2027-01-01T07:19:43Z",
   "source": {
     "file": "hpm_package_index.json",
     "schemaVersion": "1",

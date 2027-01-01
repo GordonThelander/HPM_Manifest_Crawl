@@ -1,9 +1,22 @@
 # HPM package changes - weekly digest
 
-Latest observation: `2026-12-31T06:57:12Z`.
+Latest observation: `2027-01-01T07:19:43Z`.
 
-**114 package change(s):** added 28, broken 4, declared definitions changed 10, manifest changed 2, removed 11, source location changed 11, updated 73
+**118 package change(s):** added 24, broken 4, declared definitions changed 15, manifest changed 2, removed 11, restored 4, source location changed 14, updated 79
 
+- [Watchtower: updated, changed source location, changed declared definitions, was restored.](https://codeberg.org/dan-danache/hubitat/raw/branch/main/watchtower-app/packageManifest.json)
+- [Shabbat and Holiday Scheduler: updated.](https://raw.githubusercontent.com/dds82/shabbat/main/packageManifest.json)
+- [Rivian Connect: updated.](https://raw.githubusercontent.com/jlupien/hubitat-drivers/master/rivian-connect/packageManifest.json)
+- [Rheem EcoNet: updated.](https://raw.githubusercontent.com/brossow/hubitat-drivers/main/rheem-econet/packageManifest.json)
+- [MCP Rule Server: updated.](https://raw.githubusercontent.com/kingpanther13/Hubitat-local-MCP-server/main/packageManifest.json)
+- [Lumos: updated, changed source location, changed declared definitions, was restored.](https://codeberg.org/dan-danache/hubitat/raw/branch/main/lumos-app/packageManifest.json)
+- [IKEA Zigbee drivers: changed declared definitions.](https://codeberg.org/dan-danache/hubitat/raw/branch/main/ikea-zigbee-drivers/packageManifest.json)
+- [Hubitat drivers for NodOn smart devices.: updated, changed source location, changed declared definitions, was restored.](https://codeberg.org/dan-danache/hubitat/raw/branch/main/nodon-drivers/packageManifest.json)
+- [Device Health Monitor: updated.](https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Device%20Health%20Monitor/packageManifest.json)
+- [Dashboard Widgets: changed declared definitions, was restored.](https://codeberg.org/dan-danache/hubitat/raw/branch/main/dashboard-widgets-driver/packageManifest.json)
+- [Battery Monitor 2.0: updated.](https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Battery%20Monitor%202.0/packageManifest.json)
+- [Automation Map: updated.](https://raw.githubusercontent.com/GordonThelander/hubitat-automation-map/main/packageManifest.json)
+- [AlarmDecoder Pro: updated.](https://raw.githubusercontent.com/KurtSanders/Hubitat-AlarmDecoder-Pro/refs/heads/main/packageManifest.json)
 - [Watchtower: updated, changed source location, changed declared definitions, became unavailable.](https://codeberg.org/dan-danache/hubitat/raw/branch/main/watchtower-app/packageManifest.json)
 - [VARRAM Mealle Feeder: updated.](https://raw.githubusercontent.com/kwon2288/hubitat-driver/main/varram-mealle/packageManifest.json)
 - [Sofabaton Integration: updated.](https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/SofaBaton%20Integration/packagemanifest.json)
@@ -109,14 +122,5 @@ Latest observation: `2026-12-31T06:57:12Z`.
 - [Everything Presence Pro (ESPHome): updated.](https://raw.githubusercontent.com/mluckolson/public/main/hubitat/EverythingPresencePro/packageManifest.json)
 - [Everything Presence One (ESPHome): updated.](https://raw.githubusercontent.com/mluckolson/public/main/hubitat/EverythingPresenceOne/packageManifest.json)
 - [Everything Presence Lite (ESPHome): updated.](https://raw.githubusercontent.com/mluckolson/public/main/hubitat/EverythingPresenceLite/packageManifest.json)
-- [SmartFilterPro Thermostat Bridge: added.](https://raw.githubusercontent.com/smartfilterpro/smartfilterpro-hubitat-app/main/packageManifest.json)
-- [Moen FLO Device Manager: updated.](https://raw.githubusercontent.com/dacmanj/hubitat/main/MoenFloManager/packageManifest.json)
-- [MCP Rule Server: updated.](https://raw.githubusercontent.com/kingpanther13/Hubitat-local-MCP-server/main/packageManifest.json)
-- [LinknLink eMotion Ultra + IR Remotes: updated.](https://raw.githubusercontent.com/jercoates/Hubitat-Things/main/packageManifest-linknlink.json)
-- [Holmes Wemo Heater: updated.](https://raw.githubusercontent.com/brossow/hubitat-drivers/main/holmes-wemo-heater/packageManifest.json)
-- [Google Chromecast+: updated.](https://raw.githubusercontent.com/jpage4500/hubitat-drivers/master/google-chromecast-plus/packageManifest.json)
-- [Golden Designs Sauna (Local): added.](https://raw.githubusercontent.com/chrismartino/hubitat/main/golden-designs-sauna/packageManifest.json)
-- [Everything Presence One (ESPHome): added.](https://raw.githubusercontent.com/mluckolson/public/main/hubitat/EverythingPresenceOne/packageManifest.json)
-- [Everything Presence Lite (ESPHome): added.](https://raw.githubusercontent.com/mluckolson/public/main/hubitat/EverythingPresenceLite/packageManifest.json)
 
 [Browse the complete changelog](https://github.com/GordonThelander/HPM_Manifest_Crawl/tree/main/site/package-feed)

@@ -1,8 +1,8 @@
 {
   "counts": {
     "BOTH": 192,
-    "CLOUD": 291,
-    "INSUFFICIENT": 335,
+    "CLOUD": 293,
+    "INSUFFICIENT": 333,
     "LAN": 232
   },
   "dataset": "network-evidence-guide",
@@ -4422,8 +4422,8 @@
       "observed": {
         "externalHosts": [],
         "lanPrimitives": [],
-        "sourceFilesAnalysed": 0,
-        "urlLiteralCount": 0
+        "sourceFilesAnalysed": 1,
+        "urlLiteralCount": 3
       },
       "reviewed": [],
       "tags": [
@@ -11165,26 +11165,43 @@
       ]
     },
     {
-      "author": null,
+      "author": "Dan Danache (@dandanache)",
       "category": "Utility",
-      "classification": "INSUFFICIENT",
-      "communityUrl": null,
+      "classification": "CLOUD",
+      "communityUrl": "https://community.hubitat.com/t/release-nodon-zigbee-drivers/141365",
       "declared": {
         "cloudTag": false,
         "lanTag": false
       },
       "description": "Drivers for the following NodOn devices: SIN-4-1-20, SIN-4-1-21, SIN-4-2-20, SIN-4-FP-21, SIN-4-RS-20.",
-      "documentationUrl": null,
+      "documentationUrl": "https://codeberg.org/dan-danache/hubitat/src/branch/main/nodon-drivers/README.md",
       "id": "hpm:8a5cfb88-1fda-4082-978f-fcaa1e680741",
       "manifestUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/nodon-drivers/packageManifest.json",
       "name": "Hubitat drivers for NodOn smart devices.",
       "observed": {
-        "externalHosts": [],
+        "externalHosts": [
+          "codeberg.org"
+        ],
         "lanPrimitives": [],
-        "sourceFilesAnalysed": 0,
-        "urlLiteralCount": 0
+        "sourceFilesAnalysed": 6,
+        "urlLiteralCount": 27
       },
-      "reviewed": [],
+      "reviewed": [
+        {
+          "dependencies": [
+            {
+              "class": "EXTERNAL_SERVICE",
+              "name": "Ring Cloud",
+              "runtimeCriticality": "RUNTIME",
+              "transport": "CLOUD_API"
+            }
+          ],
+          "documentation": [],
+          "id": "ring",
+          "name": "Ring Integration",
+          "status": "COMMUNITY_SEED"
+        }
+      ],
       "tags": [
         "Tools & Utilities"
       ]
@@ -12845,8 +12862,8 @@
           "www.urbandictionary.com"
         ],
         "lanPrimitives": [],
-        "sourceFilesAnalysed": 22,
-        "urlLiteralCount": 132
+        "sourceFilesAnalysed": 23,
+        "urlLiteralCount": 139
       },
       "reviewed": [
         {
@@ -15591,24 +15608,24 @@
       ]
     },
     {
-      "author": null,
+      "author": "Dan Danache",
       "category": "Utility",
       "classification": "INSUFFICIENT",
-      "communityUrl": null,
+      "communityUrl": "https://community.hubitat.com/t/release-zigbee-map-app/133888",
       "declared": {
         "cloudTag": false,
         "lanTag": false
       },
       "description": "Control lights using motion and contact sensors.",
-      "documentationUrl": null,
+      "documentationUrl": "https://codeberg.org/dan-danache/hubitat/src/branch/main/lumos-app/README.md",
       "id": "hpm:23b507e6-22ac-4a4e-bcda-f1969c174cd6",
       "manifestUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/lumos-app/packageManifest.json",
       "name": "Lumos",
       "observed": {
         "externalHosts": [],
         "lanPrimitives": [],
-        "sourceFilesAnalysed": 0,
-        "urlLiteralCount": 0
+        "sourceFilesAnalysed": 2,
+        "urlLiteralCount": 4
       },
       "reviewed": [],
       "tags": [
@@ -28685,24 +28702,28 @@
       ]
     },
     {
-      "author": null,
+      "author": "Dan Danache (@dandanache)",
       "category": "Utility",
-      "classification": "INSUFFICIENT",
-      "communityUrl": null,
+      "classification": "CLOUD",
+      "communityUrl": "https://community.hubitat.com/t/release-watchtower-long-term-metrics-app/141505",
       "declared": {
         "cloudTag": false,
         "lanTag": false
       },
       "description": "Watchtower is the all-in-one app for long-term smart home monitoring and data visualization. Staying true to Hubitat's core value, the application works 100% locally, with no reliance on the cloud. Plus, there's no need for extra hardware like Raspberry Pi or NAS.",
-      "documentationUrl": null,
+      "documentationUrl": "https://codeberg.org/dan-danache/hubitat/src/branch/main/watchtower-app/README.md",
       "id": "hpm:3762a0c1-b4dd-4e61-a521-04e36d8eadde",
       "manifestUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/watchtower-app/packageManifest.json",
       "name": "Watchtower",
       "observed": {
-        "externalHosts": [],
+        "externalHosts": [
+          "codeberg.org",
+          "raw.codeberg.page",
+          "www.urbandictionary.com"
+        ],
         "lanPrimitives": [],
-        "sourceFilesAnalysed": 0,
-        "urlLiteralCount": 0
+        "sourceFilesAnalysed": 2,
+        "urlLiteralCount": 9
       },
       "reviewed": [],
       "tags": [
@@ -31607,5 +31628,5 @@
     }
   ],
   "schemaVersion": "1.0",
-  "snapshotGenerated": "2026-12-31T06:57:12Z"
+  "snapshotGenerated": "2027-01-01T07:19:43Z"
 }

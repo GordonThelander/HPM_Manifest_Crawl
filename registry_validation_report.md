@@ -1,12 +1,12 @@
 # Registry validation report
 
-- Snapshot: `2026-12-31T06:57:12Z`
+- Snapshot: `2027-01-01T07:19:43Z`
 - HPM repositories in master list: **242**
 - Repositories fetched successfully: **241**
 - Packages indexed: **1050**
 - Source-definition pass completed: **true**
 - Cache used: No - first/network run; 0 network fetches and zero cache hits.
-- Recorded fetch/parse errors: **18**
+- Recorded fetch/parse errors: **13**
 
 ## A. Dead rules
 
@@ -137,7 +137,7 @@ Live-HPM note: no HPM package currently matches the canary substring.
 | --- | --- | --- | --- | --- |
 | shelly-native | Shelly Integration | driverName | Shelly | 10 |
 | shelly-mqtt | Shelly MQTT Variant | driverName | Shelly | 10 |
-| ring | Ring Integration | driverName | Ring | 18 |
+| ring | Ring Integration | driverName | Ring | 19 |
 | matter-bridge | Matter Bridge / Controller | driverName | Matter | 7 |
 
 ## D. Entries with no dependencies
@@ -197,7 +197,7 @@ Maker API three-entry false-collision canary: **PASS** if neither `home-assistan
 
 ## G. Unrepresented packages
 
-Total packages not matched by any registry entry: **943**
+Total packages not matched by any registry entry: **942**
 
 Candidate subset below is limited to category `Integrations` or tags containing `LAN` or `Cloud`, as specified.
 
@@ -634,14 +634,9 @@ Candidate subset below is limited to category `Integrations` or tags containing 
 
 | Level | URL | Reason |
 | --- | --- | --- |
-| manifest | https://codeberg.org/dan-danache/hubitat/raw/branch/main/lumos-app/packageManifest.json | The read operation timed out |
-| manifest | https://codeberg.org/dan-danache/hubitat/raw/branch/main/nodon-drivers/packageManifest.json | The read operation timed out |
-| manifest | https://codeberg.org/dan-danache/hubitat/raw/branch/main/watchtower-app/packageManifest.json | The read operation timed out |
 | manifest | https://raw.githubusercontent.com/GaryMilne/Hubitat-TileBuilder/main/packageManifestTileBuilder.json | JSON parse error: JSONDecodeError: Illegal trailing comma before end of object: line 61 column 139 (char 3182) |
 | manifest | https://raw.githubusercontent.com/HubitatCommunity/Hubitat-BetterLaundryMonitor/master/docs/Hubitat-BetterLaundryMonitor.json | JSON parse error: JSONDecodeError: Invalid control character at: line 3 column 89 (char 139) |
 | repository | http://hubconnect.hubitatcommunity.com/HPM/HubConnectManifest.json | non-HTTPS URL rejected: http://hubconnect.hubitatcommunity.com/HPM/HubConnectManifest.json |
-| source | https://codeberg.org/dan-danache/hubitat/raw/tag/dashboard-widgets-driver_1.5.0/dashboard-widgets-driver/dashboard-widgets.groovy | The read operation timed out |
-| source | https://codeberg.org/dan-danache/hubitat/raw/tag/ikea-zigbee-drivers_5.8.1/ikea-zigbee-drivers/Ikea_E1812.groovy | The read operation timed out |
 | source | https://raw.githubusercontent.com/JeffreyZimms/Home-Environment-Aggregator/main/Home_Environment_Aggregator_and_Logic.groovy | HTTP 404 |
 | source | https://raw.githubusercontent.com/brianblank/HubitatHaywardAquaConnect/main/src/driver-HaywardTemperatureSensor.groovy | UTF-8 decode error: 'utf-8' codec can't decode byte 0xb0 in position 599: invalid start byte |
 | source | https://raw.githubusercontent.com/dcmeglio/hubitat-petnet/master/apps/Petnet_Integration.groovy | HTTP 404 |
@@ -664,7 +659,7 @@ Candidate subset below is limited to category `Integrations` or tags containing 
 | E. Schema defects | 0 |
 | F1. Duplicate identifiers | 0 |
 | F2. Genuine overlap pairs | 6 |
-| G. Unrepresented packages | 943 |
+| G. Unrepresented packages | 942 |
 | G candidate subset | 426 |
 
 ## H. Enrichment summary
@@ -675,13 +670,13 @@ The source pass is static and non-executing. Observations are implementation fac
 
 | Measure | Count |
 | --- | --- |
-| Distinct source URLs | 2567 |
-| Source URLs fetched | 2555 |
-| Source URLs failed | 12 |
-| Components attempted | 2583 |
-| Components fetched | 2571 |
-| Literal definitions verified | 2560 |
-| Components with observations | 2425 |
+| Distinct source URLs | 2577 |
+| Source URLs fetched | 2567 |
+| Source URLs failed | 10 |
+| Components attempted | 2593 |
+| Components fetched | 2583 |
+| Literal definitions verified | 2572 |
+| Components with observations | 2437 |
 
 ### Official Hubitat documentation pass
 

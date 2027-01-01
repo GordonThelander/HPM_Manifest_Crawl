@@ -2,21 +2,6 @@
   "errors": [
     {
       "level": "manifest",
-      "reason": "The read operation timed out",
-      "url": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/lumos-app/packageManifest.json"
-    },
-    {
-      "level": "manifest",
-      "reason": "The read operation timed out",
-      "url": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/nodon-drivers/packageManifest.json"
-    },
-    {
-      "level": "manifest",
-      "reason": "The read operation timed out",
-      "url": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/watchtower-app/packageManifest.json"
-    },
-    {
-      "level": "manifest",
       "reason": "JSON parse error: JSONDecodeError: Illegal trailing comma before end of object: line 61 column 139 (char 3182)",
       "url": "https://raw.githubusercontent.com/GaryMilne/Hubitat-TileBuilder/main/packageManifestTileBuilder.json"
     },
@@ -29,16 +14,6 @@
       "level": "repository",
       "reason": "non-HTTPS URL rejected: http://hubconnect.hubitatcommunity.com/HPM/HubConnectManifest.json",
       "url": "http://hubconnect.hubitatcommunity.com/HPM/HubConnectManifest.json"
-    },
-    {
-      "level": "source",
-      "reason": "The read operation timed out",
-      "url": "https://codeberg.org/dan-danache/hubitat/raw/tag/dashboard-widgets-driver_1.5.0/dashboard-widgets-driver/dashboard-widgets.groovy"
-    },
-    {
-      "level": "source",
-      "reason": "The read operation timed out",
-      "url": "https://codeberg.org/dan-danache/hubitat/raw/tag/ikea-zigbee-drivers_5.8.1/ikea-zigbee-drivers/Ikea_E1812.groovy"
     },
     {
       "level": "source",
@@ -39119,16 +39094,58 @@
       "documentationLink": "https://codeberg.org/dan-danache/hubitat/src/branch/main/dashboard-widgets-driver/README.md",
       "drivers": [
         {
-          "definitionLine": null,
-          "definitionName": null,
-          "definitionNamespace": null,
+          "definitionLine": 14,
+          "definitionName": "Dashboard Widgets",
+          "definitionNamespace": "dandanache",
           "manifestName": "Dashboard Widgets",
           "manifestNamespace": "dandanache",
-          "observations": [],
-          "sourceBytes": null,
-          "sourceError": "The read operation timed out",
-          "sourceFetched": false,
-          "sourceSha256": null,
+          "observations": [
+            {
+              "evidence": "definition (name: \"Dashboard Widgets\", namespace: \"dandanache\", author: \"Dan Danache\", importUrl: \"https://raw.githubusercontent.com/dan-danache/hubitat/dashboard-widgets-driver_1.2.0/dashboard-widgets-driver/dashboard-widgets.groovy\") {",
+              "line": 14,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "raw.githubusercontent.com",
+                "scheme": "https",
+                "url": "https://raw.githubusercontent.com/dan-danache/hubitat/dashboard-widgets-driver_1.2.0/dashboard-widgets-driver/dashboard-widgets.groovy"
+              }
+            },
+            {
+              "evidence": "def src = \"http://${location.hub.data.localIP}/local/${type.toLowerCase()}.html?theme=${theme.toLowerCase()}&device=${device}${params}${getMakerAPI_Params()}\"",
+              "line": 79,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "${location.hub.data.localip",
+                "scheme": "http",
+                "url": "http://${location.hub.data.localIP"
+              }
+            },
+            {
+              "evidence": "httpGet(params) { resp ->",
+              "line": 121,
+              "type": "HTTP_CALL",
+              "value": "httpGet"
+            },
+            {
+              "evidence": "return \"http://${location.hub.data.localIP}/apps/api/${appId}/devices?access_token=${accessToken}\"",
+              "line": 129,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "${location.hub.data.localip",
+                "scheme": "http",
+                "url": "http://${location.hub.data.localIP"
+              }
+            },
+            {
+              "evidence": "httpGet(params) { resp ->",
+              "line": 148,
+              "type": "HTTP_CALL",
+              "value": "httpGet"
+            }
+          ],
+          "sourceBytes": 6619,
+          "sourceFetched": true,
+          "sourceSha256": "793e803a73d7b7614e02fe2d651521f9fcd830d02dd78679f6fc716c0016063c",
           "sourceUrl": "https://codeberg.org/dan-danache/hubitat/raw/tag/dashboard-widgets-driver_1.5.0/dashboard-widgets-driver/dashboard-widgets.groovy"
         }
       ],
@@ -39521,14 +39538,1593 @@
     },
     {
       "apps": [],
-      "author": null,
+      "author": "Dan Danache (@dandanache)",
       "category": "Utility",
-      "communityLink": null,
-      "dateReleased": null,
+      "communityLink": "https://community.hubitat.com/t/release-nodon-zigbee-drivers/141365",
+      "dateReleased": "2025-02-12",
       "description": "Drivers for the following NodOn devices: SIN-4-1-20, SIN-4-1-21, SIN-4-2-20, SIN-4-FP-21, SIN-4-RS-20.",
-      "documentationLink": null,
-      "drivers": [],
-      "manifestFetched": false,
+      "documentationLink": "https://codeberg.org/dan-danache/hubitat/src/branch/main/nodon-drivers/README.md",
+      "drivers": [
+        {
+          "definitionLine": 7,
+          "definitionName": "NodOn Component Relay Switch",
+          "definitionNamespace": "dandanache",
+          "manifestName": "NodOn Component Relay Switch",
+          "manifestNamespace": "dandanache",
+          "observations": [
+            {
+              "evidence": "* @see https://codeberg.org/dan-danache/hubitat/src/branch/main/nodon-drivers",
+              "line": 4,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "codeberg.org",
+                "scheme": "https",
+                "url": "https://codeberg.org/dan-danache/hubitat/src/branch/main/nodon-drivers"
+              }
+            },
+            {
+              "evidence": "definition(name:'NodOn Component Relay Switch', component:true, namespace:'dandanache', author:'Dan Danache', importUrl:'https://codeberg.org/dan-danache/hubitat/raw/branch/main/nodon-drivers/component/NodOn_ComponentRelaySwitch.groovy') {",
+              "line": 7,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "codeberg.org",
+                "scheme": "https",
+                "url": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/nodon-drivers/component/NodOn_ComponentRelaySwitch.groovy"
+              }
+            }
+          ],
+          "sourceBytes": 3344,
+          "sourceFetched": true,
+          "sourceSha256": "3bbdf29602ca29b397ffc5673c623301d6250a3a8b075080ebec1bf4ab5353c8",
+          "sourceUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/nodon-drivers/component/NodOn_ComponentRelaySwitch.groovy"
+        },
+        {
+          "definitionLine": 43,
+          "definitionName": "NodOn Multifunction Relay Switch (SIN-4-1-20)",
+          "definitionNamespace": "dandanache",
+          "manifestName": "NodOn Multifunction Relay Switch (SIN-4-1-20)",
+          "manifestNamespace": "dandanache",
+          "observations": [
+            {
+              "evidence": "* @see https://codeberg.org/dan-danache/hubitat/src/branch/main/nodon-drivers",
+              "line": 4,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "codeberg.org",
+                "scheme": "https",
+                "url": "https://codeberg.org/dan-danache/hubitat/src/branch/main/nodon-drivers"
+              }
+            },
+            {
+              "evidence": "import com.hubitat.zigbee.DataType",
+              "line": 9,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "// Fields for capability.PushableButton",
+              "line": 24,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "PushableButton"
+            },
+            {
+              "evidence": "// Fields for capability.HealthCheck",
+              "line": 29,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "HealthCheck"
+            },
+            {
+              "evidence": "// Fields for capability.ZigbeeGroups",
+              "line": 37,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "ZigbeeGroups"
+            },
+            {
+              "evidence": "definition(name:DRIVER_NAME, namespace:'dandanache', author:'Dan Danache', importUrl:'https://codeberg.org/dan-danache/hubitat/raw/branch/main/nodon-drivers/NodOn_SIN-4-1-20.groovy') {",
+              "line": 43,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "codeberg.org",
+                "scheme": "https",
+                "url": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/nodon-drivers/NodOn_SIN-4-1-20.groovy"
+              }
+            },
+            {
+              "evidence": "// Attributes for capability.HealthCheck",
+              "line": 58,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "HealthCheck"
+            },
+            {
+              "evidence": "// Commands for capability.RelaySwitch",
+              "line": 62,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "RelaySwitch"
+            },
+            {
+              "evidence": "// Commands for capability.FirmwareUpdate",
+              "line": 66,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "FirmwareUpdate"
+            },
+            {
+              "evidence": "<div style=\"min-height:55px; background:transparent url('https://codeberg.org/dan-danache/hubitat/raw/branch/main/nodon-drivers/img/NodOn_SIN-4-1-20.webp') no-repeat left center;background-size:auto 55px;padding-left:60px\">",
+              "line": 73,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "codeberg.org",
+                "scheme": "https",
+                "url": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/nodon-drivers/img/NodOn_SIN-4-1-20.webp"
+              }
+            },
+            {
+              "evidence": "• <a href=\"https://codeberg.org/dan-danache/hubitat/src/branch/main/nodon-drivers#nodon-multifunction-relay-switch-sin-4-1-20\" target=\"_blank\">device details</a><br>",
+              "line": 76,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "codeberg.org",
+                "scheme": "https",
+                "url": "https://codeberg.org/dan-danache/hubitat/src/branch/main/nodon-drivers#nodon-multifunction-relay-switch-sin-4-1-20"
+              }
+            },
+            {
+              "evidence": "• <a href=\"https://community.hubitat.com/t/release-nodon-zigbee-drivers/141365\" target=\"_blank\">community page</a><br>",
+              "line": 77,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "community.hubitat.com",
+                "scheme": "https",
+                "url": "https://community.hubitat.com/t/release-nodon-zigbee-drivers/141365"
+              }
+            },
+            {
+              "evidence": "// Inputs for capability.RelaySwitch",
+              "line": 90,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "RelaySwitch"
+            },
+            {
+              "evidence": "// Inputs for capability.ZigbeeBindings",
+              "line": 106,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "ZigbeeBindings"
+            },
+            {
+              "evidence": "unschedule()",
+              "line": 132,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "// Preferences for capability.RelaySwitch",
+              "line": 141,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "RelaySwitch"
+            },
+            {
+              "evidence": "cmds += zigbee.writeAttribute(0x0006, 0x4003, 0x30, powerOnBehavior == 'TURN_POWER_OFF' ? 0x00 : (powerOnBehavior == 'TURN_POWER_ON' ? 0x01 : 0xFF))",
+              "line": 147,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.writeAttribute(0x0006, 0x0001, 0x21, Integer.parseInt(pulseDuration), [mfgCode:'0x128B', destEndpoint:0x01])",
+              "line": 154,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "// Preferences for capability.HealthCheck",
+              "line": 156,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "HealthCheck"
+            },
+            {
+              "evidence": "// Preferences for capability.ZigbeeGroups",
+              "line": 159,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "ZigbeeGroups"
+            },
+            {
+              "evidence": "// Helpers for capability.HealthCheck",
+              "line": 188,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "HealthCheck"
+            },
+            {
+              "evidence": "// capability.Configuration",
+              "line": 199,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "Configuration"
+            },
+            {
+              "evidence": "// Configuration for capability.RelaySwitch",
+              "line": 217,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "RelaySwitch"
+            },
+            {
+              "evidence": "// Configuration for capability.PushableButton",
+              "line": 221,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "PushableButton"
+            },
+            {
+              "evidence": "// Configuration for capability.HealthCheck",
+              "line": 225,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "HealthCheck"
+            },
+            {
+              "evidence": "// Configuration for capability.PowerSource",
+              "line": 229,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "PowerSource"
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0x0000, 0x0007) // PowerSource",
+              "line": 231,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0x0000, [0x0001, 0x0003, 0x0004, 0x4000]) // ApplicationVersion, HWVersion, ManufacturerName, SWBuildID",
+              "line": 234,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0x0000, [0x0005]) // ModelIdentifier",
+              "line": 235,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "// capability.Refresh",
+              "line": 247,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "Refresh"
+            },
+            {
+              "evidence": "// Refresh for capability.RelaySwitch",
+              "line": 253,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "RelaySwitch"
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0x0006, 0x0000) // OnOff",
+              "line": 254,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0x0006, 0x4003) // PowerOnBehavior",
+              "line": 255,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0x0006, 0x0001, [mfgCode: '0x128B']) // TransitionTime",
+              "line": 256,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0x0007, 0x0000) // SwitchType",
+              "line": 257,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "// Refresh for capability.ZigbeeGroups",
+              "line": 259,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "ZigbeeGroups"
+            },
+            {
+              "evidence": "// Implementation for capability.RelaySwitch",
+              "line": 264,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "RelaySwitch"
+            },
+            {
+              "evidence": "// Implementation for capability.PushableButton",
+              "line": 285,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "PushableButton"
+            },
+            {
+              "evidence": "// Implementation for capability.HealthCheck",
+              "line": 296,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "HealthCheck"
+            },
+            {
+              "evidence": "utils_sendZigbeeCommands(zigbee.readAttribute(0x0000, 0x0000))",
+              "line": 299,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "// Implementation for capability.FirmwareUpdate",
+              "line": 322,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "FirmwareUpdate"
+            },
+            {
+              "evidence": "utils_sendZigbeeCommands zigbee.updateFirmware()",
+              "line": 325,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "msg += zigbee.parseDescriptionAsMap description",
+              "line": 343,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "// Parse for capability.HealthCheck",
+              "line": 353,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "HealthCheck"
+            },
+            {
+              "evidence": "// ===== Events for capability.RelaySwitch =====",
+              "line": 364,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "RelaySwitch"
+            },
+            {
+              "evidence": "// ===== Events for capability.HealthCheck =====",
+              "line": 418,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "HealthCheck"
+            },
+            {
+              "evidence": "// ===== Configuration for capability.PowerSource =====",
+              "line": 424,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "PowerSource"
+            },
+            {
+              "evidence": "// ===== Events for capability.ZigbeeGroups =====",
+              "line": 443,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "ZigbeeGroups"
+            }
+          ],
+          "sourceBytes": 30619,
+          "sourceFetched": true,
+          "sourceSha256": "aa66ed262fdc4b1c6977b54d54ea9e793344563e378ded9a3f1c844556d32965",
+          "sourceUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/nodon-drivers/NodOn_SIN-4-1-20.groovy"
+        },
+        {
+          "definitionLine": 43,
+          "definitionName": "NodOn Relay Switch with Metering (SIN-4-1-21)",
+          "definitionNamespace": "dandanache",
+          "manifestName": "NodOn Relay Switch with Metering (SIN-4-1-21)",
+          "manifestNamespace": "dandanache",
+          "observations": [
+            {
+              "evidence": "* @see https://codeberg.org/dan-danache/hubitat/src/branch/main/nodon-drivers",
+              "line": 4,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "codeberg.org",
+                "scheme": "https",
+                "url": "https://codeberg.org/dan-danache/hubitat/src/branch/main/nodon-drivers"
+              }
+            },
+            {
+              "evidence": "import com.hubitat.zigbee.DataType",
+              "line": 9,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "// Fields for capability.PushableButton",
+              "line": 24,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "PushableButton"
+            },
+            {
+              "evidence": "// Fields for capability.HealthCheck",
+              "line": 29,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "HealthCheck"
+            },
+            {
+              "evidence": "// Fields for capability.ZigbeeGroups",
+              "line": 37,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "ZigbeeGroups"
+            },
+            {
+              "evidence": "definition(name:DRIVER_NAME, namespace:'dandanache', author:'Dan Danache', importUrl:'https://codeberg.org/dan-danache/hubitat/raw/branch/main/nodon-drivers/NodOn_SIN-4-1-21.groovy') {",
+              "line": 43,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "codeberg.org",
+                "scheme": "https",
+                "url": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/nodon-drivers/NodOn_SIN-4-1-21.groovy"
+              }
+            },
+            {
+              "evidence": "// Attributes for capability.HealthCheck",
+              "line": 60,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "HealthCheck"
+            },
+            {
+              "evidence": "// Commands for capability.RelaySwitch",
+              "line": 64,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "RelaySwitch"
+            },
+            {
+              "evidence": "// Commands for capability.FirmwareUpdate",
+              "line": 68,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "FirmwareUpdate"
+            },
+            {
+              "evidence": "<div style=\"min-height:55px; background:transparent url('https://codeberg.org/dan-danache/hubitat/raw/branch/main/nodon-drivers/img/NodOn_SIN-4-1-21.webp') no-repeat left center;background-size:auto 55px;padding-left:60px\">",
+              "line": 75,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "codeberg.org",
+                "scheme": "https",
+                "url": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/nodon-drivers/img/NodOn_SIN-4-1-21.webp"
+              }
+            },
+            {
+              "evidence": "• <a href=\"https://codeberg.org/dan-danache/hubitat/src/branch/main/nodon-drivers#nodon-relay-switch-with-metering-sin-4-1-21\" target=\"_blank\">device details</a><br>",
+              "line": 78,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "codeberg.org",
+                "scheme": "https",
+                "url": "https://codeberg.org/dan-danache/hubitat/src/branch/main/nodon-drivers#nodon-relay-switch-with-metering-sin-4-1-21"
+              }
+            },
+            {
+              "evidence": "• <a href=\"https://community.hubitat.com/t/release-nodon-zigbee-drivers/141365\" target=\"_blank\">community page</a><br>",
+              "line": 79,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "community.hubitat.com",
+                "scheme": "https",
+                "url": "https://community.hubitat.com/t/release-nodon-zigbee-drivers/141365"
+              }
+            },
+            {
+              "evidence": "// Inputs for capability.RelaySwitch",
+              "line": 92,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "RelaySwitch"
+            },
+            {
+              "evidence": "// Inputs for capability.EnergyMeter",
+              "line": 108,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "EnergyMeter"
+            },
+            {
+              "evidence": "// Inputs for capability.ZigbeeBindings",
+              "line": 134,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "ZigbeeBindings"
+            },
+            {
+              "evidence": "unschedule()",
+              "line": 160,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "// Preferences for capability.RelaySwitch",
+              "line": 169,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "RelaySwitch"
+            },
+            {
+              "evidence": "cmds += zigbee.writeAttribute(0x0006, 0x4003, 0x30, powerOnBehavior == 'TURN_POWER_OFF' ? 0x00 : (powerOnBehavior == 'TURN_POWER_ON' ? 0x01 : 0xFF))",
+              "line": 175,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.writeAttribute(0x0006, 0x0001, 0x21, Integer.parseInt(pulseDuration), [mfgCode:'0x128B', destEndpoint:0x01])",
+              "line": 182,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "// Preferences for capability.EnergyMeter",
+              "line": 184,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "EnergyMeter"
+            },
+            {
+              "evidence": "// Preferences for capability.HealthCheck",
+              "line": 199,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "HealthCheck"
+            },
+            {
+              "evidence": "// Preferences for capability.ZigbeeGroups",
+              "line": 202,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "ZigbeeGroups"
+            },
+            {
+              "evidence": "// Helpers for capability.HealthCheck",
+              "line": 231,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "HealthCheck"
+            },
+            {
+              "evidence": "// capability.Configuration",
+              "line": 242,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "Configuration"
+            },
+            {
+              "evidence": "// Configuration for capability.RelaySwitch",
+              "line": 260,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "RelaySwitch"
+            },
+            {
+              "evidence": "// Configuration for capability.EnergyMeter",
+              "line": 264,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "EnergyMeter"
+            },
+            {
+              "evidence": "// Configuration for capability.PushableButton",
+              "line": 269,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "PushableButton"
+            },
+            {
+              "evidence": "// Configuration for capability.HealthCheck",
+              "line": 273,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "HealthCheck"
+            },
+            {
+              "evidence": "// Configuration for capability.PowerSource",
+              "line": 277,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "PowerSource"
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0x0000, 0x0007) // PowerSource",
+              "line": 279,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0x0000, [0x0001, 0x0003, 0x0004, 0x4000]) // ApplicationVersion, HWVersion, ManufacturerName, SWBuildID",
+              "line": 282,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0x0000, [0x0005]) // ModelIdentifier",
+              "line": 283,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "// capability.Refresh",
+              "line": 295,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "Refresh"
+            },
+            {
+              "evidence": "// Refresh for capability.RelaySwitch",
+              "line": 301,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "RelaySwitch"
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0x0006, 0x0000) // OnOff",
+              "line": 302,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0x0006, 0x4003) // PowerOnBehavior",
+              "line": 303,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0x0006, 0x0001, [mfgCode: '0x128B']) // TransitionTime",
+              "line": 304,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0x0007, 0x0000) // SwitchType",
+              "line": 305,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "// Refresh for capability.EnergyMeter",
+              "line": 307,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "EnergyMeter"
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0x0702, 0x0301) // Multiplier",
+              "line": 308,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0x0702, 0x0302) // Divisor",
+              "line": 309,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0x0702, 0x0000) // EnergySumation",
+              "line": 310,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0x0702, 0x0400) // InstantaneousDemand",
+              "line": 311,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "// Refresh for capability.ZigbeeGroups",
+              "line": 313,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "ZigbeeGroups"
+            },
+            {
+              "evidence": "// Implementation for capability.RelaySwitch",
+              "line": 318,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "RelaySwitch"
+            },
+            {
+              "evidence": "// Implementation for capability.PushableButton",
+              "line": 339,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "PushableButton"
+            },
+            {
+              "evidence": "// Implementation for capability.HealthCheck",
+              "line": 350,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "HealthCheck"
+            },
+            {
+              "evidence": "utils_sendZigbeeCommands(zigbee.readAttribute(0x0000, 0x0000))",
+              "line": 353,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "// Implementation for capability.FirmwareUpdate",
+              "line": 376,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "FirmwareUpdate"
+            },
+            {
+              "evidence": "utils_sendZigbeeCommands zigbee.updateFirmware()",
+              "line": 379,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "msg += zigbee.parseDescriptionAsMap description",
+              "line": 397,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "// Parse for capability.HealthCheck",
+              "line": 407,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "HealthCheck"
+            },
+            {
+              "evidence": "// ===== Events for capability.RelaySwitch =====",
+              "line": 418,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "RelaySwitch"
+            },
+            {
+              "evidence": "// ===== Events for capability.EnergyMeter =====",
+              "line": 472,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "EnergyMeter"
+            },
+            {
+              "evidence": "// ===== Events for capability.HealthCheck =====",
+              "line": 507,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "HealthCheck"
+            },
+            {
+              "evidence": "// ===== Configuration for capability.PowerSource =====",
+              "line": 513,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "PowerSource"
+            },
+            {
+              "evidence": "// ===== Events for capability.ZigbeeGroups =====",
+              "line": 532,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "ZigbeeGroups"
+            }
+          ],
+          "sourceBytes": 35950,
+          "sourceFetched": true,
+          "sourceSha256": "e2a0009e67dd5c4867e0cb2f1a122a91f053e0d7b56df37ee6a19a641413c5b9",
+          "sourceUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/nodon-drivers/NodOn_SIN-4-1-21.groovy"
+        },
+        {
+          "definitionLine": 33,
+          "definitionName": "NodOn Lighting Relay Switch (SIN-4-2-20)",
+          "definitionNamespace": "dandanache",
+          "manifestName": "NodOn Lighting Relay Switch (SIN-4-2-20)",
+          "manifestNamespace": "dandanache",
+          "observations": [
+            {
+              "evidence": "* @see https://codeberg.org/dan-danache/hubitat/src/branch/main/nodon-drivers",
+              "line": 4,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "codeberg.org",
+                "scheme": "https",
+                "url": "https://codeberg.org/dan-danache/hubitat/src/branch/main/nodon-drivers"
+              }
+            },
+            {
+              "evidence": "import com.hubitat.zigbee.DataType",
+              "line": 9,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "// Fields for capability.MultiRelay",
+              "line": 14,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "MultiRelay"
+            },
+            {
+              "evidence": "// Fields for capability.PushableButton",
+              "line": 18,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "PushableButton"
+            },
+            {
+              "evidence": "// Fields for capability.HealthCheck",
+              "line": 24,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "HealthCheck"
+            },
+            {
+              "evidence": "definition(name:DRIVER_NAME, namespace:'dandanache', author:'Dan Danache', importUrl:'https://codeberg.org/dan-danache/hubitat/raw/branch/main/nodon-drivers/NodOn_SIN-4-2-20.groovy') {",
+              "line": 33,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "codeberg.org",
+                "scheme": "https",
+                "url": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/nodon-drivers/NodOn_SIN-4-2-20.groovy"
+              }
+            },
+            {
+              "evidence": "// Attributes for capability.HealthCheck",
+              "line": 43,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "HealthCheck"
+            },
+            {
+              "evidence": "// Commands for capability.FirmwareUpdate",
+              "line": 47,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "FirmwareUpdate"
+            },
+            {
+              "evidence": "<div style=\"min-height:55px; background:transparent url('https://codeberg.org/dan-danache/hubitat/raw/branch/main/nodon-drivers/img/NodOn_SIN-4-2-20.webp') no-repeat left center;background-size:auto 55px;padding-left:60px\">",
+              "line": 54,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "codeberg.org",
+                "scheme": "https",
+                "url": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/nodon-drivers/img/NodOn_SIN-4-2-20.webp"
+              }
+            },
+            {
+              "evidence": "• <a href=\"https://codeberg.org/dan-danache/hubitat/src/branch/main/nodon-drivers#nodon-lighting-relay-switch-sin-4-2-20\" target=\"_blank\">device details</a><br>",
+              "line": 57,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "codeberg.org",
+                "scheme": "https",
+                "url": "https://codeberg.org/dan-danache/hubitat/src/branch/main/nodon-drivers#nodon-lighting-relay-switch-sin-4-2-20"
+              }
+            },
+            {
+              "evidence": "• <a href=\"https://community.hubitat.com/t/release-nodon-zigbee-drivers/141365\" target=\"_blank\">community page</a><br>",
+              "line": 58,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "community.hubitat.com",
+                "scheme": "https",
+                "url": "https://community.hubitat.com/t/release-nodon-zigbee-drivers/141365"
+              }
+            },
+            {
+              "evidence": "unschedule()",
+              "line": 87,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "// Preferences for capability.HealthCheck",
+              "line": 96,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "HealthCheck"
+            },
+            {
+              "evidence": "// Helpers for capability.HealthCheck",
+              "line": 114,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "HealthCheck"
+            },
+            {
+              "evidence": "// capability.Configuration",
+              "line": 125,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "Configuration"
+            },
+            {
+              "evidence": "// Configuration for capability.MultiRelay",
+              "line": 143,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "MultiRelay"
+            },
+            {
+              "evidence": "// Configuration for capability.PushableButton",
+              "line": 150,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "PushableButton"
+            },
+            {
+              "evidence": "// Configuration for capability.HealthCheck",
+              "line": 154,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "HealthCheck"
+            },
+            {
+              "evidence": "// Configuration for capability.PowerSource",
+              "line": 158,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "PowerSource"
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0x0000, 0x0007) // PowerSource",
+              "line": 160,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0x0000, [0x0001, 0x0003, 0x0004, 0x4000]) // ApplicationVersion, HWVersion, ManufacturerName, SWBuildID",
+              "line": 163,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0x0000, [0x0005]) // ModelIdentifier",
+              "line": 164,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "// capability.Refresh",
+              "line": 176,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "Refresh"
+            },
+            {
+              "evidence": "// Refresh for capability.MultiRelay",
+              "line": 182,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "MultiRelay"
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0x0006, 0x0000, [destEndpoint:0x01]) // OnOff (ep 0x01)",
+              "line": 183,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0x0006, 0x0000, [destEndpoint:0x02]) // OnOff (ep 0x02)",
+              "line": 184,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "// Implementation for capability.MultiRelay",
+              "line": 188,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "MultiRelay"
+            },
+            {
+              "evidence": "return childDevice ?: addChildDevice('dandanache', 'NodOn Component Relay Switch', \"${device.deviceNetworkId}-${relayNumber}\", [name:\"Component Relay Switch\", label:\"Relay #${relayNumber}\", isComponent:true])",
+              "line": 191,
+              "type": "CHILD_DEVICE_CREATE",
+              "value": true
+            },
+            {
+              "evidence": "utils_sendZigbeeCommands(zigbee.writeAttribute(",
+              "line": 235,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "// Implementation for capability.PushableButton",
+              "line": 240,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "PushableButton"
+            },
+            {
+              "evidence": "// Implementation for capability.HealthCheck",
+              "line": 251,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "HealthCheck"
+            },
+            {
+              "evidence": "utils_sendZigbeeCommands(zigbee.readAttribute(0x0000, 0x0000))",
+              "line": 254,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "// Implementation for capability.FirmwareUpdate",
+              "line": 277,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "FirmwareUpdate"
+            },
+            {
+              "evidence": "utils_sendZigbeeCommands zigbee.updateFirmware()",
+              "line": 280,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "msg += zigbee.parseDescriptionAsMap description",
+              "line": 298,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "// Parse for capability.HealthCheck",
+              "line": 308,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "HealthCheck"
+            },
+            {
+              "evidence": "// ===== Events for capability.MultiRelay =====",
+              "line": 319,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "MultiRelay"
+            },
+            {
+              "evidence": "// ===== Events for capability.HealthCheck =====",
+              "line": 356,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "HealthCheck"
+            },
+            {
+              "evidence": "// ===== Configuration for capability.PowerSource =====",
+              "line": 362,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "PowerSource"
+            }
+          ],
+          "sourceBytes": 25443,
+          "sourceFetched": true,
+          "sourceSha256": "86f7a527b38484f6403a8aa624d1c5b3c31b476f09dca9c468c583c7f39d7b40",
+          "sourceUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/nodon-drivers/NodOn_SIN-4-2-20.groovy"
+        },
+        {
+          "definitionLine": 33,
+          "definitionName": "NodOn Pilot Wire Heating Module (SIN-4-FP-21)",
+          "definitionNamespace": "dandanache",
+          "manifestName": "NodOn Pilot Wire Heating Module (SIN-4-FP-21)",
+          "manifestNamespace": "dandanache",
+          "observations": [
+            {
+              "evidence": "* @see https://codeberg.org/dan-danache/hubitat/src/branch/main/nodon-drivers",
+              "line": 4,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "codeberg.org",
+                "scheme": "https",
+                "url": "https://codeberg.org/dan-danache/hubitat/src/branch/main/nodon-drivers"
+              }
+            },
+            {
+              "evidence": "import com.hubitat.zigbee.DataType",
+              "line": 9,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "// Fields for capability.HealthCheck",
+              "line": 24,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "HealthCheck"
+            },
+            {
+              "evidence": "definition(name:DRIVER_NAME, namespace:'dandanache', author:'Dan Danache', importUrl:'https://codeberg.org/dan-danache/hubitat/raw/branch/main/nodon-drivers/NodOn_SIN-4-FP-21.groovy') {",
+              "line": 33,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "codeberg.org",
+                "scheme": "https",
+                "url": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/nodon-drivers/NodOn_SIN-4-FP-21.groovy"
+              }
+            },
+            {
+              "evidence": "// Attributes for capability.PilotWire",
+              "line": 44,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "PilotWire"
+            },
+            {
+              "evidence": "// Attributes for capability.HealthCheck",
+              "line": 47,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "HealthCheck"
+            },
+            {
+              "evidence": "// Commands for capability.PilotWire",
+              "line": 51,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "PilotWire"
+            },
+            {
+              "evidence": "// Commands for capability.FirmwareUpdate",
+              "line": 59,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "FirmwareUpdate"
+            },
+            {
+              "evidence": "<div style=\"min-height:55px; background:transparent url('https://codeberg.org/dan-danache/hubitat/raw/branch/main/nodon-drivers/img/NodOn_SIN-4-FP-21.webp') no-repeat left center;background-size:auto 55px;padding-left:60px\">",
+              "line": 66,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "codeberg.org",
+                "scheme": "https",
+                "url": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/nodon-drivers/img/NodOn_SIN-4-FP-21.webp"
+              }
+            },
+            {
+              "evidence": "• <a href=\"https://codeberg.org/dan-danache/hubitat/src/branch/main/nodon-drivers#nodon-pilot-wire-heating-module-sin-4-fp-21\" target=\"_blank\">device details</a><br>",
+              "line": 69,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "codeberg.org",
+                "scheme": "https",
+                "url": "https://codeberg.org/dan-danache/hubitat/src/branch/main/nodon-drivers#nodon-pilot-wire-heating-module-sin-4-fp-21"
+              }
+            },
+            {
+              "evidence": "• <a href=\"https://community.hubitat.com/t/release-nodon-zigbee-drivers/141365\" target=\"_blank\">community page</a><br>",
+              "line": 70,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "community.hubitat.com",
+                "scheme": "https",
+                "url": "https://community.hubitat.com/t/release-nodon-zigbee-drivers/141365"
+              }
+            },
+            {
+              "evidence": "// Inputs for capability.EnergyMeter",
+              "line": 83,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "EnergyMeter"
+            },
+            {
+              "evidence": "unschedule()",
+              "line": 125,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "// Preferences for capability.EnergyMeter",
+              "line": 134,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "EnergyMeter"
+            },
+            {
+              "evidence": "// Preferences for capability.HealthCheck",
+              "line": 149,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "HealthCheck"
+            },
+            {
+              "evidence": "// Helpers for capability.HealthCheck",
+              "line": 167,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "HealthCheck"
+            },
+            {
+              "evidence": "// capability.Configuration",
+              "line": 178,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "Configuration"
+            },
+            {
+              "evidence": "// Configuration for capability.PilotWire",
+              "line": 196,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "PilotWire"
+            },
+            {
+              "evidence": "// Configuration for capability.EnergyMeter",
+              "line": 200,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "EnergyMeter"
+            },
+            {
+              "evidence": "// Configuration for capability.HealthCheck",
+              "line": 205,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "HealthCheck"
+            },
+            {
+              "evidence": "// Configuration for capability.PowerSource",
+              "line": 209,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "PowerSource"
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0x0000, 0x0007) // PowerSource",
+              "line": 211,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0x0000, [0x0001, 0x0003, 0x0004, 0x4000]) // ApplicationVersion, HWVersion, ManufacturerName, SWBuildID",
+              "line": 214,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0x0000, [0x0005]) // ModelIdentifier",
+              "line": 215,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "// capability.Refresh",
+              "line": 227,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "Refresh"
+            },
+            {
+              "evidence": "// Refresh for capability.PilotWire",
+              "line": 233,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "PilotWire"
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0xFC00, 0x0000, [mfgCode: '0x128B']) // PilotWireMode",
+              "line": 234,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "// Refresh for capability.EnergyMeter",
+              "line": 236,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "EnergyMeter"
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0x0702, 0x0301) // Multiplier",
+              "line": 237,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0x0702, 0x0302) // Divisor",
+              "line": 238,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0x0702, 0x0000) // EnergySumation",
+              "line": 239,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0x0702, 0x0400) // InstantaneousDemand",
+              "line": 240,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "// Implementation for capability.PilotWire",
+              "line": 244,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "PilotWire"
+            },
+            {
+              "evidence": "// Implementation for capability.HealthCheck",
+              "line": 270,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "HealthCheck"
+            },
+            {
+              "evidence": "utils_sendZigbeeCommands(zigbee.readAttribute(0x0000, 0x0000))",
+              "line": 273,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "// Implementation for capability.FirmwareUpdate",
+              "line": 296,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "FirmwareUpdate"
+            },
+            {
+              "evidence": "utils_sendZigbeeCommands zigbee.updateFirmware()",
+              "line": 299,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "msg += zigbee.parseDescriptionAsMap description",
+              "line": 317,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "// Parse for capability.HealthCheck",
+              "line": 327,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "HealthCheck"
+            },
+            {
+              "evidence": "// ===== Events for capability.PilotWire =====",
+              "line": 338,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "PilotWire"
+            },
+            {
+              "evidence": "// ===== Events for capability.EnergyMeter =====",
+              "line": 353,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "EnergyMeter"
+            },
+            {
+              "evidence": "// ===== Events for capability.HealthCheck =====",
+              "line": 388,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "HealthCheck"
+            },
+            {
+              "evidence": "// ===== Configuration for capability.PowerSource =====",
+              "line": 394,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "PowerSource"
+            }
+          ],
+          "sourceBytes": 27043,
+          "sourceFetched": true,
+          "sourceSha256": "1b7901b6d093a8f3d6c08dfccc20a385c15de67c8d9fff1ec00c6504637f29c4",
+          "sourceUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/nodon-drivers/NodOn_SIN-4-FP-21.groovy"
+        },
+        {
+          "definitionLine": 32,
+          "definitionName": "NodOn Roller Shutter Relay Switch (SIN-4-RS-20)",
+          "definitionNamespace": "dandanache",
+          "manifestName": "NodOn Roller Shutter Relay Switch (SIN-4-RS-20)",
+          "manifestNamespace": "dandanache",
+          "observations": [
+            {
+              "evidence": "* @see https://codeberg.org/dan-danache/hubitat/src/branch/main/nodon-drivers",
+              "line": 4,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "codeberg.org",
+                "scheme": "https",
+                "url": "https://codeberg.org/dan-danache/hubitat/src/branch/main/nodon-drivers"
+              }
+            },
+            {
+              "evidence": "import com.hubitat.zigbee.DataType",
+              "line": 9,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "// Fields for capability.WindowShade",
+              "line": 14,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "WindowShade"
+            },
+            {
+              "evidence": "// Fields for capability.PushableButton",
+              "line": 17,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "PushableButton"
+            },
+            {
+              "evidence": "// Fields for capability.HealthCheck",
+              "line": 23,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "HealthCheck"
+            },
+            {
+              "evidence": "definition(name:DRIVER_NAME, namespace:'dandanache', author:'Dan Danache', importUrl:'https://codeberg.org/dan-danache/hubitat/raw/branch/main/nodon-drivers/NodOn_SIN-4-RS-20.groovy') {",
+              "line": 32,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "codeberg.org",
+                "scheme": "https",
+                "url": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/nodon-drivers/NodOn_SIN-4-RS-20.groovy"
+              }
+            },
+            {
+              "evidence": "// Attributes for capability.WindowShade",
+              "line": 43,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "WindowShade"
+            },
+            {
+              "evidence": "// Attributes for capability.HealthCheck",
+              "line": 45,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "HealthCheck"
+            },
+            {
+              "evidence": "// Commands for capability.FirmwareUpdate",
+              "line": 49,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "FirmwareUpdate"
+            },
+            {
+              "evidence": "<div style=\"min-height:55px; background:transparent url('https://codeberg.org/dan-danache/hubitat/raw/branch/main/nodon-drivers/img/NodOn_SIN-4-RS-20.webp') no-repeat left center;background-size:auto 55px;padding-left:60px\">",
+              "line": 56,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "codeberg.org",
+                "scheme": "https",
+                "url": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/nodon-drivers/img/NodOn_SIN-4-RS-20.webp"
+              }
+            },
+            {
+              "evidence": "• <a href=\"https://codeberg.org/dan-danache/hubitat/src/branch/main/nodon-drivers#nodon-roller-shutter-relay-switch-sin-4-rs-20\" target=\"_blank\">device details</a><br>",
+              "line": 59,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "codeberg.org",
+                "scheme": "https",
+                "url": "https://codeberg.org/dan-danache/hubitat/src/branch/main/nodon-drivers#nodon-roller-shutter-relay-switch-sin-4-rs-20"
+              }
+            },
+            {
+              "evidence": "• <a href=\"https://community.hubitat.com/t/release-nodon-zigbee-drivers/141365\" target=\"_blank\">community page</a><br>",
+              "line": 60,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "community.hubitat.com",
+                "scheme": "https",
+                "url": "https://community.hubitat.com/t/release-nodon-zigbee-drivers/141365"
+              }
+            },
+            {
+              "evidence": "// Inputs for capability.WindowShade",
+              "line": 73,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "WindowShade"
+            },
+            {
+              "evidence": "unschedule()",
+              "line": 105,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "// Preferences for capability.WindowShade",
+              "line": 114,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "WindowShade"
+            },
+            {
+              "evidence": "cmds += zigbee.writeAttribute(0x0102, 0x0001, DataType.UINT16, openTime, [mfgCode:'0x128B'])",
+              "line": 121,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.writeAttribute(0x0102, 0x0002, DataType.UINT16, closeTime, [mfgCode:'0x128B'])",
+              "line": 129,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "// Preferences for capability.HealthCheck",
+              "line": 131,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "HealthCheck"
+            },
+            {
+              "evidence": "// Helpers for capability.HealthCheck",
+              "line": 149,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "HealthCheck"
+            },
+            {
+              "evidence": "// capability.Configuration",
+              "line": 160,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "Configuration"
+            },
+            {
+              "evidence": "// Configuration for capability.WindowShade",
+              "line": 178,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "WindowShade"
+            },
+            {
+              "evidence": "// Configuration for capability.PushableButton",
+              "line": 187,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "PushableButton"
+            },
+            {
+              "evidence": "// Configuration for capability.HealthCheck",
+              "line": 191,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "HealthCheck"
+            },
+            {
+              "evidence": "// Configuration for capability.PowerSource",
+              "line": 195,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "PowerSource"
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0x0000, 0x0007) // PowerSource",
+              "line": 197,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0x0000, [0x0001, 0x0003, 0x0004, 0x4000]) // ApplicationVersion, HWVersion, ManufacturerName, SWBuildID",
+              "line": 200,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0x0000, [0x0005]) // ModelIdentifier",
+              "line": 201,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "// capability.Refresh",
+              "line": 213,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "Refresh"
+            },
+            {
+              "evidence": "// Refresh for capability.WindowShade",
+              "line": 219,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "WindowShade"
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0x0102, 0x0008) // CurrentPositionLiftPercentage",
+              "line": 220,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0x0102, 0x0001, [mfgCode: '0x128B']) // OpenRunTime",
+              "line": 221,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0x0102, 0x0002, [mfgCode: '0x128B']) // CloseRunTime",
+              "line": 222,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "// Implementation for capability.WindowShade",
+              "line": 226,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "WindowShade"
+            },
+            {
+              "evidence": "// Implementation for capability.PushableButton",
+              "line": 249,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "PushableButton"
+            },
+            {
+              "evidence": "// Implementation for capability.HealthCheck",
+              "line": 260,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "HealthCheck"
+            },
+            {
+              "evidence": "utils_sendZigbeeCommands(zigbee.readAttribute(0x0000, 0x0000))",
+              "line": 263,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "// Implementation for capability.FirmwareUpdate",
+              "line": 286,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "FirmwareUpdate"
+            },
+            {
+              "evidence": "utils_sendZigbeeCommands zigbee.updateFirmware()",
+              "line": 289,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "msg += zigbee.parseDescriptionAsMap description",
+              "line": 307,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "// Parse for capability.HealthCheck",
+              "line": 317,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "HealthCheck"
+            },
+            {
+              "evidence": "// ===== Events for capability.WindowShade =====",
+              "line": 328,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "WindowShade"
+            },
+            {
+              "evidence": "// ===== Events for capability.HealthCheck =====",
+              "line": 386,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "HealthCheck"
+            },
+            {
+              "evidence": "// ===== Configuration for capability.PowerSource =====",
+              "line": 392,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "PowerSource"
+            }
+          ],
+          "sourceBytes": 27571,
+          "sourceFetched": true,
+          "sourceSha256": "3549cad89afc6a99fb57dfb02a92400d70ac0ea7ade473cf7665deee652c6921",
+          "sourceUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/nodon-drivers/NodOn_SIN-4-RS-20.groovy"
+        }
+      ],
+      "manifestFetched": true,
       "manifestUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/nodon-drivers/packageManifest.json",
       "packageId": "8a5cfb88-1fda-4082-978f-fcaa1e680741",
       "packageName": "Hubitat drivers for NodOn smart devices.",
@@ -39538,7 +41134,7 @@
       "tags": [
         "Tools & Utilities"
       ],
-      "version": null
+      "version": "1.2.0"
     },
     {
       "apps": [],
@@ -45996,16 +47592,344 @@
           "sourceUrl": "https://codeberg.org/dan-danache/hubitat/raw/tag/ikea-zigbee-drivers_5.8.1/ikea-zigbee-drivers/Ikea_E1810.groovy"
         },
         {
-          "definitionLine": null,
-          "definitionName": null,
-          "definitionNamespace": null,
+          "definitionLine": 28,
+          "definitionName": "IKEA Tradfri Shortcut Button (E1812)",
+          "definitionNamespace": "dandanache",
           "manifestName": "IKEA Tradfri Shortcut Button (E1812)",
           "manifestNamespace": "dandanache",
-          "observations": [],
-          "sourceBytes": null,
-          "sourceError": "The read operation timed out",
-          "sourceFetched": false,
-          "sourceSha256": null,
+          "observations": [
+            {
+              "evidence": "* @see https://codeberg.org/dan-danache/hubitat/src/branch/main/ikea-zigbee-drivers",
+              "line": 4,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "codeberg.org",
+                "scheme": "https",
+                "url": "https://codeberg.org/dan-danache/hubitat/src/branch/main/ikea-zigbee-drivers"
+              }
+            },
+            {
+              "evidence": "import com.hubitat.zigbee.DataType",
+              "line": 9,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "// Fields for capability.HealthCheck",
+              "line": 14,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "HealthCheck"
+            },
+            {
+              "evidence": "// Fields for capability.PushableButton",
+              "line": 22,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "PushableButton"
+            },
+            {
+              "evidence": "definition(name:DRIVER_NAME, namespace:'dandanache', author:'Dan Danache', importUrl:'https://codeberg.org/dan-danache/hubitat/raw/branch/main/ikea-zigbee-drivers/Ikea_E1812.groovy') {",
+              "line": 28,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "codeberg.org",
+                "scheme": "https",
+                "url": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/ikea-zigbee-drivers/Ikea_E1812.groovy"
+              }
+            },
+            {
+              "evidence": "// Attributes for capability.Battery",
+              "line": 42,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "Battery"
+            },
+            {
+              "evidence": "// Attributes for capability.HealthCheck",
+              "line": 45,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "HealthCheck"
+            },
+            {
+              "evidence": "// Commands for capability.FirmwareUpdate",
+              "line": 52,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "FirmwareUpdate"
+            },
+            {
+              "evidence": "<div style=\"min-height:55px; background:transparent url('https://codeberg.org/dan-danache/hubitat/media/branch/main/ikea-zigbee-drivers/img/Ikea_E1812.webp') no-repeat left center;background-size:auto 55px;padding-left:60px\">",
+              "line": 59,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "codeberg.org",
+                "scheme": "https",
+                "url": "https://codeberg.org/dan-danache/hubitat/media/branch/main/ikea-zigbee-drivers/img/Ikea_E1812.webp"
+              }
+            },
+            {
+              "evidence": "• <a href=\"https://codeberg.org/dan-danache/hubitat/src/branch/main/ikea-zigbee-drivers#tradfri-shortcut-button-e1812\" target=\"_blank\">device details</a><br>",
+              "line": 62,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "codeberg.org",
+                "scheme": "https",
+                "url": "https://codeberg.org/dan-danache/hubitat/src/branch/main/ikea-zigbee-drivers#tradfri-shortcut-button-e1812"
+              }
+            },
+            {
+              "evidence": "• <a href=\"https://community.hubitat.com/t/release-ikea-zigbee-drivers/123853\" target=\"_blank\">community page</a><br>",
+              "line": 63,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "community.hubitat.com",
+                "scheme": "https",
+                "url": "https://community.hubitat.com/t/release-ikea-zigbee-drivers/123853"
+              }
+            },
+            {
+              "evidence": "// Inputs for capability.ZigbeeBindings",
+              "line": 75,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "ZigbeeBindings"
+            },
+            {
+              "evidence": "unschedule()",
+              "line": 101,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "// Preferences for capability.HealthCheck",
+              "line": 110,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "HealthCheck"
+            },
+            {
+              "evidence": "// Preferences for capability.ZigbeeBindings",
+              "line": 113,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "ZigbeeBindings"
+            },
+            {
+              "evidence": "// Helpers for capability.HealthCheck",
+              "line": 142,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "HealthCheck"
+            },
+            {
+              "evidence": "// capability.Configuration",
+              "line": 153,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "Configuration"
+            },
+            {
+              "evidence": "runIn(cmds.findAll { !it.startsWith('delay') }.size() + 1, 'configureApply')",
+              "line": 178,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "// Configuration for capability.Battery",
+              "line": 191,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "Battery"
+            },
+            {
+              "evidence": "// Configuration for capability.HealthCheck",
+              "line": 195,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "HealthCheck"
+            },
+            {
+              "evidence": "// Configuration for capability.PowerSource",
+              "line": 199,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "PowerSource"
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0x0000, 0x0007) // PowerSource",
+              "line": 201,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "// Configuration for capability.PushableButton",
+              "line": 203,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "PushableButton"
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0x0000, [0x0001, 0x0003, 0x0004, 0x4000]) // ApplicationVersion, HWVersion, ManufacturerName, SWBuildID",
+              "line": 208,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0x0000, [0x0005]) // ModelIdentifier",
+              "line": 209,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0x0000, [0x000A]) // ProductCode",
+              "line": 210,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "// capability.Refresh",
+              "line": 226,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "Refresh"
+            },
+            {
+              "evidence": "// Refresh for capability.Battery",
+              "line": 236,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "Battery"
+            },
+            {
+              "evidence": "cmds += zigbee.readAttribute(0x0001, 0x0021) // BatteryPercentage",
+              "line": 237,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "// Refresh for capability.ZigbeeBindings",
+              "line": 239,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "ZigbeeBindings"
+            },
+            {
+              "evidence": "// Implementation for capability.DoubleTapableButton",
+              "line": 247,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "DoubleTapableButton"
+            },
+            {
+              "evidence": "// Implementation for capability.HealthCheck",
+              "line": 258,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "HealthCheck"
+            },
+            {
+              "evidence": "utils_sendZigbeeCommands(zigbee.readAttribute(0x0000, 0x0000))",
+              "line": 261,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "// Implementation for capability.HoldableButton",
+              "line": 284,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "HoldableButton"
+            },
+            {
+              "evidence": "// Implementation for capability.PushableButton",
+              "line": 295,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "PushableButton"
+            },
+            {
+              "evidence": "// Implementation for capability.ReleasableButton",
+              "line": 306,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "ReleasableButton"
+            },
+            {
+              "evidence": "// Implementation for capability.ZigbeeBindings",
+              "line": 317,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "ZigbeeBindings"
+            },
+            {
+              "evidence": "List<Integer> switchDeviceIds = httpGet([uri:'http://127.0.0.1:8080/device/listJson?capability=capability.switch']) { it.data*.id }",
+              "line": 320,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "switch"
+            },
+            {
+              "evidence": "List<Integer> switchDeviceIds = httpGet([uri:'http://127.0.0.1:8080/device/listJson?capability=capability.switch']) { it.data*.id }",
+              "line": 320,
+              "type": "HTTP_CALL",
+              "value": "httpGet"
+            },
+            {
+              "evidence": "List<Integer> switchDeviceIds = httpGet([uri:'http://127.0.0.1:8080/device/listJson?capability=capability.switch']) { it.data*.id }",
+              "line": 320,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "127.0.0.1",
+                "scheme": "http",
+                "url": "http://127.0.0.1:8080/device/listJson?capability=capability.switch"
+              }
+            },
+            {
+              "evidence": "httpGet([uri:'http://127.0.0.1:8080/hub/zigbeeDetails/json']) { response ->",
+              "line": 321,
+              "type": "HTTP_CALL",
+              "value": "httpGet"
+            },
+            {
+              "evidence": "httpGet([uri:'http://127.0.0.1:8080/hub/zigbeeDetails/json']) { response ->",
+              "line": 321,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "127.0.0.1",
+                "scheme": "http",
+                "url": "http://127.0.0.1:8080/hub/zigbeeDetails/json"
+              }
+            },
+            {
+              "evidence": "// Implementation for capability.FirmwareUpdate",
+              "line": 333,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "FirmwareUpdate"
+            },
+            {
+              "evidence": "utils_sendZigbeeCommands zigbee.updateFirmware()",
+              "line": 339,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "msg += zigbee.parseDescriptionAsMap description",
+              "line": 360,
+              "type": "ZIGBEE_API_REFERENCE",
+              "value": true
+            },
+            {
+              "evidence": "// Parse for capability.HealthCheck",
+              "line": 369,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "HealthCheck"
+            },
+            {
+              "evidence": "// ===== Events for capability.Battery =====",
+              "line": 406,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "Battery"
+            },
+            {
+              "evidence": "// ===== Events for capability.HealthCheck =====",
+              "line": 441,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "HealthCheck"
+            },
+            {
+              "evidence": "// ===== Configuration for capability.PowerSource =====",
+              "line": 447,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "PowerSource"
+            },
+            {
+              "evidence": "// ===== Events for capability.ZigbeeBindings =====",
+              "line": 466,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "ZigbeeBindings"
+            }
+          ],
+          "sourceBytes": 33664,
+          "sourceFetched": true,
+          "sourceSha256": "faaef0d233bf360d8ae08ab3c9bfa2e76a7095b0a206fa0fd2d592c1d819529d",
           "sourceUrl": "https://codeberg.org/dan-danache/hubitat/raw/tag/ikea-zigbee-drivers_5.8.1/ikea-zigbee-drivers/Ikea_E1812.groovy"
         },
         {
@@ -47556,15 +49480,136 @@
       "version": "1.8.3"
     },
     {
-      "apps": [],
-      "author": null,
+      "apps": [
+        {
+          "definitionLine": 1,
+          "definitionName": "Lumos 1.1.0",
+          "definitionNamespace": "dandanache",
+          "manifestName": "Lumos",
+          "manifestNamespace": "dandanache",
+          "observations": [
+            {
+              "evidence": "documentationLink: 'https://community.hubitat.com/t/zigbee-visual-render-for-getchildandrouteinfo/119074',",
+              "line": 6,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "community.hubitat.com",
+                "scheme": "https",
+                "url": "https://community.hubitat.com/t/zigbee-visual-render-for-getchildandrouteinfo/119074"
+              }
+            },
+            {
+              "evidence": "importUrl: 'https://raw.githubusercontent.com/dan-danache/hubitat/lumos-app_1.0.0/lumos-app/lumos.groovy',",
+              "line": 7,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "raw.githubusercontent.com",
+                "scheme": "https",
+                "url": "https://raw.githubusercontent.com/dan-danache/hubitat/lumos-app_1.0.0/lumos-app/lumos.groovy"
+              }
+            }
+          ],
+          "sourceBytes": 824,
+          "sourceFetched": true,
+          "sourceSha256": "c9682828bf6d8bca5a7d5869404e3ef0e285166214ab721c99204b1aeb5ec9e2",
+          "sourceUrl": "https://codeberg.org/dan-danache/hubitat/raw/tag/lumos-app_1.1.0/lumos-app/lumos.groovy"
+        },
+        {
+          "definitionLine": 3,
+          "definitionName": "Lumos Automation 1.1.0",
+          "definitionNamespace": "dandanache",
+          "manifestName": "Lumos Automation",
+          "manifestNamespace": "dandanache",
+          "observations": [
+            {
+              "evidence": "documentationLink: 'https://community.hubitat.com/t/zigbee-visual-render-for-getchildandrouteinfo/119074',",
+              "line": 8,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "community.hubitat.com",
+                "scheme": "https",
+                "url": "https://community.hubitat.com/t/zigbee-visual-render-for-getchildandrouteinfo/119074"
+              }
+            },
+            {
+              "evidence": "importUrl: 'https://raw.githubusercontent.com/dan-danache/hubitat/lumos-app_1.0.0/lumos-app/lumos-automation.groovy',",
+              "line": 9,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "raw.githubusercontent.com",
+                "scheme": "https",
+                "url": "https://raw.githubusercontent.com/dan-danache/hubitat/lumos-app_1.0.0/lumos-app/lumos-automation.groovy"
+              }
+            },
+            {
+              "evidence": "input 'motionSensors', 'capability.motionSensor', title:'Select motion sensors:', multiple:true, required:true, width:4",
+              "line": 27,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "motionSensor"
+            },
+            {
+              "evidence": "input 'contactSensors', 'capability.contactSensor', title:'Select contact sensors:', multiple:true, required:true, width:4",
+              "line": 29,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "contactSensor"
+            },
+            {
+              "evidence": "input 'lights', 'capability.switch', title:'Select lights:', multiple:true, required:true, width:4",
+              "line": 33,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "switch"
+            },
+            {
+              "evidence": "unschedule()",
+              "line": 65,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "subscribe(motionSensors, 'motion', 'motionHandler')",
+              "line": 68,
+              "type": "EVENT_SUBSCRIPTION",
+              "value": true
+            },
+            {
+              "evidence": "subscribe(contactSensors, 'contact', 'contactHandler')",
+              "line": 69,
+              "type": "EVENT_SUBSCRIPTION",
+              "value": true
+            },
+            {
+              "evidence": "unschedule()",
+              "line": 109,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule()",
+              "line": 137,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule()",
+              "line": 145,
+              "type": "SCHEDULING",
+              "value": true
+            }
+          ],
+          "sourceBytes": 5120,
+          "sourceFetched": true,
+          "sourceSha256": "5f515c5728aac6d969a8a457f5692229c7074e9bcd80e36cfc3a22f66e40e85b",
+          "sourceUrl": "https://codeberg.org/dan-danache/hubitat/raw/tag/lumos-app_1.1.0/lumos-app/lumos-automation.groovy"
+        }
+      ],
+      "author": "Dan Danache",
       "category": "Utility",
-      "communityLink": null,
-      "dateReleased": null,
+      "communityLink": "https://community.hubitat.com/t/release-zigbee-map-app/133888",
+      "dateReleased": "2025-01-24",
       "description": "Control lights using motion and contact sensors.",
-      "documentationLink": null,
+      "documentationLink": "https://codeberg.org/dan-danache/hubitat/src/branch/main/lumos-app/README.md",
       "drivers": [],
-      "manifestFetched": false,
+      "manifestFetched": true,
       "manifestUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/lumos-app/packageManifest.json",
       "packageId": "23b507e6-22ac-4a4e-bcda-f1969c174cd6",
       "packageName": "Lumos",
@@ -47576,18 +49621,172 @@
         "Doors & Windows",
         "Lights & Switches"
       ],
-      "version": null
+      "version": "1.1.0"
     },
     {
-      "apps": [],
-      "author": null,
+      "apps": [
+        {
+          "definitionLine": 107,
+          "definitionName": "${APP_NAME} ${APP_VERSION}",
+          "definitionNamespace": "dandanache",
+          "manifestName": "Watchtower",
+          "manifestNamespace": "dandanache",
+          "observations": [
+            {
+              "evidence": "* @see https://codeberg.org/dan-danache/hubitat/src/branch/main/watchtower-app",
+              "line": 6,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "codeberg.org",
+                "scheme": "https",
+                "url": "https://codeberg.org/dan-danache/hubitat/src/branch/main/watchtower-app"
+              }
+            },
+            {
+              "evidence": "documentationLink: 'https://community.hubitat.com/t/release-watchtower-long-term-metrics-app/141505',",
+              "line": 112,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "community.hubitat.com",
+                "scheme": "https",
+                "url": "https://community.hubitat.com/t/release-watchtower-long-term-metrics-app/141505"
+              }
+            },
+            {
+              "evidence": "importUrl: 'https://codeberg.org/dan-danache/hubitat/raw/branch/main/watchtower-app/watchtower.groovy',",
+              "line": 113,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "codeberg.org",
+                "scheme": "https",
+                "url": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/watchtower-app/watchtower.groovy"
+              }
+            },
+            {
+              "evidence": "oauth: true,",
+              "line": 119,
+              "type": "OAUTH_ENABLED",
+              "value": true
+            },
+            {
+              "evidence": "unschedule()",
+              "line": 127,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "if (!state.accessToken) createAccessToken()",
+              "line": 158,
+              "type": "OAUTH_ACCESS_TOKEN",
+              "value": true
+            },
+            {
+              "evidence": "href(name:'changelogLink', title:'Change log', description:'See latest application changes', url:'https://codeberg.org/dan-danache/hubitat/src/branch/main/watchtower-app/CHANGELOG.md', style:'embedded', state:'complete', required:false)",
+              "line": 168,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "codeberg.org",
+                "scheme": "https",
+                "url": "https://codeberg.org/dan-danache/hubitat/src/branch/main/watchtower-app/CHANGELOG.md"
+              }
+            },
+            {
+              "evidence": "httpGet(\"http://127.0.0.1:8080${path}\") {",
+              "line": 893,
+              "type": "HTTP_CALL",
+              "value": "httpGet"
+            },
+            {
+              "evidence": "httpGet(\"http://127.0.0.1:8080${path}\") {",
+              "line": 893,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "127.0.0.1",
+                "scheme": "http",
+                "url": "http://127.0.0.1:8080${path"
+              }
+            },
+            {
+              "evidence": "mappings {",
+              "line": 1173,
+              "type": "OAUTH_API_MAPPINGS",
+              "value": true
+            },
+            {
+              "evidence": "if (request.requestSource == 'cloud') return render(status:301, headers:[location:'https://raw.codeberg.page/dan-danache/hubitat/watchtower-app/dist/watchtower.js'])",
+              "line": 1199,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "raw.codeberg.page",
+                "scheme": "https",
+                "url": "https://raw.codeberg.page/dan-danache/hubitat/watchtower-app/dist/watchtower.js"
+              }
+            },
+            {
+              "evidence": "runIn(1, 'saveGridLayout', [data: [stateEntryName:stateEntryName, json:\"${request.body}\"]])",
+              "line": 1264,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "if (location.temperatureScale == 'F') { // https://www.urbandictionary.com/define.php?term=Retard%20Unit",
+              "line": 1282,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "www.urbandictionary.com",
+                "scheme": "https",
+                "url": "https://www.urbandictionary.com/define.php?term=Retard%20Unit"
+              }
+            }
+          ],
+          "sourceBytes": 82272,
+          "sourceFetched": true,
+          "sourceSha256": "e3ac5101158b2291b80472f7deafc3c0f10ae212addf94f0299be3c482af4b7b",
+          "sourceUrl": "https://codeberg.org/dan-danache/hubitat/raw/tag/watchtower-app_4.3.0/watchtower-app/watchtower.groovy"
+        }
+      ],
+      "author": "Dan Danache (@dandanache)",
       "category": "Utility",
-      "communityLink": null,
-      "dateReleased": null,
+      "communityLink": "https://community.hubitat.com/t/release-watchtower-long-term-metrics-app/141505",
+      "dateReleased": "2026-10-22",
       "description": "Watchtower is the all-in-one app for long-term smart home monitoring and data visualization. Staying true to Hubitat's core value, the application works 100% locally, with no reliance on the cloud. Plus, there's no need for extra hardware like Raspberry Pi or NAS.",
-      "documentationLink": null,
-      "drivers": [],
-      "manifestFetched": false,
+      "documentationLink": "https://codeberg.org/dan-danache/hubitat/src/branch/main/watchtower-app/README.md",
+      "drivers": [
+        {
+          "definitionLine": 12,
+          "definitionName": "Watchtower Events",
+          "definitionNamespace": "dandanache",
+          "manifestName": "Watchtower Events",
+          "manifestNamespace": "dandanache",
+          "observations": [
+            {
+              "evidence": "* @see https://codeberg.org/dan-danache/hubitat/src/branch/main/watchtower-app",
+              "line": 4,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "codeberg.org",
+                "scheme": "https",
+                "url": "https://codeberg.org/dan-danache/hubitat/src/branch/main/watchtower-app"
+              }
+            },
+            {
+              "evidence": "importUrl:'https://codeberg.org/dan-danache/hubitat/raw/branch/main/watchtower-app/watchtower-events.groovy'",
+              "line": 16,
+              "type": "NETWORK_URL_LITERAL",
+              "value": {
+                "host": "codeberg.org",
+                "scheme": "https",
+                "url": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/watchtower-app/watchtower-events.groovy"
+              }
+            }
+          ],
+          "sourceBytes": 2970,
+          "sourceFetched": true,
+          "sourceSha256": "05390556bfbe4fb1048230b96d2b497bbe14e79c07175b539b10232614c140e7",
+          "sourceUrl": "https://codeberg.org/dan-danache/hubitat/raw/tag/watchtower-app_4.3.0/watchtower-app/watchtower-events.groovy"
+        }
+      ],
+      "manifestFetched": true,
       "manifestUrl": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/watchtower-app/packageManifest.json",
       "packageId": "3762a0c1-b4dd-4e61-a521-04e36d8eadde",
       "packageName": "Watchtower",
@@ -47599,7 +49798,7 @@
         "Dashboards",
         "Monitoring"
       ],
-      "version": null
+      "version": "4.3.0"
     },
     {
       "apps": [
@@ -47944,7 +50143,7 @@
       "author": "Daniel Segall (dds82)",
       "category": "Convenience",
       "communityLink": null,
-      "dateReleased": "2026-12-30",
+      "dateReleased": "2026-12-31",
       "description": "Schedule automatic Location Mode changes for Shabbat and holidays",
       "documentationLink": null,
       "drivers": [
@@ -47976,20 +50175,20 @@
               }
             },
             {
-              "evidence": "schedule(scheduleStr, fetchSchedule, [overwrite: true])",
-              "line": 190,
+              "evidence": "unschedule()",
+              "line": 244,
               "type": "SCHEDULING",
               "value": true
             },
             {
-              "evidence": "unschedule()",
-              "line": 256,
+              "evidence": "runIn(delaySeconds, fetchSchedule, [overwrite: true])",
+              "line": 290,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "String url = String.format(\"https://www.hebcal.com/hebcal/?v=1&cfg=json&i=%s&maj=on&min=off&mod=off&nx=off&year=%d&month=x&s=off&leyning=off&ss=on&mf=off&c=on&geo=%s&%s&M=on&s=off&b=%d\", (israel ? \"on\" : \"off\"), year, geo, locationParams, c",
-              "line": 332,
+              "line": 348,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "www.hebcal.com",
@@ -47999,56 +50198,50 @@
             },
             {
               "evidence": "httpGet(url, {response -> scheduleUpdater(response, data)})",
-              "line": 340,
+              "line": 356,
               "type": "HTTP_CALL",
               "value": "httpGet"
             },
             {
-              "evidence": "runIn(30 * 60, fetchSchedule)",
-              "line": 354,
-              "type": "SCHEDULING",
-              "value": true
-            },
-            {
-              "evidence": "runIn(30 * 60, fetchSchedule)",
-              "line": 387,
+              "evidence": "runIn(retrySeconds, fetchSchedule, [overwrite: true])",
+              "line": 376,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "schedule(scheduleStr, updateSpecialHoliday, [overwrite: false, data: dataMap])",
-              "line": 813,
+              "line": 829,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "schedule(scheduleStr, shabbatStart)",
-              "line": 916,
+              "line": 932,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "schedule(scheduleStr, shabbatEnd)",
-              "line": 919,
+              "line": 935,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(ignoreHavdalahOnFireAfter * 60, havdalahMade)",
-              "line": 1007,
+              "line": 1023,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule(havdalahMade)",
-              "line": 1076,
+              "line": 1092,
               "type": "SCHEDULING",
               "value": true
             }
           ],
-          "sourceBytes": 50472,
+          "sourceBytes": 51073,
           "sourceFetched": true,
-          "sourceSha256": "1fd7a4843185404cb97addb2fd432296f5c3b0212e42d38b63fd8d8203804181",
+          "sourceSha256": "5d055360e00dc23f101399baeb54bd44a76083b09bac7c36e3b56cc3a7004b66",
           "sourceUrl": "https://raw.githubusercontent.com/dds82/shabbat/main/shabbat-and-holiday-scheduler.groovy"
         }
       ],
@@ -48065,7 +50258,7 @@
         "Presence & Location",
         "Tools & Utilities"
       ],
-      "version": "1.3.11"
+      "version": "1.3.12"
     },
     {
       "apps": [
@@ -68229,13 +70422,13 @@
               }
             },
             {
-              "evidence": "* https://github.com/GordonThelander/hubitat-automation-map/blob/0843d4a7e0c003cf5e5e9c7262f23c51cce8c905/apps/automation_map.groovy",
+              "evidence": "* https://github.com/GordonThelander/hubitat-automation-map/blob/60c21eb9e624c86e148de319d1fbec3aeebe204b/apps/automation_map.groovy",
               "line": 23,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "github.com",
                 "scheme": "https",
-                "url": "https://github.com/GordonThelander/hubitat-automation-map/blob/0843d4a7e0c003cf5e5e9c7262f23c51cce8c905/apps/automation_map.groovy"
+                "url": "https://github.com/GordonThelander/hubitat-automation-map/blob/60c21eb9e624c86e148de319d1fbec3aeebe204b/apps/automation_map.groovy"
               }
             },
             {
@@ -68568,289 +70761,289 @@
             },
             {
               "evidence": "'capability.contactSensor', 'capability.motionSensor', 'capability.waterSensor',",
-              "line": 10500,
+              "line": 10501,
               "type": "CAPABILITY_REFERENCE",
               "value": "contactSensor"
             },
             {
               "evidence": "'capability.contactSensor', 'capability.motionSensor', 'capability.waterSensor',",
-              "line": 10500,
+              "line": 10501,
               "type": "CAPABILITY_REFERENCE",
               "value": "motionSensor"
             },
             {
               "evidence": "'capability.contactSensor', 'capability.motionSensor', 'capability.waterSensor',",
-              "line": 10500,
+              "line": 10501,
               "type": "CAPABILITY_REFERENCE",
               "value": "waterSensor"
             },
             {
               "evidence": "'capability.smokeDetector', 'capability.carbonMonoxideDetector', 'capability.presenceSensor',",
-              "line": 10501,
+              "line": 10502,
               "type": "CAPABILITY_REFERENCE",
               "value": "carbonMonoxideDetector"
             },
             {
               "evidence": "'capability.smokeDetector', 'capability.carbonMonoxideDetector', 'capability.presenceSensor',",
-              "line": 10501,
+              "line": 10502,
               "type": "CAPABILITY_REFERENCE",
               "value": "presenceSensor"
             },
             {
               "evidence": "'capability.smokeDetector', 'capability.carbonMonoxideDetector', 'capability.presenceSensor',",
-              "line": 10501,
+              "line": 10502,
               "type": "CAPABILITY_REFERENCE",
               "value": "smokeDetector"
             },
             {
               "evidence": "'capability.illuminanceMeasurement', 'capability.temperatureMeasurement',",
-              "line": 10502,
+              "line": 10503,
               "type": "CAPABILITY_REFERENCE",
               "value": "illuminanceMeasurement"
             },
             {
               "evidence": "'capability.illuminanceMeasurement', 'capability.temperatureMeasurement',",
-              "line": 10502,
+              "line": 10503,
               "type": "CAPABILITY_REFERENCE",
               "value": "temperatureMeasurement"
             },
             {
               "evidence": "'capability.relativeHumidityMeasurement', 'capability.battery', 'capability.powerMeter',",
-              "line": 10503,
+              "line": 10504,
               "type": "CAPABILITY_REFERENCE",
               "value": "battery"
             },
             {
               "evidence": "'capability.relativeHumidityMeasurement', 'capability.battery', 'capability.powerMeter',",
-              "line": 10503,
+              "line": 10504,
               "type": "CAPABILITY_REFERENCE",
               "value": "powerMeter"
             },
             {
               "evidence": "'capability.relativeHumidityMeasurement', 'capability.battery', 'capability.powerMeter',",
-              "line": 10503,
+              "line": 10504,
               "type": "CAPABILITY_REFERENCE",
               "value": "relativeHumidityMeasurement"
             },
             {
               "evidence": "'capability.energyMeter', 'capability.voltageMeasurement', 'capability.pressureMeasurement',",
-              "line": 10504,
+              "line": 10505,
               "type": "CAPABILITY_REFERENCE",
               "value": "energyMeter"
             },
             {
               "evidence": "'capability.energyMeter', 'capability.voltageMeasurement', 'capability.pressureMeasurement',",
-              "line": 10504,
+              "line": 10505,
               "type": "CAPABILITY_REFERENCE",
               "value": "pressureMeasurement"
             },
             {
               "evidence": "'capability.energyMeter', 'capability.voltageMeasurement', 'capability.pressureMeasurement',",
-              "line": 10504,
+              "line": 10505,
               "type": "CAPABILITY_REFERENCE",
               "value": "voltageMeasurement"
             },
             {
               "evidence": "'capability.carbonDioxideMeasurement', 'capability.ultravioletIndex', 'capability.accelerationSensor',",
-              "line": 10505,
+              "line": 10506,
               "type": "CAPABILITY_REFERENCE",
               "value": "accelerationSensor"
             },
             {
               "evidence": "'capability.carbonDioxideMeasurement', 'capability.ultravioletIndex', 'capability.accelerationSensor',",
-              "line": 10505,
+              "line": 10506,
               "type": "CAPABILITY_REFERENCE",
               "value": "carbonDioxideMeasurement"
             },
             {
               "evidence": "'capability.carbonDioxideMeasurement', 'capability.ultravioletIndex', 'capability.accelerationSensor',",
-              "line": 10505,
+              "line": 10506,
               "type": "CAPABILITY_REFERENCE",
               "value": "ultravioletIndex"
             },
             {
               "evidence": "'capability.shockSensor', 'capability.soundSensor', 'capability.tamperAlert',",
-              "line": 10506,
+              "line": 10507,
               "type": "CAPABILITY_REFERENCE",
               "value": "shockSensor"
             },
             {
               "evidence": "'capability.shockSensor', 'capability.soundSensor', 'capability.tamperAlert',",
-              "line": 10506,
+              "line": 10507,
               "type": "CAPABILITY_REFERENCE",
               "value": "soundSensor"
             },
             {
               "evidence": "'capability.shockSensor', 'capability.soundSensor', 'capability.tamperAlert',",
-              "line": 10506,
+              "line": 10507,
               "type": "CAPABILITY_REFERENCE",
               "value": "tamperAlert"
             },
             {
               "evidence": "'capability.touchSensor', 'capability.sleepSensor', 'capability.stepSensor',",
-              "line": 10507,
+              "line": 10508,
               "type": "CAPABILITY_REFERENCE",
               "value": "sleepSensor"
             },
             {
               "evidence": "'capability.touchSensor', 'capability.sleepSensor', 'capability.stepSensor',",
-              "line": 10507,
+              "line": 10508,
               "type": "CAPABILITY_REFERENCE",
               "value": "stepSensor"
             },
             {
               "evidence": "'capability.touchSensor', 'capability.sleepSensor', 'capability.stepSensor',",
-              "line": 10507,
+              "line": 10508,
               "type": "CAPABILITY_REFERENCE",
               "value": "touchSensor"
             },
             {
               "evidence": "'capability.threeAxis', 'capability.signalStrength', 'capability.pushableButton',",
-              "line": 10508,
+              "line": 10509,
               "type": "CAPABILITY_REFERENCE",
               "value": "pushableButton"
             },
             {
               "evidence": "'capability.threeAxis', 'capability.signalStrength', 'capability.pushableButton',",
-              "line": 10508,
+              "line": 10509,
               "type": "CAPABILITY_REFERENCE",
               "value": "signalStrength"
             },
             {
               "evidence": "'capability.threeAxis', 'capability.signalStrength', 'capability.pushableButton',",
-              "line": 10508,
+              "line": 10509,
               "type": "CAPABILITY_REFERENCE",
               "value": "threeAxis"
             },
             {
               "evidence": "'capability.holdableButton', 'capability.doubleTapableButton', 'capability.releasableButton',",
-              "line": 10509,
+              "line": 10510,
               "type": "CAPABILITY_REFERENCE",
               "value": "doubleTapableButton"
             },
             {
               "evidence": "'capability.holdableButton', 'capability.doubleTapableButton', 'capability.releasableButton',",
-              "line": 10509,
+              "line": 10510,
               "type": "CAPABILITY_REFERENCE",
               "value": "holdableButton"
             },
             {
               "evidence": "'capability.holdableButton', 'capability.doubleTapableButton', 'capability.releasableButton',",
-              "line": 10509,
+              "line": 10510,
               "type": "CAPABILITY_REFERENCE",
               "value": "releasableButton"
             },
             {
               "evidence": "'capability.switch', 'capability.switchLevel', 'capability.colorControl',",
-              "line": 10769,
+              "line": 10770,
               "type": "CAPABILITY_REFERENCE",
               "value": "colorControl"
             },
             {
               "evidence": "'capability.switch', 'capability.switchLevel', 'capability.colorControl',",
-              "line": 10769,
+              "line": 10770,
               "type": "CAPABILITY_REFERENCE",
               "value": "switch"
             },
             {
               "evidence": "'capability.switch', 'capability.switchLevel', 'capability.colorControl',",
-              "line": 10769,
+              "line": 10770,
               "type": "CAPABILITY_REFERENCE",
               "value": "switchLevel"
             },
             {
               "evidence": "'capability.colorTemperature', 'capability.lock', 'capability.garageDoorControl',",
-              "line": 10770,
+              "line": 10771,
               "type": "CAPABILITY_REFERENCE",
               "value": "colorTemperature"
             },
             {
               "evidence": "'capability.colorTemperature', 'capability.lock', 'capability.garageDoorControl',",
-              "line": 10770,
+              "line": 10771,
               "type": "CAPABILITY_REFERENCE",
               "value": "garageDoorControl"
             },
             {
               "evidence": "'capability.colorTemperature', 'capability.lock', 'capability.garageDoorControl',",
-              "line": 10770,
+              "line": 10771,
               "type": "CAPABILITY_REFERENCE",
               "value": "lock"
             },
             {
               "evidence": "'capability.doorControl', 'capability.windowShade', 'capability.thermostat',",
-              "line": 10771,
+              "line": 10772,
               "type": "CAPABILITY_REFERENCE",
               "value": "doorControl"
             },
             {
               "evidence": "'capability.doorControl', 'capability.windowShade', 'capability.thermostat',",
-              "line": 10771,
+              "line": 10772,
               "type": "CAPABILITY_REFERENCE",
               "value": "thermostat"
             },
             {
               "evidence": "'capability.doorControl', 'capability.windowShade', 'capability.thermostat',",
-              "line": 10771,
+              "line": 10772,
               "type": "CAPABILITY_REFERENCE",
               "value": "windowShade"
             },
             {
               "evidence": "'capability.thermostatMode', 'capability.thermostatSetpoint', 'capability.fanControl',",
-              "line": 10772,
+              "line": 10773,
               "type": "CAPABILITY_REFERENCE",
               "value": "fanControl"
             },
             {
               "evidence": "'capability.thermostatMode', 'capability.thermostatSetpoint', 'capability.fanControl',",
-              "line": 10772,
+              "line": 10773,
               "type": "CAPABILITY_REFERENCE",
               "value": "thermostatMode"
             },
             {
               "evidence": "'capability.thermostatMode', 'capability.thermostatSetpoint', 'capability.fanControl',",
-              "line": 10772,
+              "line": 10773,
               "type": "CAPABILITY_REFERENCE",
               "value": "thermostatSetpoint"
             },
             {
               "evidence": "'capability.valve', 'capability.light', 'capability.bulb', 'capability.outlet',",
-              "line": 10773,
+              "line": 10774,
               "type": "CAPABILITY_REFERENCE",
               "value": "bulb"
             },
             {
               "evidence": "'capability.valve', 'capability.light', 'capability.bulb', 'capability.outlet',",
-              "line": 10773,
+              "line": 10774,
               "type": "CAPABILITY_REFERENCE",
               "value": "light"
             },
             {
               "evidence": "'capability.valve', 'capability.light', 'capability.bulb', 'capability.outlet',",
-              "line": 10773,
+              "line": 10774,
               "type": "CAPABILITY_REFERENCE",
               "value": "outlet"
             },
             {
               "evidence": "'capability.valve', 'capability.light', 'capability.bulb', 'capability.outlet',",
-              "line": 10773,
+              "line": 10774,
               "type": "CAPABILITY_REFERENCE",
               "value": "valve"
             },
             {
               "evidence": "httpGet([uri: HAI_PUBLIC_CAPABILITIES_URL, contentType: 'application/json',",
-              "line": 13810,
+              "line": 13839,
               "type": "HTTP_CALL",
               "value": "httpGet"
             },
             {
               "evidence": "runIn(1, 'commitHeldPublishedScan', [overwrite: true])",
-              "line": 15891,
+              "line": 15920,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "'https://raw.githubusercontent.com/GordonThelander/HPM_Manifest_Crawl/main/hubitat_automation_map_app_integration_registry_slim.json'",
-              "line": 16017,
+              "line": 16046,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "raw.githubusercontent.com",
@@ -68860,7 +71053,7 @@
             },
             {
               "evidence": "return m ? m[0][1] : 'https://cloud.hubitat.com'",
-              "line": 16338,
+              "line": 16367,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "cloud.hubitat.com",
@@ -68870,55 +71063,55 @@
             },
             {
               "evidence": "mappings {",
-              "line": 16368,
+              "line": 16397,
               "type": "OAUTH_API_MAPPINGS",
               "value": true
             },
             {
               "evidence": "runIn(1, 'rebuildStoredGraph')",
-              "line": 16426,
+              "line": 16455,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "httpPost([uri: LOOPBACK_BASE, path: '/room/save',",
-              "line": 16798,
+              "line": 16827,
               "type": "HTTP_CALL",
               "value": "httpPost"
             },
             {
               "evidence": "runIn(1, 'rebuildStoredGraph')",
-              "line": 17038,
+              "line": 17067,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "subscribe(location, HAI_ASSESS_REQUEST_EVENT, 'haiAssessRequestHandler')",
-              "line": 17309,
+              "line": 17338,
               "type": "EVENT_SUBSCRIPTION",
               "value": true
             },
             {
               "evidence": "subscribe(location, HAI_FEED_CHANGED_EVENT, 'haiFeedChangedHandler')",
-              "line": 17310,
+              "line": 17339,
               "type": "EVENT_SUBSCRIPTION",
               "value": true
             },
             {
               "evidence": "runIn(HAI_FEED_REFRESH_DELAY_SEC, 'haiFeedRefresh', [overwrite: true])",
-              "line": 17312,
+              "line": 17341,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(HAI_FEED_REFRESH_DELAY_SEC, 'haiFeedRefresh', [overwrite: true])",
-              "line": 17439,
+              "line": 17468,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "<script src=\"https://unpkg.com/vis-network@10.1.1/standalone/umd/vis-network.min.js\" integrity=\"sha384-hQiS3pHN272vQg3Yxv+h9eJDB+peejHT2uA031YxhWTxH7miNr5arcgJD2Ytx3uS\" crossorigin=\"anonymous\"></script>",
-              "line": 18032,
+              "line": 18061,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "unpkg.com",
@@ -68928,7 +71121,7 @@
             },
             {
               "evidence": "document.write('<scr' + 'ipt src=\"https://cdn.jsdelivr.net/npm/vis-network@10.1.1/standalone/umd/vis-network.min.js\" integrity=\"sha384-hQiS3pHN272vQg3Yxv+h9eJDB+peejHT2uA031YxhWTxH7miNr5arcgJD2Ytx3uS\" crossorigin=\"anonymous\"></scr' + 'ipt>'",
-              "line": 18042,
+              "line": 18071,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "cdn.jsdelivr.net",
@@ -68938,7 +71131,7 @@
             },
             {
               "evidence": "src: url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/webfonts/fa-solid-900.woff2') format('woff2');",
-              "line": 18058,
+              "line": 18087,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "cdnjs.cloudflare.com",
@@ -68948,7 +71141,7 @@
             },
             {
               "evidence": "src: url('https://raw.githubusercontent.com/GordonThelander/hubitat-automation-map/${isDevBuild() ? 'dev' : 'main'}/Fonts/Mulish-VariableWeight-latin.woff2') format('woff2');",
-              "line": 18075,
+              "line": 18104,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "raw.githubusercontent.com",
@@ -68958,7 +71151,7 @@
             },
             {
               "evidence": "<img id=\"hubWatermark\" class=\"${showSanta() ? '' : 'hubPhoto'}\" src=\"https://raw.githubusercontent.com/GordonThelander/hubitat-automation-map/${isDevBuild() ? 'dev' : 'main'}/Images/${showSanta() ? 'Merry%20Christmas.png' : 'hub-from-side.p",
-              "line": 19011,
+              "line": 19040,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "raw.githubusercontent.com",
@@ -68968,13 +71161,13 @@
             },
             {
               "evidence": "// The gaps matter. An earlier version used -50..50 for outputs and 235..305",
-              "line": 20335,
+              "line": 20364,
               "type": "MATTER_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "var sources = ['https://cdn.jsdelivr.net/npm/mermaid@10.9.8/dist/mermaid.min.js',",
-              "line": 20458,
+              "line": 20487,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "cdn.jsdelivr.net",
@@ -68984,7 +71177,7 @@
             },
             {
               "evidence": "'https://unpkg.com/mermaid@10.9.8/dist/mermaid.min.js'];",
-              "line": 20459,
+              "line": 20488,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "unpkg.com",
@@ -68994,13 +71187,13 @@
             },
             {
               "evidence": "// declaration order does not matter.",
-              "line": 21080,
+              "line": 21109,
               "type": "MATTER_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "const COMMUNITY_CONTEXT_URL = 'https://gordonthelander.github.io/HPM_Manifest_Crawl/integrations/automation-map/community_context_index.json';",
-              "line": 21534,
+              "line": 21563,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "gordonthelander.github.io",
@@ -69010,7 +71203,7 @@
             },
             {
               "evidence": "const COMMUNITY_EXPLORER_URL = 'https://gordonthelander.github.io/HPM_Manifest_Crawl/package-explorer/';",
-              "line": 21783,
+              "line": 21812,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "gordonthelander.github.io",
@@ -69020,13 +71213,13 @@
             },
             {
               "evidence": "// still sends none. schedules marks a request whose handler calls runIn():",
-              "line": 24066,
+              "line": 24095,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "const RELEASE_ACTIVITY_URL = 'https://gordonthelander.github.io/HPM_Manifest_Crawl/embed/release-activity/';",
-              "line": 24686,
+              "line": 24715,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "gordonthelander.github.io",
@@ -69036,7 +71229,7 @@
             },
             {
               "evidence": "const RELEASE_ACTIVITY_TRACKER_URL = 'https://gordonthelander.github.io/HPM_Manifest_Crawl/feature-tracker/?ref=automation-map-release-preview';",
-              "line": 24687,
+              "line": 24716,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "gordonthelander.github.io",
@@ -69046,7 +71239,7 @@
             },
             {
               "evidence": "const RELEASE_ACTIVITY_HUBITAT_URL = 'https://community.hubitat.com/c/news/release-notes/55';",
-              "line": 24700,
+              "line": 24729,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "community.hubitat.com",
@@ -69056,7 +71249,7 @@
             },
             {
               "evidence": "if (ev.origin !== 'https://gordonthelander.github.io' && ev.origin !== 'null') return;",
-              "line": 24748,
+              "line": 24777,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "gordonthelander.github.io",
@@ -69066,7 +71259,7 @@
             },
             {
               "evidence": "const COMMUNITY_UTILITIES_SOUND_URL = 'https://raw.githubusercontent.com/GordonThelander/hubitat-automation-map/${isDevBuild() ? 'dev' : 'main'}/assets/community-utilities-sound.mp3';",
-              "line": 27487,
+              "line": 27516,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "raw.githubusercontent.com",
@@ -69076,7 +71269,7 @@
             },
             {
               "evidence": "window.open('https://gordonthelander.github.io/HPM_Manifest_Crawl/', '_blank', 'noopener');",
-              "line": 27553,
+              "line": 27582,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "gordonthelander.github.io",
@@ -69085,9 +71278,9 @@
               }
             }
           ],
-          "sourceBytes": 1254802,
+          "sourceBytes": 1256040,
           "sourceFetched": true,
-          "sourceSha256": "33e635124a334285c5ffca8e2f6c70bcd48da03813b9e73f448afd1fe4a5c9c1",
+          "sourceSha256": "45dfbd53d9a85f66e1b13da2f44b16ce252d36b536d38a2896f82defaa867c22",
           "sourceUrl": "https://raw.githubusercontent.com/GordonThelander/hubitat-automation-map/main/apps/automation_map.groovy"
         }
       ],
@@ -69109,7 +71302,7 @@
         "Tools & Utilities",
         "Monitoring"
       ],
-      "version": "2.4.71"
+      "version": "2.4.72"
     },
     {
       "apps": [],
@@ -100469,7 +102662,7 @@
     {
       "apps": [
         {
-          "definitionLine": 54,
+          "definitionLine": 57,
           "definitionName": "Battery Monitor 2.0",
           "definitionNamespace": "jdthomas24",
           "manifestName": "Battery Monitor 2.0",
@@ -100477,7 +102670,7 @@
           "observations": [
             {
               "evidence": "importUrl: \"https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Battery%20Monitor%202.0/BatteryMonitor2.0.groovy\",",
-              "line": 60,
+              "line": 63,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "raw.githubusercontent.com",
@@ -100487,13 +102680,13 @@
             },
             {
               "evidence": "oauth: true",
-              "line": 65,
+              "line": 68,
               "type": "OAUTH_ENABLED",
               "value": true
             },
             {
               "evidence": "@Field static final String COMMUNITY_URL = \"https://community.hubitat.com/t/release-battery-monitor-2-0/162329\"",
-              "line": 69,
+              "line": 72,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "community.hubitat.com",
@@ -100503,7 +102696,7 @@
             },
             {
               "evidence": "@Field static final String COFFEE_URL = \"https://paypal.me/jdthomas24?locale.x=en_US&country.x=US\"",
-              "line": 70,
+              "line": 73,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "paypal.me",
@@ -100513,7 +102706,7 @@
             },
             {
               "evidence": "@Field static final String DHM_URL = \"https://community.hubitat.com/t/release-device-health-monitor/163229\"",
-              "line": 72,
+              "line": 75,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "community.hubitat.com",
@@ -100523,79 +102716,79 @@
             },
             {
               "evidence": "mappings {",
-              "line": 87,
+              "line": 90,
               "type": "OAUTH_API_MAPPINGS",
               "value": true
             },
             {
               "evidence": "unschedule()",
-              "line": 104,
+              "line": 107,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(1800, disableDebugLogging)",
-              "line": 109,
+              "line": 112,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "createAccessToken()",
-              "line": 220,
+              "line": 225,
               "type": "OAUTH_ACCESS_TOKEN",
               "value": true
             },
             {
               "evidence": "subscribe(devList, \"battery\", batteryHandler)",
-              "line": 231,
+              "line": 236,
               "type": "EVENT_SUBSCRIPTION",
               "value": true
             },
             {
               "evidence": "input \"autoDevices\", \"capability.battery\",",
-              "line": 529,
+              "line": 575,
               "type": "CAPABILITY_REFERENCE",
               "value": "battery"
             },
             {
               "evidence": "input \"notifyDevices\", \"capability.notification\", title: \"Notification devices\", multiple: true, required: false, width: 6",
-              "line": 565,
+              "line": 611,
               "type": "CAPABILITY_REFERENCE",
               "value": "notification"
             },
             {
               "evidence": "input \"pushoverDevices\", \"capability.notification\",",
-              "line": 567,
+              "line": 613,
               "type": "CAPABILITY_REFERENCE",
               "value": "notification"
             },
             {
               "evidence": "unschedule(\"reportScheduler\")",
-              "line": 670,
+              "line": 722,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "schedule(summaryTime, reportScheduler)",
-              "line": 673,
+              "line": 725,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule(\"scanAllDevices\")",
-              "line": 677,
+              "line": 729,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "schedule(cronExpr, scanAllDevices)",
-              "line": 686,
+              "line": 738,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "def htmlLink = \"\\n🔗 <a href='http://${hubIp}/installedapp/configure/${app.id}/mainPage'>Battery Monitor</a>\"",
-              "line": 892,
+              "line": 952,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "${hubip",
@@ -100605,7 +102798,7 @@
             },
             {
               "evidence": "def plainLink = \"\\n🔗 Battery Monitor: http://${hubIp}/installedapp/configure/${app.id}/mainPage\"",
-              "line": 893,
+              "line": 953,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "${hubip",
@@ -100615,13 +102808,13 @@
             },
             {
               "evidence": "runIn(1, \"scanAllDevices\", [overwrite: true])",
-              "line": 1564,
+              "line": 1636,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "<link rel='stylesheet' href='https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css'>",
-              "line": 1584,
+              "line": 1656,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "cdnjs.cloudflare.com",
@@ -100630,16 +102823,16 @@
               }
             }
           ],
-          "sourceBytes": 192771,
+          "sourceBytes": 200563,
           "sourceFetched": true,
-          "sourceSha256": "141341f5e6855d062fe749d9493fb0c134ce95a41f8eb2d25b86a0ab3e4ff99b",
+          "sourceSha256": "b91295bf01aa5e9aa06d612e3627b56fb4fed60756f294094071ae4bb812f4f1",
           "sourceUrl": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Battery%20Monitor%202.0/BatteryMonitor2.0.groovy"
         }
       ],
       "author": "jdthomas24",
       "category": "Utility",
       "communityLink": "https://community.hubitat.com/t/release-battery-monitor-2-0/162329",
-      "dateReleased": "2026-12-30",
+      "dateReleased": "2026-12-31",
       "description": "Advanced Hubitat battery monitoring with analytics, trends, and replacement tracking. Auto-discover devices, monitor battery health, track replacements, and receive daily reports.",
       "documentationLink": "https://github.com/jdthomas24/Hubitat-Apps-Drivers/tree/main/Battery%20Monitor%202.0",
       "drivers": [],
@@ -100654,12 +102847,12 @@
         "Energy Monitoring",
         "Monitoring"
       ],
-      "version": "2.8.8"
+      "version": "2.8.9"
     },
     {
       "apps": [
         {
-          "definitionLine": 71,
+          "definitionLine": 74,
           "definitionName": "Device Health Monitor",
           "definitionNamespace": "jdthomas24",
           "manifestName": "Device Health Monitor",
@@ -100667,7 +102860,7 @@
           "observations": [
             {
               "evidence": "importUrl: \"https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Device%20Health%20Monitor/DeviceHealthMonitor.groovy\",",
-              "line": 77,
+              "line": 80,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "raw.githubusercontent.com",
@@ -100677,13 +102870,13 @@
             },
             {
               "evidence": "oauth: true",
-              "line": 82,
+              "line": 85,
               "type": "OAUTH_ENABLED",
               "value": true
             },
             {
               "evidence": "@Field static final String COMMUNITY_URL = \"https://community.hubitat.com/t/release-device-health-monitor/163229\"",
-              "line": 86,
+              "line": 89,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "community.hubitat.com",
@@ -100693,7 +102886,7 @@
             },
             {
               "evidence": "@Field static final String COFFEE_URL = \"https://paypal.me/jdthomas24?locale.x=en_US&country.x=US\"",
-              "line": 87,
+              "line": 90,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "paypal.me",
@@ -100703,7 +102896,7 @@
             },
             {
               "evidence": "@Field static final String BM_URL = \"https://community.hubitat.com/t/release-battery-monitor-2-0/162329\"",
-              "line": 94,
+              "line": 97,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "community.hubitat.com",
@@ -100713,43 +102906,43 @@
             },
             {
               "evidence": "mappings {",
-              "line": 99,
+              "line": 102,
               "type": "OAUTH_API_MAPPINGS",
               "value": true
             },
             {
               "evidence": "unschedule()",
-              "line": 138,
+              "line": 141,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(1800, disableDebugLogging)",
-              "line": 156,
+              "line": 159,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "createAccessToken()",
-              "line": 219,
+              "line": 222,
               "type": "OAUTH_ACCESS_TOKEN",
               "value": true
             },
             {
               "evidence": "runIn(5, scanAllDevices)",
-              "line": 229,
+              "line": 232,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "httpPost([uri: \"http://127.0.0.1:8080\", path: \"/login\",",
-              "line": 528,
+              "line": 569,
               "type": "HTTP_CALL",
               "value": "httpPost"
             },
             {
               "evidence": "httpPost([uri: \"http://127.0.0.1:8080\", path: \"/login\",",
-              "line": 528,
+              "line": 569,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "127.0.0.1",
@@ -100759,7 +102952,7 @@
             },
             {
               "evidence": "Map params = [uri: \"http://127.0.0.1:8080\", path: \"/hub/zwaveDetails/json\",",
-              "line": 544,
+              "line": 585,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "127.0.0.1",
@@ -100769,13 +102962,13 @@
             },
             {
               "evidence": "httpGet(params) { resp ->",
-              "line": 549,
+              "line": 590,
               "type": "HTTP_CALL",
               "value": "httpGet"
             },
             {
               "evidence": "Map params = [uri: \"http://127.0.0.1:8080\", path: \"/hub/zigbeeDetails/json\",",
-              "line": 568,
+              "line": 609,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "127.0.0.1",
@@ -100785,141 +102978,141 @@
             },
             {
               "evidence": "httpGet(params) { resp ->",
-              "line": 573,
+              "line": 614,
               "type": "HTTP_CALL",
               "value": "httpGet"
             },
             {
               "evidence": "runIn(60, \"zwProbeReadback\", [overwrite: true])",
-              "line": 690,
+              "line": 731,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "if (!ready) { runIn(30, \"zwProbeReadback\", [overwrite: true]); return }",
-              "line": 717,
+              "line": 758,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "if (waiting) runIn(30, \"zwProbeReadback\", [overwrite: true])",
-              "line": 719,
+              "line": 760,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule(\"reportScheduler\")",
-              "line": 1365,
+              "line": 1406,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "schedule(summaryTime, reportScheduler)",
-              "line": 1367,
+              "line": 1408,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule(\"runDeepVerificationScan\")",
-              "line": 1371,
+              "line": 1412,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "schedule(settings.deepScanTime, runDeepVerificationScan)",
-              "line": 1373,
+              "line": 1414,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule(\"scanAllDevices\")",
-              "line": 1379,
+              "line": 1420,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "schedule(cronExpr, scanAllDevices)",
-              "line": 1389,
+              "line": 1430,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(actualDelay, \"finalizeDeepScan\", [overwrite: false])",
-              "line": 1450,
+              "line": 1491,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(2, \"processDeepScanGroup\", [overwrite: false])",
-              "line": 1466,
+              "line": 1507,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(30, \"finalizeDeepScan\", [data: [waits: waits + 1], overwrite: true])",
-              "line": 1528,
+              "line": 1569,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule(\"runDeepVerificationScan\")",
-              "line": 1550,
+              "line": 1591,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(30, \"scanAllDevices\", [overwrite: true])",
-              "line": 1554,
+              "line": 1595,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(1, \"processScanChunk\")",
-              "line": 1590,
+              "line": 1631,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(2, \"processScanChunk\")",
-              "line": 1801,
+              "line": 1844,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(1, \"finalizeScan\")",
-              "line": 1803,
+              "line": 1846,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(1, \"scanAllDevices\", [overwrite: true])",
-              "line": 2481,
+              "line": 2530,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "input \"notifyDevices\", \"capability.notification\", title: \"Notification devices\", multiple: true, required: false, width: 6",
-              "line": 3294,
+              "line": 3371,
               "type": "CAPABILITY_REFERENCE",
               "value": "notification"
             },
             {
               "evidence": "input \"pushoverDevices\", \"capability.notification\", title: \"Pushover devices\", multiple: true, required: false, width: 6",
-              "line": 3296,
+              "line": 3373,
               "type": "CAPABILITY_REFERENCE",
               "value": "notification"
             }
           ],
-          "sourceBytes": 277264,
+          "sourceBytes": 284898,
           "sourceFetched": true,
-          "sourceSha256": "1822dbb61c950f6955e84d5fcabfbf1fae9ca3756848ea6c299d1318d26be757",
+          "sourceSha256": "079bc9352d38ba9ae9523ea2fa0b50257a3f15ac5c06bb0f1eadfe7d873ae642",
           "sourceUrl": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Device%20Health%20Monitor/DeviceHealthMonitor.groovy"
         }
       ],
       "author": "jdthomas24",
       "category": "Utility",
       "communityLink": "https://community.hubitat.com/t/release-device-health-monitor/163229",
-      "dateReleased": "2026-12-30",
+      "dateReleased": "2026-12-31",
       "description": "Monitor device check-in health across Zigbee, Z-Wave, Matter, Hub Mesh, LAN, Virtual and Hub Variable and learns each device's normal pattern and alerts you when something goes quiet.",
       "documentationLink": "https://github.com/jdthomas24/Hubitat-Apps-Drivers/tree/main/Device%20Health%20Monitor",
       "drivers": [],
@@ -100936,7 +103129,7 @@
         "Matter",
         "LAN"
       ],
-      "version": "1.8.3"
+      "version": "1.8.4"
     },
     {
       "apps": [
@@ -140966,7 +143159,7 @@
     {
       "apps": [
         {
-          "definitionLine": 96,
+          "definitionLine": 110,
           "definitionName": "AlarmDecoder Pro",
           "definitionNamespace": "kurtsanders",
           "manifestName": "AlarmDecoder Pro",
@@ -140984,85 +143177,97 @@
             },
             {
               "evidence": "if (!method) method = hubitat.device.Protocol.LAN",
-              "line": 92,
+              "line": 106,
               "type": "LAN_PROTOCOL",
               "value": "Protocol.LAN"
             },
             {
               "evidence": "return new hubitat.device.HubAction(action, method)",
-              "line": 93,
+              "line": 107,
               "type": "HUB_ACTION",
               "value": true
             },
             {
               "evidence": "mappings {",
-              "line": 220,
+              "line": 233,
               "type": "OAUTH_API_MAPPINGS",
               "value": true
             },
             {
               "evidence": "def children = getChildDevices()",
-              "line": 262,
+              "line": 275,
               "type": "CHILD_DEVICE_ACCESS",
               "value": true
             },
             {
               "evidence": "input \"petSafetySwitch\", \"capability.switch\",",
-              "line": 350,
+              "line": 394,
               "type": "CAPABILITY_REFERENCE",
               "value": "switch"
             },
             {
               "evidence": "input name: \"notificationDevice\", type: \"capability.notification\", title: \"Send Error & Low Battery Notifications (e.g. Pushover)\", multiple: true",
-              "line": 355,
+              "line": 399,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "notification"
+            },
+            {
+              "evidence": "input name: \"alarmNotificationDevice\", type: \"capability.notification\", title: \"Send Intrusion & Fire Alarm Notifications (e.g. Pushover / Twilio — optional; defaults to above if blank)\", multiple: true, required: false",
+              "line": 401,
               "type": "CAPABILITY_REFERENCE",
               "value": "notification"
             },
             {
               "evidence": "input \"petSafetySwitch\", \"capability.switch\",",
-              "line": 883,
+              "line": 945,
               "type": "CAPABILITY_REFERENCE",
               "value": "switch"
             },
             {
               "evidence": "input name: \"notificationDevice\", type: \"capability.notification\", title: \"Send Error & Low Battery Notifications (e.g. Pushover)\", multiple: true",
-              "line": 888,
+              "line": 950,
+              "type": "CAPABILITY_REFERENCE",
+              "value": "notification"
+            },
+            {
+              "evidence": "input name: \"alarmNotificationDevice\", type: \"capability.notification\", title: \"Send Intrusion & Fire Alarm Notifications (e.g. Pushover / Twilio — optional; defaults to above if blank)\", multiple: true, required: false",
+              "line": 952,
               "type": "CAPABILITY_REFERENCE",
               "value": "notification"
             },
             {
               "evidence": "unschedule()",
-              "line": 1011,
+              "line": 1074,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule()",
-              "line": 1033,
+              "line": 1096,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "if (settings?.infoOutput) runIn(1800, \"infoOff\", [overwrite: true])",
-              "line": 1048,
+              "line": 1111,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "if (settings?.debugOutput) runIn(1800, \"debugOff\", [overwrite: true])",
-              "line": 1049,
+              "line": 1112,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "if (settings?.traceOutput) runIn(1800, \"traceOff\", [overwrite: true])",
-              "line": 1050,
+              "line": 1113,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "uri : \"http://${urn}/api/v1/zones?apikey=${apiKey}\",",
-              "line": 1548,
+              "line": 1657,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "${urn",
@@ -141072,43 +143277,49 @@
             },
             {
               "evidence": "httpGet(params) { resp ->",
-              "line": 1555,
+              "line": 1664,
               "type": "HTTP_CALL",
               "value": "httpGet"
             },
             {
+              "evidence": "runIn(2, \"flushPendingAlarmNotify\", [data: [alarmType: alarmType], overwrite: true])",
+              "line": 2042,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
               "evidence": "subscribe(location, \"hsmStatus\", monitorAlarmHandler)",
-              "line": 2055,
+              "line": 2255,
               "type": "EVENT_SUBSCRIPTION",
               "value": true
             },
             {
               "evidence": "subscribe(location, null, locationHandler, [filterEvents: false])",
-              "line": 2056,
+              "line": 2256,
               "type": "EVENT_SUBSCRIPTION",
               "value": true
             },
             {
               "evidence": "sendHubCommand(getHubAction(\"lan discovery ${SSDPTERM}\"))",
-              "line": 2061,
+              "line": 2261,
               "type": "SEND_HUB_COMMAND",
               "value": true
             },
             {
               "evidence": "sendHubCommand(getHubAction([method: \"GET\", path: ssdpPath, headers: [Host: ip, Accept: \"*/*\"]], DNI))",
-              "line": 2067,
+              "line": 2267,
               "type": "SEND_HUB_COMMAND",
               "value": true
             },
             {
               "evidence": "d = addChildDevice(",
-              "line": 2107,
+              "line": 2307,
               "type": "CHILD_DEVICE_CREATE",
               "value": true
             },
             {
               "evidence": "return \"http://${ip}:8080\"",
-              "line": 2307,
+              "line": 2507,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "${ip",
@@ -141118,44 +143329,44 @@
             },
             {
               "evidence": "httpGet([uri: \"${getLocalHubBaseUrl()}/room/listRoomsJson\", contentType: \"application/json\", timeout: 5]) { resp ->",
-              "line": 2313,
+              "line": 2513,
               "type": "HTTP_CALL",
               "value": "httpGet"
             },
             {
               "evidence": "httpGet([uri: url, timeout: 5]) { resp ->",
-              "line": 2334,
+              "line": 2534,
               "type": "HTTP_CALL",
               "value": "httpGet"
             },
             {
               "evidence": "httpGet([uri: \"${getLocalHubBaseUrl()}/device/fullJson/${dev.id}\", contentType: \"application/json\", timeout: 5]) { resp ->",
-              "line": 2351,
+              "line": 2551,
               "type": "HTTP_CALL",
               "value": "httpGet"
             },
             {
               "evidence": "httpPost([",
-              "line": 2409,
+              "line": 2609,
               "type": "HTTP_CALL",
               "value": "httpPost"
             }
           ],
-          "sourceBytes": 94938,
+          "sourceBytes": 104427,
           "sourceFetched": true,
-          "sourceSha256": "e57f3f9581775b58d056bd56622fc7a73cb948ff63d8061b90e4df45d40b8004",
+          "sourceSha256": "353f4bd4e14db1f85018d5d9ce151435a630e58d17bb595f76496b79cd4b7020",
           "sourceUrl": "https://raw.githubusercontent.com/KurtSanders/Hubitat-AlarmDecoder-Pro/main/apps/AlarmDecoderProService.groovy"
         }
       ],
       "author": "Kurt Sanders",
       "category": "Safety & Security",
       "communityLink": null,
-      "dateReleased": "2026-12-30",
+      "dateReleased": "2026-12-31",
       "description": "Modernized, low-overhead Hubitat integration for Honeywell Vista (ADEMCO) and DSC alarm panels via AlarmDecoder.",
       "documentationLink": "https://github.com/KurtSanders/Hubitat-AlarmDecoder-Pro/blob/main/README.md",
       "drivers": [
         {
-          "definitionLine": 61,
+          "definitionLine": 66,
           "definitionName": "AlarmDecoder network appliance",
           "definitionNamespace": "kurtsanders",
           "manifestName": "AlarmDecoder network appliance",
@@ -141173,37 +143384,37 @@
             },
             {
               "evidence": "unschedule()",
-              "line": 178,
+              "line": 184,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "if (settings?.infoOutput) runIn(1800, \"infoOff\", [overwrite: true])",
-              "line": 180,
+              "line": 186,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "if (settings?.debugOutput) runIn(1800, \"debugOff\", [overwrite: true])",
-              "line": 181,
+              "line": 187,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "if (settings?.traceOutput) runIn(1800, \"traceOff\", [overwrite: true])",
-              "line": 182,
+              "line": 188,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runEvery3Hours(subscribeNotifications)",
-              "line": 185,
+              "line": 191,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "uri : \"http://${urn}/api/v1/alarmdecoder?apikey=${apikey}\",",
-              "line": 251,
+              "line": 257,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "${urn",
@@ -141213,49 +143424,49 @@
             },
             {
               "evidence": "asynchttpGet(\"refreshCallback\", params)",
-              "line": 255,
+              "line": 261,
               "type": "HTTP_CALL",
               "value": "asynchttpGet"
             },
             {
               "evidence": "runIn(10, checkFire)",
-              "line": 376,
+              "line": 427,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(10, checkFire)",
-              "line": 382,
+              "line": 433,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(10, checkPanic)",
-              "line": 401,
+              "line": 452,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(10, checkPanic)",
-              "line": 407,
+              "line": 458,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(10, checkAux)",
-              "line": 426,
+              "line": 477,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(10, checkAux)",
-              "line": 432,
+              "line": 483,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "CALLBACK: \"<http://${address}/notify${callbackPath}>\",",
-              "line": 741,
+              "line": 815,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "${address",
@@ -141265,26 +143476,26 @@
             },
             {
               "evidence": "sendHubCommand(parent.getHubAction(obj, address))",
-              "line": 746,
+              "line": 820,
               "type": "SEND_HUB_COMMAND",
               "value": true
             },
             {
               "evidence": "return addChildDevice(APPNAMESPACE, driverName, dni, properties)",
-              "line": 864,
+              "line": 938,
               "type": "CHILD_DEVICE_CREATE",
               "value": true
             },
             {
               "evidence": "return getChildDevices() ?: []",
-              "line": 872,
+              "line": 946,
               "type": "CHILD_DEVICE_ACCESS",
               "value": true
             }
           ],
-          "sourceBytes": 29274,
+          "sourceBytes": 32455,
           "sourceFetched": true,
-          "sourceSha256": "49b987e6a61ddcd55ab6f792af644fa1cde63af26d9891ec156eb6e705622a3f",
+          "sourceSha256": "b46578caa8002455738d59fb540d5d23301c83a912f42dc7c193a8c67c442b2f",
           "sourceUrl": "https://raw.githubusercontent.com/KurtSanders/Hubitat-AlarmDecoder-Pro/main/devices/AlarmDecoderProNetworkAppliance.groovy"
         },
         {
@@ -141440,7 +143651,7 @@
         "Integrations",
         "Dashboards"
       ],
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
       "apps": [
@@ -285934,7 +288145,7 @@
       "author": "brossow",
       "category": "Integrations",
       "communityLink": "https://community.hubitat.com/t/drivers-rheem-econet-thermostat-water-heater/163127",
-      "dateReleased": "2026-11-30",
+      "dateReleased": "2027-01-01",
       "description": "Drivers for Rheem EcoNet thermostats and water heaters via the ClearBlade cloud API.",
       "documentationLink": "https://github.com/brossow/hubitat-drivers/tree/main/rheem-econet",
       "drivers": [
@@ -285957,7 +288168,7 @@
             },
             {
               "evidence": "@Field String REST_BASE = \"https://rheem.rheemconnect.com/api/v/1\"",
-              "line": 494,
+              "line": 569,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "rheem.rheemconnect.com",
@@ -285967,92 +288178,128 @@
             },
             {
               "evidence": "unschedule()",
-              "line": 517,
+              "line": 622,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "if (settings.logEnable) runIn(1800, \"logsOff\")",
-              "line": 519,
+              "line": 624,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "httpPost(params) { resp ->",
-              "line": 570,
+              "line": 683,
               "type": "HTTP_CALL",
               "value": "httpPost"
             },
             {
               "evidence": "runIn(delay, \"login\")",
-              "line": 615,
+              "line": 728,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "httpPost(params) { resp ->",
-              "line": 684,
+              "line": 800,
               "type": "HTTP_CALL",
               "value": "httpPost"
             },
             {
-              "evidence": "httpPost(params) { resp ->",
-              "line": 1031,
-              "type": "HTTP_CALL",
-              "value": "httpPost"
+              "evidence": "interfaces.mqtt.subscribe(\"user/${state.accountId}/device/reported\".toString())",
+              "line": 1026,
+              "type": "EVENT_SUBSCRIPTION",
+              "value": true
             },
             {
-              "evidence": "runIn(5, \"fetchEquipment\")",
-              "line": 1057,
+              "evidence": "unschedule(\"liveConnect\")",
+              "line": 1035,
               "type": "SCHEDULING",
               "value": true
             },
             {
-              "evidence": "runIn(MQTT_IDLE_SECONDS, \"mqttIdleDisconnect\")",
+              "evidence": "runIn(delay, \"liveConnect\")",
               "line": 1072,
               "type": "SCHEDULING",
               "value": true
             },
             {
+              "evidence": "runIn(LIVE_CHECK_AFTER, \"liveQuietCheck\")",
+              "line": 1100,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(COMMAND_CONFIRM_AFTER + 15, \"fetchEquipment\")",
+              "line": 1274,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "httpPost(params) { resp ->",
+              "line": 1520,
+              "type": "HTTP_CALL",
+              "value": "httpPost"
+            },
+            {
+              "evidence": "runIn(5, \"fetchEquipment\")",
+              "line": 1547,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(\"liveConnect\") // a pending retry would only drop this connection",
+              "line": 1560,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(MQTT_IDLE_SECONDS, \"mqttIdleDisconnect\")",
+              "line": 1578,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
               "evidence": "unschedule(\"fetchEquipment\")",
-              "line": 1111,
+              "line": 1601,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "case \"5 minutes\": runEvery5Minutes(\"fetchEquipment\"); break",
-              "line": 1114,
+              "line": 1604,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "case \"10 minutes\": schedule(\"0 */10 * ? * *\", \"fetchEquipment\"); break",
-              "line": 1115,
+              "line": 1605,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "case \"15 minutes\": runEvery15Minutes(\"fetchEquipment\"); break",
-              "line": 1116,
+              "line": 1606,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "case \"30 minutes\": runEvery30Minutes(\"fetchEquipment\"); break",
-              "line": 1117,
+              "line": 1607,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "default: runEvery5Minutes(\"fetchEquipment\")",
-              "line": 1119,
+              "line": 1609,
               "type": "SCHEDULING",
               "value": true
             }
           ],
-          "sourceBytes": 52169,
+          "sourceBytes": 80217,
           "sourceFetched": true,
-          "sourceSha256": "cbc76b74561aeeff04ad08959626b53ec15a6690b1efb8a590c63a1fc7034c6f",
+          "sourceSha256": "136282b2e6e0baba29d406555575329cc0068f89dbdb117e6d31c31b62b92e2f",
           "sourceUrl": "https://raw.githubusercontent.com/brossow/hubitat-drivers/main/rheem-econet/EcoNetThermostat.groovy"
         },
         {
@@ -286074,37 +288321,37 @@
             },
             {
               "evidence": "unschedule(\"fetchUsage\")",
-              "line": 338,
+              "line": 337,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "schedule(\"0 5 * * * ?\", \"fetchUsage\")",
-              "line": 339,
+              "line": 338,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(5, \"fetchUsage\")",
-              "line": 340,
+              "line": 339,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "if (USAGE_KINDS.keySet().every { state[it + \"Unsupported\"] }) unschedule(\"fetchUsage\")",
-              "line": 350,
+              "line": 349,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "httpPost(params) { resp ->",
-              "line": 433,
+              "line": 430,
               "type": "HTTP_CALL",
               "value": "httpPost"
             },
             {
               "evidence": "@Field String REST_BASE = \"https://rheem.rheemconnect.com/api/v/1\"",
-              "line": 743,
+              "line": 780,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "rheem.rheemconnect.com",
@@ -286114,92 +288361,128 @@
             },
             {
               "evidence": "unschedule()",
-              "line": 766,
+              "line": 833,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "if (settings.logEnable) runIn(1800, \"logsOff\")",
-              "line": 768,
+              "line": 835,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "httpPost(params) { resp ->",
-              "line": 819,
+              "line": 894,
               "type": "HTTP_CALL",
               "value": "httpPost"
             },
             {
               "evidence": "runIn(delay, \"login\")",
-              "line": 864,
+              "line": 939,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "httpPost(params) { resp ->",
-              "line": 933,
+              "line": 1011,
               "type": "HTTP_CALL",
               "value": "httpPost"
             },
             {
+              "evidence": "interfaces.mqtt.subscribe(\"user/${state.accountId}/device/reported\".toString())",
+              "line": 1237,
+              "type": "EVENT_SUBSCRIPTION",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(\"liveConnect\")",
+              "line": 1246,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(delay, \"liveConnect\")",
+              "line": 1283,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(LIVE_CHECK_AFTER, \"liveQuietCheck\")",
+              "line": 1311,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(COMMAND_CONFIRM_AFTER + 15, \"fetchEquipment\")",
+              "line": 1485,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
               "evidence": "httpPost(params) { resp ->",
-              "line": 1280,
+              "line": 1731,
               "type": "HTTP_CALL",
               "value": "httpPost"
             },
             {
               "evidence": "runIn(5, \"fetchEquipment\")",
-              "line": 1306,
+              "line": 1758,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(\"liveConnect\") // a pending retry would only drop this connection",
+              "line": 1771,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(MQTT_IDLE_SECONDS, \"mqttIdleDisconnect\")",
-              "line": 1321,
+              "line": 1789,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule(\"fetchEquipment\")",
-              "line": 1360,
+              "line": 1812,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "case \"5 minutes\": runEvery5Minutes(\"fetchEquipment\"); break",
-              "line": 1363,
+              "line": 1815,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "case \"10 minutes\": schedule(\"0 */10 * ? * *\", \"fetchEquipment\"); break",
-              "line": 1364,
+              "line": 1816,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "case \"15 minutes\": runEvery15Minutes(\"fetchEquipment\"); break",
-              "line": 1365,
+              "line": 1817,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "case \"30 minutes\": runEvery30Minutes(\"fetchEquipment\"); break",
-              "line": 1366,
+              "line": 1818,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "default: runEvery5Minutes(\"fetchEquipment\")",
-              "line": 1368,
+              "line": 1820,
               "type": "SCHEDULING",
               "value": true
             }
           ],
-          "sourceBytes": 62661,
+          "sourceBytes": 88872,
           "sourceFetched": true,
-          "sourceSha256": "a5ec030bef43368247efca9ef1099c775dfd1a39e9d494d053ba3e97049ae7ed",
+          "sourceSha256": "d547f012339110d9b9597c2fef70112594593bb7cb3cd4cab2ffe5d3477b1e5f",
           "sourceUrl": "https://raw.githubusercontent.com/brossow/hubitat-drivers/main/rheem-econet/EcoNetWaterHeater.groovy"
         }
       ],
@@ -286216,7 +288499,7 @@
         "Temperature & Humidity",
         "Water Heater"
       ],
-      "version": "0.5.1"
+      "version": "1.0.0"
     },
     {
       "apps": [],
@@ -324995,21 +327278,21 @@
               "value": true
             }
           ],
-          "sourceBytes": 29150,
+          "sourceBytes": 31516,
           "sourceFetched": true,
-          "sourceSha256": "98798b7f7a639899d882f89be6d7146e54064cc412a569786bf3750dc0af4316",
+          "sourceSha256": "ebbe7ec2d675fe0d3fe4d541b93a36b2aaabd8c46ce3c035b8c15c394b21c03e",
           "sourceUrl": "https://raw.githubusercontent.com/jlupien/hubitat-drivers/master/rivian-connect/apps/rivian-connect.groovy"
         }
       ],
       "author": "Jeff Lupien",
       "category": "Integrations",
       "communityLink": null,
-      "dateReleased": "2026-12-18",
+      "dateReleased": "2026-12-30",
       "description": "Real-time Rivian vehicle integration with 70+ attributes",
       "documentationLink": "https://github.com/jlupien/hubitat-drivers/tree/master/rivian-connect#readme",
       "drivers": [
         {
-          "definitionLine": 50,
+          "definitionLine": 59,
           "definitionName": "Rivian Vehicle",
           "definitionNamespace": "jlupien",
           "manifestName": "Rivian Vehicle",
@@ -325037,7 +327320,7 @@
             },
             {
               "evidence": "importUrl: \"https://raw.githubusercontent.com/jlupien/hubitat-drivers/master/rivian-connect/drivers/rivian-vehicle.groovy\"",
-              "line": 54,
+              "line": 63,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "raw.githubusercontent.com",
@@ -325047,218 +327330,260 @@
             },
             {
               "evidence": "unschedule()",
-              "line": 249,
+              "line": 272,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(WS_DISCONNECT_GRACE_SECONDS, \"websocketGraceExpired\")",
-              "line": 274,
+              "line": 297,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(5, \"connectWebSocket\")",
-              "line": 283,
+              "line": 306,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "case \"5\": runEvery5Minutes(\"watchdog\"); break",
-              "line": 291,
+              "line": 314,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "case \"15\": runEvery15Minutes(\"watchdog\"); break",
-              "line": 292,
+              "line": 315,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "case \"30\": runEvery30Minutes(\"watchdog\"); break",
-              "line": 293,
+              "line": 316,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(90, \"cleanupPreconditionSchedules\")",
+              "line": 321,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(1800, \"logsOff\")",
-              "line": 298,
+              "line": 325,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule()",
-              "line": 308,
+              "line": 335,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule(\"connectWebSocket\")",
-              "line": 331,
+              "line": 358,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "interfaces.webSocket.connect([",
-              "line": 368,
+              "line": 395,
               "type": "WEBSOCKET_INTERFACE",
               "value": true
             },
             {
               "evidence": "runIn(WS_DISCONNECT_GRACE_SECONDS, \"websocketGraceExpired\")",
-              "line": 386,
+              "line": 413,
               "type": "SCHEDULING",
               "value": true
             },
             {
-              "evidence": "interfaces.webSocket.sendMessage(completeMsg)",
-              "line": 407,
+              "evidence": "interfaces.webSocket.sendMessage(JsonOutput.toJson([type: \"complete\", id: subId]))",
+              "line": 431,
               "type": "WEBSOCKET_INTERFACE",
               "value": true
             },
             {
               "evidence": "interfaces.webSocket.close()",
-              "line": 410,
+              "line": 435,
               "type": "WEBSOCKET_INTERFACE",
               "value": true
             },
             {
               "evidence": "unschedule(\"subscriptionHealthCheck\")",
-              "line": 416,
+              "line": 441,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule(\"sendWebSocketPing\")",
-              "line": 417,
+              "line": 442,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule(\"websocketGraceExpired\")",
-              "line": 418,
+              "line": 443,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(2, \"connectWebSocket\")",
-              "line": 429,
+              "line": 454,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule(\"websocketGraceExpired\")",
-              "line": 445,
+              "line": 470,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule(\"subscriptionHealthCheck\")",
-              "line": 460,
+              "line": 485,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule(\"sendWebSocketPing\")",
-              "line": 461,
+              "line": 486,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule(\"subscriptionHealthCheck\")",
-              "line": 495,
+              "line": 521,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule(\"sendWebSocketPing\")",
-              "line": 496,
+              "line": 522,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "interfaces.webSocket.sendMessage(initMsg)",
-              "line": 525,
+              "line": 551,
               "type": "WEBSOCKET_INTERFACE",
               "value": true
             },
             {
               "evidence": "interfaces.webSocket.sendMessage(subscribeMsg)",
-              "line": 566,
+              "line": 592,
               "type": "WEBSOCKET_INTERFACE",
               "value": true
             },
             {
               "evidence": "interfaces.webSocket.sendMessage(JsonOutput.toJson([type: \"ping\"]))",
-              "line": 580,
+              "line": 606,
               "type": "WEBSOCKET_INTERFACE",
               "value": true
             },
             {
               "evidence": "runIn(30, \"sendWebSocketPing\")",
-              "line": 585,
+              "line": 611,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "interfaces.webSocket.sendMessage(subscribeMsg)",
-              "line": 614,
+              "line": 640,
               "type": "WEBSOCKET_INTERFACE",
               "value": true
             },
             {
               "evidence": "unschedule(\"connectWebSocket\")",
-              "line": 741,
+              "line": 767,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(state.reconnectDelay, \"connectWebSocket\")",
-              "line": 748,
+              "line": 774,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "interfaces.webSocket.close()",
-              "line": 779,
+              "line": 805,
               "type": "WEBSOCKET_INTERFACE",
               "value": true
             },
             {
               "evidence": "runIn(55, \"subscriptionHealthCheck\")",
-              "line": 811,
+              "line": 837,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(30, \"sendWebSocketPing\")",
-              "line": 825,
+              "line": 852,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(55, \"subscriptionHealthCheck\")",
-              "line": 826,
+              "line": 853,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "interfaces.webSocket.sendMessage(JsonOutput.toJson([type: \"pong\"]))",
-              "line": 856,
+              "line": 889,
               "type": "WEBSOCKET_INTERFACE",
               "value": true
             },
             {
+              "evidence": "interfaces.webSocket.sendMessage(JsonOutput.toJson([",
+              "line": 1452,
+              "type": "WEBSOCKET_INTERFACE",
+              "value": true
+            },
+            {
+              "evidence": "runIn(Math.max(60, (diff + 2) * 60), \"cleanupPreconditionSchedules\")",
+              "line": 1539,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(120, \"cleanupPreconditionSchedules\")",
+              "line": 1564,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(lead * 60 + 180, \"cleanupPreconditionSchedules\")",
+              "line": 1653,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(10, \"sendDepartureSchedulesSubscription\")",
+              "line": 1655,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule(\"cleanupPreconditionSchedules\")",
+              "line": 1670,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
               "evidence": "runIn(2, \"connectWebSocket\")",
-              "line": 1410,
+              "line": 1692,
               "type": "SCHEDULING",
               "value": true
             }
           ],
-          "sourceBytes": 58998,
+          "sourceBytes": 73920,
           "sourceFetched": true,
-          "sourceSha256": "cc0544c58d7dd634a1b58ffeb2e7253cdc16554e6f8f58dd3446059aa98faa8d",
+          "sourceSha256": "afe598c38a658e9f4a4821e14ce079e4a4debe96da6a09a6c2c581f62ac599f9",
           "sourceUrl": "https://raw.githubusercontent.com/jlupien/hubitat-drivers/master/rivian-connect/drivers/rivian-vehicle.groovy"
         }
       ],
@@ -325278,7 +327603,7 @@
         "R1S",
         "R1T"
       ],
-      "version": "1.2.0"
+      "version": "1.3.1"
     },
     {
       "apps": [],
@@ -327447,7 +329772,7 @@
       "author": "kingpanther13",
       "category": "Integrations",
       "communityLink": "",
-      "dateReleased": "2026-12-31",
+      "dateReleased": "2027-01-01",
       "description": "Native MCP server for Hubitat with built-in rule engine. Control devices and create automations via Claude AI or other MCP clients.",
       "documentationLink": "https://github.com/kingpanther13/Hubitat-local-MCP-server/blob/main/README.md",
       "drivers": [],
@@ -327459,7 +329784,7 @@
       "repoName": "kingpanther13",
       "repoUrl": "https://raw.githubusercontent.com/kingpanther13/Hubitat-local-MCP-server/main/repository.json",
       "tags": [],
-      "version": "6.2.8"
+      "version": "6.2.11"
     },
     {
       "apps": [],
@@ -395115,18 +397440,18 @@
   "repositoriesFetched": 241,
   "repositoryCount": 242,
   "schemaVersion": "1",
-  "snapshotGenerated": "2026-12-31T06:57:12Z",
+  "snapshotGenerated": "2027-01-01T07:19:43Z",
   "source": "https://raw.githubusercontent.com/HubitatCommunity/hubitat-packagerepositories/master/repositories.json",
   "sourceAnalysisVersion": "1",
   "sourcePassCompleted": true,
   "sourceStats": {
-    "componentsAttempted": 2583,
-    "componentsFailed": 12,
-    "componentsFetched": 2571,
-    "componentsWithObservations": 2425,
-    "definitionsVerified": 2560,
-    "distinctSourceUrls": 2567,
-    "sourceUrlsFailed": 12,
-    "sourceUrlsFetched": 2555
+    "componentsAttempted": 2593,
+    "componentsFailed": 10,
+    "componentsFetched": 2583,
+    "componentsWithObservations": 2437,
+    "definitionsVerified": 2572,
+    "distinctSourceUrls": 2577,
+    "sourceUrlsFailed": 10,
+    "sourceUrlsFetched": 2567
   }
 }

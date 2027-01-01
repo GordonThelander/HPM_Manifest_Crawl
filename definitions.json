@@ -1,6 +1,6 @@
 {
   "dataset": "definitions",
-  "definitionCount": 2583,
+  "definitionCount": 2593,
   "definitions": [
     {
       "id": "definition:706834b0d3ee09dcb183",
@@ -1814,10 +1814,10 @@
       },
       "packageId": "hpm:09e55dc6-79f7-4c6e-91e6-48ca516b83bf",
       "source": {
-        "bytes": 1254802,
+        "bytes": 1256040,
         "definitionLine": 256,
         "fetched": true,
-        "sha256": "33e635124a334285c5ffca8e2f6c70bcd48da03813b9e73f448afd1fe4a5c9c1",
+        "sha256": "45dfbd53d9a85f66e1b13da2f44b16ce252d36b536d38a2896f82defaa867c22",
         "url": "https://raw.githubusercontent.com/GordonThelander/hubitat-automation-map/main/apps/automation_map.groovy"
       },
       "sourceIdentity": {
@@ -5170,6 +5170,55 @@
       }
     },
     {
+      "id": "definition:8be7492e9c6826d8e773",
+      "kind": "APP",
+      "manifestIdentity": {
+        "name": "Lumos Automation",
+        "namespace": "dandanache"
+      },
+      "observationCounts": {
+        "CAPABILITY_REFERENCE": 3,
+        "EVENT_SUBSCRIPTION": 2,
+        "NETWORK_URL_LITERAL": 2,
+        "SCHEDULING": 4
+      },
+      "packageId": "hpm:23b507e6-22ac-4a4e-bcda-f1969c174cd6",
+      "source": {
+        "bytes": 5120,
+        "definitionLine": 3,
+        "fetched": true,
+        "sha256": "5f515c5728aac6d969a8a457f5692229c7074e9bcd80e36cfc3a22f66e40e85b",
+        "url": "https://codeberg.org/dan-danache/hubitat/raw/tag/lumos-app_1.1.0/lumos-app/lumos-automation.groovy"
+      },
+      "sourceIdentity": {
+        "name": "Lumos Automation 1.1.0",
+        "namespace": "dandanache"
+      }
+    },
+    {
+      "id": "definition:be7c2c28287ebb4ef5db",
+      "kind": "APP",
+      "manifestIdentity": {
+        "name": "Lumos",
+        "namespace": "dandanache"
+      },
+      "observationCounts": {
+        "NETWORK_URL_LITERAL": 2
+      },
+      "packageId": "hpm:23b507e6-22ac-4a4e-bcda-f1969c174cd6",
+      "source": {
+        "bytes": 824,
+        "definitionLine": 1,
+        "fetched": true,
+        "sha256": "c9682828bf6d8bca5a7d5869404e3ef0e285166214ab721c99204b1aeb5ec9e2",
+        "url": "https://codeberg.org/dan-danache/hubitat/raw/tag/lumos-app_1.1.0/lumos-app/lumos.groovy"
+      },
+      "sourceIdentity": {
+        "name": "Lumos 1.1.0",
+        "namespace": "dandanache"
+      }
+    },
+    {
       "id": "definition:c9f78af095dc3b4c1020",
       "kind": "APP",
       "manifestIdentity": {
@@ -7318,6 +7367,57 @@
       "sourceIdentity": {
         "name": "HD+ Stock Ticker",
         "namespace": "jpage4500"
+      }
+    },
+    {
+      "id": "definition:461a28598907abc7322a",
+      "kind": "APP",
+      "manifestIdentity": {
+        "name": "Watchtower",
+        "namespace": "dandanache"
+      },
+      "observationCounts": {
+        "HTTP_CALL": 1,
+        "NETWORK_URL_LITERAL": 7,
+        "OAUTH_ACCESS_TOKEN": 1,
+        "OAUTH_API_MAPPINGS": 1,
+        "OAUTH_ENABLED": 1,
+        "SCHEDULING": 2
+      },
+      "packageId": "hpm:3762a0c1-b4dd-4e61-a521-04e36d8eadde",
+      "source": {
+        "bytes": 82272,
+        "definitionLine": 107,
+        "fetched": true,
+        "sha256": "e3ac5101158b2291b80472f7deafc3c0f10ae212addf94f0299be3c482af4b7b",
+        "url": "https://codeberg.org/dan-danache/hubitat/raw/tag/watchtower-app_4.3.0/watchtower-app/watchtower.groovy"
+      },
+      "sourceIdentity": {
+        "name": "${APP_NAME} ${APP_VERSION}",
+        "namespace": "dandanache"
+      }
+    },
+    {
+      "id": "definition:28adb4f464de2570670d",
+      "kind": "DRIVER",
+      "manifestIdentity": {
+        "name": "Watchtower Events",
+        "namespace": "dandanache"
+      },
+      "observationCounts": {
+        "NETWORK_URL_LITERAL": 2
+      },
+      "packageId": "hpm:3762a0c1-b4dd-4e61-a521-04e36d8eadde",
+      "source": {
+        "bytes": 2970,
+        "definitionLine": 12,
+        "fetched": true,
+        "sha256": "05390556bfbe4fb1048230b96d2b497bbe14e79c07175b539b10232614c140e7",
+        "url": "https://codeberg.org/dan-danache/hubitat/raw/tag/watchtower-app_4.3.0/watchtower-app/watchtower-events.groovy"
+      },
+      "sourceIdentity": {
+        "name": "Watchtower Events",
+        "namespace": "dandanache"
       }
     },
     {
@@ -10527,24 +10627,27 @@
       }
     },
     {
-      "id": "definition:8f56bcd41c9b6dacd2aa",
+      "id": "definition:a340b33fa09aed142a0c",
       "kind": "DRIVER",
       "manifestIdentity": {
         "name": "Dashboard Widgets",
         "namespace": "dandanache"
       },
-      "observationCounts": {},
+      "observationCounts": {
+        "HTTP_CALL": 2,
+        "NETWORK_URL_LITERAL": 3
+      },
       "packageId": "hpm:4e07f242-914a-41c3-914d-3aba4fcc4540",
       "source": {
-        "bytes": null,
-        "definitionLine": null,
-        "fetched": false,
-        "sha256": null,
+        "bytes": 6619,
+        "definitionLine": 14,
+        "fetched": true,
+        "sha256": "793e803a73d7b7614e02fe2d651521f9fcd830d02dd78679f6fc716c0016063c",
         "url": "https://codeberg.org/dan-danache/hubitat/raw/tag/dashboard-widgets-driver_1.5.0/dashboard-widgets-driver/dashboard-widgets.groovy"
       },
       "sourceIdentity": {
-        "name": null,
-        "namespace": null
+        "name": "Dashboard Widgets",
+        "namespace": "dandanache"
       }
     },
     {
@@ -17898,19 +18001,173 @@
       "observationCounts": {
         "HTTP_CALL": 1,
         "NETWORK_URL_LITERAL": 3,
-        "SCHEDULING": 9
+        "SCHEDULING": 8
       },
       "packageId": "hpm:8a52e14f-595c-4bb4-8df5-d42fd9a031ae",
       "source": {
-        "bytes": 50472,
+        "bytes": 51073,
         "definitionLine": 57,
         "fetched": true,
-        "sha256": "1fd7a4843185404cb97addb2fd432296f5c3b0212e42d38b63fd8d8203804181",
+        "sha256": "5d055360e00dc23f101399baeb54bd44a76083b09bac7c36e3b56cc3a7004b66",
         "url": "https://raw.githubusercontent.com/dds82/shabbat/main/shabbat-and-holiday-scheduler.groovy"
       },
       "sourceIdentity": {
         "name": "Shabbat and Holiday Scheduler",
         "namespace": "shabbatmode"
+      }
+    },
+    {
+      "id": "definition:4815782b47927df6c453",
+      "kind": "DRIVER",
+      "manifestIdentity": {
+        "name": "NodOn Roller Shutter Relay Switch (SIN-4-RS-20)",
+        "namespace": "dandanache"
+      },
+      "observationCounts": {
+        "CAPABILITY_REFERENCE": 25,
+        "NETWORK_URL_LITERAL": 5,
+        "SCHEDULING": 1,
+        "ZIGBEE_API_REFERENCE": 12
+      },
+      "packageId": "hpm:8a5cfb88-1fda-4082-978f-fcaa1e680741",
+      "source": {
+        "bytes": 27571,
+        "definitionLine": 32,
+        "fetched": true,
+        "sha256": "3549cad89afc6a99fb57dfb02a92400d70ac0ea7ade473cf7665deee652c6921",
+        "url": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/nodon-drivers/NodOn_SIN-4-RS-20.groovy"
+      },
+      "sourceIdentity": {
+        "name": "NodOn Roller Shutter Relay Switch (SIN-4-RS-20)",
+        "namespace": "dandanache"
+      }
+    },
+    {
+      "id": "definition:5b25e08565a5a61ccfa8",
+      "kind": "DRIVER",
+      "manifestIdentity": {
+        "name": "NodOn Multifunction Relay Switch (SIN-4-1-20)",
+        "namespace": "dandanache"
+      },
+      "observationCounts": {
+        "CAPABILITY_REFERENCE": 29,
+        "NETWORK_URL_LITERAL": 5,
+        "SCHEDULING": 1,
+        "ZIGBEE_API_REFERENCE": 13
+      },
+      "packageId": "hpm:8a5cfb88-1fda-4082-978f-fcaa1e680741",
+      "source": {
+        "bytes": 30619,
+        "definitionLine": 43,
+        "fetched": true,
+        "sha256": "aa66ed262fdc4b1c6977b54d54ea9e793344563e378ded9a3f1c844556d32965",
+        "url": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/nodon-drivers/NodOn_SIN-4-1-20.groovy"
+      },
+      "sourceIdentity": {
+        "name": "NodOn Multifunction Relay Switch (SIN-4-1-20)",
+        "namespace": "dandanache"
+      }
+    },
+    {
+      "id": "definition:6e65a172c0a3bfeeda98",
+      "kind": "DRIVER",
+      "manifestIdentity": {
+        "name": "NodOn Relay Switch with Metering (SIN-4-1-21)",
+        "namespace": "dandanache"
+      },
+      "observationCounts": {
+        "CAPABILITY_REFERENCE": 34,
+        "NETWORK_URL_LITERAL": 5,
+        "SCHEDULING": 1,
+        "ZIGBEE_API_REFERENCE": 17
+      },
+      "packageId": "hpm:8a5cfb88-1fda-4082-978f-fcaa1e680741",
+      "source": {
+        "bytes": 35950,
+        "definitionLine": 43,
+        "fetched": true,
+        "sha256": "e2a0009e67dd5c4867e0cb2f1a122a91f053e0d7b56df37ee6a19a641413c5b9",
+        "url": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/nodon-drivers/NodOn_SIN-4-1-21.groovy"
+      },
+      "sourceIdentity": {
+        "name": "NodOn Relay Switch with Metering (SIN-4-1-21)",
+        "namespace": "dandanache"
+      }
+    },
+    {
+      "id": "definition:b41e2f5d78b82658eeac",
+      "kind": "DRIVER",
+      "manifestIdentity": {
+        "name": "NodOn Pilot Wire Heating Module (SIN-4-FP-21)",
+        "namespace": "dandanache"
+      },
+      "observationCounts": {
+        "CAPABILITY_REFERENCE": 25,
+        "NETWORK_URL_LITERAL": 5,
+        "SCHEDULING": 1,
+        "ZIGBEE_API_REFERENCE": 12
+      },
+      "packageId": "hpm:8a5cfb88-1fda-4082-978f-fcaa1e680741",
+      "source": {
+        "bytes": 27043,
+        "definitionLine": 33,
+        "fetched": true,
+        "sha256": "1b7901b6d093a8f3d6c08dfccc20a385c15de67c8d9fff1ec00c6504637f29c4",
+        "url": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/nodon-drivers/NodOn_SIN-4-FP-21.groovy"
+      },
+      "sourceIdentity": {
+        "name": "NodOn Pilot Wire Heating Module (SIN-4-FP-21)",
+        "namespace": "dandanache"
+      }
+    },
+    {
+      "id": "definition:d05dadff9e995817d7f0",
+      "kind": "DRIVER",
+      "manifestIdentity": {
+        "name": "NodOn Component Relay Switch",
+        "namespace": "dandanache"
+      },
+      "observationCounts": {
+        "NETWORK_URL_LITERAL": 2
+      },
+      "packageId": "hpm:8a5cfb88-1fda-4082-978f-fcaa1e680741",
+      "source": {
+        "bytes": 3344,
+        "definitionLine": 7,
+        "fetched": true,
+        "sha256": "3bbdf29602ca29b397ffc5673c623301d6250a3a8b075080ebec1bf4ab5353c8",
+        "url": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/nodon-drivers/component/NodOn_ComponentRelaySwitch.groovy"
+      },
+      "sourceIdentity": {
+        "name": "NodOn Component Relay Switch",
+        "namespace": "dandanache"
+      }
+    },
+    {
+      "id": "definition:ef5d15eab93c1e3ca1d8",
+      "kind": "DRIVER",
+      "manifestIdentity": {
+        "name": "NodOn Lighting Relay Switch (SIN-4-2-20)",
+        "namespace": "dandanache"
+      },
+      "observationCounts": {
+        "CAPABILITY_REFERENCE": 22,
+        "CHILD_DEVICE_CREATE": 1,
+        "NETWORK_URL_LITERAL": 5,
+        "SCHEDULING": 1,
+        "ZIGBEE_API_REFERENCE": 10
+      },
+      "packageId": "hpm:8a5cfb88-1fda-4082-978f-fcaa1e680741",
+      "source": {
+        "bytes": 25443,
+        "definitionLine": 33,
+        "fetched": true,
+        "sha256": "86f7a527b38484f6403a8aa624d1c5b3c31b476f09dca9c468c583c7f39d7b40",
+        "url": "https://codeberg.org/dan-danache/hubitat/raw/branch/main/nodon-drivers/NodOn_SIN-4-2-20.groovy"
+      },
+      "sourceIdentity": {
+        "name": "NodOn Lighting Relay Switch (SIN-4-2-20)",
+        "namespace": "dandanache"
       }
     },
     {
@@ -20841,16 +21098,17 @@
         "namespace": "brossow"
       },
       "observationCounts": {
+        "EVENT_SUBSCRIPTION": 1,
         "HTTP_CALL": 4,
         "NETWORK_URL_LITERAL": 2,
-        "SCHEDULING": 15
+        "SCHEDULING": 20
       },
       "packageId": "hpm:978f896a-dbae-408f-858b-1bace96468a6",
       "source": {
-        "bytes": 62661,
+        "bytes": 88872,
         "definitionLine": 25,
         "fetched": true,
-        "sha256": "a5ec030bef43368247efca9ef1099c775dfd1a39e9d494d053ba3e97049ae7ed",
+        "sha256": "d547f012339110d9b9597c2fef70112594593bb7cb3cd4cab2ffe5d3477b1e5f",
         "url": "https://raw.githubusercontent.com/brossow/hubitat-drivers/main/rheem-econet/EcoNetWaterHeater.groovy"
       },
       "sourceIdentity": {
@@ -20866,16 +21124,17 @@
         "namespace": "brossow"
       },
       "observationCounts": {
+        "EVENT_SUBSCRIPTION": 1,
         "HTTP_CALL": 3,
         "NETWORK_URL_LITERAL": 2,
-        "SCHEDULING": 11
+        "SCHEDULING": 16
       },
       "packageId": "hpm:978f896a-dbae-408f-858b-1bace96468a6",
       "source": {
-        "bytes": 52169,
+        "bytes": 80217,
         "definitionLine": 20,
         "fetched": true,
-        "sha256": "cbc76b74561aeeff04ad08959626b53ec15a6690b1efb8a590c63a1fc7034c6f",
+        "sha256": "136282b2e6e0baba29d406555575329cc0068f89dbdb117e6d31c31b62b92e2f",
         "url": "https://raw.githubusercontent.com/brossow/hubitat-drivers/main/rheem-econet/EcoNetThermostat.groovy"
       },
       "sourceIdentity": {
@@ -21438,7 +21697,7 @@
         "namespace": "kurtsanders"
       },
       "observationCounts": {
-        "CAPABILITY_REFERENCE": 4,
+        "CAPABILITY_REFERENCE": 6,
         "CHILD_DEVICE_ACCESS": 1,
         "CHILD_DEVICE_CREATE": 1,
         "EVENT_SUBSCRIPTION": 2,
@@ -21447,15 +21706,15 @@
         "LAN_PROTOCOL": 1,
         "NETWORK_URL_LITERAL": 3,
         "OAUTH_API_MAPPINGS": 1,
-        "SCHEDULING": 5,
+        "SCHEDULING": 6,
         "SEND_HUB_COMMAND": 2
       },
       "packageId": "hpm:9d4e2a1b-7c8f-4e6a-b5d3-2f1c0e9a8b7d",
       "source": {
-        "bytes": 94938,
-        "definitionLine": 96,
+        "bytes": 104427,
+        "definitionLine": 110,
         "fetched": true,
-        "sha256": "e57f3f9581775b58d056bd56622fc7a73cb948ff63d8061b90e4df45d40b8004",
+        "sha256": "353f4bd4e14db1f85018d5d9ce151435a630e58d17bb595f76496b79cd4b7020",
         "url": "https://raw.githubusercontent.com/KurtSanders/Hubitat-AlarmDecoder-Pro/main/apps/AlarmDecoderProService.groovy"
       },
       "sourceIdentity": {
@@ -21572,10 +21831,10 @@
       },
       "packageId": "hpm:9d4e2a1b-7c8f-4e6a-b5d3-2f1c0e9a8b7d",
       "source": {
-        "bytes": 29274,
-        "definitionLine": 61,
+        "bytes": 32455,
+        "definitionLine": 66,
         "fetched": true,
-        "sha256": "49b987e6a61ddcd55ab6f792af644fa1cde63af26d9891ec156eb6e705622a3f",
+        "sha256": "b46578caa8002455738d59fb540d5d23301c83a912f42dc7c193a8c67c442b2f",
         "url": "https://raw.githubusercontent.com/KurtSanders/Hubitat-AlarmDecoder-Pro/main/devices/AlarmDecoderProNetworkAppliance.groovy"
       },
       "sourceIdentity": {
@@ -24211,27 +24470,6 @@
       }
     },
     {
-      "id": "definition:8a1ef91abe7ae6f3712e",
-      "kind": "DRIVER",
-      "manifestIdentity": {
-        "name": "IKEA Tradfri Shortcut Button (E1812)",
-        "namespace": "dandanache"
-      },
-      "observationCounts": {},
-      "packageId": "hpm:a3f40cb1-ae2d-4a93-9e0c-f831634651c3",
-      "source": {
-        "bytes": null,
-        "definitionLine": null,
-        "fetched": false,
-        "sha256": null,
-        "url": "https://codeberg.org/dan-danache/hubitat/raw/tag/ikea-zigbee-drivers_5.8.1/ikea-zigbee-drivers/Ikea_E1812.groovy"
-      },
-      "sourceIdentity": {
-        "name": null,
-        "namespace": null
-      }
-    },
-    {
       "id": "definition:8a36445b31508cebd1f5",
       "kind": "DRIVER",
       "manifestIdentity": {
@@ -24281,6 +24519,33 @@
       },
       "sourceIdentity": {
         "name": "IKEA Starkvind Air Purifier (E2006)",
+        "namespace": "dandanache"
+      }
+    },
+    {
+      "id": "definition:999e8ebad207333a365f",
+      "kind": "DRIVER",
+      "manifestIdentity": {
+        "name": "IKEA Tradfri Shortcut Button (E1812)",
+        "namespace": "dandanache"
+      },
+      "observationCounts": {
+        "CAPABILITY_REFERENCE": 30,
+        "HTTP_CALL": 2,
+        "NETWORK_URL_LITERAL": 7,
+        "SCHEDULING": 2,
+        "ZIGBEE_API_REFERENCE": 9
+      },
+      "packageId": "hpm:a3f40cb1-ae2d-4a93-9e0c-f831634651c3",
+      "source": {
+        "bytes": 33664,
+        "definitionLine": 28,
+        "fetched": true,
+        "sha256": "faaef0d233bf360d8ae08ab3c9bfa2e76a7095b0a206fa0fd2d592c1d819529d",
+        "url": "https://codeberg.org/dan-danache/hubitat/raw/tag/ikea-zigbee-drivers_5.8.1/ikea-zigbee-drivers/Ikea_E1812.groovy"
+      },
+      "sourceIdentity": {
+        "name": "IKEA Tradfri Shortcut Button (E1812)",
         "namespace": "dandanache"
       }
     },
@@ -39020,10 +39285,10 @@
       },
       "packageId": "manifest:06f9636483d5a32c3cd6",
       "source": {
-        "bytes": 192771,
-        "definitionLine": 54,
+        "bytes": 200563,
+        "definitionLine": 57,
         "fetched": true,
-        "sha256": "141341f5e6855d062fe749d9493fb0c134ce95a41f8eb2d25b86a0ab3e4ff99b",
+        "sha256": "b91295bf01aa5e9aa06d612e3627b56fb4fed60756f294094071ae4bb812f4f1",
         "url": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Battery%20Monitor%202.0/BatteryMonitor2.0.groovy"
       },
       "sourceIdentity": {
@@ -56188,10 +56453,10 @@
       },
       "packageId": "manifest:b02e9c2e9e6f56c819a0",
       "source": {
-        "bytes": 277264,
-        "definitionLine": 71,
+        "bytes": 284898,
+        "definitionLine": 74,
         "fetched": true,
-        "sha256": "1822dbb61c950f6955e84d5fcabfbf1fae9ca3756848ea6c299d1318d26be757",
+        "sha256": "079bc9352d38ba9ae9523ea2fa0b50257a3f15ac5c06bb0f1eadfe7d873ae642",
         "url": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Device%20Health%20Monitor/DeviceHealthMonitor.groovy"
       },
       "sourceIdentity": {
@@ -64685,10 +64950,10 @@
       },
       "packageId": "manifest:fb778c8e9ec5e6457aa8",
       "source": {
-        "bytes": 29150,
+        "bytes": 31516,
         "definitionLine": 29,
         "fetched": true,
-        "sha256": "98798b7f7a639899d882f89be6d7146e54064cc412a569786bf3750dc0af4316",
+        "sha256": "ebbe7ec2d675fe0d3fe4d541b93a36b2aaabd8c46ce3c035b8c15c394b21c03e",
         "url": "https://raw.githubusercontent.com/jlupien/hubitat-drivers/master/rivian-connect/apps/rivian-connect.groovy"
       },
       "sourceIdentity": {
@@ -64705,15 +64970,15 @@
       },
       "observationCounts": {
         "NETWORK_URL_LITERAL": 3,
-        "SCHEDULING": 26,
-        "WEBSOCKET_INTERFACE": 9
+        "SCHEDULING": 32,
+        "WEBSOCKET_INTERFACE": 10
       },
       "packageId": "manifest:fb778c8e9ec5e6457aa8",
       "source": {
-        "bytes": 58998,
-        "definitionLine": 50,
+        "bytes": 73920,
+        "definitionLine": 59,
         "fetched": true,
-        "sha256": "cc0544c58d7dd634a1b58ffeb2e7253cdc16554e6f8f58dd3446059aa98faa8d",
+        "sha256": "afe598c38a658e9f4a4821e14ce079e4a4debe96da6a09a6c2c581f62ac599f9",
         "url": "https://raw.githubusercontent.com/jlupien/hubitat-drivers/master/rivian-connect/drivers/rivian-vehicle.groovy"
       },
       "sourceIdentity": {
@@ -65010,7 +65275,7 @@
     }
   ],
   "schemaVersion": "1.0",
-  "snapshotGenerated": "2026-12-31T06:57:12Z",
+  "snapshotGenerated": "2027-01-01T07:19:43Z",
   "source": {
     "file": "hpm_package_index.json",
     "schemaVersion": "1",
