@@ -8395,6 +8395,20 @@ window.CONTRIBUTOR_ACTIVITY = {
           "packageId": "hpm:9e65df36-5605-4249-b3ae-d4cf300c91c8",
           "packageName": "Matter RVC with Service Area",
           "summary": "Matter RVC with Service Area: updated."
+        },
+        {
+          "category": "Control",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:7528b5b92878420770e46772",
+          "observedAt": "2027-01-02T06:51:30Z",
+          "observedCommit": null,
+          "packageId": "hpm:a255e79a-86ca-4285-8210-cb143d940dfb",
+          "packageName": "Aqara Drivers",
+          "summary": "Aqara Drivers: updated."
         }
       ],
       "appCount": 7,
@@ -8421,7 +8435,7 @@ window.CONTRIBUTOR_ACTIVITY = {
       "driverCount": 22,
       "id": "contributor:7875859b9cf29ece5325",
       "name": "hubitrep",
-      "observedActivityCount": 84,
+      "observedActivityCount": 85,
       "packages": [
         {
           "appCount": 1,
@@ -8445,9 +8459,9 @@ window.CONTRIBUTOR_ACTIVITY = {
           "id": "hpm:a255e79a-86ca-4285-8210-cb143d940dfb",
           "manifestUrl": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/aqara/packageManifest.json",
           "name": "Aqara Drivers",
-          "publisherDate": "2026-12-05",
+          "publisherDate": "2027-01-01",
           "repositoryUrl": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/repository.json",
-          "version": "1.0.5"
+          "version": "1.0.6"
         },
         {
           "appCount": 1,
@@ -11539,6 +11553,20 @@ window.CONTRIBUTOR_ACTIVITY = {
           "packageId": "manifest:b02e9c2e9e6f56c819a0",
           "packageName": "Device Health Monitor",
           "summary": "Device Health Monitor: updated."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:461388607f0631fde2bc2ca9",
+          "observedAt": "2027-01-02T06:51:30Z",
+          "observedCommit": null,
+          "packageId": "manifest:0022946aa602eec49b4f",
+          "packageName": "Pentair IntelliCenter Controller",
+          "summary": "Pentair IntelliCenter Controller: updated."
         }
       ],
       "appCount": 10,
@@ -11569,7 +11597,7 @@ window.CONTRIBUTOR_ACTIVITY = {
       "driverCount": 22,
       "id": "contributor:7eb31971c1852a991d3b",
       "name": "jdthomas24",
-      "observedActivityCount": 109,
+      "observedActivityCount": 110,
       "packages": [
         {
           "appCount": 1,
@@ -11671,9 +11699,9 @@ window.CONTRIBUTOR_ACTIVITY = {
           "id": "manifest:0022946aa602eec49b4f",
           "manifestUrl": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Pentair%20Intellicenter%20Control/packagemanifest.json",
           "name": "Pentair IntelliCenter Controller",
-          "publisherDate": "2026-12-30",
+          "publisherDate": "2027-01-01",
           "repositoryUrl": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps/refs/heads/main/repo.json",
-          "version": "1.8.3"
+          "version": "1.9.3"
         },
         {
           "appCount": 1,
@@ -13029,6 +13057,34 @@ window.CONTRIBUTOR_ACTIVITY = {
           "packageId": "hpm:7562796d-dd9f-42d1-a2ce-cd8caaf1533e",
           "packageName": "Life360+",
           "summary": "Life360+: updated."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:39ff596929f900776ce280b4",
+          "observedAt": "2027-01-02T06:51:30Z",
+          "observedCommit": null,
+          "packageId": "hpm:5fbc9b5b-d241-49df-bd94-d8729a7909d2",
+          "packageName": "HD+ Device",
+          "summary": "HD+ Device: updated."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:f9385ebbd3275951b425bf8e",
+          "observedAt": "2027-01-02T06:51:30Z",
+          "observedCommit": null,
+          "packageId": "hpm:d35cca76-eea2-4c3d-9843-0e5e2f806893",
+          "packageName": "Orbit Bhyve+",
+          "summary": "Orbit Bhyve+: updated."
         }
       ],
       "appCount": 9,
@@ -13047,7 +13103,7 @@ window.CONTRIBUTOR_ACTIVITY = {
       "driverCount": 15,
       "id": "contributor:c440e7a82b5d4f2be238",
       "name": "Joe Page",
-      "observedActivityCount": 30,
+      "observedActivityCount": 32,
       "packages": [
         {
           "appCount": 1,
@@ -13148,10 +13204,10 @@ window.CONTRIBUTOR_ACTIVITY = {
           "driverCount": 1,
           "id": "hpm:5fbc9b5b-d241-49df-bd94-d8729a7909d2",
           "manifestUrl": "https://raw.githubusercontent.com/jpage4500/hubitat-drivers/master/hd-device/packageManifest.json",
-          "name": "HD+ Companion App",
+          "name": "HD+ Device",
           "publisherDate": "2023-10-10",
           "repositoryUrl": "https://raw.githubusercontent.com/jpage4500/hubitat-drivers/master/repository.json",
-          "version": "1.0.11"
+          "version": "1.0.14"
         },
         {
           "appCount": 0,
@@ -13188,9 +13244,9 @@ window.CONTRIBUTOR_ACTIVITY = {
           "id": "hpm:d35cca76-eea2-4c3d-9843-0e5e2f806893",
           "manifestUrl": "https://raw.githubusercontent.com/jpage4500/hubitat-drivers/master/orbit-bhyve/packageManifest.json",
           "name": "Orbit Bhyve+",
-          "publisherDate": "2023-05-24",
+          "publisherDate": "2027-01-01",
           "repositoryUrl": "https://raw.githubusercontent.com/jpage4500/hubitat-drivers/master/repository.json",
-          "version": "3.0.3"
+          "version": "3.0.4"
         }
       ]
     },
@@ -19284,6 +19340,20 @@ window.CONTRIBUTOR_ACTIVITY = {
           "packageId": "manifest:38e3d4685eb4cf17e6c0",
           "packageName": "SignalBricks Telemetry",
           "summary": "SignalBricks Telemetry: updated."
+        },
+        {
+          "category": "Integrations",
+          "changeTypes": [
+            "UPDATED"
+          ],
+          "declarationRole": "CURRENT_DECLARATION",
+          "evidenceUrl": null,
+          "id": "change:2f0a3c17d98ab73ebab18c9a",
+          "observedAt": "2027-01-02T06:51:30Z",
+          "observedCommit": null,
+          "packageId": "manifest:38e3d4685eb4cf17e6c0",
+          "packageName": "SignalBricks Telemetry",
+          "summary": "SignalBricks Telemetry: updated."
         }
       ],
       "appCount": 2,
@@ -19306,7 +19376,7 @@ window.CONTRIBUTOR_ACTIVITY = {
       "driverCount": 4,
       "id": "contributor:34f08322d454ddb6c2eb",
       "name": "Chris Ogden",
-      "observedActivityCount": 35,
+      "observedActivityCount": 36,
       "packages": [
         {
           "appCount": 0,
@@ -19369,9 +19439,9 @@ window.CONTRIBUTOR_ACTIVITY = {
           "id": "manifest:38e3d4685eb4cf17e6c0",
           "manifestUrl": "https://raw.githubusercontent.com/spinrag/hubitat/main/signalbricksTelemetry/packageManifest.json",
           "name": "SignalBricks Telemetry",
-          "publisherDate": "2026-12-09",
+          "publisherDate": "2026-12-31",
           "repositoryUrl": "https://raw.githubusercontent.com/spinrag/hubitat/main/repository.json",
-          "version": "1.9.7"
+          "version": "1.10.0"
         },
         {
           "appCount": 0,
@@ -39069,10 +39139,10 @@ window.CONTRIBUTOR_ACTIVITY = {
   "currentPackageCount": 1050,
   "dataset": "contributor-activity",
   "history": {
-    "attributedEventCount": 1373,
-    "eventCount": 1371,
+    "attributedEventCount": 1378,
+    "eventCount": 1376,
     "firstObservedAt": "2026-08-13T08:50:24Z",
-    "lastObservedAt": "2027-01-01T07:19:43Z"
+    "lastObservedAt": "2027-01-02T06:51:30Z"
   },
   "method": {
     "aliases": "not merged without explicit reviewed evidence",
@@ -39086,7 +39156,7 @@ window.CONTRIBUTOR_ACTIVITY = {
   "observedContributorCount": 292,
   "rankedPackageCount": 1048,
   "schemaVersion": "1.0",
-  "snapshotGenerated": "2027-01-01T07:19:43Z",
+  "snapshotGenerated": "2027-01-02T06:51:30Z",
   "sources": {
     "changes": "package_changes.json",
     "definitions": "definitions.json",

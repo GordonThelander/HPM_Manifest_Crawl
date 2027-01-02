@@ -104191,56 +104191,56 @@
             },
             {
               "evidence": "int n = bridge ? (bridge.getChildDevices()?.size() ?: 0) : 0",
-              "line": 166,
+              "line": 191,
               "type": "CHILD_DEVICE_ACCESS",
               "value": true
             },
             {
               "evidence": "bridge = addChildDevice(\"intellicenter\", \"Pentair IntelliCenter Bridge\", bridgeDni(), [label: \"IntelliCenter Bridge\", isComponent: false])",
-              "line": 188,
+              "line": 214,
               "type": "CHILD_DEVICE_CREATE",
               "value": true
             },
             {
               "evidence": "runIn(2, \"initBridge\")",
-              "line": 200,
+              "line": 226,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "bridge?.getChildDevices()?.each {",
-              "line": 207,
+              "line": 233,
               "type": "CHILD_DEVICE_ACCESS",
               "value": true
             },
             {
               "evidence": "getChildDevices().each {",
-              "line": 210,
+              "line": 236,
               "type": "CHILD_DEVICE_ACCESS",
               "value": true
             },
             {
               "evidence": "runIn(1800, \"revertLogLevel\")",
-              "line": 245,
+              "line": 271,
               "type": "SCHEDULING",
               "value": true
             }
           ],
-          "sourceBytes": 41764,
+          "sourceBytes": 46031,
           "sourceFetched": true,
-          "sourceSha256": "253536533edf0e991f3e835fd7a373b8c70815de0385ffaa78ece363ffdfd2bb",
+          "sourceSha256": "d626d07e9da81713de2cfb1b1a145c15ab2967b3b97a5ff8b61ed7d85982011a",
           "sourceUrl": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Pentair%20Intellicenter%20Control/ParentApp.groovy"
         }
       ],
       "author": "jdthomas24",
       "category": "Integrations",
       "communityLink": "https://community.hubitat.com/t/release-pentair-intellicenter-controller-beta/162876/31",
-      "dateReleased": "2026-12-30",
+      "dateReleased": "2027-01-01",
       "description": "Local control of a Pentair IntelliCenter pool controller: pool and spa, heat, pumps, circuits, sensors and salt cell, with an equipment picker. No cloud.",
       "documentationLink": "https://github.com/jdthomas24/Hubitat-Apps-Drivers/tree/main/Pentair%20Intellicenter%20Control",
       "drivers": [
         {
-          "definitionLine": 41,
+          "definitionLine": 49,
           "definitionName": "Pentair IntelliCenter Bridge",
           "definitionNamespace": "intellicenter",
           "manifestName": "Pentair IntelliCenter Bridge",
@@ -104248,7 +104248,7 @@
           "observations": [
             {
               "evidence": "@Field static final String COMM_LINK = \"https://community.hubitat.com/t/release-pentair-intellicenter-controller-beta/162876/31\"",
-              "line": 64,
+              "line": 72,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "community.hubitat.com",
@@ -104258,7 +104258,7 @@
             },
             {
               "evidence": "@Field static final String DONATE_LINK = \"https://paypal.me/jdthomas24?locale.x=en_US&country.x=US\"",
-              "line": 65,
+              "line": 73,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "paypal.me",
@@ -104268,206 +104268,218 @@
             },
             {
               "evidence": "unschedule()",
-              "line": 106,
+              "line": 114,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "schedule(\"0 0/2 * * * ?\", \"reconnectIfNeeded\")",
-              "line": 107,
-              "type": "SCHEDULING",
-              "value": true
-            },
-            {
-              "evidence": "schedule(\"30 * * * * ?\", \"healthCheck\")",
-              "line": 108,
-              "type": "SCHEDULING",
-              "value": true
-            },
-            {
-              "evidence": "runIn(180, \"bootConnect\")",
               "line": 115,
               "type": "SCHEDULING",
               "value": true
             },
             {
+              "evidence": "schedule(\"30 * * * * ?\", \"healthCheck\")",
+              "line": 116,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(180, \"bootConnect\")",
+              "line": 123,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
               "evidence": "List kids = getChildDevices()*.deviceNetworkId",
-              "line": 130,
+              "line": 138,
               "type": "CHILD_DEVICE_ACCESS",
               "value": true
             },
             {
               "evidence": "try { interfaces.webSocket.close() } catch (e) { }",
-              "line": 158,
+              "line": 166,
               "type": "WEBSOCKET_INTERFACE",
               "value": true
             },
             {
               "evidence": "interfaces.webSocket.connect(uri)",
-              "line": 160,
+              "line": 168,
               "type": "WEBSOCKET_INTERFACE",
               "value": true
             },
             {
               "evidence": "unschedule(\"pollState\")",
-              "line": 168,
+              "line": 176,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "try { interfaces.webSocket.close() } catch (e) { }",
-              "line": 169,
+              "line": 177,
               "type": "WEBSOCKET_INTERFACE",
               "value": true
             },
             {
               "evidence": "runIn(1, \"requestEquipment\")",
-              "line": 193,
+              "line": 201,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule(\"pollState\")",
-              "line": 202,
+              "line": 210,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(1, \"pollState\")",
-              "line": 277,
+              "line": 285,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(2, \"pollBodies\")",
-              "line": 299,
+              "line": 307,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(pollSec(), \"pollState\")",
-              "line": 300,
+              "line": 308,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(2, \"pollPumps\")",
-              "line": 306,
+              "line": 314,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(2, \"pollSensors\")",
-              "line": 312,
+              "line": 320,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "if (state.catalog?.any { k, v -> v.k == \"chem\" }) runIn(2, \"pollChem\")",
-              "line": 318,
+              "line": 326,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(2, \"requestHeaters\")",
-              "line": 339,
+              "line": 347,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(2, \"requestBodies\")",
-              "line": 344,
+              "line": 352,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(2, \"requestPumps\")",
-              "line": 349,
+              "line": 357,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(2, \"requestSensors\")",
-              "line": 354,
+              "line": 362,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(2, \"requestChem\")",
-              "line": 359,
+              "line": 367,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(3, \"subscribeToUpdates\")",
-              "line": 364,
+              "line": 372,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(pollSec(), \"pollState\")",
-              "line": 376,
+              "line": 384,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "getChildDevices().findAll { it.deviceNetworkId.startsWith(PREFIX.pump) }.each { pump ->",
-              "line": 491,
-              "type": "CHILD_DEVICE_ACCESS",
-              "value": true
-            },
-            {
-              "evidence": "def running = getChildDevices().find { it.deviceNetworkId.startsWith(PREFIX.body) && it.currentValue(\"switch\") == \"on\" }",
               "line": 507,
               "type": "CHILD_DEVICE_ACCESS",
               "value": true
             },
             {
+              "evidence": "def running = getChildDevices().find { it.deviceNetworkId.startsWith(PREFIX.body) && it.currentValue(\"switch\") == \"on\" }",
+              "line": 523,
+              "type": "CHILD_DEVICE_ACCESS",
+              "value": true
+            },
+            {
               "evidence": "runIn(1, \"refreshBodySources\")",
-              "line": 552,
+              "line": 573,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "getChildDevices().findAll { it.deviceNetworkId.startsWith(PREFIX.body) }.each { body ->",
-              "line": 556,
+              "line": 577,
               "type": "CHILD_DEVICE_ACCESS",
               "value": true
             },
             {
+              "evidence": "if (getChildDevices().any { it.deviceNetworkId.startsWith(PREFIX.start) }) runIn(2, \"rereadBodies\")",
+              "line": 803,
+              "type": "CHILD_DEVICE_ACCESS",
+              "value": true
+            },
+            {
+              "evidence": "if (getChildDevices().any { it.deviceNetworkId.startsWith(PREFIX.start) }) runIn(2, \"rereadBodies\")",
+              "line": 803,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
               "evidence": "child = addChildDevice(ns, driver, dni, [label: label, isComponent: isComponent])",
-              "line": 673,
+              "line": 845,
               "type": "CHILD_DEVICE_CREATE",
               "value": true
             },
             {
               "evidence": "def child = getChildDevices().find { objnamFromDni(it.deviceNetworkId) == objnam }",
-              "line": 707,
+              "line": 879,
               "type": "CHILD_DEVICE_ACCESS",
               "value": true
             },
             {
               "evidence": "if ((old - want) && state.connected) runIn(1, \"requestEquipment\")",
-              "line": 714,
+              "line": 886,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "interfaces.webSocket.sendMessage(json)",
-              "line": 806,
+              "line": 991,
               "type": "WEBSOCKET_INTERFACE",
               "value": true
             },
             {
               "evidence": "getChildDevices().each { try { it.setLogLevel(state.logLevel) } catch (e) { } }",
-              "line": 847,
+              "line": 1032,
               "type": "CHILD_DEVICE_ACCESS",
               "value": true
             }
           ],
-          "sourceBytes": 38661,
+          "sourceBytes": 48266,
           "sourceFetched": true,
-          "sourceSha256": "01f3acaf7740e46d87ae2fbf91d91424a73be3770205a70004a30cda6641146f",
+          "sourceSha256": "eacb58d444ed36b8c6acb3d1806378ef9a0854055c289c0d826a908896708054",
           "sourceUrl": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Pentair%20Intellicenter%20Control/BridgeDeviceDriver.groovy"
         },
         {
@@ -104499,14 +104511,14 @@
             },
             {
               "evidence": "runIn(3, \"renderTile\")",
-              "line": 198,
+              "line": 204,
               "type": "SCHEDULING",
               "value": true
             }
           ],
-          "sourceBytes": 10519,
+          "sourceBytes": 11036,
           "sourceFetched": true,
-          "sourceSha256": "047d1c04077419f4f96a84efb5bac1f106d9d628cea060dade8462582255be31",
+          "sourceSha256": "d00cbe0f6cc2c3c36158d0299e9e5729b8040e92eb4623f4f44cfb8ebcf8e0c9",
           "sourceUrl": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Pentair%20Intellicenter%20Control/BodyDriver.groovy"
         },
         {
@@ -104545,7 +104557,7 @@
           ],
           "sourceBytes": 5440,
           "sourceFetched": true,
-          "sourceSha256": "75c4e1d5c84b5753bcdfd38ea755759d5dd0fb9b8acc3fde9e2eb6566d428cc2",
+          "sourceSha256": "421c3ffc05242511936b0302f274d324bd9d544f401ded51d9846708e499831e",
           "sourceUrl": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Pentair%20Intellicenter%20Control/PumpSpeedDriver.groovy"
         },
         {
@@ -104578,7 +104590,7 @@
           ],
           "sourceBytes": 2257,
           "sourceFetched": true,
-          "sourceSha256": "9bc240938d90583334805f448909a1233f36fe2171a87ed19cb073c7a76d7997",
+          "sourceSha256": "7714b882a0247169d25d02e745883d6423f3c65ff5ab1af2d02fb12f746d22fb",
           "sourceUrl": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Pentair%20Intellicenter%20Control/ChlorinatorDriver.groovy"
         }
       ],
@@ -104592,7 +104604,7 @@
       "tags": [
         "Pool & Spa"
       ],
-      "version": "1.8.3"
+      "version": "1.9.3"
     },
     {
       "apps": [
@@ -131480,7 +131492,7 @@
     {
       "apps": [
         {
-          "definitionLine": 32,
+          "definitionLine": 27,
           "definitionName": "HD+ Companion App",
           "definitionNamespace": "jpage4500",
           "manifestName": "HD+ Companion App",
@@ -131488,7 +131500,7 @@
           "observations": [
             {
               "evidence": "* Companion Hubitat app/driver for HD+ Android app: https://community.hubitat.com/t/release-hd-android-dashboard/41674/",
-              "line": 11,
+              "line": 5,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "community.hubitat.com",
@@ -131498,7 +131510,7 @@
             },
             {
               "evidence": "* NOTE: used Google Photos App as reference to write this https://github.com/dkilgore90/google-photos",
-              "line": 28,
+              "line": 23,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "github.com",
@@ -131508,7 +131520,7 @@
             },
             {
               "evidence": "importUrl: 'https://raw.githubusercontent.com/jpage4500/hubitat-drivers/master/hd-device/hd_app.groovy',",
-              "line": 37,
+              "line": 32,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "raw.githubusercontent.com",
@@ -131518,19 +131530,19 @@
             },
             {
               "evidence": "oauth: true,",
-              "line": 39,
+              "line": 34,
               "type": "OAUTH_ENABLED",
               "value": true
             },
             {
               "evidence": "mappings {",
-              "line": 49,
+              "line": 44,
               "type": "OAUTH_API_MAPPINGS",
               "value": true
             },
             {
               "evidence": "href name: \"myHref\", url: \"https://joe-page-software.gitbook.io/hubitat-dashboard/tiles/hd+-companion-app-driver\", title: \"Step-by-step instructions\", style: \"external\"",
-              "line": 67,
+              "line": 62,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "joe-page-software.gitbook.io",
@@ -131540,19 +131552,19 @@
             },
             {
               "evidence": "def childList = getChildDevices()",
-              "line": 91,
+              "line": 87,
               "type": "CHILD_DEVICE_ACCESS",
               "value": true
             },
             {
               "evidence": "createAccessToken()",
-              "line": 105,
+              "line": 102,
               "type": "OAUTH_ACCESS_TOKEN",
               "value": true
             },
             {
               "evidence": "url: 'https://accounts.google.com/o/oauth2/v2/auth?' +",
-              "line": 111,
+              "line": 108,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "accounts.google.com",
@@ -131562,7 +131574,7 @@
             },
             {
               "evidence": "'redirect_uri=https://cloud.hubitat.com/oauth/stateredirect' +",
-              "line": 112,
+              "line": 109,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "cloud.hubitat.com",
@@ -131572,7 +131584,7 @@
             },
             {
               "evidence": "'&response_type=code&scope=https://www.googleapis.com/auth/firebase.messaging',",
-              "line": 115,
+              "line": 112,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "www.googleapis.com",
@@ -131582,13 +131594,13 @@
             },
             {
               "evidence": "unschedule(refreshLogin)",
-              "line": 157,
+              "line": 155,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "builder << \"<p><a href=https://${location.hub.localIP}/installedapp/configure/${app.id}/mainPage>Click here</a> to return to the App main page.</p></body></html>\"",
-              "line": 164,
+              "line": 162,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "${location.hub.localip",
@@ -131598,31 +131610,31 @@
             },
             {
               "evidence": "subscribe(location, 'systemStart', initialize)",
-              "line": 184,
+              "line": 182,
               "type": "EVENT_SUBSCRIPTION",
               "value": true
             },
             {
               "evidence": "addChildDevice('jpage4500', \"HD+ Device\", state.deviceId)",
-              "line": 191,
+              "line": 189,
               "type": "CHILD_DEVICE_CREATE",
               "value": true
             },
             {
               "evidence": "unschedule()",
-              "line": 196,
+              "line": 194,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule(refreshLogin)",
-              "line": 208,
+              "line": 206,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "def uri = 'https://www.googleapis.com/oauth2/v4/token'",
-              "line": 221,
+              "line": 219,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "www.googleapis.com",
@@ -131632,7 +131644,7 @@
             },
             {
               "evidence": "redirect_uri : 'https://cloud.hubitat.com/oauth/stateredirect'",
-              "line": 227,
+              "line": 225,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "cloud.hubitat.com",
@@ -131642,13 +131654,13 @@
             },
             {
               "evidence": "httpPost(params) { response -> handleLoginResponse(response) }",
-              "line": 231,
+              "line": 229,
               "type": "HTTP_CALL",
               "value": "httpPost"
             },
             {
               "evidence": "def uri = 'https://www.googleapis.com/oauth2/v4/token'",
-              "line": 245,
+              "line": 243,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "www.googleapis.com",
@@ -131658,19 +131670,19 @@
             },
             {
               "evidence": "httpPost(params) { response -> handleLoginResponse(response) }",
-              "line": 254,
+              "line": 252,
               "type": "HTTP_CALL",
               "value": "httpPost"
             },
             {
               "evidence": "addChildDevice('jpage4500', \"HD+ Device\", childId)",
-              "line": 289,
+              "line": 287,
               "type": "CHILD_DEVICE_CREATE",
               "value": true
             },
             {
               "evidence": "return \"<div style='color:#ffffff;font-weight: bold;background-color:#244D76FF;padding-top: 10px;padding-bottom: 10px;border: 1px solid #000000;box-shadow: 2px 3px #8B8F8F;border-radius: 10px'><image style='padding: 0px 10px 0px 10px;' src=",
-              "line": 298,
+              "line": 296,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "raw.githubusercontent.com",
@@ -131679,9 +131691,9 @@
               }
             }
           ],
-          "sourceBytes": 10230,
+          "sourceBytes": 10593,
           "sourceFetched": true,
-          "sourceSha256": "a998e1abd6261450db30e1edc1a29b2ed83d7674531d00f58a6f9fba0d87e924",
+          "sourceSha256": "bd72075cae9767104354b4d93ef2b40702269700ae5c23368654e72754ca6f8d",
           "sourceUrl": "https://raw.githubusercontent.com/jpage4500/hubitat-drivers/master/hd-device/hd_app.groovy"
         }
       ],
@@ -131689,11 +131701,11 @@
       "category": "Integrations",
       "communityLink": "https://community.hubitat.com/t/release-hd-android-dashboard/41674",
       "dateReleased": "2023-10-10",
-      "description": "Companion Hubitat app/driver for HD+ Android app",
+      "description": "Companion driver for HD+: phone battery, charging, Wi-Fi and presence, plus an optional app for push notifications",
       "documentationLink": null,
       "drivers": [
         {
-          "definitionLine": 40,
+          "definitionLine": 38,
           "definitionName": "HD+ Device",
           "definitionNamespace": "jpage4500",
           "manifestName": "HD+ Device",
@@ -131701,7 +131713,7 @@
           "observations": [
             {
               "evidence": "* Companion Hubitat app/driver for HD+ Android app: https://community.hubitat.com/t/release-hd-android-dashboard/41674/",
-              "line": 11,
+              "line": 5,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "community.hubitat.com",
@@ -131711,7 +131723,7 @@
             },
             {
               "evidence": "importUrl: \"https://raw.githubusercontent.com/jpage4500/hubitat-drivers/master/hd-device/hd_device.groovy\"",
-              "line": 44,
+              "line": 42,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "raw.githubusercontent.com",
@@ -131721,19 +131733,19 @@
             },
             {
               "evidence": "interfaces.webSocket.connect(\"ws://localhost:8080/eventsocket\")",
-              "line": 175,
+              "line": 187,
               "type": "WEBSOCKET_INTERFACE",
               "value": true
             },
             {
               "evidence": "interfaces.webSocket.close()",
-              "line": 180,
+              "line": 192,
               "type": "WEBSOCKET_INTERFACE",
               "value": true
             },
             {
               "evidence": "def url = \"https://fcm.googleapis.com/v1/projects/${projectId}/messages:send\"",
-              "line": 287,
+              "line": 337,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "fcm.googleapis.com",
@@ -131743,21 +131755,21 @@
             },
             {
               "evidence": "asynchttpPost(handlePostCommand, params, body)",
-              "line": 327,
+              "line": 377,
               "type": "HTTP_CALL",
               "value": "asynchttpPost"
             }
           ],
-          "sourceBytes": 10382,
+          "sourceBytes": 13138,
           "sourceFetched": true,
-          "sourceSha256": "0799427b392560283b4678de08d8c246578966c1d4826286295c5dd99ea3053f",
+          "sourceSha256": "ab1c86f6f32400148b9392713a8e27619216bf8b6eaa7f7c7d64350a9d7b902e",
           "sourceUrl": "https://raw.githubusercontent.com/jpage4500/hubitat-drivers/master/hd-device/hd_device.groovy"
         }
       ],
       "manifestFetched": true,
       "manifestUrl": "https://raw.githubusercontent.com/jpage4500/hubitat-drivers/master/hd-device/packageManifest.json",
       "packageId": "5fbc9b5b-d241-49df-bd94-d8729a7909d2",
-      "packageName": "HD+ Companion App",
+      "packageName": "HD+ Device",
       "repoAuthor": "Joe Page",
       "repoName": "Joe Page",
       "repoUrl": "https://raw.githubusercontent.com/jpage4500/hubitat-drivers/master/repository.json",
@@ -131766,7 +131778,7 @@
         "Notifications",
         "Voice Assistants"
       ],
-      "version": "1.0.11"
+      "version": "1.0.14"
     },
     {
       "apps": [],
@@ -132665,14 +132677,14 @@
           ],
           "sourceBytes": 30263,
           "sourceFetched": true,
-          "sourceSha256": "906c9d2472af68fbe5d4f0acc6119d0055a9c8e604ecded5569273ebfe8435e3",
+          "sourceSha256": "a96795efaf046abb1bc2d63c84698f1e11aeb45ce20c406620bdca533c7af665",
           "sourceUrl": "https://raw.githubusercontent.com/jpage4500/hubitat-drivers/master/orbit-bhyve/orbit-bhyve-controller.groovy"
         }
       ],
       "author": "Joe Page",
       "category": "Integrations",
       "communityLink": "https://community.hubitat.com/t/release-orbit-bhyve/119349",
-      "dateReleased": "2023-05-24",
+      "dateReleased": "2027-01-01",
       "description": "Orbit Bhyve Integration",
       "documentationLink": null,
       "drivers": [
@@ -132815,7 +132827,7 @@
         "Water",
         "Valves"
       ],
-      "version": "3.0.3"
+      "version": "3.0.4"
     },
     {
       "apps": [
@@ -177742,9 +177754,9 @@
               "value": true
             }
           ],
-          "sourceBytes": 5866,
+          "sourceBytes": 5897,
           "sourceFetched": true,
-          "sourceSha256": "870b37db3e8af9d88f048b0bb068e1dc26d9d43c2b6ea7c1a9f957aedae95558",
+          "sourceSha256": "345732bc770b0da870614626bfdddc444b122bf29ac5c05f9ec13d4e0219953b",
           "sourceUrl": "https://github.com/Mavrrick/Hubitat-by-Mavrrick/raw/main/Govee/v2/Mavrrick.Goveev2KettleDriver.groovy"
         },
         {
@@ -313927,7 +313939,7 @@
       "author": "hubitrep",
       "category": "Control",
       "communityLink": null,
-      "dateReleased": "2026-12-05",
+      "dateReleased": "2027-01-01",
       "description": "Zigbee drivers for Aqara devices; pick the ones you need: WSDCGQ11LM temperature, humidity and pressure sensor, MCCGQ11LM door/window sensor, WS-USC01 no-neutral wall switch.",
       "documentationLink": "https://github.com/hubitrep/hubitat/tree/main/aqara",
       "drivers": [
@@ -313990,104 +314002,104 @@
             },
             {
               "evidence": "unschedule()",
-              "line": 143,
+              "line": 150,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "if (debugEnable || traceEnable) runIn(1800, \"logsOff\")",
-              "line": 144,
+              "line": 151,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "schedule(\"${randomSixty} 0/${CHECK_EVERY_MINUTES} * * * ? *\", \"checkHealth\")",
-              "line": 159,
+              "line": 165,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "// reporting at pairing time — no zigbee.configureReporting needed here.",
-              "line": 193,
+              "line": 199,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "unschedule(\"recoveryProbe\")",
-              "line": 269,
+              "line": 275,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(intervalSeconds, \"recoveryProbe\", [misfire: \"ignore\"])",
-              "line": 292,
-              "type": "SCHEDULING",
-              "value": true
-            },
-            {
-              "evidence": "unschedule(\"recoveryProbe\")",
               "line": 298,
               "type": "SCHEDULING",
               "value": true
             },
             {
-              "evidence": "sendZigbeeCommands(zigbee.readAttribute(0x0000, 0x0004))",
+              "evidence": "unschedule(\"recoveryProbe\")",
               "line": 304,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "sendZigbeeCommands(zigbee.readAttribute(0x0000, 0x0004))",
+              "line": 310,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "runIn(intervalSeconds, \"recoveryProbe\", [misfire: \"ignore\"])",
-              "line": 305,
+              "line": 311,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule(\"recoveryProbe\")",
-              "line": 309,
+              "line": 315,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "sendZigbeeCommands(zigbee.readAttribute(0x0000, 0x0004))",
-              "line": 320,
+              "line": 326,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "runIn(recoveryIntervalForMode(), \"recoveryProbe\", [misfire: \"ignore\"])",
-              "line": 321,
+              "line": 327,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "Map descMap = zigbee.parseDescriptionAsMap(description)",
-              "line": 381,
+              "line": 387,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "// FF01 bundled with a button-press 0x0005 frame. zigbee.parseDescriptionAsMap()",
-              "line": 565,
+              "line": 572,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "int rawMv = zigbee.convertHexToInt(batteryVoltageHex)",
-              "line": 882,
+              "line": 889,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "sendHubCommand(new hubitat.device.HubMultiAction(cmds, hubitat.device.Protocol.ZIGBEE))",
-              "line": 934,
+              "line": 989,
               "type": "SEND_HUB_COMMAND",
               "value": true
             }
           ],
-          "sourceBytes": 45159,
+          "sourceBytes": 47890,
           "sourceFetched": true,
-          "sourceSha256": "07ab6bdebe60402dd89e0af30609760f7a1480c6b4c9f453b6974c3821c3eaaa",
+          "sourceSha256": "f9d454be9e52b7757b32b148f543aa3d68897fb2a03024c366380bd86524f082",
           "sourceUrl": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/aqara/Aqara_WSDCGQ11LM.groovy"
         },
         {
@@ -314149,50 +314161,50 @@
             },
             {
               "evidence": "unschedule()",
-              "line": 111,
+              "line": 108,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "if (debugEnable || traceEnable) runIn(1800, \"logsOff\")",
-              "line": 112,
+              "line": 109,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "schedule(\"${randomSixty} 0/${CHECK_EVERY_MINUTES} * * * ? *\", \"checkHealth\")",
-              "line": 127,
+              "line": 120,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "// reporting at pairing time — no zigbee.configureReporting needed here.",
-              "line": 155,
+              "line": 148,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "Map descMap = zigbee.parseDescriptionAsMap(description)",
-              "line": 253,
+              "line": 245,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "// FF01 bundled with a button-press 0x0005 frame. zigbee.parseDescriptionAsMap()",
-              "line": 444,
+              "line": 436,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             },
             {
               "evidence": "int rawMv = zigbee.convertHexToInt(batteryVoltageHex)",
-              "line": 591,
+              "line": 583,
               "type": "ZIGBEE_API_REFERENCE",
               "value": true
             }
           ],
-          "sourceBytes": 31670,
+          "sourceBytes": 30911,
           "sourceFetched": true,
-          "sourceSha256": "452f6e742ab4895a4f4595d6a0062169c0fa258634f2d373179ac569943e37e6",
+          "sourceSha256": "d5597d55209baa3ef48310f1583ef9438e12952e96bedc8cb2f12dfb95cd6a01",
           "sourceUrl": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/aqara/Aqara_MCCGQ11LM.groovy"
         },
         {
@@ -314346,14 +314358,14 @@
             },
             {
               "evidence": "sendHubCommand(new hubitat.device.HubMultiAction(cmds, hubitat.device.Protocol.ZIGBEE))",
-              "line": 460,
+              "line": 462,
               "type": "SEND_HUB_COMMAND",
               "value": true
             }
           ],
-          "sourceBytes": 26954,
+          "sourceBytes": 27149,
           "sourceFetched": true,
-          "sourceSha256": "abb468e841a781b164c096ae2312f633424fd58733e78ea65b2bc8fddbabf897",
+          "sourceSha256": "812fd159cdf43283f88fe07b2bd287174855bbcb552548f49b89c144e160cdb0",
           "sourceUrl": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/aqara/Aqara_WS_USC01.groovy"
         }
       ],
@@ -314370,7 +314382,7 @@
         "Doors & Windows",
         "Lights & Switches"
       ],
-      "version": "1.0.5"
+      "version": "1.0.6"
     },
     {
       "apps": [
@@ -376591,7 +376603,7 @@
     {
       "apps": [
         {
-          "definitionLine": 277,
+          "definitionLine": 290,
           "definitionName": "SignalBricks Telemetry",
           "definitionNamespace": "spinrag",
           "manifestName": "SignalBricks Telemetry",
@@ -376599,7 +376611,7 @@
           "observations": [
             {
               "evidence": "@Field static final String SB_PORTAL_URL = 'https://app.signalbricks.co'",
-              "line": 138,
+              "line": 147,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "app.signalbricks.co",
@@ -376609,7 +376621,7 @@
             },
             {
               "evidence": "@Field static final String HUBITAT_STATE_REDIRECT = 'https://cloud.hubitat.com/oauth/stateredirect'",
-              "line": 142,
+              "line": 151,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "cloud.hubitat.com",
@@ -376619,7 +376631,7 @@
             },
             {
               "evidence": "@Field static final String DOCS_URL = 'https://github.com/spinrag/hubitat/blob/main/signalbricksTelemetry/README.md'",
-              "line": 143,
+              "line": 152,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "github.com",
@@ -376629,13 +376641,13 @@
             },
             {
               "evidence": "oauth: true,",
-              "line": 286,
+              "line": 299,
               "type": "OAUTH_ENABLED",
               "value": true
             },
             {
               "evidence": "documentationLink: 'https://github.com/spinrag/hubitat/blob/main/signalbricksTelemetry/README.md',",
-              "line": 289,
+              "line": 302,
               "type": "NETWORK_URL_LITERAL",
               "value": {
                 "host": "github.com",
@@ -376645,406 +376657,484 @@
             },
             {
               "evidence": "mappings {",
-              "line": 296,
+              "line": 309,
               "type": "OAUTH_API_MAPPINGS",
               "value": true
             },
             {
               "evidence": "input(name: 'locks', type: 'capability.lock', title: 'Locks', multiple: true, required: false, submitOnChange: true)",
-              "line": 375,
+              "line": 388,
               "type": "CAPABILITY_REFERENCE",
               "value": "lock"
             },
             {
               "evidence": "input(name: 'codeLocks', type: 'capability.lockCodes', title: 'Keypads (from an earlier version)', multiple: true, required: false, submitOnChange: true)",
-              "line": 378,
+              "line": 391,
               "type": "CAPABILITY_REFERENCE",
               "value": "lockCodes"
             },
             {
               "evidence": "input(name: 'contactSensors', type: 'capability.contactSensor', title: 'Contact sensors', multiple: true, required: false, submitOnChange: true)",
-              "line": 380,
+              "line": 393,
               "type": "CAPABILITY_REFERENCE",
               "value": "contactSensor"
             },
             {
               "evidence": "input(name: 'temperatureSensors', type: 'capability.temperatureMeasurement', title: 'Temperature sensors', multiple: true, required: false, submitOnChange: true)",
-              "line": 381,
+              "line": 394,
               "type": "CAPABILITY_REFERENCE",
               "value": "temperatureMeasurement"
             },
             {
               "evidence": "input(name: 'humiditySensors', type: 'capability.relativeHumidityMeasurement', title: 'Humidity sensors', multiple: true, required: false, submitOnChange: true)",
-              "line": 382,
+              "line": 395,
               "type": "CAPABILITY_REFERENCE",
               "value": "relativeHumidityMeasurement"
             },
             {
               "evidence": "input(name: 'controlSwitches', type: 'capability.switch', title: 'Switches, dimmers and outlets', multiple: true, required: false, submitOnChange: true)",
-              "line": 384,
+              "line": 397,
               "type": "CAPABILITY_REFERENCE",
               "value": "switch"
             },
             {
               "evidence": "input(name: 'controlGarageDoors', type: 'capability.garageDoorControl', title: 'Garage doors', multiple: true, required: false, submitOnChange: true)",
-              "line": 385,
+              "line": 398,
               "type": "CAPABILITY_REFERENCE",
               "value": "garageDoorControl"
             },
             {
               "evidence": "input(name: 'controlDoors', type: 'capability.doorControl', title: 'Gates and other doors', multiple: true, required: false, submitOnChange: true)",
-              "line": 386,
+              "line": 399,
               "type": "CAPABILITY_REFERENCE",
               "value": "doorControl"
             },
             {
               "evidence": "input(name: 'controlThermostats', type: 'capability.thermostat', title: 'Thermostats', multiple: true, required: false, submitOnChange: true)",
-              "line": 387,
+              "line": 400,
               "type": "CAPABILITY_REFERENCE",
               "value": "thermostat"
             },
             {
               "evidence": "input(name: 'controlValves', type: 'capability.valve', title: 'Valves', multiple: true, required: false, submitOnChange: true)",
-              "line": 388,
+              "line": 401,
               "type": "CAPABILITY_REFERENCE",
               "value": "valve"
             },
             {
+              "evidence": "runIn(ACTIVITY_AFTER_SAVE_SECONDS, 'activityCheckSoon', [overwrite: true])",
+              "line": 534,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "runIn(ACTIVITY_AFTER_SAVE_SECONDS, 'activityCheckSoon', [overwrite: true])",
+              "line": 551,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
               "evidence": "createAccessToken()",
-              "line": 579,
+              "line": 598,
               "type": "OAUTH_ACCESS_TOKEN",
               "value": true
             },
             {
               "evidence": "if (m.add && deviceIds(locks) == m.locksBefore) app.updateSetting('locks', [type: 'capability.lock', value: (m.locksBefore + m.add).unique()])",
-              "line": 727,
+              "line": 746,
               "type": "CAPABILITY_REFERENCE",
               "value": "lock"
             },
             {
               "evidence": "if (codeOnly) app.updateSetting('codeLocks', [type: 'capability.lockCodes', value: deviceIds(codeOnly)])",
-              "line": 739,
+              "line": 758,
               "type": "CAPABILITY_REFERENCE",
               "value": "lockCodes"
             },
             {
               "evidence": "unschedule()",
-              "line": 814,
+              "line": 833,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule()",
-              "line": 819,
+              "line": 838,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "// unschedule() also removed these timers; put them back for the time left",
-              "line": 823,
+              "line": 842,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(1800, 'logsOff')",
-              "line": 828,
+              "line": 848,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "subscribe(lockList, 'lock', 'eventHandler')",
-              "line": 843,
+              "line": 863,
               "type": "EVENT_SUBSCRIPTION",
               "value": true
             },
             {
               "evidence": "subscribe(lockList, 'lastCodeName', 'eventHandler')",
-              "line": 844,
+              "line": 864,
               "type": "EVENT_SUBSCRIPTION",
               "value": true
             },
             {
               "evidence": "if (contactSensors) subscribe(contactSensors, 'contact', 'eventHandler')",
-              "line": 846,
+              "line": 866,
               "type": "EVENT_SUBSCRIPTION",
               "value": true
             },
             {
               "evidence": "if (temperatureSensors) subscribe(temperatureSensors, 'temperature', 'eventHandler')",
-              "line": 847,
+              "line": 867,
               "type": "EVENT_SUBSCRIPTION",
               "value": true
             },
             {
               "evidence": "if (humiditySensors) subscribe(humiditySensors, 'humidity', 'eventHandler')",
-              "line": 848,
+              "line": 868,
               "type": "EVENT_SUBSCRIPTION",
               "value": true
             },
             {
               "evidence": "c.caps.collectMany { CONTROL_ATTRIBUTES[it] }.unique().each { subscribe(c.device, it, 'eventHandler') }",
-              "line": 852,
+              "line": 872,
               "type": "EVENT_SUBSCRIPTION",
               "value": true
             },
             {
               "evidence": "batteryDevices.each { subscribe(it, 'battery', 'eventHandler') }",
-              "line": 858,
+              "line": 878,
               "type": "EVENT_SUBSCRIPTION",
               "value": true
             },
             {
               "evidence": "createAccessToken()",
-              "line": 873,
+              "line": 893,
               "type": "OAUTH_ACCESS_TOKEN",
               "value": true
             },
             {
               "evidence": "unschedule('sendAppInfoReport')",
-              "line": 877,
+              "line": 897,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule('localEndpointCheck')",
-              "line": 901,
+              "line": 921,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule('dailyCheckIn')",
-              "line": 907,
+              "line": 927,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule('activityCheck')",
+              "line": 929,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule('activityCheckSoon')",
+              "line": 930,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule('quietLockCheckNext')",
+              "line": 931,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "createAccessToken()",
-              "line": 929,
+              "line": 958,
               "type": "OAUTH_ACCESS_TOKEN",
               "value": true
             },
             {
               "evidence": "asynchttpPost('postCallback', params, [name: evt.name, deviceId: evt.deviceId])",
-              "line": 967,
+              "line": 997,
               "type": "HTTP_CALL",
               "value": "asynchttpPost"
             },
             {
               "evidence": "createAccessToken()",
-              "line": 1039,
+              "line": 1069,
               "type": "OAUTH_ACCESS_TOKEN",
               "value": true
             },
             {
               "evidence": "// (success or failure): createAccessToken() invalidates the previous token,",
-              "line": 1112,
+              "line": 1142,
               "type": "OAUTH_ACCESS_TOKEN",
               "value": true
             },
             {
               "evidence": "createAccessToken()",
-              "line": 1119,
+              "line": 1149,
               "type": "OAUTH_ACCESS_TOKEN",
               "value": true
             },
             {
               "evidence": "// Kept in atomicState with its expiry time, so initialize()'s unschedule() can",
-              "line": 1132,
+              "line": 1162,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(CONNECT_LINK_SECONDS, 'expireConnectLink', [overwrite: true, data: [issuedAt: at]])",
-              "line": 1143,
+              "line": 1173,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(Math.max(left, 1L), 'expireConnectLink', [overwrite: true, data: [issuedAt: l.issuedAt]])",
-              "line": 1189,
+              "line": 1219,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule('expireConnectLink')",
-              "line": 1194,
+              "line": 1224,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "createAccessToken()",
-              "line": 1204,
+              "line": 1234,
               "type": "OAUTH_ACCESS_TOKEN",
               "value": true
             },
             {
               "evidence": "httpPost(tokenParams) { resp ->",
-              "line": 1244,
+              "line": 1274,
               "type": "HTTP_CALL",
               "value": "httpPost"
             },
             {
+              "evidence": "runIn(ACTIVITY_AFTER_SAVE_SECONDS, 'activityCheckSoon', [overwrite: true])",
+              "line": 1305,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
               "evidence": "asynchttpPost('registerCallback', params, [enabled: enabled, local: local])",
-              "line": 1372,
+              "line": 1404,
               "type": "HTTP_CALL",
               "value": "asynchttpPost"
             },
             {
               "evidence": "unschedule('registerRetryRun')",
-              "line": 1406,
+              "line": 1438,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(delay, 'registerRetryRun', [overwrite: true])",
-              "line": 1410,
+              "line": 1442,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "// unschedule() removed a pending retry's timer; put it back for the time left",
-              "line": 1413,
+              "line": 1445,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(Math.max(left, 5L), 'registerRetryRun', [overwrite: true])",
-              "line": 1419,
+              "line": 1451,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule('registerRetryRun')",
-              "line": 1432,
+              "line": 1464,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule('dailyCheckIn')",
-              "line": 1490,
+              "line": 1522,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "unschedule('activityCheck')",
+              "line": 1523,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "schedule(\"${t % 60} ${(t.intdiv(60)) % 60} ${t.intdiv(3600)} * * ?\".toString(), 'dailyCheckIn')",
-              "line": 1498,
+              "line": 1532,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "schedule(\"${t % 60} ${((t.intdiv(60)) + 30) % 60} * * * ?\".toString(), 'activityCheck')",
+              "line": 1534,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "subscribe(location, APP_INFO_EVENT, 'appInfoHandler')",
-              "line": 1528,
+              "line": 1566,
               "type": "EVENT_SUBSCRIPTION",
               "value": true
             },
             {
               "evidence": "subscribe(location, 'systemStart', 'systemStartHandler')",
-              "line": 1530,
+              "line": 1568,
               "type": "EVENT_SUBSCRIPTION",
               "value": true
             },
             {
               "evidence": "runIn(120, 'localEndpointCheck', [overwrite: true])",
-              "line": 1557,
+              "line": 1595,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(LOCAL_CHECK_RETRY_SECONDS, 'localEndpointCheck', [overwrite: true])",
-              "line": 1568,
+              "line": 1606,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "if (wait > 0) runIn(Math.max((long) (wait / 1000) + 1, 5L), 'localEndpointCheck', [overwrite: true])",
-              "line": 1577,
+              "line": 1615,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(APP_INFO_REPORT_DELAY_SECONDS, 'sendAppInfoReport', [overwrite: true])",
-              "line": 1593,
+              "line": 1631,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "asynchttpPost('reportCallback', params, [reason: reason])",
-              "line": 1900,
+              "line": 1938,
               "type": "HTTP_CALL",
               "value": "asynchttpPost"
             },
             {
               "evidence": "runIn(delay, 'reportRetryRun', [overwrite: true])",
-              "line": 1954,
+              "line": 1992,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "// unschedule() removed a pending retry's timer; put it back for the time left",
-              "line": 1957,
+              "line": 1995,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(Math.max(left, 5L), 'reportRetryRun', [overwrite: true])",
-              "line": 1962,
+              "line": 2000,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule('reportRetryRun')",
-              "line": 1974,
+              "line": 2012,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "asynchttpPost('activityCallback', params, [:])",
+              "line": 2114,
+              "type": "HTTP_CALL",
+              "value": "asynchttpPost"
+            },
+            {
+              "evidence": "runIn(running ? QUIET_LOCK_CHECK_GAP_SECONDS : 1, 'quietLockCheckNext', [overwrite: true])",
+              "line": 2182,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "if (queue) runIn(QUIET_LOCK_CHECK_GAP_SECONDS, 'quietLockCheckNext', [overwrite: true])",
+              "line": 2206,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "// unschedule() removed the queue's timer; carry on with it",
+              "line": 2209,
+              "type": "SCHEDULING",
+              "value": true
+            },
+            {
+              "evidence": "if (atomicState.quietLockQueue) runIn(QUIET_LOCK_CHECK_GAP_SECONDS, 'quietLockCheckNext', [overwrite: true])",
+              "line": 2211,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "runIn(secondsUntil(next), 'expirePendingCodeChanges')",
-              "line": 3154,
+              "line": 3379,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "unschedule('expirePendingCodeChanges')",
-              "line": 3157,
+              "line": 3382,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "if (due) runIn(secondsUntil(due.min()), 'verifyCodeChanges')",
-              "line": 3160,
+              "line": 3385,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "else unschedule('verifyCodeChanges')",
-              "line": 3161,
+              "line": 3386,
               "type": "SCHEDULING",
               "value": true
             },
             {
               "evidence": "asynchttpPost('postCallback', params, [name: eventName, deviceId: p.lockId])",
-              "line": 3483,
+              "line": 3708,
               "type": "HTTP_CALL",
               "value": "asynchttpPost"
             },
             {
               "evidence": "asynchttpPost('postCallback', params, [name: 'device_command', deviceId: deviceId])",
-              "line": 3765,
+              "line": 3990,
               "type": "HTTP_CALL",
               "value": "asynchttpPost"
             }
           ],
-          "sourceBytes": 187916,
+          "sourceBytes": 197726,
           "sourceFetched": true,
-          "sourceSha256": "af1c171818173d1699ddce71aa12f1de0b9a8231b40aa514b036131e5a0806e9",
+          "sourceSha256": "f040895284c9aabe751d7692a63468e21f1cd850d2f083f6dbb737d1fba92d1d",
           "sourceUrl": "https://raw.githubusercontent.com/spinrag/hubitat/main/signalbricksTelemetry/app.groovy"
         }
       ],
       "author": "Chris Ogden",
       "category": "Integrations",
       "communityLink": null,
-      "dateReleased": "2026-12-09",
-      "description": "Sends lock, contact, temperature, humidity and battery events to SignalBricks; telemetry doesn't send lock PINs unless the off-by-default \"Include door codes\" setting is on (SignalBricks then keeps only a keyed hash). Optional, off-by-default lock code management for admin and managed codes, and lock and device control for the devices you select.",
+      "dateReleased": "2026-12-31",
+      "description": "Sends lock, contact, temperature, humidity and battery events to SignalBricks; telemetry doesn't send lock PINs unless the off-by-default \"Include door codes\" setting is on (SignalBricks then keeps only a keyed hash). Optional, off-by-default lock code management for admin and managed codes, and lock and device control for the devices you select. Checks quiet locks with a status read every few hours so SignalBricks can tell when one stops responding.",
       "documentationLink": "https://github.com/spinrag/hubitat/blob/main/signalbricksTelemetry/README.md",
       "drivers": [],
       "manifestFetched": true,
@@ -377061,7 +377151,7 @@
         "Temperature & Humidity",
         "Monitoring"
       ],
-      "version": "1.9.7"
+      "version": "1.10.0"
     },
     {
       "apps": [],
@@ -397440,7 +397530,7 @@
   "repositoriesFetched": 241,
   "repositoryCount": 242,
   "schemaVersion": "1",
-  "snapshotGenerated": "2027-01-01T07:19:43Z",
+  "snapshotGenerated": "2027-01-02T06:51:30Z",
   "source": "https://raw.githubusercontent.com/HubitatCommunity/hubitat-packagerepositories/master/repositories.json",
   "sourceAnalysisVersion": "1",
   "sourcePassCompleted": true,

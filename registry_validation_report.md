@@ -1,6 +1,6 @@
 # Registry validation report
 
-- Snapshot: `2027-01-01T07:19:43Z`
+- Snapshot: `2027-01-02T06:51:30Z`
 - HPM repositories in master list: **242**
 - Repositories fetched successfully: **241**
 - Packages indexed: **1050**
@@ -287,7 +287,7 @@ Candidate subset below is limited to category `Integrations` or tags containing 
 | JoKneeMo | AdGuard Home DNS Manager (Unofficial) | Integrations |  | https://raw.githubusercontent.com/JoKneeMo/hubitat/main/adguardhome/packageManifest.json |
 | Joe Page | Android TV+ | Integrations | Multimedia | https://raw.githubusercontent.com/jpage4500/hubitat-drivers/master/android-tv-plus/packageManifest.json |
 | Joe Page | Google Photos Cloud | Utility | Cloud, Dashboards, Multimedia | https://raw.githubusercontent.com/jpage4500/hubitat-drivers/master/google-photos-cloud/packageManifest.json |
-| Joe Page | HD+ Companion App | Integrations | Presence & Location, Notifications, Voice Assistants | https://raw.githubusercontent.com/jpage4500/hubitat-drivers/master/hd-device/packageManifest.json |
+| Joe Page | HD+ Device | Integrations | Presence & Location, Notifications, Voice Assistants | https://raw.githubusercontent.com/jpage4500/hubitat-drivers/master/hd-device/packageManifest.json |
 | Joe Page | HD+ Tile | Integrations |  | https://raw.githubusercontent.com/jpage4500/hubitat-drivers/master/hd-tile/packageManifest.json |
 | Joe Page | Life360+ | Integrations | Presence & Location | https://raw.githubusercontent.com/jpage4500/hubitat-drivers/master/life360/packageManifest.json |
 | Joe Page | Orbit Bhyve+ | Integrations | Irrigation, Water, Valves | https://raw.githubusercontent.com/jpage4500/hubitat-drivers/master/orbit-bhyve/packageManifest.json |

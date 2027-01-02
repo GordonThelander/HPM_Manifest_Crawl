@@ -1,8 +1,499 @@
 {
   "baselineEstablished": true,
   "dataset": "package-changes",
-  "eventCount": 1371,
+  "eventCount": 1376,
   "events": [
+    {
+      "changeTypes": [
+        "UPDATED"
+      ],
+      "currentPackage": {
+        "author": "Chris Ogden",
+        "category": "Integrations",
+        "components": {
+          "apps": [
+            "definition:ec844bf06d43a411ed84"
+          ],
+          "drivers": []
+        },
+        "dateReleased": "2026-12-31",
+        "description": "Sends lock, contact, temperature, humidity and battery events to SignalBricks; telemetry doesn't send lock PINs unless the off-by-default \"Include door codes\" setting is on (SignalBricks then keeps only a keyed hash). Optional, off-by-default lock code management for admin and managed codes, and lock and device control for the devices you select. Checks quiet locks with a status read every few hours so SignalBricks can tell when one stops responding.",
+        "hpmPackageId": null,
+        "id": "manifest:38e3d4685eb4cf17e6c0",
+        "links": {
+          "community": null,
+          "documentation": "https://github.com/spinrag/hubitat/blob/main/signalbricksTelemetry/README.md"
+        },
+        "manifest": {
+          "fetched": true,
+          "url": "https://raw.githubusercontent.com/spinrag/hubitat/main/signalbricksTelemetry/packageManifest.json"
+        },
+        "name": "SignalBricks Telemetry",
+        "repository": {
+          "author": "Chris Ogden / spinrag",
+          "name": "spinrag",
+          "url": "https://raw.githubusercontent.com/spinrag/hubitat/main/repository.json"
+        },
+        "tags": [
+          "Cloud",
+          "Doors & Windows",
+          "Locks",
+          "Monitoring",
+          "Temperature & Humidity"
+        ],
+        "version": "1.10.0"
+      },
+      "detail": "Version 1.9.7 to 1.10.0.",
+      "evidence": [
+        {
+          "label": "Manifest",
+          "url": "https://raw.githubusercontent.com/spinrag/hubitat/main/signalbricksTelemetry/packageManifest.json"
+        },
+        {
+          "label": "Repository",
+          "url": "https://github.com/spinrag/hubitat"
+        }
+      ],
+      "health": {
+        "broken": false,
+        "reasons": []
+      },
+      "id": "change:2f0a3c17d98ab73ebab18c9a",
+      "observedAt": "2027-01-02T06:51:30Z",
+      "packageId": "manifest:38e3d4685eb4cf17e6c0",
+      "packageName": "SignalBricks Telemetry",
+      "previousPackage": {
+        "author": "Chris Ogden",
+        "category": "Integrations",
+        "components": {
+          "apps": [
+            "definition:ec844bf06d43a411ed84"
+          ],
+          "drivers": []
+        },
+        "dateReleased": "2026-12-09",
+        "description": "Sends lock, contact, temperature, humidity and battery events to SignalBricks; telemetry doesn't send lock PINs unless the off-by-default \"Include door codes\" setting is on (SignalBricks then keeps only a keyed hash). Optional, off-by-default lock code management for admin and managed codes, and lock and device control for the devices you select.",
+        "hpmPackageId": null,
+        "id": "manifest:38e3d4685eb4cf17e6c0",
+        "links": {
+          "community": null,
+          "documentation": "https://github.com/spinrag/hubitat/blob/main/signalbricksTelemetry/README.md"
+        },
+        "manifest": {
+          "fetched": true,
+          "url": "https://raw.githubusercontent.com/spinrag/hubitat/main/signalbricksTelemetry/packageManifest.json"
+        },
+        "name": "SignalBricks Telemetry",
+        "repository": {
+          "author": "Chris Ogden / spinrag",
+          "name": "spinrag",
+          "url": "https://raw.githubusercontent.com/spinrag/hubitat/main/repository.json"
+        },
+        "tags": [
+          "Cloud",
+          "Doors & Windows",
+          "Locks",
+          "Monitoring",
+          "Temperature & Humidity"
+        ],
+        "version": "1.9.7"
+      },
+      "summary": "SignalBricks Telemetry: updated."
+    },
+    {
+      "changeTypes": [
+        "UPDATED"
+      ],
+      "currentPackage": {
+        "author": "jdthomas24",
+        "category": "Integrations",
+        "components": {
+          "apps": [
+            "definition:552342c3eb7914797d32"
+          ],
+          "drivers": [
+            "definition:35ac895635f8ddc1d338",
+            "definition:59c9bac18648eea0e060",
+            "definition:b104889b862e26fbee08",
+            "definition:c86a69a81967867511c4"
+          ]
+        },
+        "dateReleased": "2027-01-01",
+        "description": "Local control of a Pentair IntelliCenter pool controller: pool and spa, heat, pumps, circuits, sensors and salt cell, with an equipment picker. No cloud.",
+        "hpmPackageId": null,
+        "id": "manifest:0022946aa602eec49b4f",
+        "links": {
+          "community": "https://community.hubitat.com/t/release-pentair-intellicenter-controller-beta/162876/31",
+          "documentation": "https://github.com/jdthomas24/Hubitat-Apps-Drivers/tree/main/Pentair%20Intellicenter%20Control"
+        },
+        "manifest": {
+          "fetched": true,
+          "url": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Pentair%20Intellicenter%20Control/packagemanifest.json"
+        },
+        "name": "Pentair IntelliCenter Controller",
+        "repository": {
+          "author": "Jdthomas24",
+          "name": "Jdthomas24",
+          "url": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps/refs/heads/main/repo.json"
+        },
+        "tags": [
+          "Pool & Spa"
+        ],
+        "version": "1.9.3"
+      },
+      "detail": "Version 1.8.3 to 1.9.3.",
+      "evidence": [
+        {
+          "label": "Manifest",
+          "url": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Pentair%20Intellicenter%20Control/packagemanifest.json"
+        },
+        {
+          "label": "Repository",
+          "url": "https://github.com/jdthomas24/Hubitat-Apps-Drivers"
+        }
+      ],
+      "health": {
+        "broken": false,
+        "reasons": []
+      },
+      "id": "change:461388607f0631fde2bc2ca9",
+      "observedAt": "2027-01-02T06:51:30Z",
+      "packageId": "manifest:0022946aa602eec49b4f",
+      "packageName": "Pentair IntelliCenter Controller",
+      "previousPackage": {
+        "author": "jdthomas24",
+        "category": "Integrations",
+        "components": {
+          "apps": [
+            "definition:552342c3eb7914797d32"
+          ],
+          "drivers": [
+            "definition:35ac895635f8ddc1d338",
+            "definition:59c9bac18648eea0e060",
+            "definition:b104889b862e26fbee08",
+            "definition:c86a69a81967867511c4"
+          ]
+        },
+        "dateReleased": "2026-12-30",
+        "description": "Local control of a Pentair IntelliCenter pool controller: pool and spa, heat, pumps, circuits, sensors and salt cell, with an equipment picker. No cloud.",
+        "hpmPackageId": null,
+        "id": "manifest:0022946aa602eec49b4f",
+        "links": {
+          "community": "https://community.hubitat.com/t/release-pentair-intellicenter-controller-beta/162876/31",
+          "documentation": "https://github.com/jdthomas24/Hubitat-Apps-Drivers/tree/main/Pentair%20Intellicenter%20Control"
+        },
+        "manifest": {
+          "fetched": true,
+          "url": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Pentair%20Intellicenter%20Control/packagemanifest.json"
+        },
+        "name": "Pentair IntelliCenter Controller",
+        "repository": {
+          "author": "Jdthomas24",
+          "name": "Jdthomas24",
+          "url": "https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps/refs/heads/main/repo.json"
+        },
+        "tags": [
+          "Pool & Spa"
+        ],
+        "version": "1.8.3"
+      },
+      "summary": "Pentair IntelliCenter Controller: updated."
+    },
+    {
+      "changeTypes": [
+        "UPDATED"
+      ],
+      "currentPackage": {
+        "author": "Joe Page",
+        "category": "Integrations",
+        "components": {
+          "apps": [
+            "definition:71071a70adb9ed8285c8"
+          ],
+          "drivers": [
+            "definition:014a2bd85ea40e90701b",
+            "definition:d7d99b10d9a828a367df"
+          ]
+        },
+        "dateReleased": "2027-01-01",
+        "description": "Orbit Bhyve Integration",
+        "hpmPackageId": "d35cca76-eea2-4c3d-9843-0e5e2f806893",
+        "id": "hpm:d35cca76-eea2-4c3d-9843-0e5e2f806893",
+        "links": {
+          "community": "https://community.hubitat.com/t/release-orbit-bhyve/119349",
+          "documentation": null
+        },
+        "manifest": {
+          "fetched": true,
+          "url": "https://raw.githubusercontent.com/jpage4500/hubitat-drivers/master/orbit-bhyve/packageManifest.json"
+        },
+        "name": "Orbit Bhyve+",
+        "repository": {
+          "author": "Joe Page",
+          "name": "Joe Page",
+          "url": "https://raw.githubusercontent.com/jpage4500/hubitat-drivers/master/repository.json"
+        },
+        "tags": [
+          "Irrigation",
+          "Valves",
+          "Water"
+        ],
+        "version": "3.0.4"
+      },
+      "detail": "Version 3.0.3 to 3.0.4.",
+      "evidence": [
+        {
+          "label": "Manifest",
+          "url": "https://raw.githubusercontent.com/jpage4500/hubitat-drivers/master/orbit-bhyve/packageManifest.json"
+        },
+        {
+          "label": "Repository",
+          "url": "https://github.com/jpage4500/hubitat-drivers"
+        }
+      ],
+      "health": {
+        "broken": false,
+        "reasons": []
+      },
+      "id": "change:f9385ebbd3275951b425bf8e",
+      "observedAt": "2027-01-02T06:51:30Z",
+      "packageId": "hpm:d35cca76-eea2-4c3d-9843-0e5e2f806893",
+      "packageName": "Orbit Bhyve+",
+      "previousPackage": {
+        "author": "Joe Page",
+        "category": "Integrations",
+        "components": {
+          "apps": [
+            "definition:71071a70adb9ed8285c8"
+          ],
+          "drivers": [
+            "definition:014a2bd85ea40e90701b",
+            "definition:d7d99b10d9a828a367df"
+          ]
+        },
+        "dateReleased": "2023-05-24",
+        "description": "Orbit Bhyve Integration",
+        "hpmPackageId": "d35cca76-eea2-4c3d-9843-0e5e2f806893",
+        "id": "hpm:d35cca76-eea2-4c3d-9843-0e5e2f806893",
+        "links": {
+          "community": "https://community.hubitat.com/t/release-orbit-bhyve/119349",
+          "documentation": null
+        },
+        "manifest": {
+          "fetched": true,
+          "url": "https://raw.githubusercontent.com/jpage4500/hubitat-drivers/master/orbit-bhyve/packageManifest.json"
+        },
+        "name": "Orbit Bhyve+",
+        "repository": {
+          "author": "Joe Page",
+          "name": "Joe Page",
+          "url": "https://raw.githubusercontent.com/jpage4500/hubitat-drivers/master/repository.json"
+        },
+        "tags": [
+          "Irrigation",
+          "Valves",
+          "Water"
+        ],
+        "version": "3.0.3"
+      },
+      "summary": "Orbit Bhyve+: updated."
+    },
+    {
+      "changeTypes": [
+        "UPDATED"
+      ],
+      "currentPackage": {
+        "author": "Joe Page",
+        "category": "Integrations",
+        "components": {
+          "apps": [
+            "definition:481072779733787b4b17"
+          ],
+          "drivers": [
+            "definition:a83db65ab2ba27cc1dc9"
+          ]
+        },
+        "dateReleased": "2023-10-10",
+        "description": "Companion driver for HD+: phone battery, charging, Wi-Fi and presence, plus an optional app for push notifications",
+        "hpmPackageId": "5fbc9b5b-d241-49df-bd94-d8729a7909d2",
+        "id": "hpm:5fbc9b5b-d241-49df-bd94-d8729a7909d2",
+        "links": {
+          "community": "https://community.hubitat.com/t/release-hd-android-dashboard/41674",
+          "documentation": null
+        },
+        "manifest": {
+          "fetched": true,
+          "url": "https://raw.githubusercontent.com/jpage4500/hubitat-drivers/master/hd-device/packageManifest.json"
+        },
+        "name": "HD+ Device",
+        "repository": {
+          "author": "Joe Page",
+          "name": "Joe Page",
+          "url": "https://raw.githubusercontent.com/jpage4500/hubitat-drivers/master/repository.json"
+        },
+        "tags": [
+          "Notifications",
+          "Presence & Location",
+          "Voice Assistants"
+        ],
+        "version": "1.0.14"
+      },
+      "detail": "Version 1.0.11 to 1.0.14.",
+      "evidence": [
+        {
+          "label": "Manifest",
+          "url": "https://raw.githubusercontent.com/jpage4500/hubitat-drivers/master/hd-device/packageManifest.json"
+        },
+        {
+          "label": "Repository",
+          "url": "https://github.com/jpage4500/hubitat-drivers"
+        }
+      ],
+      "health": {
+        "broken": false,
+        "reasons": []
+      },
+      "id": "change:39ff596929f900776ce280b4",
+      "observedAt": "2027-01-02T06:51:30Z",
+      "packageId": "hpm:5fbc9b5b-d241-49df-bd94-d8729a7909d2",
+      "packageName": "HD+ Device",
+      "previousPackage": {
+        "author": "Joe Page",
+        "category": "Integrations",
+        "components": {
+          "apps": [
+            "definition:481072779733787b4b17"
+          ],
+          "drivers": [
+            "definition:a83db65ab2ba27cc1dc9"
+          ]
+        },
+        "dateReleased": "2023-10-10",
+        "description": "Companion Hubitat app/driver for HD+ Android app",
+        "hpmPackageId": "5fbc9b5b-d241-49df-bd94-d8729a7909d2",
+        "id": "hpm:5fbc9b5b-d241-49df-bd94-d8729a7909d2",
+        "links": {
+          "community": "https://community.hubitat.com/t/release-hd-android-dashboard/41674",
+          "documentation": null
+        },
+        "manifest": {
+          "fetched": true,
+          "url": "https://raw.githubusercontent.com/jpage4500/hubitat-drivers/master/hd-device/packageManifest.json"
+        },
+        "name": "HD+ Companion App",
+        "repository": {
+          "author": "Joe Page",
+          "name": "Joe Page",
+          "url": "https://raw.githubusercontent.com/jpage4500/hubitat-drivers/master/repository.json"
+        },
+        "tags": [
+          "Notifications",
+          "Presence & Location",
+          "Voice Assistants"
+        ],
+        "version": "1.0.11"
+      },
+      "summary": "HD+ Device: updated."
+    },
+    {
+      "changeTypes": [
+        "UPDATED"
+      ],
+      "currentPackage": {
+        "author": "hubitrep",
+        "category": "Control",
+        "components": {
+          "apps": [],
+          "drivers": [
+            "definition:375a89c56f0b315e31d8",
+            "definition:84cc6306ea9fb6753631",
+            "definition:a80c872b90416ad87573"
+          ]
+        },
+        "dateReleased": "2027-01-01",
+        "description": "Zigbee drivers for Aqara devices; pick the ones you need: WSDCGQ11LM temperature, humidity and pressure sensor, MCCGQ11LM door/window sensor, WS-USC01 no-neutral wall switch.",
+        "hpmPackageId": "a255e79a-86ca-4285-8210-cb143d940dfb",
+        "id": "hpm:a255e79a-86ca-4285-8210-cb143d940dfb",
+        "links": {
+          "community": null,
+          "documentation": "https://github.com/hubitrep/hubitat/tree/main/aqara"
+        },
+        "manifest": {
+          "fetched": true,
+          "url": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/aqara/packageManifest.json"
+        },
+        "name": "Aqara Drivers",
+        "repository": {
+          "author": "hubitrep",
+          "name": "hubitrep",
+          "url": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/repository.json"
+        },
+        "tags": [
+          "Doors & Windows",
+          "Lights & Switches",
+          "Temperature & Humidity",
+          "Zigbee"
+        ],
+        "version": "1.0.6"
+      },
+      "detail": "Version 1.0.5 to 1.0.6.",
+      "evidence": [
+        {
+          "label": "Manifest",
+          "url": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/aqara/packageManifest.json"
+        },
+        {
+          "label": "Repository",
+          "url": "https://github.com/hubitrep/hubitat"
+        }
+      ],
+      "health": {
+        "broken": false,
+        "reasons": []
+      },
+      "id": "change:7528b5b92878420770e46772",
+      "observedAt": "2027-01-02T06:51:30Z",
+      "packageId": "hpm:a255e79a-86ca-4285-8210-cb143d940dfb",
+      "packageName": "Aqara Drivers",
+      "previousPackage": {
+        "author": "hubitrep",
+        "category": "Control",
+        "components": {
+          "apps": [],
+          "drivers": [
+            "definition:375a89c56f0b315e31d8",
+            "definition:84cc6306ea9fb6753631",
+            "definition:a80c872b90416ad87573"
+          ]
+        },
+        "dateReleased": "2026-12-05",
+        "description": "Zigbee drivers for Aqara devices; pick the ones you need: WSDCGQ11LM temperature, humidity and pressure sensor, MCCGQ11LM door/window sensor, WS-USC01 no-neutral wall switch.",
+        "hpmPackageId": "a255e79a-86ca-4285-8210-cb143d940dfb",
+        "id": "hpm:a255e79a-86ca-4285-8210-cb143d940dfb",
+        "links": {
+          "community": null,
+          "documentation": "https://github.com/hubitrep/hubitat/tree/main/aqara"
+        },
+        "manifest": {
+          "fetched": true,
+          "url": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/aqara/packageManifest.json"
+        },
+        "name": "Aqara Drivers",
+        "repository": {
+          "author": "hubitrep",
+          "name": "hubitrep",
+          "url": "https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/repository.json"
+        },
+        "tags": [
+          "Doors & Windows",
+          "Lights & Switches",
+          "Temperature & Humidity",
+          "Zigbee"
+        ],
+        "version": "1.0.5"
+      },
+      "summary": "Aqara Drivers: updated."
+    },
     {
       "changeTypes": [
         "UPDATED",
@@ -120697,6 +121188,6 @@
   "historicalSnapshotsCompared": 10,
   "historySource": "completed Git crawl snapshots",
   "schemaVersion": "1.0",
-  "snapshotGenerated": "2027-01-01T07:19:43Z",
-  "updatedAt": "2027-01-01T07:19:43Z"
+  "snapshotGenerated": "2027-01-02T06:51:30Z",
+  "updatedAt": "2027-01-02T06:51:30Z"
 }

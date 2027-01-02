@@ -1,9 +1,14 @@
 # HPM package changes - weekly digest
 
-Latest observation: `2027-01-01T07:19:43Z`.
+Latest observation: `2027-01-02T06:51:30Z`.
 
 **118 package change(s):** added 24, broken 4, declared definitions changed 15, manifest changed 2, removed 11, restored 4, source location changed 14, updated 79
 
+- [SignalBricks Telemetry: updated.](https://raw.githubusercontent.com/spinrag/hubitat/main/signalbricksTelemetry/packageManifest.json)
+- [Pentair IntelliCenter Controller: updated.](https://raw.githubusercontent.com/jdthomas24/Hubitat-Apps-Drivers/refs/heads/main/Pentair%20Intellicenter%20Control/packagemanifest.json)
+- [Orbit Bhyve+: updated.](https://raw.githubusercontent.com/jpage4500/hubitat-drivers/master/orbit-bhyve/packageManifest.json)
+- [HD+ Device: updated.](https://raw.githubusercontent.com/jpage4500/hubitat-drivers/master/hd-device/packageManifest.json)
+- [Aqara Drivers: updated.](https://raw.githubusercontent.com/hubitrep/hubitat/refs/heads/main/aqara/packageManifest.json)
 - [Watchtower: updated, changed source location, changed declared definitions, was restored.](https://codeberg.org/dan-danache/hubitat/raw/branch/main/watchtower-app/packageManifest.json)
 - [Shabbat and Holiday Scheduler: updated.](https://raw.githubusercontent.com/dds82/shabbat/main/packageManifest.json)
 - [Rivian Connect: updated.](https://raw.githubusercontent.com/jlupien/hubitat-drivers/master/rivian-connect/packageManifest.json)
@@ -117,10 +122,5 @@ Latest observation: `2027-01-01T07:19:43Z`.
 - [Ecovacs GOAT A3000 Mower (Home Assistant WebSocket): removed.](https://raw.githubusercontent.com/kurtsanders/Hubitat-Ecovacs-GOAT-Mower/main/packageManifest.json)
 - [Ecovacs GOAT A3000 Mower (Home Assistant WebSocket): added.](https://raw.githubusercontent.com/kurtsanders/Hubitat-Ecovacs-GOAT-Mower/main/packageManifest.json)
 - [ESPHome Apollo Automation Drivers: updated.](https://raw.githubusercontent.com/kkossev/Hubitat-ESPHome-Apollo/main/apolloManifest.json)
-- [MCP Rule Server: updated.](https://raw.githubusercontent.com/kingpanther13/Hubitat-local-MCP-server/main/packageManifest.json)
-- [Life360+: updated.](https://raw.githubusercontent.com/jpage4500/hubitat-drivers/master/life360/packageManifest.json)
-- [Everything Presence Pro (ESPHome): updated.](https://raw.githubusercontent.com/mluckolson/public/main/hubitat/EverythingPresencePro/packageManifest.json)
-- [Everything Presence One (ESPHome): updated.](https://raw.githubusercontent.com/mluckolson/public/main/hubitat/EverythingPresenceOne/packageManifest.json)
-- [Everything Presence Lite (ESPHome): updated.](https://raw.githubusercontent.com/mluckolson/public/main/hubitat/EverythingPresenceLite/packageManifest.json)
 
 [Browse the complete changelog](https://github.com/GordonThelander/HPM_Manifest_Crawl/tree/main/site/package-feed)
